@@ -617,6 +617,102 @@
     "so_muc": 0
   },
   {
+    "id": "elf",
+    "ten": "Elf",
+    "loai": "chung_toc",
+    "so_toan_cuc": 151,
+    "so_trong_nhom": 5,
+    "ma_ho_so": "№151CT5",
+    "tags": [
+      "elf",
+      "tien_toc",
+      "fantasy",
+      "tuoi_tho_dai"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "dwarf",
+    "ten": "Người Lùn",
+    "loai": "chung_toc",
+    "so_toan_cuc": 152,
+    "so_trong_nhom": 6,
+    "ma_ho_so": "№152CT6",
+    "tags": [
+      "dwarf",
+      "nguoi_lun",
+      "ren",
+      "ham_mo"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "fae",
+    "ten": "Fae",
+    "loai": "chung_toc",
+    "so_toan_cuc": 153,
+    "so_trong_nhom": 7,
+    "ma_ho_so": "№153CT7",
+    "tags": [
+      "fae",
+      "tien",
+      "celtic",
+      "giao_keo"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "giant",
+    "ten": "Người Khổng Lồ",
+    "loai": "chung_toc",
+    "so_toan_cuc": 154,
+    "so_trong_nhom": 8,
+    "ma_ho_so": "№154CT8",
+    "tags": [
+      "giant",
+      "cu_nhan",
+      "khong_lo",
+      "than_thoai"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "android",
+    "ten": "Android",
+    "loai": "chung_toc",
+    "so_toan_cuc": 155,
+    "so_trong_nhom": 9,
+    "ma_ho_so": "№155CT9",
+    "tags": [
+      "android",
+      "nguoi_may",
+      "tri_tue_nhan_tao",
+      "sci_fi"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "cyborg",
+    "ten": "Cyborg",
+    "loai": "chung_toc",
+    "so_toan_cuc": 156,
+    "so_trong_nhom": 10,
+    "ma_ho_so": "№156CT10",
+    "tags": [
+      "cyborg",
+      "cay_ghep",
+      "cyberpunk",
+      "sci_fi"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
     "id": "ky-lan",
     "ten": "Kỳ Lân",
     "loai": "quai_vat",
@@ -814,7 +910,7 @@
       "nhan_cach_hoa"
     ],
     "so_vi_du": 3,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "dinh-menh",
@@ -1778,6 +1874,81 @@
     "so_muc": 0
   },
   {
+    "id": "sieu-suc-manh",
+    "ten": "Siêu Sức Mạnh",
+    "loai": "nang_luc",
+    "so_toan_cuc": 157,
+    "so_trong_nhom": 13,
+    "ma_ho_so": "№157NL13",
+    "tags": [
+      "sieu_suc_manh",
+      "the_chat",
+      "sieu_anh_hung"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "sieu-toc-do",
+    "ten": "Siêu Tốc Độ",
+    "loai": "nang_luc",
+    "so_toan_cuc": 158,
+    "so_trong_nhom": 14,
+    "ma_ho_so": "№158NL14",
+    "tags": [
+      "sieu_toc_do",
+      "phan_xa",
+      "speedster"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "bay",
+    "ten": "Bay",
+    "loai": "nang_luc",
+    "so_toan_cuc": 159,
+    "so_trong_nhom": 15,
+    "ma_ho_so": "№159NL15",
+    "tags": [
+      "bay",
+      "phi_hanh",
+      "khong_trung"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "niem-luc",
+    "ten": "Niệm Lực",
+    "loai": "nang_luc",
+    "so_toan_cuc": 160,
+    "so_trong_nhom": 16,
+    "ma_ho_so": "№160NL16",
+    "tags": [
+      "niem_luc",
+      "telekinesis",
+      "ngoai_cam"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "doc-suy-nghi",
+    "ten": "Đọc Suy Nghĩ",
+    "loai": "nang_luc",
+    "so_toan_cuc": 161,
+    "so_trong_nhom": 17,
+    "ma_ho_so": "№161NL17",
+    "tags": [
+      "telepathy",
+      "doc_suy_nghi",
+      "tam_tri"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
     "id": "tu-linh-thuat",
     "ten": "Tử Linh Thuật",
     "loai": "he_thong",
@@ -1873,6 +2044,22 @@
       "lien_ket"
     ],
     "so_vi_du": 3,
+    "so_muc": 0
+  },
+  {
+    "id": "bang-trang-thai",
+    "ten": "Bảng Trạng Thái",
+    "loai": "he_thong",
+    "so_toan_cuc": 162,
+    "so_trong_nhom": 15,
+    "ma_ho_so": "№162HE15",
+    "tags": [
+      "bang_trang_thai",
+      "litrpg",
+      "he_thong",
+      "chi_so"
+    ],
+    "so_vi_du": 4,
     "so_muc": 0
   },
   {

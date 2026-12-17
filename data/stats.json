@@ -1,19 +1,19 @@
 {
-  "tong_muc": 150,
+  "tong_muc": 162,
   "theo_loai": {
     "than_linh": 28,
-    "chung_toc": 4,
+    "chung_toc": 10,
     "quai_vat": 24,
     "khai_niem": 28,
     "hien_tuong": 22,
-    "he_thong": 14,
-    "nang_luc": 12,
+    "he_thong": 15,
+    "nang_luc": 17,
     "vat_pham": 18
   },
-  "so_tu_mo_ta": 3510,
-  "so_muc_chi_tiet": 4,
-  "so_tu_chi_tiet": 303,
-  "so_vi_du": 452,
-  "so_tag": 238,
-  "trung_binh_tu_moi_muc": 25.4
+  "so_tu_mo_ta": 3995,
+  "so_muc_chi_tiet": 8,
+  "so_tu_chi_tiet": 1648,
+  "so_vi_du": 500,
+  "so_tag": 270,
+  "trung_binh_tu_moi_muc": 34.8
 }

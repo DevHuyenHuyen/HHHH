@@ -187,5 +187,345 @@
     "bai_viet": [],
     "lien_quan": [],
     "pham_vi": ""
+  },
+  {
+    "id": "elf",
+    "ten": "Elf",
+    "ten_khac": [
+      "Tiên tộc",
+      "Elves",
+      "Eldar"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 151,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Chủng tộc humanoid tai nhọn, tuổi thọ dài và gắn với rừng, ma thuật hoặc nghệ thuật tinh xảo. Trong fantasy hiện đại, elf thường đại diện cho sự thanh lịch, ký ức dài và cái nhìn vượt khỏi đời người.",
+    "dac_diem": [
+      "Tai nhọn, vóc dáng thanh mảnh",
+      "Tuổi thọ dài hoặc gần bất tử",
+      "Giác quan nhạy bén, đặc biệt thị giác và thính giác",
+      "Gắn với cung tên, ma thuật hoặc rừng xanh",
+      "Văn hóa coi trọng nghệ thuật, nghi lễ và ký ức"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Các tộc Eldar như Legolas và Galadriel có tuổi thọ dài, ngôn ngữ riêng và liên hệ sâu với lịch sử Trung Địa."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Elf là chủng tộc chơi được với nhiều phân nhánh như high elf, wood elf và drow, mỗi nhánh có văn hóa riêng."
+      },
+      {
+        "tac_pham": "The Witcher (Andrzej Sapkowski)",
+        "chi_tiet": "Aen Seidhe và Aen Elle là các tộc elf cổ xưa, đối mặt với suy tàn và xung đột với loài người."
+      },
+      {
+        "tac_pham": "Norse mythology",
+        "chi_tiet": "Álfar là những thực thể siêu nhiên gắn với ánh sáng, tự nhiên và sức mạnh khó nắm bắt."
+      }
+    ],
+    "bien_the": "Elf rừng sống gần tự nhiên; high elf gắn với ma thuật và tri thức; dark elf sống dưới lòng đất hoặc mang văn hóa đối lập. Một số tác phẩm biến elf thành tiên cổ xưa, xa lạ và nguy hiểm hơn hình ảnh fantasy phổ thông.",
+    "tags": [
+      "elf",
+      "tien_toc",
+      "fantasy",
+      "tuoi_tho_dai"
+    ],
+    "nguon": [
+      "Wikipedia (Elf)",
+      "Tolkien Gateway (Elves)",
+      "D&D Beyond (Elf)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Bao gồm elf trong fantasy và thần thoại Bắc Âu theo nghĩa mô-típ chủng tộc/tiên tộc. Không bao gồm các linh hồn tự nhiên nhỏ bé kiểu fairy trừ khi tác phẩm gọi chung là elf."
+  },
+  {
+    "id": "dwarf",
+    "ten": "Người Lùn",
+    "ten_khac": [
+      "Dwarf",
+      "Dwarves",
+      "Người lùn núi"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 152,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Chủng tộc thấp người, chắc khỏe, nổi tiếng với nghề rèn, khai mỏ và đời sống dưới núi. Người lùn thường mang hình ảnh bền bỉ, thực dụng, nặng danh dự và gắn với đá, kim loại.",
+    "dac_diem": [
+      "Thân hình thấp, vạm vỡ, sức bền cao",
+      "Sống trong núi, hầm mỏ hoặc pháo đài đá",
+      "Giỏi rèn, chế tác và xây dựng",
+      "Văn hóa coi trọng gia tộc, lời thề và truyền thống",
+      "Thường dùng rìu, búa chiến và áo giáp nặng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Người lùn Erebor như Gimli nổi bật với nghề rèn, lòng trung thành và các đại sảnh dưới núi."
+      },
+      {
+        "tac_pham": "Norse mythology",
+        "chi_tiet": "Dvergar là thợ rèn tài ba, tạo ra những bảo vật như Mjolnir và Gungnir cho các thần."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Dwarf là chủng tộc chơi được, có các nhánh hill dwarf và mountain dwarf gắn với sức bền và nghề thủ công."
+      },
+      {
+        "tac_pham": "Warhammer Fantasy",
+        "chi_tiet": "Dwarfs là đế chế núi đá với văn hóa nợ thù, ký lục và kỹ nghệ công trình kiên cố."
+      }
+    ],
+    "bien_the": "Dwarf núi thiên về chiến binh và pháo đài; dwarf đồi gắn với thủ công và cộng đồng. Một số tác phẩm có duergar (dwarf xám) sống sâu dưới lòng đất, tính khí khắc nghiệt hơn.",
+    "tags": [
+      "dwarf",
+      "nguoi_lun",
+      "ren",
+      "ham_mo"
+    ],
+    "nguon": [
+      "Wikipedia (Dwarf)",
+      "Tolkien Gateway (Dwarves)",
+      "D&D Beyond (Dwarf)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ chủng tộc người lùn fantasy/thần thoại Bắc Âu. Không bao gồm người mắc chứng lùn trong đời thực hay các sinh vật nhỏ bé khác như gnome/halfling."
+  },
+  {
+    "id": "fae",
+    "ten": "Fae",
+    "ten_khac": [
+      "Fair Folk",
+      "Tiên",
+      "Good Neighbors"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 153,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Những thực thể siêu nhiên trong truyền thống Celtic và fantasy, vừa quyến rũ vừa nguy hiểm. Fae thường bị ràng bởi luật lệ kỳ lạ, giao kèo bằng lời và ranh giới mong manh với thế giới người.",
+    "dac_diem": [
+      "Ngoại hình đẹp hoặc dị thường, khó đoán tuổi thật",
+      "Sống ở Otherworld, khu rừng, gò đất hoặc vùng biên giới",
+      "Bị ràng bởi luật lệ, giao kèo và cái tên thật",
+      "Dị ứng với sắt lạnh, muối hoặc tro trong nhiều dị bản",
+      "Có thể ban phước, đánh tráo trẻ con hoặc bắt người lạc vào lãnh địa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "A Midsummer Night's Dream (William Shakespeare)",
+        "chi_tiet": "Oberon, Titania và Puck thể hiện thế giới tiên vừa huyền ảo vừa hay can thiệp vào đời người."
+      },
+      {
+        "tac_pham": "The Dresden Files (Jim Butcher)",
+        "chi_tiet": "Các triều đình Fae vận hành bằng giao kèo, nghĩa vụ và trò chơi quyền lực nguy hiểm."
+      },
+      {
+        "tac_pham": "Jonathan Strange & Mr Norrell (Susanna Clarke)",
+        "chi_tiet": "The Gentleman with Thistle-Down Hair là fae đẹp đẽ nhưng tàn nhẫn, xem con người như món đồ chơi."
+      },
+      {
+        "tac_pham": "Irish folklore",
+        "chi_tiet": "Aos Sí được xem là cư dân của các gò đất và thế giới khác, cần được gọi bằng tên tránh né để khỏi xúc phạm."
+      }
+    ],
+    "bien_the": "Seelie court thường được mô tả là sáng và lễ độ hơn, còn Unseelie court tối tăm và hung hãn. Nhiều tác phẩm hiện đại gom các pixie, sidhe, redcap vào cùng nhóm fae nhưng giữ điểm chung là luật lệ và giao kèo.",
+    "tags": [
+      "fae",
+      "tien",
+      "celtic",
+      "giao_keo"
+    ],
+    "nguon": [
+      "Wikipedia (Fairy)",
+      "Wikipedia (Aos Sí)",
+      "Encyclopaedia Britannica (Fairy)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ các fae/tiên theo mô-típ dân gian Celtic và fantasy có giao kèo, luật lệ, lãnh địa. Không bao gồm các nàng tiên nhỏ bé thuần hoạt hình trẻ em nếu không mang đặc tính này."
+  },
+  {
+    "id": "giant",
+    "ten": "Người Khổng Lồ",
+    "ten_khac": [
+      "Giant",
+      "Cự nhân",
+      "Jötunn"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 154,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Chủng tộc có kích thước vượt xa con người, thường gắn với núi, bão, băng hoặc sức mạnh nguyên sơ. Người khổng lồ có thể là quái vật phá hoại, thần cổ, hoặc một xã hội có văn hóa riêng.",
+    "dac_diem": [
+      "Kích thước và sức mạnh thể chất áp đảo",
+      "Sống ở núi cao, hang động, vùng băng hoặc đảo xa",
+      "Tuổi thọ dài trong nhiều truyền thống",
+      "Vũ khí và công cụ có tỷ lệ khổng lồ",
+      "Thường đối đầu với thần linh hoặc người anh hùng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Norse mythology",
+        "chi_tiet": "Jötnar là các cự nhân đại diện cho lực lượng tự nhiên nguyên sơ, vừa đối nghịch vừa liên hệ với các thần Aesir."
+      },
+      {
+        "tac_pham": "Jack and the Beanstalk (truyện dân gian Anh)",
+        "chi_tiet": "Người khổng lồ trên mây sở hữu kho báu và là mối nguy vật lý rõ rệt với nhân vật chính."
+      },
+      {
+        "tac_pham": "Attack on Titan (Hajime Isayama)",
+        "chi_tiet": "Titan là những người khổng lồ đe dọa nhân loại, đặt câu hỏi về nguồn gốc và bản chất của chủng tộc này."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Giants có trật tự xã hội phân tầng như hill, frost, fire, cloud và storm giant."
+      }
+    ],
+    "bien_the": "Có dị bản cự nhân thông minh có vương quốc, và dị bản khổng lồ hoang dã gần với quái vật. Trong thần thoại Bắc Âu, giant không chỉ là to lớn mà còn là lực lượng của hỗn mang và thiên nhiên.",
+    "tags": [
+      "giant",
+      "cu_nhan",
+      "khong_lo",
+      "than_thoai"
+    ],
+    "nguon": [
+      "Wikipedia (Giant)",
+      "Wikipedia (Jötunn)",
+      "D&D Beyond (Giant)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Bao gồm cự nhân như một chủng tộc/xã hội trong thần thoại và fantasy. Không bao gồm người phóng đại kích thước do phép thuật tạm thời hay biến dị cá nhân đơn lẻ."
+  },
+  {
+    "id": "android",
+    "ten": "Android",
+    "ten_khac": [
+      "Người máy sinh học",
+      "Android robot",
+      "Synthetic human"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 155,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "khoa_huyen"
+    ],
+    "mo_ta": "Thực thể máy móc được tạo hình giống con người, có thể mang trí tuệ nhân tạo và hành vi xã hội. Android thường đặt câu hỏi về ranh giới giữa công cụ, cá nhân và quyền của một sinh thể nhân tạo.",
+    "dac_diem": [
+      "Ngoại hình mô phỏng cơ thể người",
+      "Cấu tạo từ cơ khí, điện tử hoặc vật liệu tổng hợp",
+      "Có thể được lập trình hoặc tự học",
+      "Thường đối mặt câu hỏi về ý thức và cảm xúc",
+      "Dễ bị nhầm với robot nói chung hoặc cyborg"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Astro Boy (Osamu Tezuka)",
+        "chi_tiet": "Astro là android hình cậu bé, vừa là vũ khí vừa mang khát vọng sống và tình cảm như con người."
+      },
+      {
+        "tac_pham": "Do Androids Dream of Electric Sheep? (Philip K. Dick)",
+        "chi_tiet": "Các android Nexus-6 gần giống người đến mức việc phân biệt thật giả trở thành vấn đề đạo đức trung tâm."
+      },
+      {
+        "tac_pham": "Detroit: Become Human (Quantic Dream)",
+        "chi_tiet": "Android phục vụ xã hội bắt đầu thức tỉnh ý thức và đòi quyền tự quyết."
+      },
+      {
+        "tac_pham": "Dragon Ball (Akira Toriyama)",
+        "chi_tiet": "Android 17 và 18 là những android/cyborg được tạo ra làm vũ khí nhưng có ý chí riêng."
+      }
+    ],
+    "bien_the": "Một số tác phẩm dùng android để chỉ robot hình người bất kể ý thức; số khác phân biệt android (hình người) với robot công nghiệp. Ranh giới với cyborg mờ khi cơ thể có phần sinh học.",
+    "tags": [
+      "android",
+      "nguoi_may",
+      "tri_tue_nhan_tao",
+      "sci_fi"
+    ],
+    "nguon": [
+      "Wikipedia (Android)",
+      "Britannica (Robot)",
+      "Detroit: Become Human wiki"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Android là thực thể nhân tạo hình người, chủ yếu cơ khí/điện tử. Không bao gồm người thật được cấy ghép máy móc (cyborg) hoặc chương trình AI không có thân xác hình người."
+  },
+  {
+    "id": "cyborg",
+    "ten": "Cyborg",
+    "ten_khac": [
+      "Người máy lai",
+      "Cybernetic organism"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 156,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "khoa_huyen"
+    ],
+    "mo_ta": "Cyborg là sinh thể hữu cơ được cấy ghép hoặc thay thế bộ phận bằng máy móc để duy trì sự sống hay tăng năng lực. Mô-típ này xoay quanh sự pha trộn giữa thân thể người và công nghệ.",
+    "dac_diem": [
+      "Phần cơ thể sinh học kết hợp với bộ phận cơ khí/điện tử",
+      "Cấy ghép có thể phục hồi chức năng hoặc tăng sức mạnh",
+      "Thường có giao diện thần kinh với máy móc",
+      "Đặt câu hỏi về bản sắc khi cơ thể bị thay thế dần",
+      "Phụ thuộc năng lượng, bảo trì hoặc nâng cấp"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Cyberpunk 2077 (CD Projekt Red)",
+        "chi_tiet": "Xã hội Night City phổ biến cấy ghép cyberware, từ tay cơ khí đến giao diện thần kinh."
+      },
+      {
+        "tac_pham": "Ghost in the Shell (Masamune Shirow)",
+        "chi_tiet": "Motoko Kusanagi có thân thể gần như toàn bộ là giả thể, làm nổi bật câu hỏi về 'ghost' và bản sắc."
+      },
+      {
+        "tac_pham": "The Six Million Dollar Man",
+        "chi_tiet": "Steve Austin được tái tạo bằng bộ phận sinh học điện tử sau tai nạn, trở thành điệp viên tăng cường."
+      },
+      {
+        "tac_pham": "DC Comics (Cyborg)",
+        "chi_tiet": "Victor Stone được cứu sống bằng công nghệ Apokoliptian và trở thành anh hùng nửa người nửa máy."
+      }
+    ],
+    "bien_the": "Cyborg y học dùng cấy ghép để phục hồi; cyborg chiến đấu dùng cấy ghép để tăng năng lực. Một số tác phẩm tiến tới toàn thân giả thể, khiến ranh giới với android gần như chỉ còn phần ý thức gốc.",
+    "tags": [
+      "cyborg",
+      "cay_ghep",
+      "cyberpunk",
+      "sci_fi"
+    ],
+    "nguon": [
+      "Wikipedia (Cyborg)",
+      "Ghost in the Shell wiki",
+      "Cyberpunk 2077 wiki"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Cyborg phải có phần sinh học gốc kết hợp công nghệ cấy ghép. Không bao gồm robot/android hoàn toàn nhân tạo hoặc người chỉ dùng thiết bị bên ngoài như áo giáp."
   }
 ]

@@ -660,5 +660,61 @@
     "bai_viet": [],
     "lien_quan": [],
     "pham_vi": ""
+  },
+  {
+    "id": "bang-trang-thai",
+    "ten": "Bảng Trạng Thái",
+    "ten_khac": [
+      "Status screen",
+      "Bảng chỉ số",
+      "Character sheet"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 162,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "litrpg",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Giao diện hiển thị chỉ số, cấp độ, kỹ năng và trạng thái của nhân vật như trong trò chơi. Bảng trạng thái giúp lượng hóa sức mạnh và biến tiến trình trưởng thành thành dữ liệu có thể đọc được.",
+    "dac_diem": [
+      "Hiển thị HP, MP, cấp độ, thuộc tính hoặc kỹ năng",
+      "Cập nhật theo thời gian thực hoặc sau sự kiện",
+      "Có thể chỉ người sở hữu thấy hoặc được hệ thống công khai",
+      "Tạo cảm giác tiến trình rõ ràng bằng con số",
+      "Thường đi kèm nhiệm vụ, điểm kinh nghiệm và vật phẩm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Sung Jin-Woo nhìn thấy cửa sổ hệ thống hiển thị nhiệm vụ, chỉ số và thông báo lên cấp."
+      },
+      {
+        "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
+        "chi_tiet": "Rimuru sử dụng Great Sage và các giao diện kỹ năng để quan sát trạng thái bản thân và khả năng."
+      },
+      {
+        "tac_pham": "The Legendary Moonlight Sculptor (Nam Heesung)",
+        "chi_tiet": "Nhân vật theo dõi cấp độ, nghề và chỉ số trong thế giới game thực tế ảo."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Character sheet là dạng tiền thân ngoài truyện, chuẩn hóa thuộc tính và kỹ năng của nhân vật."
+      }
+    ],
+    "bien_the": "Có dạng cửa sổ nổi chỉ mình nhân vật thấy, dạng sách ma pháp, hoặc dạng giao diện thần thánh. Mức độ chi tiết có thể từ vài chỉ số cơ bản đến hàng trăm thông số phụ.",
+    "tags": [
+      "bang_trang_thai",
+      "litrpg",
+      "he_thong",
+      "chi_so"
+    ],
+    "nguon": [
+      "TV Tropes (Status Line)",
+      "TV Tropes (LitRPG)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Là giao diện/biểu diễn dữ liệu của hệ thống. Không đồng nhất với toàn bộ hệ thống tiến trình; bảng trạng thái chỉ là lớp hiển thị và theo dõi."
   }
 ]

@@ -572,5 +572,282 @@
     "bai_viet": [],
     "lien_quan": [],
     "pham_vi": ""
+  },
+  {
+    "id": "sieu-suc-manh",
+    "ten": "Siêu Sức Mạnh",
+    "ten_khac": [
+      "Super strength",
+      "Sức mạnh siêu nhiên",
+      "Quái lực"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 157,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực cho phép cơ thể tạo ra lực vượt xa giới hạn sinh học thông thường. Siêu sức mạnh thường đi kèm các câu hỏi về kiểm soát, sức bền vật liệu xung quanh và giới hạn của cơ thể người sở hữu.",
+    "dac_diem": [
+      "Nâng, ném hoặc phá vỡ vật thể rất nặng",
+      "Cú đánh gây sát thương vượt vũ khí thường",
+      "Thường cần sức bền hoặc da cứng đi kèm để không tự bị thương",
+      "Có thể bộc phát khi căng thẳng hoặc kích hoạt có chủ đích",
+      "Dễ gây thiệt hại phụ nếu thiếu kiểm soát"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Superman (DC Comics)",
+        "chi_tiet": "Superman có sức mạnh thể chất cực lớn dưới Mặt Trời vàng, trở thành chuẩn mực của siêu sức mạnh."
+      },
+      {
+        "tac_pham": "Hulk (Marvel Comics)",
+        "chi_tiet": "Sức mạnh của Hulk tăng theo cơn giận, nhấn mạnh khía cạnh mất kiểm soát."
+      },
+      {
+        "tac_pham": "One-Punch Man (ONE)",
+        "chi_tiet": "Saitama sở hữu sức mạnh áp đảo tuyệt đối, dùng để châm biếm quy ước sức mạnh trong truyện siêu anh hùng."
+      },
+      {
+        "tac_pham": "My Hero Academia (Kohei Horikoshi)",
+        "chi_tiet": "All Might dùng One For All để tạo sức mạnh bùng nổ nhưng cơ thể chịu tổn thất tích lũy."
+      }
+    ],
+    "bien_the": "Có dạng sức mạnh tĩnh luôn bật, dạng bộc phát theo cảm xúc, hoặc dạng tăng cường có thời hạn. Một số thiết lập yêu cầu cơ thể phải có độ bền tương ứng, nếu không xương và khớp sẽ tự gãy.",
+    "tags": [
+      "sieu_suc_manh",
+      "the_chat",
+      "sieu_anh_hung"
+    ],
+    "nguon": [
+      "Wikipedia (Superhuman strength)",
+      "TV Tropes (Super-Strength)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ năng lực tăng sức mạnh thể chất của bản thân hoặc cơ thể. Không bao gồm nâng vật bằng niệm lực, máy móc ngoài thân hay phép thuật tác động từ xa."
+  },
+  {
+    "id": "sieu-toc-do",
+    "ten": "Siêu Tốc Độ",
+    "ten_khac": [
+      "Super speed",
+      "Speedster",
+      "Thần tốc"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 158,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực di chuyển và phản ứng nhanh vượt xa giới hạn sinh học, khiến thời gian xung quanh dường như chậm lại. Siêu tốc độ thường kéo theo vấn đề ma sát, nhiệt, nhận thức và va chạm.",
+    "dac_diem": [
+      "Di chuyển quãng đường lớn trong thời gian rất ngắn",
+      "Phản xạ và xử lý tình huống nhanh hơn đối thủ",
+      "Có thể tạo dư chấn gió hoặc ma sát nhiệt",
+      "Thường cần thể lực, giác quan và não bộ tương thích",
+      "Dễ gây hậu quả vật lý nếu môi trường không chịu được tốc độ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Flash (DC Comics)",
+        "chi_tiet": "Barry Allen dùng Speed Force để đạt tốc độ cực cao, tạo ra các câu chuyện liên quan thời gian và đa vũ trụ."
+      },
+      {
+        "tac_pham": "X-Men (Marvel Comics)",
+        "chi_tiet": "Quicksilver thể hiện siêu tốc độ ở cấp chiến đấu cận cảnh với phản xạ và nhịp nhìn khác người thường."
+      },
+      {
+        "tac_pham": "Sonic the Hedgehog (SEGA)",
+        "chi_tiet": "Sonic biến tốc độ thành đặc tính cốt lõi của nhân vật và thiết kế hành động."
+      },
+      {
+        "tac_pham": "The Boys (Amazon series/comics)",
+        "chi_tiet": "A-Train cho thấy mặt tối của siêu tốc độ khi va chạm ở tốc độ cao gây hậu quả chết người."
+      }
+    ],
+    "bien_the": "Có dạng chạy nhanh thuần túy, dạng tăng tốc nhận thức, hoặc dạng dịch chuyển cận tốc độ ánh sáng. Một số thiết lập thêm nguồn lực riêng như Speed Force để giải thích việc vượt giới hạn vật lý.",
+    "tags": [
+      "sieu_toc_do",
+      "phan_xa",
+      "speedster"
+    ],
+    "nguon": [
+      "Wikipedia (Speedster)",
+      "TV Tropes (Super-Speed)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ tốc độ và phản xạ của bản thân. Không bao gồm dịch chuyển tức thời, dừng thời gian hay làm chậm thời gian của thế giới nếu bản thân không thực sự di chuyển nhanh."
+  },
+  {
+    "id": "bay",
+    "ten": "Bay",
+    "ten_khac": [
+      "Flight",
+      "Phi hành",
+      "Bay lượn"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 159,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực giúp chủ thể rời khỏi mặt đất và di chuyển tự do trong không trung. Cơ chế có thể đến từ cánh, phép thuật, phản trọng lực, đẩy năng lượng hoặc đặc tính sinh học.",
+    "dac_diem": [
+      "Di chuyển ba chiều, vượt địa hình và chướng ngại",
+      "Có thể đi kèm lơ lửng, lao nhanh hoặc bay tĩnh",
+      "Cần cơ chế chống trọng lực rõ ràng hoặc được ngầm định",
+      "Bị giới hạn bởi sức bền, độ cao, thời tiết hoặc năng lượng",
+      "Thay đổi mạnh cách chiến đấu và do thám"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Superman (DC Comics)",
+        "chi_tiet": "Superman bay bằng năng lực sinh học ngoài Trái Đất, trở thành hình ảnh bay kinh điển của siêu anh hùng."
+      },
+      {
+        "tac_pham": "Avatar: The Last Airbender",
+        "chi_tiet": "Các airbender dùng khí khống để nhảy xa và bay lượn; Zaheer đạt khả năng bay tự do sau giác ngộ."
+      },
+      {
+        "tac_pham": "Dragon Ball (Akira Toriyama)",
+        "chi_tiet": "Nhân vật dùng khí để bay và lơ lửng, biến không chiến thành quy chuẩn."
+      },
+      {
+        "tac_pham": "Peter Pan (J.M. Barrie)",
+        "chi_tiet": "Bay gắn với phép thuật và trí tưởng tượng, là hình ảnh fantasy sớm trong văn hóa đại chúng."
+      }
+    ],
+    "bien_the": "Bay bằng cánh nhấn mạnh sinh học và sức bền; bay bằng năng lượng/phép thuật nhấn mạnh điều khiển và tiêu hao. Một số nhân vật chỉ lơ lửng hoặc trượt gió chứ không bay tự do hoàn toàn.",
+    "tags": [
+      "bay",
+      "phi_hanh",
+      "khong_trung"
+    ],
+    "nguon": [
+      "Wikipedia (Flight)",
+      "TV Tropes (Flight)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Bao gồm khả năng bay tự thân của nhân vật hoặc chủng tộc. Không bao gồm đi máy bay, jetpack, broomstick hay phương tiện bên ngoài trừ khi là một phần cơ thể/thuộc tính cố hữu."
+  },
+  {
+    "id": "niem-luc",
+    "ten": "Niệm Lực",
+    "ten_khac": [
+      "Telekinesis",
+      "Psychokinesis",
+      "Ngoại cảm lực"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 160,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực tác động lên vật thể hoặc lực vật lý bằng ý nghĩ. Niệm lực có thể dùng để nâng vật, tạo khiên vô hình, ép đối thủ hoặc gây biến dạng môi trường mà không cần chạm trực tiếp.",
+    "dac_diem": [
+      "Di chuyển hoặc giữ vật thể từ xa",
+      "Cường độ phụ thuộc tập trung và sức chịu đựng tinh thần",
+      "Có thể tạo đẩy, kéo, ép, nghiền hoặc chắn",
+      "Thường có giới hạn về khối lượng, tầm nhìn hoặc tầm xa",
+      "Dễ gây mệt mỏi, chảy máu mũi hoặc quá tải khi lạm dụng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Akira (Katsuhiro Otomo)",
+        "chi_tiet": "Tetsuo và các esper dùng niệm lực ở mức phá hủy hạ tầng, thể hiện mặt nguy hiểm của năng lực tâm linh."
+      },
+      {
+        "tac_pham": "Carrie (Stephen King)",
+        "chi_tiet": "Carrie White bộc phát telekinesis trong trạng thái bị dồn nén, gắn niệm lực với cảm xúc và bi kịch."
+      },
+      {
+        "tac_pham": "Star Wars",
+        "chi_tiet": "The Force cho phép Jedi/Sith kéo, đẩy và bóp nghẹt từ xa, là dạng niệm lực trong khung fantasy không gian."
+      },
+      {
+        "tac_pham": "Mob Psycho 100 (ONE)",
+        "chi_tiet": "Shigeo Kageyama dùng năng lực ngoại cảm để nâng vật, tạo rào chắn và giải phóng sức mạnh theo cảm xúc."
+      }
+    ],
+    "bien_the": "Có dạng niệm lực tinh vi (điều khiển vật nhỏ, mở khóa) và dạng niệm lực thô bạo (nghiền nát, hất xe). Một số tác phẩm tách telekinesis (di chuyển vật) khỏi psychokinesis (tác động năng lượng rộng hơn).",
+    "tags": [
+      "niem_luc",
+      "telekinesis",
+      "ngoai_cam"
+    ],
+    "nguon": [
+      "Wikipedia (Telekinesis)",
+      "TV Tropes (Mind over Matter)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ tác động vật lý bằng ý nghĩ/năng lực tinh thần. Không bao gồm đọc suy nghĩ, điều khiển tâm trí hay tạo ảo giác nếu không có lực tác động vật lý."
+  },
+  {
+    "id": "doc-suy-nghi",
+    "ten": "Đọc Suy Nghĩ",
+    "ten_khac": [
+      "Telepathy",
+      "Đọc tâm trí",
+      "Mind reading"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 161,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Năng lực tiếp cận suy nghĩ, cảm xúc hoặc ý định của người khác mà không cần giao tiếp thông thường. Đọc suy nghĩ khác với điều khiển tâm trí vì nó chủ yếu thu nhận thông tin, không ra lệnh hành vi.",
+    "dac_diem": [
+      "Nghe hoặc cảm nhận suy nghĩ bề mặt hoặc sâu",
+      "Có thể cần ánh mắt, khoảng cách gần hoặc liên kết tinh thần",
+      "Dễ bị quá tải bởi tiếng ồn tinh thần trong đám đông",
+      "Ranh giới mong manh với quyền riêng tư và đạo đức",
+      "Có thể bị chặn bởi lá chắn tinh thần hoặc thiết bị"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "X-Men (Marvel Comics)",
+        "chi_tiet": "Professor X là telepath có thể đọc và liên lạc bằng tâm trí, đồng thời đối mặt giới hạn đạo đức của năng lực này."
+      },
+      {
+        "tac_pham": "Dune (Frank Herbert)",
+        "chi_tiet": "Bene Gesserit luyện khả năng đọc ý định và sự thật qua quan sát và huấn luyện tinh thần, gần ranh giới telepathy."
+      },
+      {
+        "tac_pham": "Twilight (Stephenie Meyer)",
+        "chi_tiet": "Edward Cullen nghe được suy nghĩ của hầu hết người xung quanh, trừ Bella, tạo xung đột cá nhân."
+      },
+      {
+        "tac_pham": "The Legend of Korra",
+        "chi_tiet": "Amon và Tarrlok dùng bloodbending để can thiệp tinh thần theo cách khác, làm rõ sự khác biệt với telepathy thuần đọc suy nghĩ."
+      }
+    ],
+    "bien_the": "Có dạng chỉ đọc cảm xúc, dạng đọc suy nghĩ bề mặt, và dạng đào sâu ký ức. Một số thiết lập gọi chung là telepathy nhưng gồm cả truyền tin tinh thần hai chiều.",
+    "tags": [
+      "telepathy",
+      "doc_suy_nghi",
+      "tam_tri"
+    ],
+    "nguon": [
+      "Wikipedia (Telepathy)",
+      "TV Tropes (Telepathy)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chủ yếu là thu nhận/đọc thông tin tinh thần. Không bao gồm điều khiển hành vi, cấy ký ức giả hay thao túng cảm xúc nếu thiếu yếu tố đọc/tiếp nhận suy nghĩ."
   }
 ]
