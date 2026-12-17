@@ -716,5 +716,62 @@
     "bai_viet": [],
     "lien_quan": [],
     "pham_vi": "Là giao diện/biểu diễn dữ liệu của hệ thống. Không đồng nhất với toàn bộ hệ thống tiến trình; bảng trạng thái chỉ là lớp hiển thị và theo dõi."
+  },
+  {
+    "id": "nhiem-vu",
+    "ten": "Nhiệm Vụ",
+    "ten_khac": [
+      "Quest",
+      "Mission",
+      "Nhiệm vụ hệ thống"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 186,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "litrpg",
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Cơ chế giao mục tiêu cho nhân vật kèm điều kiện hoàn thành, phần thưởng và đôi khi hình phạt. Nhiệm vụ tạo nhịp tiến triển rõ ràng, biến xung đột thành các mục tiêu có thể đo đếm.",
+    "dac_diem": [
+      "Có mục tiêu, điều kiện, thời hạn hoặc phần thưởng",
+      "Có thể đến từ hệ thống, hội, thần linh hoặc tổ chức",
+      "Thưởng thường là kinh nghiệm, vật phẩm, tiền, kỹ năng",
+      "Thất bại có thể bị phạt hoặc mất cơ hội",
+      "Tạo động lực và cấu trúc cho hành trình nhân vật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Hệ thống giao nhiệm vụ hằng ngày và nhiệm vụ khẩn cấp với thưởng/phạt rõ ràng."
+      },
+      {
+        "tac_pham": "The Witcher 3 (CD Projekt)",
+        "chi_tiet": "Hợp đồng săn quái và nhiệm vụ phụ tạo cấu trúc khám phá thế giới."
+      },
+      {
+        "tac_pham": "Sword Art Online (Reki Kawahara)",
+        "chi_tiet": "Quest trong thế giới game quyết định tài nguyên và tiến độ sống còn của người chơi."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Quest hook là công cụ kể chuyện cơ bản để giao mục tiêu cho nhóm phiêu lưu."
+      }
+    ],
+    "bien_the": "Nhiệm vụ chính, nhiệm vụ phụ, nhiệm vụ hằng ngày, nhiệm vụ ẩn. Một số hệ thống ép buộc bằng hình phạt, số khác chỉ thưởng để khuyến khích.",
+    "tags": [
+      "nhiem_vu",
+      "quest",
+      "he_thong",
+      "muc_tieu"
+    ],
+    "nguon": [
+      "TV Tropes (Quest)",
+      "TV Tropes (Sidequest)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ nhiệm vụ như cơ chế trong hệ thống/game hoặc cấu trúc truyện được hiển thị rõ. Không bao gồm mục tiêu đời thường mơ hồ không có điều kiện/phần thưởng rõ."
   }
 ]

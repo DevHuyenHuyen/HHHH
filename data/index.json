@@ -713,6 +713,230 @@
     "so_muc": 0
   },
   {
+    "id": "halfling",
+    "ten": "Halfling",
+    "loai": "chung_toc",
+    "so_toan_cuc": 163,
+    "so_trong_nhom": 11,
+    "ma_ho_so": "№163CT11",
+    "tags": [
+      "halfling",
+      "hobbit",
+      "nho_be",
+      "fantasy"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "beastfolk",
+    "ten": "Nhân Thú",
+    "loai": "chung_toc",
+    "so_toan_cuc": 164,
+    "so_trong_nhom": 12,
+    "ma_ho_so": "№164CT12",
+    "tags": [
+      "beastfolk",
+      "nhan_thu",
+      "kemono",
+      "fantasy"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "dragonkin",
+    "ten": "Long Nhân",
+    "loai": "chung_toc",
+    "so_toan_cuc": 165,
+    "so_trong_nhom": 13,
+    "ma_ho_so": "№165CT13",
+    "tags": [
+      "dragonkin",
+      "long_nhan",
+      "huyet_rong",
+      "fantasy"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "centaur",
+    "ten": "Nhân Mã",
+    "loai": "chung_toc",
+    "so_toan_cuc": 166,
+    "so_trong_nhom": 14,
+    "ma_ho_so": "№166CT14",
+    "tags": [
+      "centaur",
+      "nhan_ma",
+      "than_thoai",
+      "fantasy"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "lizardfolk",
+    "ten": "Nhân Bò Sát",
+    "loai": "chung_toc",
+    "so_toan_cuc": 167,
+    "so_trong_nhom": 15,
+    "ma_ho_so": "№167CT15",
+    "tags": [
+      "lizardfolk",
+      "nhan_bo_sat",
+      "dam_lay",
+      "fantasy"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "minotaur",
+    "ten": "Ngưu Đầu Nhân",
+    "loai": "chung_toc",
+    "so_toan_cuc": 168,
+    "so_trong_nhom": 16,
+    "ma_ho_so": "№168CT16",
+    "tags": [
+      "minotaur",
+      "nguu_dau_nhan",
+      "me_cung",
+      "than_thoai"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "mutant",
+    "ten": "Dị Nhân",
+    "loai": "chung_toc",
+    "so_toan_cuc": 169,
+    "so_trong_nhom": 17,
+    "ma_ho_so": "№169CT17",
+    "tags": [
+      "mutant",
+      "di_nhan",
+      "dot_bien",
+      "ky_thi"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "gnome",
+    "ten": "Gnome",
+    "loai": "chung_toc",
+    "so_toan_cuc": 170,
+    "so_trong_nhom": 18,
+    "ma_ho_so": "№170CT18",
+    "tags": [
+      "gnome",
+      "nguoi_lun_dat",
+      "phat_minh",
+      "fantasy"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "harpy",
+    "ten": "Nhân Điểu",
+    "loai": "chung_toc",
+    "so_toan_cuc": 171,
+    "so_trong_nhom": 19,
+    "ma_ho_so": "№171CT19",
+    "tags": [
+      "harpy",
+      "nhan_dieu",
+      "birdfolk",
+      "bay"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "insectoid",
+    "ten": "Nhân Côn Trùng",
+    "loai": "chung_toc",
+    "so_toan_cuc": 172,
+    "so_trong_nhom": 20,
+    "ma_ho_so": "№172CT20",
+    "tags": [
+      "insectoid",
+      "nhan_con_trung",
+      "bugfolk",
+      "bay_dan"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "elemental",
+    "ten": "Nguyên Tố Linh",
+    "loai": "chung_toc",
+    "so_toan_cuc": 175,
+    "so_trong_nhom": 21,
+    "ma_ho_so": "№175CT21",
+    "tags": [
+      "elemental",
+      "nguyen_to",
+      "tinh_linh",
+      "tu_nhien"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "construct",
+    "ten": "Cấu Tạo Thể",
+    "loai": "chung_toc",
+    "so_toan_cuc": 176,
+    "so_trong_nhom": 22,
+    "ma_ho_so": "№176CT22",
+    "tags": [
+      "construct",
+      "golem",
+      "tao_tac",
+      "nhan_tao"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "fungal",
+    "ten": "Nhân Nấm",
+    "loai": "chung_toc",
+    "so_toan_cuc": 177,
+    "so_trong_nhom": 23,
+    "ma_ho_so": "№177CT23",
+    "tags": [
+      "fungal",
+      "nhan_nam",
+      "myconid",
+      "bao_tu"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "celestial",
+    "ten": "Thiên Thần",
+    "loai": "chung_toc",
+    "so_toan_cuc": 178,
+    "so_trong_nhom": 24,
+    "ma_ho_so": "№178CT24",
+    "tags": [
+      "celestial",
+      "thien_than",
+      "anh_sang",
+      "than_thoai"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
     "id": "ky-lan",
     "ten": "Kỳ Lân",
     "loai": "quai_vat",
@@ -1608,6 +1832,22 @@
     "so_muc": 0
   },
   {
+    "id": "ham-nguc-xuat-hien",
+    "ten": "Hầm Ngục Xuất Hiện",
+    "loai": "hien_tuong",
+    "so_toan_cuc": 179,
+    "so_trong_nhom": 23,
+    "ma_ho_so": "№179HT23",
+    "tags": [
+      "dungeon",
+      "ham_nguc",
+      "gate",
+      "sung_doi"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
     "id": "ma-thuat",
     "ten": "Ma Thuật",
     "loai": "he_thong",
@@ -1949,6 +2189,134 @@
     "so_muc": 0
   },
   {
+    "id": "tao-khien",
+    "ten": "Tạo Khiên",
+    "loai": "nang_luc",
+    "so_toan_cuc": 173,
+    "so_trong_nhom": 18,
+    "ma_ho_so": "№173NL18",
+    "tags": [
+      "khien",
+      "barrier",
+      "phong_thu",
+      "force_field"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "cam-nhan-nguy-hiem",
+    "ten": "Cảm Nhận Nguy Hiểm",
+    "loai": "nang_luc",
+    "so_toan_cuc": 174,
+    "so_trong_nhom": 19,
+    "ma_ho_so": "№174NL19",
+    "tags": [
+      "danger_sense",
+      "truc_giac",
+      "phan_xa",
+      "canh_bao"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "dieu-khien-thoi-tiet",
+    "ten": "Điều Khiển Thời Tiết",
+    "loai": "nang_luc",
+    "so_toan_cuc": 180,
+    "so_trong_nhom": 20,
+    "ma_ho_so": "№180NL20",
+    "tags": [
+      "thoi_tiet",
+      "bao",
+      "set",
+      "atmokinesis"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "thoi-mien",
+    "ten": "Thôi Miên",
+    "loai": "nang_luc",
+    "so_toan_cuc": 181,
+    "so_trong_nhom": 21,
+    "ma_ho_so": "№181NL21",
+    "tags": [
+      "thoi_mien",
+      "am_thi",
+      "hypnosis",
+      "tam_tri"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "nhan-ban",
+    "ten": "Nhân Bản",
+    "loai": "nang_luc",
+    "so_toan_cuc": 182,
+    "so_trong_nhom": 22,
+    "ma_ho_so": "№182NL22",
+    "tags": [
+      "nhan_ban",
+      "phan_than",
+      "clone",
+      "duplication"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "phong-an",
+    "ten": "Phong Ấn",
+    "loai": "nang_luc",
+    "so_toan_cuc": 183,
+    "so_trong_nhom": 23,
+    "ma_ho_so": "№183NL23",
+    "tags": [
+      "phong_an",
+      "seal",
+      "tran_ap",
+      "giam_giu"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "doc-ky-uc",
+    "ten": "Đọc Ký Ức",
+    "loai": "nang_luc",
+    "so_toan_cuc": 184,
+    "so_trong_nhom": 24,
+    "ma_ho_so": "№184NL24",
+    "tags": [
+      "doc_ky_uc",
+      "memory",
+      "psychometry",
+      "qua_khu"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "tao-cong",
+    "ten": "Tạo Cổng",
+    "loai": "nang_luc",
+    "so_toan_cuc": 185,
+    "so_trong_nhom": 25,
+    "ma_ho_so": "№185NL25",
+    "tags": [
+      "portal",
+      "cong_khong_gian",
+      "dich_chuyen",
+      "gate"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
     "id": "tu-linh-thuat",
     "ten": "Tử Linh Thuật",
     "loai": "he_thong",
@@ -2058,6 +2426,22 @@
       "litrpg",
       "he_thong",
       "chi_so"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "nhiem-vu",
+    "ten": "Nhiệm Vụ",
+    "loai": "he_thong",
+    "so_toan_cuc": 186,
+    "so_trong_nhom": 16,
+    "ma_ho_so": "№186HE16",
+    "tags": [
+      "nhiem_vu",
+      "quest",
+      "he_thong",
+      "muc_tieu"
     ],
     "so_vi_du": 4,
     "so_muc": 0

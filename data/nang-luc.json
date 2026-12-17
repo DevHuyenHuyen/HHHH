@@ -849,5 +849,456 @@
     "bai_viet": [],
     "lien_quan": [],
     "pham_vi": "Chủ yếu là thu nhận/đọc thông tin tinh thần. Không bao gồm điều khiển hành vi, cấy ký ức giả hay thao túng cảm xúc nếu thiếu yếu tố đọc/tiếp nhận suy nghĩ."
+  },
+  {
+    "id": "tao-khien",
+    "ten": "Tạo Khiên",
+    "ten_khac": [
+      "Shield creation",
+      "Barrier",
+      "Force field"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 173,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực tạo ra lớp bảo vệ để chặn sát thương, năng lượng hoặc xâm nhập. Khiên có thể là trường lực vô hình, vách ma thuật, tường nguyên tố hoặc màng năng lượng công nghệ.",
+    "dac_diem": [
+      "Chặn hoặc giảm sát thương vật lý, phép thuật, năng lượng",
+      "Có thể tạo khiên cá nhân, vòm bảo vệ hoặc tường chắn",
+      "Độ bền phụ thuộc năng lượng, tập trung hoặc thời gian",
+      "Có thể phản đòn, làm chệch hướng hoặc chỉ hấp thụ",
+      "Dễ bị phá khi quá tải hoặc bị tấn công đúng điểm yếu"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dune (Frank Herbert)",
+        "chi_tiet": "Holtzman shield tạo trường lực cá nhân chặn vật tốc độ cao, làm thay đổi hoàn toàn cách chiến đấu."
+      },
+      {
+        "tac_pham": "The Incredibles (Pixar)",
+        "chi_tiet": "Violet Parr tạo trường lực vô hình để bảo vệ và bao bọc đồng đội."
+      },
+      {
+        "tac_pham": "Rising of the Shield Hero (Aneko Yusagi)",
+        "chi_tiet": "Naofumi dùng khiên như năng lực/hệ thống chiến đấu trung tâm, thiên về phòng thủ và phản chế."
+      },
+      {
+        "tac_pham": "Steven Universe",
+        "chi_tiet": "Steven tạo khiên/bong bóng bảo vệ từ sức mạnh gem để che chắn nhóm."
+      }
+    ],
+    "bien_the": "Có khiên tĩnh (bong bóng, vòm), khiên động (đỡ đòn tức thời), và khiên phản xạ. Một số hệ thống cho phép khiên tấn công bằng cách ép hoặc cắt.",
+    "tags": [
+      "khien",
+      "barrier",
+      "phong_thu",
+      "force_field"
+    ],
+    "nguon": [
+      "TV Tropes (Deflector Shields)",
+      "TV Tropes (Barrier Warrior)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ năng lực tạo ra lớp bảo vệ chủ động. Không bao gồm áo giáp mặc sẵn, tường đá xây dựng hay da cứng thụ động."
+  },
+  {
+    "id": "cam-nhan-nguy-hiem",
+    "ten": "Cảm Nhận Nguy Hiểm",
+    "ten_khac": [
+      "Danger sense",
+      "Spider-sense",
+      "Trực giác nguy hiểm"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 174,
+    "so_trong_nhom": 19,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực cảnh báo người sở hữu về mối đe dọa sắp xảy ra trước khi nó biểu hiện rõ. Cảm giác có thể là nhói đau, linh cảm, âm thanh trong đầu hoặc bản năng né tránh.",
+    "dac_diem": [
+      "Kích hoạt trước khi nguy hiểm xảy ra",
+      "Có thể cảnh báo hướng, mức độ hoặc chỉ sự tồn tại mối nguy",
+      "Thường gắn với phản xạ né tránh tự động",
+      "Có thể bị nhiễu bởi môi trường quá nhiều kích thích",
+      "Không nhất thiết cho biết bản chất chính xác của mối nguy"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Spider-Man (Marvel Comics)",
+        "chi_tiet": "Spider-sense cảnh báo Peter Parker về nguy hiểm tức thời, giúp anh né đòn và phục kích."
+      },
+      {
+        "tac_pham": "Dragon Ball (Akira Toriyama)",
+        "chi_tiet": "Bản năng chiến đấu và Ultra Instinct giúp cơ thể tự phản ứng trước đòn đánh."
+      },
+      {
+        "tac_pham": "The Witcher (Andrzej Sapkowski)",
+        "chi_tiet": "Medallion và giác quan witcher rung lên khi có quái vật hoặc ma thuật nguy hiểm gần đó."
+      },
+      {
+        "tac_pham": "Percy Jackson & the Olympians (Rick Riordan)",
+        "chi_tiet": "Các á thần thường có linh cảm nguy hiểm trong chiến đấu; Percy phản ứng theo bản năng trước phục kích và quái vật."
+      }
+    ],
+    "bien_the": "Có dạng linh cảm mơ hồ, dạng cảnh báo chính xác theo hướng, và dạng phản xạ cơ thể tự né. Một số hệ thống gắn nó với bản năng, số khác với tiên tri cận tương lai.",
+    "tags": [
+      "danger_sense",
+      "truc_giac",
+      "phan_xa",
+      "canh_bao"
+    ],
+    "nguon": [
+      "TV Tropes (Spider-Sense)",
+      "Marvel Database (Spider-Sense)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ khả năng cảnh báo nguy hiểm sắp tới. Không bao gồm nhìn thấy tương lai đầy đủ, đọc suy nghĩ hay siêu tốc độ đơn thuần."
+  },
+  {
+    "id": "dieu-khien-thoi-tiet",
+    "ten": "Điều Khiển Thời Tiết",
+    "ten_khac": [
+      "Weather control",
+      "Atmokinesis",
+      "Gọi mưa gọi gió"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 180,
+    "so_trong_nhom": 20,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Năng lực tác động và thay đổi thời tiết như mưa, gió, sấm sét, bão tuyết hoặc sương mù. Quy mô có thể từ cục bộ đến cả vùng trời rộng lớn, và thường đi kèm cái giá về năng lượng hoặc mất cân bằng môi trường.",
+    "dac_diem": [
+      "Gọi hoặc dẹp mưa, gió, sét, bão, sương",
+      "Tác động diện rộng, ảnh hưởng nhiều người cùng lúc",
+      "Có thể cần nghi lễ, cảm xúc hoặc liên kết thiên nhiên",
+      "Khó kiểm soát chi tiết nhỏ khi quy mô lớn",
+      "Dễ gây hậu quả dây chuyền lên môi trường"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "X-Men (Marvel Comics)",
+        "chi_tiet": "Storm điều khiển khí quyển để tạo sét, gió bão và thay đổi thời tiết chiến trường."
+      },
+      {
+        "tac_pham": "Greek mythology",
+        "chi_tiet": "Zeus và Poseidon gắn với sấm sét và bão biển, là hình mẫu thần thoại của quyền năng thời tiết."
+      },
+      {
+        "tac_pham": "Avatar: The Last Airbender",
+        "chi_tiet": "Waterbender và Avatar có thể ảnh hưởng mưa bão; một số kỹ năng cần điều kiện môi trường."
+      },
+      {
+        "tac_pham": "Norse mythology",
+        "chi_tiet": "Thor điều khiển sấm sét và bão tố bằng Mjolnir khi giao chiến với cự nhân."
+      }
+    ],
+    "bien_the": "Có dạng điều khiển toàn phổ thời tiết và dạng chuyên biệt (chỉ sét, chỉ mưa). Một số nhân vật gọi thời tiết có sẵn, số khác tạo ra từ năng lượng bản thân.",
+    "tags": [
+      "thoi_tiet",
+      "bao",
+      "set",
+      "atmokinesis"
+    ],
+    "nguon": [
+      "Wikipedia (Weather modification in fiction)",
+      "TV Tropes (Weather Manipulation)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ năng lực tác động thời tiết/khí quyển. Không bao gồm máy tạo mưa công nghệ đơn thuần hay phép lửa/nước cục bộ không ảnh hưởng thời tiết."
+  },
+  {
+    "id": "thoi-mien",
+    "ten": "Thôi Miên",
+    "ten_khac": [
+      "Hypnosis",
+      "Mind suggestion",
+      "Ám thị"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 181,
+    "so_trong_nhom": 21,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực đưa người khác vào trạng thái dễ bị ám thị hoặc thao túng nhận thức. Thôi miên có thể dựa vào ánh mắt, giọng nói, ký hiệu, mùi hương hoặc năng lực tâm linh.",
+    "dac_diem": [
+      "Làm suy yếu ý chí phản kháng của mục tiêu",
+      "Có thể cấy mệnh lệnh, xóa nhận thức tạm thời hoặc gây ngủ",
+      "Thường cần điều kiện như ánh mắt, giọng nói, khoảng cách",
+      "Mục tiêu có ý chí mạnh có thể kháng lại",
+      "Hậu quả đạo đức lớn vì xâm phạm tự do cá nhân"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "X-Men (Marvel Comics)",
+        "chi_tiet": "Một số dị nhân telepath có thể áp ám thị tâm trí; các câu chuyện thường nhấn mạnh ranh giới đạo đức."
+      },
+      {
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Genjutsu và kỹ thuật Sharingan đặt mục tiêu vào ảo giác/ám thị, làm lệch nhận thức và hành động."
+      },
+      {
+        "tac_pham": "The Jungle Book (Rudyard Kipling)",
+        "chi_tiet": "Kaa dùng ánh mắt và giọng nói để thôi miên con mồi, hình ảnh kinh điển trong văn hóa đại chúng."
+      },
+      {
+        "tac_pham": "Trilogy of the Dead (George A. Romero) / vampire lore",
+        "chi_tiet": "Ma cà rồng trong Dracula và nhiều tác phẩm có năng lực mê hoặc bằng mắt hoặc giọng nói."
+      }
+    ],
+    "bien_the": "Có thôi miên nhẹ (gợi ý), thôi miên sâu (điều khiển hành động), và thôi miên xóa ký ức. Một số hệ thống xem đây là nhánh của telepathy, số khác là kỹ thuật riêng.",
+    "tags": [
+      "thoi_mien",
+      "am_thi",
+      "hypnosis",
+      "tam_tri"
+    ],
+    "nguon": [
+      "Wikipedia (Hypnosis in popular culture)",
+      "TV Tropes (Hypnotic Eyes)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ ám thị/thôi miên làm thay đổi nhận thức hoặc hành vi thông qua tác động tâm trí. Không bao gồm thuyết phục thông thường, dụ dỗ hay điều khiển cơ thể bằng dây vật lý."
+  },
+  {
+    "id": "nhan-ban",
+    "ten": "Nhân Bản",
+    "ten_khac": [
+      "Duplication",
+      "Self-clone",
+      "Phân thân"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 182,
+    "so_trong_nhom": 22,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực tạo ra bản sao của bản thân, người khác hoặc vật thể. Bản sao có thể là phân thân thật, ảnh tạm thời hay bản sao độc lập, đặt ra câu hỏi về bản sắc, ký ức và quyền của bản sao.",
+    "dac_diem": [
+      "Tạo thêm một hoặc nhiều bản sao cùng lúc",
+      "Bản sao có thể chia sẻ ý thức hoặc hoạt động độc lập",
+      "Thời gian tồn tại và độ bền khác nhau",
+      "Chi phí thường là năng lượng, sự phân tán sức mạnh hoặc rủi ro mất kiểm soát",
+      "Tiêu diệt bản sao có thể gây phản hồi lên bản gốc"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Kage Bunshin tạo phân thân thật có thể chiến đấu và truyền kinh nghiệm về bản gốc."
+      },
+      {
+        "tac_pham": "X-Men (Marvel Comics)",
+        "chi_tiet": "Multiple Man tạo bản sao khi bị va chạm, mỗi bản sao có thể phát triển khác biệt."
+      },
+      {
+        "tac_pham": "Calvin and Hobbes (Bill Watterson)",
+        "chi_tiet": "Máy nhân bản Calvin tạo ra các bản sao gây hỗn loạn, khai thác mặt hài hước của mô-típ."
+      },
+      {
+        "tac_pham": "The Prestige (Christopher Priest / film)",
+        "chi_tiet": "Nhân bản trong ảo thuật đặt câu hỏi cực đoan về danh tính và cái giá của bản sao."
+      }
+    ],
+    "bien_the": "Phân thân ảo ảnh không có khối lượng; phân thân thật có thể chạm và chiến đấu; bản sao độc lập có thể phản bội bản gốc. Một số hệ thống giới hạn số lượng hoặc chia nhỏ sức mạnh.",
+    "tags": [
+      "nhan_ban",
+      "phan_than",
+      "clone",
+      "duplication"
+    ],
+    "nguon": [
+      "TV Tropes (Self-Duplication)",
+      "TV Tropes (MesACrowd)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ năng lực tạo bản sao có hiện diện thực hoặc bán thực. Không bao gồm song trùng tự nhiên, nhân bản sinh học trong phòng thí nghiệm thuần khoa học không phải năng lực."
+  },
+  {
+    "id": "phong-an",
+    "ten": "Phong Ấn",
+    "ten_khac": [
+      "Seal",
+      "Sealing",
+      "Trấn áp"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 183,
+    "so_trong_nhom": 23,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "than_thoai"
+    ],
+    "mo_ta": "Năng lực hoặc kỹ thuật khóa, giam giữ, trấn áp một thực thể, năng lực hay vật thể nguy hiểm. Phong ấn thường đòi hỏi vật dẫn, nghi lễ, ký tự hoặc cái giá, và luôn hàm ý nguy cơ bị phá giải.",
+    "dac_diem": [
+      "Giam giữ mục tiêu trong vật chứa, không gian hoặc trạng thái ngủ",
+      "Có thể nhắm vào sức mạnh, ký ức hoặc toàn bộ sinh thể",
+      "Thường cần điều kiện, môi giới hoặc hiến tế",
+      "Phong ấn có thể yếu dần theo thời gian",
+      "Phá giải phong ấn là mô-típ khởi đầu biến cố lớn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Fūinjutsu dùng để niêm phong vĩ thú vào jinchūriki hoặc khóa chakra."
+      },
+      {
+        "tac_pham": "Cardcaptor Sakura (CLAMP)",
+        "chi_tiet": "Sakura phong ấn Clow Cards sau khi thu phục, biến phong ấn thành cơ chế thu thập."
+      },
+      {
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Prison Realm và các kỹ thuật phong ấn dùng để giam giữ thực thể nguy hiểm như Gojo/Sukuna."
+      },
+      {
+        "tac_pham": "Chinese mythology (Journey to the West)",
+        "chi_tiet": "Tôn Ngộ Không bị Phật Tổ trấn áp dưới núi Ngũ Hành Sơn bằng phong ấn."
+      }
+    ],
+    "bien_the": "Phong ấn tạm thời để khống chế, phong ấn vĩnh cửu cần hy sinh, và phong ấn tự phong của nhân vật. Vật dẫn phổ biến là bùa, kiếm, hộp, quan tài, hoặc chính cơ thể.",
+    "tags": [
+      "phong_an",
+      "seal",
+      "tran_ap",
+      "giam_giu"
+    ],
+    "nguon": [
+      "TV Tropes (Sealed Evil in a Can)",
+      "TV Tropes (Power Limiter)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ hành vi/kỹ năng phong ấn có chủ đích trong hư cấu. Không bao gồm khóa cửa vật lý thông thường hay luật pháp giam giữ người thường."
+  },
+  {
+    "id": "doc-ky-uc",
+    "ten": "Đọc Ký Ức",
+    "ten_khac": [
+      "Memory reading",
+      "Psychometry (gần)",
+      "Truy ký ức"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 184,
+    "so_trong_nhom": 24,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Năng lực truy cập ký ức của người khác hoặc dấu vết ký ức còn sót trên vật thể, địa điểm. Khác với đọc suy nghĩ (hiện tại), đọc ký ức khai thác quá khứ đã xảy ra và thường dùng cho điều tra, thẩm vấn hoặc khám phá bí mật.",
+    "dac_diem": [
+      "Truy xuất hình ảnh, cảm xúc hoặc sự kiện trong quá khứ",
+      "Có thể đọc từ người sống, người chết hoặc vật thể",
+      "Ký ức có thể bị méo, sai lệch hoặc bị chặn",
+      "Người đọc có thể bị nhiễm cảm xúc/ký ức của mục tiêu",
+      "Thường cần tiếp xúc trực tiếp hoặc nghi thức"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Pensieve cho phép xem ký ức đã được tách ra; Legilimency cũng chạm tới ký ức sâu."
+      },
+      {
+        "tac_pham": "Psychometrer Eiji (Shin Kibayashi)",
+        "chi_tiet": "Eiji chạm vào vật thể hoặc người để thấy ký ức và sự kiện liên quan, dùng cho phá án."
+      },
+      {
+        "tac_pham": "Vulcan mind meld (Star Trek)",
+        "chi_tiet": "Mind meld cho phép chia sẻ suy nghĩ và ký ức giữa hai tâm trí, thường dùng để truy tìm manh mối."
+      },
+      {
+        "tac_pham": "The Giver (Lois Lowry)",
+        "chi_tiet": "Người Nhận giữ và truyền lại ký ức tập thể của xã hội, thể hiện ký ức như dữ liệu có thể chuyển giao."
+      }
+    ],
+    "bien_the": "Đọc ký ức người (telepathic), đọc ký ức vật thể (psychometry), hoặc đọc dấu vết không gian. Một số hệ thống cho phép sửa/xóa ký ức, nhưng đó là nhánh năng lực khác.",
+    "tags": [
+      "doc_ky_uc",
+      "memory",
+      "psychometry",
+      "qua_khu"
+    ],
+    "nguon": [
+      "TV Tropes (Psychometry)",
+      "TV Tropes (Memory Jar)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ truy cập/đọc ký ức. Không bao gồm đọc suy nghĩ hiện tại, tiên tri tương lai, hay xóa/cấy ký ức nếu không có yếu tố đọc."
+  },
+  {
+    "id": "tao-cong",
+    "ten": "Tạo Cổng",
+    "ten_khac": [
+      "Portal creation",
+      "Gate",
+      "Mở cổng không gian"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 185,
+    "so_trong_nhom": 25,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực mở ra lối nối tức thời giữa hai vị trí hoặc hai không gian. Cổng có thể dùng để di chuyển, tấn công, trốn thoát hoặc kết nối thế giới khác, nhưng thường bị giới hạn bởi tọa độ, năng lượng và độ ổn định.",
+    "dac_diem": [
+      "Nối hai điểm không gian bằng một lối đi tức thời",
+      "Có thể dùng cho di chuyển, né đòn, chuyển vật thể",
+      "Rủi ro gồm mất ổn định, cắt vật thể, mở nhầm nơi",
+      "Có thể giới hạn theo khoảng cách, kích thước hoặc số cổng",
+      "Khác dịch chuyển tức thời vì tạo lối đi cho cả người khác"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Portal (Valve)",
+        "chi_tiet": "Portal gun tạo hai cổng liên kết không gian, biến cơ học cổng thành nền tảng giải đố."
+      },
+      {
+        "tac_pham": "Doctor Strange (Marvel Comics)",
+        "chi_tiet": "Sling Ring mở cổng không gian (sparkling portal) để di chuyển giữa địa điểm."
+      },
+      {
+        "tac_pham": "Jump Force / Portal fantasy (ví dụ: Howl's Moving Castle)",
+        "chi_tiet": "Cánh cửa ma thuật của Howl nối tới nhiều địa điểm khác nhau, là dạng cổng không gian trong fantasy."
+      },
+      {
+        "tac_pham": "Rick and Morty",
+        "chi_tiet": "Portal gun của Rick mở cổng tới các địa điểm và chiều không gian khác nhau."
+      }
+    ],
+    "bien_the": "Cổng hai chiều cố định, cổng một chiều, cổng tạm thời, hoặc cổng nối chiều không gian khác. Một số tác phẩm yêu cầu biết tọa độ/đã từng đến nơi đó.",
+    "tags": [
+      "portal",
+      "cong_khong_gian",
+      "dich_chuyen",
+      "gate"
+    ],
+    "nguon": [
+      "TV Tropes (Thinking Up Portals)",
+      "TV Tropes (Portal Network)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ năng lực tạo cổng/lối nối không gian. Không bao gồm dịch chuyển tức thời thuần bản thân, tàu vũ trụ hay đường hầm vật lý."
   }
 ]

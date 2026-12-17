@@ -1035,5 +1035,62 @@
     "bai_viet": [],
     "lien_quan": [],
     "pham_vi": ""
+  },
+  {
+    "id": "ham-nguc-xuat-hien",
+    "ten": "Hầm Ngục Xuất Hiện",
+    "ten_khac": [
+      "Dungeon break/gate",
+      "Dungeon xuất hiện",
+      "Cổng hầm ngục"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 179,
+    "so_trong_nhom": 23,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Hiện tượng các hầm ngục, cổng hoặc không gian quái vật đột ngột xuất hiện trong thế giới bình thường. Sự kiện này thường kéo theo quái vật, tài nguyên mới và sự tái tổ chức xã hội quanh nghề thám hiểm.",
+    "dac_diem": [
+      "Cổng/hầm ngục xuất hiện đột ngột ở khu dân cư hoặc tự nhiên",
+      "Bên trong có quái vật, bẫy, boss hoặc tài nguyên",
+      "Nếu không xử lý có thể xảy ra bùng nổ (break) ra ngoài",
+      "Thúc đẩy hình thành nghề săn/thám hiểm",
+      "Thay đổi luật kinh tế, chính trị và quân sự của thế giới"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Gate mở ra khắp thế giới, dẫn tới dungeon và các đợt dungeon break nếu không được dọn."
+      },
+      {
+        "tac_pham": "Solo Leveling (anime/manhwa) và webnovel gate genre",
+        "chi_tiet": "Mô-típ gate dungeon trở thành nền cho xã hội hunter hiện đại."
+      },
+      {
+        "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
+        "chi_tiet": "Dungeon do Rimuru quản lý cho thấy phiên bản hầm ngục được kiểm soát như hạ tầng."
+      },
+      {
+        "tac_pham": "Delicious in Dungeon (Ryoko Kui)",
+        "chi_tiet": "Dungeon tồn tại như hệ sinh thái cố định, tập trung vào khám phá và sinh tồn."
+      }
+    ],
+    "bien_the": "Dungeon tự nhiên cố định (fantasy cổ), dungeon gate hiện đại đột ngột xuất hiện (urban fantasy), hoặc dungeon do ai đó tạo ra. Mức độ game hóa (màn, boss, loot) khác nhau.",
+    "tags": [
+      "dungeon",
+      "ham_nguc",
+      "gate",
+      "sung_doi"
+    ],
+    "nguon": [
+      "TV Tropes (Dungeon Crawling)",
+      "TV Tropes (Hunters Guild)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ hiện tượng hầm ngục/cổng quái vật xuất hiện hoặc tồn tại như cơ chế thế giới. Không bao gồm hang động tự nhiên bình thường không có quy luật quái vật/tài nguyên siêu nhiên."
   }
 ]

@@ -1,0 +1,678 @@
+{
+  "id": "batch-003-mixed-12",
+  "status": "ready",
+  "updated_at": "2026-12-17T18:59:48",
+  "completed_ids": [
+    "elemental",
+    "construct",
+    "fungal",
+    "celestial",
+    "dieu-khien-thoi-tiet",
+    "thoi-mien",
+    "nhan-ban",
+    "phong-an",
+    "doc-ky-uc",
+    "tao-cong",
+    "nhiem-vu",
+    "ham-nguc-xuat-hien"
+  ],
+  "items": [
+    {
+      "id": "elemental",
+      "ten": "Nguyên Tố Linh",
+      "ten_khac": [
+        "Elemental",
+        "Tinh linh nguyên tố",
+        "Elemental spirit"
+      ],
+      "loai": "chung_toc",
+      "the_loai": [
+        "fantasy",
+        "than_thoai"
+      ],
+      "mo_ta": "Thực thể được cấu thành từ một nguyên tố tự nhiên như lửa, nước, đất, khí hoặc sét. Nguyên tố linh thường có ý thức riêng, hành vi phản ánh bản chất nguyên tố và tồn tại như một chủng loài hoặc nhóm sinh thể siêu nhiên.",
+      "dac_diem": [
+        "Cơ thể cấu tạo từ nguyên tố thay vì mô sinh học",
+        "Tính cách và hành vi phản ánh nguyên tố (lửa bốc, đất bền...)",
+        "Có thể miễn nhiễm sát thương thường thuộc loại nguyên tố của mình",
+        "Thường bị khắc chế bởi nguyên tố đối lập",
+        "Có thể được triệu hồi, trói buộc hoặc giao ước"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Dungeons & Dragons",
+          "chi_tiet": "Elemental lửa, nước, đất, khí là sinh thể từ các Inner Planes, có thể được pháp sư triệu hồi."
+        },
+        {
+          "tac_pham": "Avatar: The Last Airbender",
+          "chi_tiet": "Các linh như Hei Bai hay linh đại dương thể hiện thực thể nguyên tố/tự nhiên có ý chí riêng."
+        },
+        {
+          "tac_pham": "Paracelsus (alchemy tradition)",
+          "chi_tiet": "Hệ thống salamander (lửa), undine (nước), sylph (khí), gnome (đất) là nguồn gốc mô-típ elemental trong văn hóa Tây phương."
+        },
+        {
+          "tac_pham": "Frozen II (Disney)",
+          "chi_tiet": "Bốn linh nguyên tố gió, lửa, nước, đất đại diện cho sức mạnh tự nhiên cần được cân bằng."
+        }
+      ],
+      "bien_the": "Có dị bản elemental thuần (khối nguyên tố có ý thức), dị bản tinh linh nhân hình, và dị bản elemental khổng lồ như hóa thân thiên nhiên. Một số thế giới phân loại theo cấp độ từ tiểu linh đến elemental lord.",
+      "tags": [
+        "elemental",
+        "nguyen_to",
+        "tinh_linh",
+        "tu_nhien"
+      ],
+      "nguon": [
+        "Wikipedia (Elemental)",
+        "D&D Beyond (Elementals)",
+        "TV Tropes (Elemental Embodiment)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ các sinh thể nguyên tố có ý thức như chủng loài/nhóm tồn tại. Không bao gồm phép thuật nguyên tố do người thi triển hay hiệu ứng tự nhiên vô tri."
+    },
+    {
+      "id": "construct",
+      "ten": "Cấu Tạo Thể",
+      "ten_khac": [
+        "Construct",
+        "Golem nhân tạo",
+        "Sinh thể tạo tác"
+      ],
+      "loai": "chung_toc",
+      "the_loai": [
+        "fantasy",
+        "than_thoai"
+      ],
+      "mo_ta": "Sinh thể được tạo ra từ vật chất vô tri như đá, đất sét, kim loại hoặc thịt ghép, nhờ phép thuật, nghi lễ hoặc công nghệ. Cấu tạo thể thường không có sinh học thông thường và tồn tại để phục vụ mục đích của người tạo ra.",
+      "dac_diem": [
+        "Được chế tạo, không sinh sản tự nhiên",
+        "Cơ thể làm từ vật liệu vô tri hoặc ghép",
+        "Thường tuân lệnh người tạo hoặc ký tự điều khiển",
+        "Không cần ăn ngủ, có thể không có cảm xúc",
+        "Có thể mất kiểm soát nếu bị hỏng lệnh hoặc bị phản bội"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Jewish folklore (Golem of Prague)",
+          "chi_tiet": "Golem đất sét được Rabbi Judah Loew tạo ra và điều khiển bằng chữ trên trán để bảo vệ cộng đồng."
+        },
+        {
+          "tac_pham": "Frankenstein (Mary Shelley)",
+          "chi_tiet": "Sinh thể ghép từ mô người được tạo ra bằng khoa học, đặt câu hỏi về trách nhiệm của người tạo."
+        },
+        {
+          "tac_pham": "Dungeons & Dragons",
+          "chi_tiet": "Construct là nhóm sinh thể như golem, homunculus, animated armor, thường miễn nhiễm nhiều hiệu ứng sinh học."
+        },
+        {
+          "tac_pham": "Fullmetal Alchemist (Hiromu Arakawa)",
+          "chi_tiet": "Homunculus và các tạo vật giả kim cho thấy biến thể cấu tạo thể gắn với luật tương đương và ý chí."
+        }
+      ],
+      "bien_the": "Golem đất sét gắn với chữ thần; automaton cơ khí gắn với bánh răng; homunculus gắn giả kim. Một số tác phẩm cho construct phát triển ý chí riêng, vượt khỏi công cụ ban đầu.",
+      "tags": [
+        "construct",
+        "golem",
+        "tao_tac",
+        "nhan_tao"
+      ],
+      "nguon": [
+        "Wikipedia (Golem)",
+        "D&D Beyond (Constructs)",
+        "TV Tropes (Golem)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ sinh thể nhân tạo có thân xác vật chất và tồn tại như thực thể. Không bao gồm AI thuần phần mềm, robot công nghiệp thông thường không có yếu tố mô-típ, hay ảo ảnh."
+    },
+    {
+      "id": "fungal",
+      "ten": "Nhân Nấm",
+      "ten_khac": [
+        "Fungal folk",
+        "Myconid",
+        "Mushroom people"
+      ],
+      "loai": "chung_toc",
+      "the_loai": [
+        "fantasy",
+        "kinh_di"
+      ],
+      "mo_ta": "Chủng tộc có sinh học dựa trên nấm, thường sống trong hang tối, rừng ẩm hoặc mạng lưới bào tử dưới đất. Nhân nấm gắn với ý niệm cộng sinh, phân hủy và ý thức tập thể qua mạng mycelium.",
+      "dac_diem": [
+        "Cơ thể làm từ mô nấm, bào tử và sợi nấm",
+        "Giao tiếp bằng bào tử, mùi hoặc mạng lưới dưới đất",
+        "Thích nghi môi trường tối, ẩm, giàu chất hữu cơ",
+        "Có thể phân hủy, hồi sinh hoặc ký sinh",
+        "Tư duy tập thể hoặc xa lạ với con người"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Dungeons & Dragons",
+          "chi_tiet": "Myconid là tộc nhân nấm sống ở Underdark, giao tiếp bằng bào tử báo cáo và hòa hợp."
+        },
+        {
+          "tac_pham": "The Last of Us (Naughty Dog)",
+          "chi_tiet": "Cordyceps biến người thành vật chủ bị điều khiển, thể hiện mặt kinh dị ký sinh của mô-típ nấm."
+        },
+        {
+          "tac_pham": "Warhammer 40,000",
+          "chi_tiet": "Ork có sinh học nấm (fungal) giúp chúng sinh sôi và hình thành xã hội chiến tranh."
+        },
+        {
+          "tac_pham": "Nausicaä of the Valley of the Wind (Hayao Miyazaki)",
+          "chi_tiet": "Khu rừng độc Sea of Corruption lan bằng bào tử và phân hủy thế giới cũ, thể hiện hệ sinh thái nấm ở quy mô hành tinh."
+        }
+      ],
+      "bien_the": "Có dị bản myconid ôn hòa, dị bản ký sinh kinh dị chiếm vật chủ, và dị bản mạng lưới ý thức tập thể. Ranh giới giữa chủng tộc nấm và bệnh nấm thay đổi theo tác phẩm.",
+      "tags": [
+        "fungal",
+        "nhan_nam",
+        "myconid",
+        "bao_tu"
+      ],
+      "nguon": [
+        "D&D Beyond (Myconid)",
+        "TV Tropes (Fungus Humongous)",
+        "The Last of Us Wiki"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ chủng tộc/sinh thể nấm có tính mô-típ xã hội hoặc ký sinh lặp lại. Không bao gồm nấm ăn thông thường hay độc tố nấm đơn thuần không tạo sinh thể."
+    },
+    {
+      "id": "celestial",
+      "ten": "Thiên Thần",
+      "ten_khac": [
+        "Celestial",
+        "Thiên sứ",
+        "Angel (mô-típ)"
+      ],
+      "loai": "chung_toc",
+      "the_loai": [
+        "fantasy",
+        "than_thoai"
+      ],
+      "mo_ta": "Thực thể đến từ cõi trên hoặc lĩnh vực thần thánh, thường mang hình ảnh cánh, ánh sáng và sứ mệnh bảo hộ trật tự. Thiên thần trong mô-típ hư cấu có thể là chủng loài, quân đoàn hoặc sứ giả của đấng tối cao.",
+      "dac_diem": [
+        "Gắn với ánh sáng, bầu trời, thánh khiết hoặc luật lệ",
+        "Thường có cánh, hào quang hoặc hình dạng siêu nhiên",
+        "Đóng vai trò sứ giả, người bảo hộ hoặc đao phủ thần thánh",
+        "Sức mạnh gắn với phán xét, chữa lành hoặc trừng phạt",
+        "Có thể xa lạ với đạo đức con người"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Abrahamic religions / Bible",
+          "chi_tiet": "Thiên sứ như Michael hay Gabriel là sứ giả của Thượng Đế, nền tảng cho hình ảnh thiên thần phương Tây."
+        },
+        {
+          "tac_pham": "Dungeons & Dragons",
+          "chi_tiet": "Celestial gồm angel, archon, deva... là các thực thể thượng giới gắn với thiện lương và trật tự."
+        },
+        {
+          "tac_pham": "Good Omens (Neil Gaiman & Terry Pratchett)",
+          "chi_tiet": "Aziraphale là thiên thần với tính cách cá nhân hóa, cho thấy mô-típ thiên thần trong hiện đại."
+        },
+        {
+          "tac_pham": "Diablo (Blizzard)",
+          "chi_tiet": "Angiris Council đại diện các thiên thần trong cuộc chiến vũ trụ với Địa ngục."
+        }
+      ],
+      "bien_the": "Có dị bản sứ giả nhân từ, dị bản chiến thần nhiều mắt nhiều cánh đáng sợ, và dị bản thiên quân tuân lệnh tuyệt đối. Ranh giới với thần linh nhỏ hoặc spirit ánh sáng tùy theo thế giới.",
+      "tags": [
+        "celestial",
+        "thien_than",
+        "anh_sang",
+        "than_thoai"
+      ],
+      "nguon": [
+        "Wikipedia (Angel)",
+        "D&D Beyond (Celestials)",
+        "TV Tropes (Our Angels Are Different)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ thiên thần/celestial như mô-típ chủng loài hoặc thực thể lặp lại trong hư cấu và thần thoại. Không bao gồm người tốt bụng được gọi ẩn dụ là thiên thần."
+    },
+    {
+      "id": "dieu-khien-thoi-tiet",
+      "ten": "Điều Khiển Thời Tiết",
+      "ten_khac": [
+        "Weather control",
+        "Atmokinesis",
+        "Gọi mưa gọi gió"
+      ],
+      "loai": "nang_luc",
+      "the_loai": [
+        "fantasy",
+        "than_thoai"
+      ],
+      "mo_ta": "Năng lực tác động và thay đổi thời tiết như mưa, gió, sấm sét, bão tuyết hoặc sương mù. Quy mô có thể từ cục bộ đến cả vùng trời rộng lớn, và thường đi kèm cái giá về năng lượng hoặc mất cân bằng môi trường.",
+      "dac_diem": [
+        "Gọi hoặc dẹp mưa, gió, sét, bão, sương",
+        "Tác động diện rộng, ảnh hưởng nhiều người cùng lúc",
+        "Có thể cần nghi lễ, cảm xúc hoặc liên kết thiên nhiên",
+        "Khó kiểm soát chi tiết nhỏ khi quy mô lớn",
+        "Dễ gây hậu quả dây chuyền lên môi trường"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "X-Men (Marvel Comics)",
+          "chi_tiet": "Storm điều khiển khí quyển để tạo sét, gió bão và thay đổi thời tiết chiến trường."
+        },
+        {
+          "tac_pham": "Greek mythology",
+          "chi_tiet": "Zeus và Poseidon gắn với sấm sét và bão biển, là hình mẫu thần thoại của quyền năng thời tiết."
+        },
+        {
+          "tac_pham": "Avatar: The Last Airbender",
+          "chi_tiet": "Waterbender và Avatar có thể ảnh hưởng mưa bão; một số kỹ năng cần điều kiện môi trường."
+        },
+        {
+          "tac_pham": "Norse mythology",
+          "chi_tiet": "Thor điều khiển sấm sét và bão tố bằng Mjolnir khi giao chiến với cự nhân."
+        }
+      ],
+      "bien_the": "Có dạng điều khiển toàn phổ thời tiết và dạng chuyên biệt (chỉ sét, chỉ mưa). Một số nhân vật gọi thời tiết có sẵn, số khác tạo ra từ năng lượng bản thân.",
+      "tags": [
+        "thoi_tiet",
+        "bao",
+        "set",
+        "atmokinesis"
+      ],
+      "nguon": [
+        "Wikipedia (Weather modification in fiction)",
+        "TV Tropes (Weather Manipulation)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ năng lực tác động thời tiết/khí quyển. Không bao gồm máy tạo mưa công nghệ đơn thuần hay phép lửa/nước cục bộ không ảnh hưởng thời tiết."
+    },
+    {
+      "id": "thoi-mien",
+      "ten": "Thôi Miên",
+      "ten_khac": [
+        "Hypnosis",
+        "Mind suggestion",
+        "Ám thị"
+      ],
+      "loai": "nang_luc",
+      "the_loai": [
+        "fantasy",
+        "kinh_di",
+        "khoa_huyen"
+      ],
+      "mo_ta": "Năng lực đưa người khác vào trạng thái dễ bị ám thị hoặc thao túng nhận thức. Thôi miên có thể dựa vào ánh mắt, giọng nói, ký hiệu, mùi hương hoặc năng lực tâm linh.",
+      "dac_diem": [
+        "Làm suy yếu ý chí phản kháng của mục tiêu",
+        "Có thể cấy mệnh lệnh, xóa nhận thức tạm thời hoặc gây ngủ",
+        "Thường cần điều kiện như ánh mắt, giọng nói, khoảng cách",
+        "Mục tiêu có ý chí mạnh có thể kháng lại",
+        "Hậu quả đạo đức lớn vì xâm phạm tự do cá nhân"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "X-Men (Marvel Comics)",
+          "chi_tiet": "Một số dị nhân telepath có thể áp ám thị tâm trí; các câu chuyện thường nhấn mạnh ranh giới đạo đức."
+        },
+        {
+          "tac_pham": "Naruto (Masashi Kishimoto)",
+          "chi_tiet": "Genjutsu và kỹ thuật Sharingan đặt mục tiêu vào ảo giác/ám thị, làm lệch nhận thức và hành động."
+        },
+        {
+          "tac_pham": "The Jungle Book (Rudyard Kipling)",
+          "chi_tiet": "Kaa dùng ánh mắt và giọng nói để thôi miên con mồi, hình ảnh kinh điển trong văn hóa đại chúng."
+        },
+        {
+          "tac_pham": "Trilogy of the Dead (George A. Romero) / vampire lore",
+          "chi_tiet": "Ma cà rồng trong Dracula và nhiều tác phẩm có năng lực mê hoặc bằng mắt hoặc giọng nói."
+        }
+      ],
+      "bien_the": "Có thôi miên nhẹ (gợi ý), thôi miên sâu (điều khiển hành động), và thôi miên xóa ký ức. Một số hệ thống xem đây là nhánh của telepathy, số khác là kỹ thuật riêng.",
+      "tags": [
+        "thoi_mien",
+        "am_thi",
+        "hypnosis",
+        "tam_tri"
+      ],
+      "nguon": [
+        "Wikipedia (Hypnosis in popular culture)",
+        "TV Tropes (Hypnotic Eyes)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ ám thị/thôi miên làm thay đổi nhận thức hoặc hành vi thông qua tác động tâm trí. Không bao gồm thuyết phục thông thường, dụ dỗ hay điều khiển cơ thể bằng dây vật lý."
+    },
+    {
+      "id": "nhan-ban",
+      "ten": "Nhân Bản",
+      "ten_khac": [
+        "Duplication",
+        "Self-clone",
+        "Phân thân"
+      ],
+      "loai": "nang_luc",
+      "the_loai": [
+        "fantasy",
+        "khoa_huyen"
+      ],
+      "mo_ta": "Năng lực tạo ra bản sao của bản thân, người khác hoặc vật thể. Bản sao có thể là phân thân thật, ảnh tạm thời hay bản sao độc lập, đặt ra câu hỏi về bản sắc, ký ức và quyền của bản sao.",
+      "dac_diem": [
+        "Tạo thêm một hoặc nhiều bản sao cùng lúc",
+        "Bản sao có thể chia sẻ ý thức hoặc hoạt động độc lập",
+        "Thời gian tồn tại và độ bền khác nhau",
+        "Chi phí thường là năng lượng, sự phân tán sức mạnh hoặc rủi ro mất kiểm soát",
+        "Tiêu diệt bản sao có thể gây phản hồi lên bản gốc"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Naruto (Masashi Kishimoto)",
+          "chi_tiet": "Kage Bunshin tạo phân thân thật có thể chiến đấu và truyền kinh nghiệm về bản gốc."
+        },
+        {
+          "tac_pham": "X-Men (Marvel Comics)",
+          "chi_tiet": "Multiple Man tạo bản sao khi bị va chạm, mỗi bản sao có thể phát triển khác biệt."
+        },
+        {
+          "tac_pham": "Calvin and Hobbes (Bill Watterson)",
+          "chi_tiet": "Máy nhân bản Calvin tạo ra các bản sao gây hỗn loạn, khai thác mặt hài hước của mô-típ."
+        },
+        {
+          "tac_pham": "The Prestige (Christopher Priest / film)",
+          "chi_tiet": "Nhân bản trong ảo thuật đặt câu hỏi cực đoan về danh tính và cái giá của bản sao."
+        }
+      ],
+      "bien_the": "Phân thân ảo ảnh không có khối lượng; phân thân thật có thể chạm và chiến đấu; bản sao độc lập có thể phản bội bản gốc. Một số hệ thống giới hạn số lượng hoặc chia nhỏ sức mạnh.",
+      "tags": [
+        "nhan_ban",
+        "phan_than",
+        "clone",
+        "duplication"
+      ],
+      "nguon": [
+        "TV Tropes (Self-Duplication)",
+        "TV Tropes (MesACrowd)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ năng lực tạo bản sao có hiện diện thực hoặc bán thực. Không bao gồm song trùng tự nhiên, nhân bản sinh học trong phòng thí nghiệm thuần khoa học không phải năng lực."
+    },
+    {
+      "id": "phong-an",
+      "ten": "Phong Ấn",
+      "ten_khac": [
+        "Seal",
+        "Sealing",
+        "Trấn áp"
+      ],
+      "loai": "nang_luc",
+      "the_loai": [
+        "fantasy",
+        "huyen_huyen",
+        "than_thoai"
+      ],
+      "mo_ta": "Năng lực hoặc kỹ thuật khóa, giam giữ, trấn áp một thực thể, năng lực hay vật thể nguy hiểm. Phong ấn thường đòi hỏi vật dẫn, nghi lễ, ký tự hoặc cái giá, và luôn hàm ý nguy cơ bị phá giải.",
+      "dac_diem": [
+        "Giam giữ mục tiêu trong vật chứa, không gian hoặc trạng thái ngủ",
+        "Có thể nhắm vào sức mạnh, ký ức hoặc toàn bộ sinh thể",
+        "Thường cần điều kiện, môi giới hoặc hiến tế",
+        "Phong ấn có thể yếu dần theo thời gian",
+        "Phá giải phong ấn là mô-típ khởi đầu biến cố lớn"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Naruto (Masashi Kishimoto)",
+          "chi_tiet": "Fūinjutsu dùng để niêm phong vĩ thú vào jinchūriki hoặc khóa chakra."
+        },
+        {
+          "tac_pham": "Cardcaptor Sakura (CLAMP)",
+          "chi_tiet": "Sakura phong ấn Clow Cards sau khi thu phục, biến phong ấn thành cơ chế thu thập."
+        },
+        {
+          "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+          "chi_tiet": "Prison Realm và các kỹ thuật phong ấn dùng để giam giữ thực thể nguy hiểm như Gojo/Sukuna."
+        },
+        {
+          "tac_pham": "Chinese mythology (Journey to the West)",
+          "chi_tiet": "Tôn Ngộ Không bị Phật Tổ trấn áp dưới núi Ngũ Hành Sơn bằng phong ấn."
+        }
+      ],
+      "bien_the": "Phong ấn tạm thời để khống chế, phong ấn vĩnh cửu cần hy sinh, và phong ấn tự phong của nhân vật. Vật dẫn phổ biến là bùa, kiếm, hộp, quan tài, hoặc chính cơ thể.",
+      "tags": [
+        "phong_an",
+        "seal",
+        "tran_ap",
+        "giam_giu"
+      ],
+      "nguon": [
+        "TV Tropes (Sealed Evil in a Can)",
+        "TV Tropes (Power Limiter)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ hành vi/kỹ năng phong ấn có chủ đích trong hư cấu. Không bao gồm khóa cửa vật lý thông thường hay luật pháp giam giữ người thường."
+    },
+    {
+      "id": "doc-ky-uc",
+      "ten": "Đọc Ký Ức",
+      "ten_khac": [
+        "Memory reading",
+        "Psychometry (gần)",
+        "Truy ký ức"
+      ],
+      "loai": "nang_luc",
+      "the_loai": [
+        "fantasy",
+        "khoa_huyen",
+        "kinh_di"
+      ],
+      "mo_ta": "Năng lực truy cập ký ức của người khác hoặc dấu vết ký ức còn sót trên vật thể, địa điểm. Khác với đọc suy nghĩ (hiện tại), đọc ký ức khai thác quá khứ đã xảy ra và thường dùng cho điều tra, thẩm vấn hoặc khám phá bí mật.",
+      "dac_diem": [
+        "Truy xuất hình ảnh, cảm xúc hoặc sự kiện trong quá khứ",
+        "Có thể đọc từ người sống, người chết hoặc vật thể",
+        "Ký ức có thể bị méo, sai lệch hoặc bị chặn",
+        "Người đọc có thể bị nhiễm cảm xúc/ký ức của mục tiêu",
+        "Thường cần tiếp xúc trực tiếp hoặc nghi thức"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Harry Potter (J.K. Rowling)",
+          "chi_tiet": "Pensieve cho phép xem ký ức đã được tách ra; Legilimency cũng chạm tới ký ức sâu."
+        },
+        {
+          "tac_pham": "Psychometrer Eiji (Shin Kibayashi)",
+          "chi_tiet": "Eiji chạm vào vật thể hoặc người để thấy ký ức và sự kiện liên quan, dùng cho phá án."
+        },
+        {
+          "tac_pham": "Vulcan mind meld (Star Trek)",
+          "chi_tiet": "Mind meld cho phép chia sẻ suy nghĩ và ký ức giữa hai tâm trí, thường dùng để truy tìm manh mối."
+        },
+        {
+          "tac_pham": "The Giver (Lois Lowry)",
+          "chi_tiet": "Người Nhận giữ và truyền lại ký ức tập thể của xã hội, thể hiện ký ức như dữ liệu có thể chuyển giao."
+        }
+      ],
+      "bien_the": "Đọc ký ức người (telepathic), đọc ký ức vật thể (psychometry), hoặc đọc dấu vết không gian. Một số hệ thống cho phép sửa/xóa ký ức, nhưng đó là nhánh năng lực khác.",
+      "tags": [
+        "doc_ky_uc",
+        "memory",
+        "psychometry",
+        "qua_khu"
+      ],
+      "nguon": [
+        "TV Tropes (Psychometry)",
+        "TV Tropes (Memory Jar)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ truy cập/đọc ký ức. Không bao gồm đọc suy nghĩ hiện tại, tiên tri tương lai, hay xóa/cấy ký ức nếu không có yếu tố đọc."
+    },
+    {
+      "id": "tao-cong",
+      "ten": "Tạo Cổng",
+      "ten_khac": [
+        "Portal creation",
+        "Gate",
+        "Mở cổng không gian"
+      ],
+      "loai": "nang_luc",
+      "the_loai": [
+        "fantasy",
+        "khoa_huyen"
+      ],
+      "mo_ta": "Năng lực mở ra lối nối tức thời giữa hai vị trí hoặc hai không gian. Cổng có thể dùng để di chuyển, tấn công, trốn thoát hoặc kết nối thế giới khác, nhưng thường bị giới hạn bởi tọa độ, năng lượng và độ ổn định.",
+      "dac_diem": [
+        "Nối hai điểm không gian bằng một lối đi tức thời",
+        "Có thể dùng cho di chuyển, né đòn, chuyển vật thể",
+        "Rủi ro gồm mất ổn định, cắt vật thể, mở nhầm nơi",
+        "Có thể giới hạn theo khoảng cách, kích thước hoặc số cổng",
+        "Khác dịch chuyển tức thời vì tạo lối đi cho cả người khác"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Portal (Valve)",
+          "chi_tiet": "Portal gun tạo hai cổng liên kết không gian, biến cơ học cổng thành nền tảng giải đố."
+        },
+        {
+          "tac_pham": "Doctor Strange (Marvel Comics)",
+          "chi_tiet": "Sling Ring mở cổng không gian (sparkling portal) để di chuyển giữa địa điểm."
+        },
+        {
+          "tac_pham": "Jump Force / Portal fantasy (ví dụ: Howl's Moving Castle)",
+          "chi_tiet": "Cánh cửa ma thuật của Howl nối tới nhiều địa điểm khác nhau, là dạng cổng không gian trong fantasy."
+        },
+        {
+          "tac_pham": "Rick and Morty",
+          "chi_tiet": "Portal gun của Rick mở cổng tới các địa điểm và chiều không gian khác nhau."
+        }
+      ],
+      "bien_the": "Cổng hai chiều cố định, cổng một chiều, cổng tạm thời, hoặc cổng nối chiều không gian khác. Một số tác phẩm yêu cầu biết tọa độ/đã từng đến nơi đó.",
+      "tags": [
+        "portal",
+        "cong_khong_gian",
+        "dich_chuyen",
+        "gate"
+      ],
+      "nguon": [
+        "TV Tropes (Thinking Up Portals)",
+        "TV Tropes (Portal Network)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ năng lực tạo cổng/lối nối không gian. Không bao gồm dịch chuyển tức thời thuần bản thân, tàu vũ trụ hay đường hầm vật lý."
+    },
+    {
+      "id": "nhiem-vu",
+      "ten": "Nhiệm Vụ",
+      "ten_khac": [
+        "Quest",
+        "Mission",
+        "Nhiệm vụ hệ thống"
+      ],
+      "loai": "he_thong",
+      "the_loai": [
+        "litrpg",
+        "fantasy",
+        "huyen_huyen"
+      ],
+      "mo_ta": "Cơ chế giao mục tiêu cho nhân vật kèm điều kiện hoàn thành, phần thưởng và đôi khi hình phạt. Nhiệm vụ tạo nhịp tiến triển rõ ràng, biến xung đột thành các mục tiêu có thể đo đếm.",
+      "dac_diem": [
+        "Có mục tiêu, điều kiện, thời hạn hoặc phần thưởng",
+        "Có thể đến từ hệ thống, hội, thần linh hoặc tổ chức",
+        "Thưởng thường là kinh nghiệm, vật phẩm, tiền, kỹ năng",
+        "Thất bại có thể bị phạt hoặc mất cơ hội",
+        "Tạo động lực và cấu trúc cho hành trình nhân vật"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Solo Leveling (Chugong)",
+          "chi_tiet": "Hệ thống giao nhiệm vụ hằng ngày và nhiệm vụ khẩn cấp với thưởng/phạt rõ ràng."
+        },
+        {
+          "tac_pham": "The Witcher 3 (CD Projekt)",
+          "chi_tiet": "Hợp đồng săn quái và nhiệm vụ phụ tạo cấu trúc khám phá thế giới."
+        },
+        {
+          "tac_pham": "Sword Art Online (Reki Kawahara)",
+          "chi_tiet": "Quest trong thế giới game quyết định tài nguyên và tiến độ sống còn của người chơi."
+        },
+        {
+          "tac_pham": "Dungeons & Dragons",
+          "chi_tiet": "Quest hook là công cụ kể chuyện cơ bản để giao mục tiêu cho nhóm phiêu lưu."
+        }
+      ],
+      "bien_the": "Nhiệm vụ chính, nhiệm vụ phụ, nhiệm vụ hằng ngày, nhiệm vụ ẩn. Một số hệ thống ép buộc bằng hình phạt, số khác chỉ thưởng để khuyến khích.",
+      "tags": [
+        "nhiem_vu",
+        "quest",
+        "he_thong",
+        "muc_tieu"
+      ],
+      "nguon": [
+        "TV Tropes (Quest)",
+        "TV Tropes (Sidequest)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ nhiệm vụ như cơ chế trong hệ thống/game hoặc cấu trúc truyện được hiển thị rõ. Không bao gồm mục tiêu đời thường mơ hồ không có điều kiện/phần thưởng rõ."
+    },
+    {
+      "id": "ham-nguc-xuat-hien",
+      "ten": "Hầm Ngục Xuất Hiện",
+      "ten_khac": [
+        "Dungeon break/gate",
+        "Dungeon xuất hiện",
+        "Cổng hầm ngục"
+      ],
+      "loai": "hien_tuong",
+      "the_loai": [
+        "fantasy",
+        "kinh_di",
+        "khoa_huyen"
+      ],
+      "mo_ta": "Hiện tượng các hầm ngục, cổng hoặc không gian quái vật đột ngột xuất hiện trong thế giới bình thường. Sự kiện này thường kéo theo quái vật, tài nguyên mới và sự tái tổ chức xã hội quanh nghề thám hiểm.",
+      "dac_diem": [
+        "Cổng/hầm ngục xuất hiện đột ngột ở khu dân cư hoặc tự nhiên",
+        "Bên trong có quái vật, bẫy, boss hoặc tài nguyên",
+        "Nếu không xử lý có thể xảy ra bùng nổ (break) ra ngoài",
+        "Thúc đẩy hình thành nghề săn/thám hiểm",
+        "Thay đổi luật kinh tế, chính trị và quân sự của thế giới"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Solo Leveling (Chugong)",
+          "chi_tiet": "Gate mở ra khắp thế giới, dẫn tới dungeon và các đợt dungeon break nếu không được dọn."
+        },
+        {
+          "tac_pham": "Solo Leveling (anime/manhwa) và webnovel gate genre",
+          "chi_tiet": "Mô-típ gate dungeon trở thành nền cho xã hội hunter hiện đại."
+        },
+        {
+          "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
+          "chi_tiet": "Dungeon do Rimuru quản lý cho thấy phiên bản hầm ngục được kiểm soát như hạ tầng."
+        },
+        {
+          "tac_pham": "Delicious in Dungeon (Ryoko Kui)",
+          "chi_tiet": "Dungeon tồn tại như hệ sinh thái cố định, tập trung vào khám phá và sinh tồn."
+        }
+      ],
+      "bien_the": "Dungeon tự nhiên cố định (fantasy cổ), dungeon gate hiện đại đột ngột xuất hiện (urban fantasy), hoặc dungeon do ai đó tạo ra. Mức độ game hóa (màn, boss, loot) khác nhau.",
+      "tags": [
+        "dungeon",
+        "ham_nguc",
+        "gate",
+        "sung_doi"
+      ],
+      "nguon": [
+        "TV Tropes (Dungeon Crawling)",
+        "TV Tropes (Hunters Guild)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ hiện tượng hầm ngục/cổng quái vật xuất hiện hoặc tồn tại như cơ chế thế giới. Không bao gồm hang động tự nhiên bình thường không có quy luật quái vật/tài nguyên siêu nhiên."
+    }
+  ]
+}
