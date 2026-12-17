@@ -1300,5 +1300,119 @@
     "bai_viet": [],
     "lien_quan": [],
     "pham_vi": "Chỉ năng lực tạo cổng/lối nối không gian. Không bao gồm dịch chuyển tức thời thuần bản thân, tàu vũ trụ hay đường hầm vật lý."
+  },
+  {
+    "id": "xuyen-vat-chat",
+    "ten": "Xuyên Vật Chất",
+    "ten_khac": [
+      "Phasing",
+      "Intangibility",
+      "Xuyên tường"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 193,
+    "so_trong_nhom": 26,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Năng lực cho phép cơ thể hoặc vật thể đi xuyên qua vật rắn mà không bị cản trở. Cơ chế thường được giải thích bằng thay đổi trạng thái vật chất, lệch pha không gian hoặc tách rời tương tác phân tử.",
+    "dac_diem": [
+      "Đi xuyên tường, đất, vật cản hoặc bẫy vật lý",
+      "Có thể chỉ xuyên được bản thân hoặc cả vật mang theo",
+      "Giới hạn thường ở thời gian, độ dày vật chất hoặc mức tiêu hao",
+      "Dễ gặp rủi ro nếu bị kẹt khi hiệu ứng kết thúc",
+      "Một số dị bản cho phép làm đối thủ/vật thể khác xuyên qua"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "X-Men (Marvel Comics)",
+        "chi_tiet": "Shadowcat (Kitty Pryde) có thể làm bản thân và người chạm vào đi xuyên vật rắn bằng cách lệch pha."
+      },
+      {
+        "tac_pham": "Danny Phantom (Butch Hartman)",
+        "chi_tiet": "Danny dùng khả năng 'intangibility' để xuyên tường và né đòn vật lý."
+      },
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Ma và một số hiệu ứng ma thuật cho phép xuyên vật thể, nhưng là trạng thái tồn tại khác với năng lực chủ động của người sống."
+      },
+      {
+        "tac_pham": "The Flash (DC Comics)",
+        "chi_tiet": "Flash rung phân tử để xuyên vật rắn, liên hệ siêu tốc độ với phasing."
+      }
+    ],
+    "bien_the": "Có dạng xuyên hoàn toàn, dạng chỉ xuyên một phần cơ thể, và dạng làm vật khác xuyên. Một số hệ thống cấm xuyên vật có ma thuật/điện trường hoặc giới hạn thời gian giữ pha.",
+    "tags": [
+      "xuyen_tuong",
+      "phasing",
+      "intangibility",
+      "nang_luc"
+    ],
+    "nguon": [
+      "TV Tropes (Intangibility)",
+      "Marvel Database (Phasing)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ năng lực xuyên vật chất của chủ thể. Không bao gồm dịch chuyển tức thời, tàng hình hay đi qua cửa/cổng không gian."
+  },
+  {
+    "id": "dieu-khien-bong-toi",
+    "ten": "Điều Khiển Bóng Tối",
+    "ten_khac": [
+      "Shadow manipulation",
+      "Umbrakinesis",
+      "Điều khiển bóng"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 194,
+    "so_trong_nhom": 27,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Năng lực tạo, định hình và điều khiển bóng tối như một vật chất hoặc lực có thể chạm. Bóng tối có thể dùng để ẩn nấp, trói buộc, tấn công, di chuyển hoặc bao phủ không gian.",
+    "dac_diem": [
+      "Tạo xúc tu, vũ khí, màn che hoặc cổng từ bóng tối",
+      "Mạnh hơn ở nơi thiếu sáng, yếu hơn trước ánh sáng mạnh",
+      "Có thể gắn với bóng của chính người dùng hoặc vật thể",
+      "Dùng cho do thám, ám sát, khống chế chiến trường",
+      "Đôi khi liên hệ với ranh giới giữa vật chất và vô hình"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "My Hero Academia (Kohei Horikoshi)",
+        "chi_tiet": "Fumikage Tokoyami dùng Dark Shadow, thực thể bóng tối mạnh lên trong bóng tối và khó kiểm soát khi mất kiểm soát."
+      },
+      {
+        "tac_pham": "The Legend of Korra / Avatar universe",
+        "chi_tiet": "Một số linh và kỹ thuật gắn với bóng tối/tinh thần thể hiện bóng tối như môi trường chiến đấu."
+      },
+      {
+        "tac_pham": "Kingdom Hearts (Square Enix)",
+        "chi_tiet": "Heartless và các kỹ năng bóng tối dùng bóng như môi trường di chuyển và tấn công."
+      },
+      {
+        "tac_pham": "Castlevania",
+        "chi_tiet": "Các nhân vật ma cà rồng/quái vật thường thao túng bóng tối như vũ khí và phương tiện dịch chuyển."
+      }
+    ],
+    "bien_the": "Có dạng điều khiển bóng vật lý, dạng triệu hồi sinh vật bóng tối, và dạng hòa mình vào bóng để di chuyển. Điểm yếu phổ biến là ánh sáng mạnh, lửa hoặc phép thánh.",
+    "tags": [
+      "bong_toi",
+      "umbrakinesis",
+      "shadow",
+      "nang_luc"
+    ],
+    "nguon": [
+      "TV Tropes (Casting a Shadow)",
+      "TV Tropes (Dark Is Not Evil)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ năng lực điều khiển bóng tối như lực/vật chất. Không bao gồm tắt đèn thông thường, tàng hình bằng ánh sáng hay ma thuật hắc ám nói chung nếu không thao túng bóng."
   }
 ]

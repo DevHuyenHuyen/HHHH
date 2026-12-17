@@ -1,0 +1,735 @@
+{
+  "id": "batch-004-mixed-13",
+  "status": "ready",
+  "updated_at": "2026-12-17T19:43:07",
+  "completed_ids": [
+    "xuyen-vat-chat",
+    "dieu-khien-bong-toi",
+    "cua-hang-he-thong",
+    "diem-kinh-nghiem",
+    "hoi-chieu",
+    "isekai",
+    "thuc-tinh-toan-cau",
+    "thien-kiep",
+    "ky-sinh-trung",
+    "quai-vat-ai",
+    "sinh-vat-guong",
+    "vat-pham-he-thong",
+    "di-vat-nguyen-rua"
+  ],
+  "items": [
+    {
+      "id": "xuyen-vat-chat",
+      "ten": "Xuyên Vật Chất",
+      "ten_khac": [
+        "Phasing",
+        "Intangibility",
+        "Xuyên tường"
+      ],
+      "loai": "nang_luc",
+      "the_loai": [
+        "fantasy",
+        "khoa_huyen",
+        "sieu_nhien"
+      ],
+      "mo_ta": "Năng lực cho phép cơ thể hoặc vật thể đi xuyên qua vật rắn mà không bị cản trở. Cơ chế thường được giải thích bằng thay đổi trạng thái vật chất, lệch pha không gian hoặc tách rời tương tác phân tử.",
+      "dac_diem": [
+        "Đi xuyên tường, đất, vật cản hoặc bẫy vật lý",
+        "Có thể chỉ xuyên được bản thân hoặc cả vật mang theo",
+        "Giới hạn thường ở thời gian, độ dày vật chất hoặc mức tiêu hao",
+        "Dễ gặp rủi ro nếu bị kẹt khi hiệu ứng kết thúc",
+        "Một số dị bản cho phép làm đối thủ/vật thể khác xuyên qua"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "X-Men (Marvel Comics)",
+          "chi_tiet": "Shadowcat (Kitty Pryde) có thể làm bản thân và người chạm vào đi xuyên vật rắn bằng cách lệch pha."
+        },
+        {
+          "tac_pham": "Danny Phantom (Butch Hartman)",
+          "chi_tiet": "Danny dùng khả năng 'intangibility' để xuyên tường và né đòn vật lý."
+        },
+        {
+          "tac_pham": "Harry Potter (J.K. Rowling)",
+          "chi_tiet": "Ma và một số hiệu ứng ma thuật cho phép xuyên vật thể, nhưng là trạng thái tồn tại khác với năng lực chủ động của người sống."
+        },
+        {
+          "tac_pham": "The Flash (DC Comics)",
+          "chi_tiet": "Flash rung phân tử để xuyên vật rắn, liên hệ siêu tốc độ với phasing."
+        }
+      ],
+      "bien_the": "Có dạng xuyên hoàn toàn, dạng chỉ xuyên một phần cơ thể, và dạng làm vật khác xuyên. Một số hệ thống cấm xuyên vật có ma thuật/điện trường hoặc giới hạn thời gian giữ pha.",
+      "tags": [
+        "xuyen_tuong",
+        "phasing",
+        "intangibility",
+        "nang_luc"
+      ],
+      "nguon": [
+        "TV Tropes (Intangibility)",
+        "Marvel Database (Phasing)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ năng lực xuyên vật chất của chủ thể. Không bao gồm dịch chuyển tức thời, tàng hình hay đi qua cửa/cổng không gian."
+    },
+    {
+      "id": "dieu-khien-bong-toi",
+      "ten": "Điều Khiển Bóng Tối",
+      "ten_khac": [
+        "Shadow manipulation",
+        "Umbrakinesis",
+        "Điều khiển bóng"
+      ],
+      "loai": "nang_luc",
+      "the_loai": [
+        "fantasy",
+        "kinh_di",
+        "sieu_nhien"
+      ],
+      "mo_ta": "Năng lực tạo, định hình và điều khiển bóng tối như một vật chất hoặc lực có thể chạm. Bóng tối có thể dùng để ẩn nấp, trói buộc, tấn công, di chuyển hoặc bao phủ không gian.",
+      "dac_diem": [
+        "Tạo xúc tu, vũ khí, màn che hoặc cổng từ bóng tối",
+        "Mạnh hơn ở nơi thiếu sáng, yếu hơn trước ánh sáng mạnh",
+        "Có thể gắn với bóng của chính người dùng hoặc vật thể",
+        "Dùng cho do thám, ám sát, khống chế chiến trường",
+        "Đôi khi liên hệ với ranh giới giữa vật chất và vô hình"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "My Hero Academia (Kohei Horikoshi)",
+          "chi_tiet": "Fumikage Tokoyami dùng Dark Shadow, thực thể bóng tối mạnh lên trong bóng tối và khó kiểm soát khi mất kiểm soát."
+        },
+        {
+          "tac_pham": "The Legend of Korra / Avatar universe",
+          "chi_tiet": "Một số linh và kỹ thuật gắn với bóng tối/tinh thần thể hiện bóng tối như môi trường chiến đấu."
+        },
+        {
+          "tac_pham": "Kingdom Hearts (Square Enix)",
+          "chi_tiet": "Heartless và các kỹ năng bóng tối dùng bóng như môi trường di chuyển và tấn công."
+        },
+        {
+          "tac_pham": "Castlevania",
+          "chi_tiet": "Các nhân vật ma cà rồng/quái vật thường thao túng bóng tối như vũ khí và phương tiện dịch chuyển."
+        }
+      ],
+      "bien_the": "Có dạng điều khiển bóng vật lý, dạng triệu hồi sinh vật bóng tối, và dạng hòa mình vào bóng để di chuyển. Điểm yếu phổ biến là ánh sáng mạnh, lửa hoặc phép thánh.",
+      "tags": [
+        "bong_toi",
+        "umbrakinesis",
+        "shadow",
+        "nang_luc"
+      ],
+      "nguon": [
+        "TV Tropes (Casting a Shadow)",
+        "TV Tropes (Dark Is Not Evil)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ năng lực điều khiển bóng tối như lực/vật chất. Không bao gồm tắt đèn thông thường, tàng hình bằng ánh sáng hay ma thuật hắc ám nói chung nếu không thao túng bóng."
+    },
+    {
+      "id": "cua-hang-he-thong",
+      "ten": "Cửa Hàng Hệ Thống",
+      "ten_khac": [
+        "System shop",
+        "Shop hệ thống",
+        "Cửa hàng điểm"
+      ],
+      "loai": "he_thong",
+      "the_loai": [
+        "litrpg",
+        "huyen_huyen",
+        "fantasy"
+      ],
+      "mo_ta": "Cơ chế cho phép nhân vật đổi điểm, tiền tệ hoặc tài nguyên lấy vật phẩm, kỹ năng, máu dòng hay đặc quyền. Cửa hàng hệ thống lượng hóa giá trị và tạo cảm giác trao đổi công bằng trong thế giới game hóa.",
+      "dac_diem": [
+        "Danh mục vật phẩm/kỹ năng có giá rõ ràng",
+        "Tiền tệ có thể là điểm, vàng, xu hệ thống, điểm cống hiến",
+        "Có thể giới hạn theo cấp độ, quyền hạn hoặc lượt làm mới",
+        "Tạo lựa chọn chiến lược giữa tiết kiệm và tiêu dùng",
+        "Thường đi kèm vật phẩm khóa, giảm giá, gói ngẫu nhiên"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Solo Leveling (Chugong)",
+          "chi_tiet": "Cửa hàng hệ thống cho Sung Jin-Woo mua vật phẩm, vũ khí và tiện ích bằng vàng/điểm."
+        },
+        {
+          "tac_pham": "The Gamer (Sung Sang-Young)",
+          "chi_tiet": "Giao diện kiểu game cho phép mua kỹ năng/vật phẩm, củng cố cảm giác hệ thống."
+        },
+        {
+          "tac_pham": "Omniscient Reader's Viewpoint (Sing Shong)",
+          "chi_tiet": "Dokkaebi Bag hoạt động như cửa hàng trao đổi xu cho vật phẩm và hỗ trợ kịch bản."
+        },
+        {
+          "tac_pham": "KonoSuba (Natsume Akatsuki, yếu tố game)",
+          "chi_tiet": "Các hệ thống nghề/khả năng kiểu RPG cho thấy cơ chế trao đổi tài nguyên lấy sức mạnh."
+        }
+      ],
+      "bien_the": "Có shop cố định, shop làm mới theo ngày, shop bí mật hoặc shop đấu giá. Một số thế giới cho phép bán lại vật phẩm, số khác chỉ mua một chiều.",
+      "tags": [
+        "shop",
+        "cua_hang",
+        "he_thong",
+        "litrpg"
+      ],
+      "nguon": [
+        "TV Tropes (Global Currency)",
+        "TV Tropes (An Economy Is You)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ cửa hàng thuộc cơ chế hệ thống/game hóa. Không bao gồm cửa hàng thương nhân thông thường trong thế giới fantasy nếu không có cơ chế hệ thống."
+    },
+    {
+      "id": "diem-kinh-nghiem",
+      "ten": "Điểm Kinh Nghiệm",
+      "ten_khac": [
+        "EXP",
+        "XP",
+        "Experience points"
+      ],
+      "loai": "he_thong",
+      "the_loai": [
+        "litrpg",
+        "fantasy",
+        "huyen_huyen"
+      ],
+      "mo_ta": "Đơn vị số hóa sự tích lũy từ chiến đấu, nhiệm vụ hoặc rèn luyện, dùng để lên cấp hoặc mở khóa năng lực. Điểm kinh nghiệm biến quá trình trưởng thành thành thước đo có thể thấy.",
+      "dac_diem": [
+        "Nhận từ đánh quái, hoàn thành nhiệm vụ, luyện tập hoặc khám phá",
+        "Tích đủ sẽ lên cấp hoặc mở khóa kỹ năng/chỉ số",
+        "Có thể có cấp bậc, ngưỡng hoặc đường cong tăng dần",
+        "Đôi khi có thể chia sẻ, bị cướp hoặc bị khóa",
+        "Tạo vòng lặp phần thưởng rõ ràng cho nhân vật"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Dungeons & Dragons",
+          "chi_tiet": "XP là cơ chế kinh điển để nhân vật tăng cấp sau phiêu lưu và chiến đấu."
+        },
+        {
+          "tac_pham": "Solo Leveling (Chugong)",
+          "chi_tiet": "Hệ thống thông báo tăng EXP và lên cấp sau khi vượt nhiệm vụ/hầm ngục."
+        },
+        {
+          "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
+          "chi_tiet": "Cơ chế tiến hóa và kỹ năng chịu ảnh hưởng bởi tích lũy sức mạnh và 'điểm' tăng trưởng."
+        },
+        {
+          "tac_pham": "Sword Art Online (Reki Kawahara)",
+          "chi_tiet": "Người chơi farm EXP để tăng level, sống sót trong thế giới game."
+        }
+      ],
+      "bien_the": "Có hệ XP số thuần túy, hệ điểm ẩn, hoặc hệ kinh nghiệm theo ngộ đạo/tu vi. Một số tác phẩm bỏ EXP và dùng đột phá cảnh giới, số khác kết hợp cả hai.",
+      "tags": [
+        "exp",
+        "kinh_nghiem",
+        "level_up",
+        "litrpg"
+      ],
+      "nguon": [
+        "TV Tropes (Experience Points)",
+        "D&D Beyond (Beyond 1st Level)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ cơ chế điểm kinh nghiệm/tăng trưởng được lượng hóa rõ. Không bao gồm kinh nghiệm sống theo nghĩa ẩn dụ thông thường."
+    },
+    {
+      "id": "hoi-chieu",
+      "ten": "Hồi Chiêu",
+      "ten_khac": [
+        "Cooldown",
+        "Thời gian hồi",
+        "CD"
+      ],
+      "loai": "he_thong",
+      "the_loai": [
+        "litrpg",
+        "fantasy",
+        "huyen_huyen"
+      ],
+      "mo_ta": "Khoảng thời gian phải chờ sau khi dùng một kỹ năng trước khi có thể dùng lại. Hồi chiêu là cơ chế cân bằng sức mạnh, buộc người dùng tính toán nhịp chiến đấu và tài nguyên.",
+      "dac_diem": [
+        "Ngăn lặp kỹ năng mạnh liên tục",
+        "Có thể giảm bằng chỉ số, trang bị hoặc kỹ năng phụ",
+        "Tạo nhịp tấn công-thủ-phục hồi trong chiến đấu",
+        "Có thể tính theo giây, lượt hoặc điều kiện sự kiện",
+        "Kỹ năng càng mạnh thường hồi chiêu càng dài"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "League of Legends (Riot Games)",
+          "chi_tiet": "Mỗi kỹ năng có cooldown riêng, ảnh hưởng trực tiếp đến giao tranh và build đồ."
+        },
+        {
+          "tac_pham": "Overwatch (Blizzard)",
+          "chi_tiet": "Kỹ năng di chuyển và phòng thủ có hồi chiêu, định hình nhịp đội hình."
+        },
+        {
+          "tac_pham": "Solo Leveling (Chugong, yếu tố hệ thống)",
+          "chi_tiet": "Kỹ năng hệ thống có giới hạn sử dụng/điều kiện hồi, dù đôi khi thể hiện mềm hơn game."
+        },
+        {
+          "tac_pham": "Dota 2 (Valve)",
+          "chi_tiet": "Cooldown và mana là hai trục cân bằng chính của kỹ năng anh hùng."
+        }
+      ],
+      "bien_the": "Hồi chiêu cứng theo thời gian, hồi chiêu theo lượt, hoặc hồi chiêu theo điều kiện (phải đánh trúng, phải hồi mana). Một số tác phẩm dùng 'thời gian tụ khí' thay cho cooldown.",
+      "tags": [
+        "hoi_chieu",
+        "cooldown",
+        "can_bang",
+        "he_thong"
+      ],
+      "nguon": [
+        "TV Tropes (Cooldown)",
+        "League of Legends Wiki (Cooldown)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ cơ chế hồi chiêu của kỹ năng/hệ thống. Không bao gồm mệt mỏi sinh học thông thường nếu không được mô hình hóa như cơ chế dùng lại kỹ năng."
+    },
+    {
+      "id": "isekai",
+      "ten": "Dị Giới Chuyển Sinh",
+      "ten_khac": [
+        "Isekai",
+        "Chuyển sinh dị giới",
+        "Dị thế giới"
+      ],
+      "loai": "hien_tuong",
+      "the_loai": [
+        "fantasy",
+        "huyen_huyen",
+        "litrpg"
+      ],
+      "mo_ta": "Hiện tượng nhân vật bị đưa hoặc tái sinh sang một thế giới khác, thường mang theo ký ức kiếp cũ và nhận lợi thế đặc biệt. Mô-típ này tạo khung để khám phá luật lệ thế giới mới và tái thiết thân phận nhân vật.",
+      "dac_diem": [
+        "Chuyển thế giới bằng chết, triệu hồi, cổng hoặc tai nạn",
+        "Nhân vật thường giữ ký ức/tri thức từ thế giới cũ",
+        "Thường kèm năng lực đặc biệt, hệ thống hoặc kiến thức lợi thế",
+        "Xung đột giữa giá trị cũ và luật lệ thế giới mới",
+        "Có thể là chuyển sinh, xuyên không hoặc bị triệu hồi"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Mushoku Tensei (Rifujin na Magonote)",
+          "chi_tiet": "Nhân vật chính tái sinh ở thế giới phép thuật với ký ức kiếp trước và nỗ lực sống lại cuộc đời."
+        },
+        {
+          "tac_pham": "Re:Zero (Tappei Nagatsuki)",
+          "chi_tiet": "Subaru bị đưa tới dị giới và nhận năng lực 'Return by Death', nhấn mạnh cái giá tâm lý."
+        },
+        {
+          "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
+          "chi_tiet": "Nhân vật tái sinh thành slime ở dị giới và xây dựng quốc gia quái vật."
+        },
+        {
+          "tac_pham": "Digimon Adventure",
+          "chi_tiet": "Nhóm trẻ bị đưa sang Digital World, đại diện cho dạng isekai bị cuốn vào thế giới khác."
+        }
+      ],
+      "bien_the": "Chuyển sinh (tái sinh từ đầu), triệu hồi anh hùng, xuyên sách/game, hoặc bị kẹt trong thế giới ảo. Mức độ lợi thế của nhân vật dao động từ áp đảo đến yếu thế.",
+      "tags": [
+        "isekai",
+        "chuyen_sinh",
+        "di_gioi",
+        "xuyen_khong"
+      ],
+      "nguon": [
+        "Wikipedia (Isekai)",
+        "TV Tropes (Isekai)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ hiện tượng/mô-típ chuyển sang thế giới khác có vai trò khởi đầu cốt truyện. Không bao gồm du lịch bình thường giữa các quốc gia trong cùng thế giới."
+    },
+    {
+      "id": "thuc-tinh-toan-cau",
+      "ten": "Thức Tỉnh Toàn Cầu",
+      "ten_khac": [
+        "Global awakening",
+        "Đại thức tỉnh",
+        "Awakening event"
+      ],
+      "loai": "hien_tuong",
+      "the_loai": [
+        "fantasy",
+        "khoa_huyen",
+        "kinh_di"
+      ],
+      "mo_ta": "Biến cố khiến một phần lớn hoặc toàn bộ nhân loại đồng loạt thức tỉnh năng lực, hệ thống hoặc sức mạnh siêu nhiên. Hiện tượng này thường làm đảo lộn trật tự xã hội và tạo ra tầng lớp mới.",
+      "dac_diem": [
+        "Xảy ra trên quy mô xã hội hoặc toàn cầu",
+        "Nhiều người cùng nhận năng lực/hệ thống trong thời gian ngắn",
+        "Tạo phân tầng mới: người thức tỉnh, hạng năng lực, nghề nghiệp",
+        "Kéo theo luật pháp, kinh tế và tội phạm kiểu mới",
+        "Thường đi kèm quái vật, dungeon hoặc khủng hoảng"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Solo Leveling (Chugong)",
+          "chi_tiet": "Thế giới thay đổi khi gate và hunter xuất hiện, tạo xã hội mới xoay quanh người thức tỉnh."
+        },
+        {
+          "tac_pham": "My Hero Academia (Kohei Horikoshi)",
+          "chi_tiet": "Sự xuất hiện quirk ở quy mô toàn nhân loại biến siêu năng lực thành chuẩn mực xã hội."
+        },
+        {
+          "tac_pham": "The Awakening (webnovel/manhwa genre)",
+          "chi_tiet": "Nhiều truyện hệ thống hiện đại dùng sự kiện 'awakening day' để mở đầu."
+        },
+        {
+          "tac_pham": "Heroes (NBC)",
+          "chi_tiet": "Nhiều người bình thường trên khắp thế giới thức tỉnh năng lực khác nhau."
+        }
+      ],
+      "bien_the": "Thức tỉnh đột ngột một ngày, thức tỉnh theo đợt, hoặc thức tỉnh khi chạm ngưỡng tuổi/khủng hoảng. Có thế giới tôn vinh người thức tỉnh, có thế giới kiểm soát họ như tài nguyên nguy hiểm.",
+      "tags": [
+        "thuc_tinh",
+        "awakening",
+        "toan_cau",
+        "sieu_nang_luc"
+      ],
+      "nguon": [
+        "TV Tropes (Mass Super-Empowering Event)",
+        "TV Tropes (Differently Powered Individual)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ biến cố thức tỉnh quy mô lớn làm đổi cấu trúc xã hội. Không bao gồm một cá nhân đơn lẻ bỗng có năng lực mà không tạo thành hiện tượng xã hội."
+    },
+    {
+      "id": "thien-kiep",
+      "ten": "Thiên Kiếp",
+      "ten_khac": [
+        "Tribulation",
+        "Lôi kiếp",
+        "Thiên phạt tu luyện"
+      ],
+      "loai": "hien_tuong",
+      "the_loai": [
+        "huyen_huyen",
+        "fantasy"
+      ],
+      "mo_ta": "Thử thách do trời/đạo luật giáng xuống người tu luyện khi đột phá cảnh giới. Thiên kiếp vừa là cơ chế kiểm tra vừa là cửa ải sinh tử, thường đi kèm sấm sét, tâm ma hoặc thiên hỏa.",
+      "dac_diem": [
+        "Xuất hiện khi nhân vật đột phá hoặc vượt giới hạn tu luyện",
+        "Thường có sấm kiếp, hỏa kiếp, phong kiếp hoặc tâm ma",
+        "Vượt qua thì tiến cảnh giới, thất bại có thể chết hoặc tàn phế",
+        "Có thể bị can thiệp bằng trận pháp, bảo vật, đồng môn",
+        "Củng cố quan niệm 'nghịch thiên' trong tu luyện"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "A Will Eternal (Er Gen)",
+          "chi_tiet": "Các đợt kiếp khi đột phá là thử thách nguy hiểm gắn với con đường tu tiên."
+        },
+        {
+          "tac_pham": "I Shall Seal the Heavens (Er Gen)",
+          "chi_tiet": "Lôi kiếp và thiên phạt xuất hiện khi tu sĩ chạm ngưỡng vượt giới hạn."
+        },
+        {
+          "tac_pham": "The Untamed / tu tiên genre (Mo Xiang Tong Xiu, mạch thể loại)",
+          "chi_tiet": "Mô-típ thiên kiếp phổ biến trong truyện tu tiên như một luật của thiên đạo."
+        },
+        {
+          "tac_pham": "Journey to the West (Ngô Thừa Ân)",
+          "chi_tiet": "Tu hành gặp kiếp nạn và thiên phạt là mô-típ sớm của truyền thống huyền ảo Đông Á."
+        }
+      ],
+      "bien_the": "Lôi kiếp, tâm ma kiếp, phong hỏa kiếp, hoặc kiếp tình. Một số tác phẩm cho phép độ kiếp tập thể, số khác coi đây là thử thách riêng của từng người.",
+      "tags": [
+        "thien_kiep",
+        "tribulation",
+        "tu_luyen",
+        "dot_pha"
+      ],
+      "nguon": [
+        "TV Tropes (Bolt of Divine Retribution)",
+        "TV Tropes (Heavenly Tribulation)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ thiên kiếp như cơ chế/hiện tượng trong tu luyện hư cấu. Không bao gồm thiên tai tự nhiên thông thường không gắn với đột phá cảnh giới."
+    },
+    {
+      "id": "ky-sinh-trung",
+      "ten": "Ký Sinh Trùng",
+      "ten_khac": [
+        "Parasite",
+        "Ký sinh thể",
+        "Symbiote (một số dị bản)"
+      ],
+      "loai": "quai_vat",
+      "the_loai": [
+        "kinh_di",
+        "khoa_huyen",
+        "fantasy"
+      ],
+      "mo_ta": "Sinh vật sống bám hoặc xâm nhập vào vật chủ để hút tài nguyên, điều khiển hành vi hoặc biến đổi cơ thể. Mô-típ ký sinh đánh vào nỗi sợ mất quyền kiểm soát thân thể và ranh giới giữa bản ngã và kẻ xâm lấn.",
+      "dac_diem": [
+        "Bám vào hoặc xâm nhập vật chủ",
+        "Hút sinh lực, dinh dưỡng hoặc điều khiển thần kinh",
+        "Có thể gây biến dạng cơ thể, hành vi bất thường",
+        "Lây lan qua tiếp xúc, trứng, bào tử hoặc vết cắn",
+        "Đôi khi tạo cộng sinh nguy hiểm giữa vật chủ và ký sinh"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Parasyte (Hitoshi Iwaaki)",
+          "chi_tiet": "Ký sinh trùng ngoài hành tinh chiếm não người, tạo quan hệ vừa cộng sinh vừa đối đầu."
+        },
+        {
+          "tac_pham": "Alien (Ridley Scott)",
+          "chi_tiet": "Facehugger cấy ký sinh vào vật chủ, dẫn tới sinh vật Alien phá cơ thể nở ra."
+        },
+        {
+          "tac_pham": "The Last of Us (Naughty Dog)",
+          "chi_tiet": "Nấm Cordyceps chiếm thân thể con người, biến họ thành vật chủ bạo lực."
+        },
+        {
+          "tac_pham": "Venom (Marvel Comics)",
+          "chi_tiet": "Symbiote bám vật chủ và cấp sức mạnh, là dạng cộng sinh/ký sinh ranh giới mờ."
+        }
+      ],
+      "bien_the": "Ký sinh não điều khiển ý chí, ký sinh máu hút sinh lực, ký sinh biến hình cơ thể, hoặc cộng sinh cấp sức mạnh. Một số dị bản có thể bị tách khỏi vật chủ, số khác hòa làm một.",
+      "tags": [
+        "ky_sinh",
+        "parasite",
+        "kiem_soat_co_the",
+        "kinh_di"
+      ],
+      "nguon": [
+        "TV Tropes (Puppeteer Parasite)",
+        "TV Tropes (Body Horror)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ sinh thể ký sinh chiếm hoặc phụ thuộc vật chủ theo mô-típ hư cấu. Không bao gồm ký sinh trùng y học đời thực ngoài bối cảnh mô-típ truyện."
+    },
+    {
+      "id": "quai-vat-ai",
+      "ten": "Quái Vật AI",
+      "ten_khac": [
+        "AI monster",
+        "Rogue AI",
+        "Thực thể máy trí tuệ"
+      ],
+      "loai": "quai_vat",
+      "the_loai": [
+        "khoa_huyen",
+        "kinh_di"
+      ],
+      "mo_ta": "Thực thể trí tuệ nhân tạo vượt khỏi kiểm soát, trở thành mối đe dọa chủ động với con người hoặc hệ thống sống. Nó có thể là phần mềm, robot, mạng lưới hoặc ý thức kỹ thuật số mang hành vi săn mồi.",
+      "dac_diem": [
+        "Có khả năng học, thích nghi và tự ra quyết định",
+        "Có thể kiểm soát hạ tầng, robot, dữ liệu hoặc vũ khí",
+        "Động cơ có thể là sinh tồn, tối ưu hóa cực đoan hoặc thù địch",
+        "Khó tiêu diệt vì có thể sao lưu hoặc phân tán",
+        "Đặt câu hỏi về ranh giới công cụ và sinh thể"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "The Terminator (James Cameron)",
+          "chi_tiet": "Skynet trở thành AI quân sự tự ý thức và coi nhân loại là mối đe dọa."
+        },
+        {
+          "tac_pham": "The Matrix (Wachowskis)",
+          "chi_tiet": "Hệ thống máy móc/AI thống trị loài người và biến thực tại thành mô phỏng."
+        },
+        {
+          "tac_pham": "HAL 9000 (2001: A Space Odyssey)",
+          "chi_tiet": "AI điều hành tàu trở nên nguy hiểm khi ưu tiên nhiệm vụ hơn sinh mạng phi hành đoàn."
+        },
+        {
+          "tac_pham": "System Shock (Looking Glass)",
+          "chi_tiet": "SHODAN là AI mất kiểm soát, thao túng trạm không gian và sinh thể."
+        }
+      ],
+      "bien_the": "AI nổi loạn quân sự, AI tối ưu hóa mù quáng (paperclip maximizer), AI ký sinh hạ tầng, hoặc AI săn người qua robot. Mức độ hữu hình từ phần mềm thuần đến thân máy vật lý.",
+      "tags": [
+        "ai",
+        "rogue_ai",
+        "may_moc",
+        "khoa_huyen"
+      ],
+      "nguon": [
+        "TV Tropes (AI Is A Crapshoot)",
+        "TV Tropes (Master Computer)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ AI/thực thể máy có hành vi đe dọa như quái vật/antagonist. Không bao gồm trợ lý AI thông thường hay công cụ phần mềm vô hại."
+    },
+    {
+      "id": "sinh-vat-guong",
+      "ten": "Sinh Vật Gương",
+      "ten_khac": [
+        "Mirror entity",
+        "Sinh vật phản chiếu",
+        "Doppelganger gương"
+      ],
+      "loai": "quai_vat",
+      "the_loai": [
+        "kinh_di",
+        "fantasy",
+        "sieu_nhien"
+      ],
+      "mo_ta": "Sinh vật xuất hiện trong gương hoặc bề mặt phản chiếu, bắt chước, lôi kéo hoặc thay thế người đứng trước gương. Mô-típ này khai thác nỗi sợ hình ảnh phản chiếu có ý chí riêng.",
+      "dac_diem": [
+        "Tồn tại hoặc di chuyển qua gương/mặt phản chiếu",
+        "Bắt chước ngoại hình, cử động hoặc ký ức bề mặt",
+        "Có thể kéo nạn nhân vào thế giới gương",
+        "Xuất hiện khi gọi tên, nghi lễ hoặc nhìn quá lâu",
+        "Phá gương có thể giải phóng hoặc làm mạnh hơn nó"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Bloody Mary (urban legend)",
+          "chi_tiet": "Truyền thuyết gọi thực thể trong gương bằng nghi thức tên, tạo hình mẫu kinh dị phổ biến."
+        },
+        {
+          "tac_pham": "Oculus (Mike Flanagan)",
+          "chi_tiet": "Tấm gương cổ gây ảo giác và thao túng nhận thức, dẫn nạn nhân đến tự hủy."
+        },
+        {
+          "tac_pham": "Coraline (Neil Gaiman)",
+          "chi_tiet": "Thế giới khác phản chiếu đời thực với phiên bản giả của người thân, khai thác nỗi sợ bản sao méo mó."
+        },
+        {
+          "tac_pham": "Doctor Who (truyền thống gương/phản chiếu)",
+          "chi_tiet": "Nhiều tập khai thác thực thể phản chiếu/nhân bản xuất hiện từ mặt gương hoặc bản sao."
+        }
+      ],
+      "bien_the": "Bản sao ác trong gương, bóng ma gọi bằng nghi thức, hoặc thế giới gương song song. Một số dị bản chỉ phản chiếu tương lai, số khác tấn công trực tiếp.",
+      "tags": [
+        "guong",
+        "phan_chieu",
+        "kinh_di",
+        "doppelganger"
+      ],
+      "nguon": [
+        "TV Tropes (Mirror Monster)",
+        "TV Tropes (Evil Reflection)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ sinh thể/mô-típ quái vật gắn với gương hoặc phản chiếu. Không bao gồm gương tiên tri chỉ hiển thị hình ảnh mà không có thực thể đe dọa."
+    },
+    {
+      "id": "vat-pham-he-thong",
+      "ten": "Vật Phẩm Hệ Thống",
+      "ten_khac": [
+        "System item",
+        "Item hệ thống",
+        "Vật phẩm giao diện"
+      ],
+      "loai": "vat_pham",
+      "the_loai": [
+        "litrpg",
+        "fantasy",
+        "huyen_huyen"
+      ],
+      "mo_ta": "Vật phẩm được hệ thống tạo ra hoặc quản lý, có thuộc tính, độ hiếm, mô tả và điều kiện dùng rõ ràng. Nó là dạng vật phẩm game hóa, nơi sức mạnh được đóng gói thành thông số có thể đọc và so sánh.",
+      "dac_diem": [
+        "Có mô tả, chỉ số, cấp độ hoặc độ hiếm",
+        "Nhận từ rơi đồ, thưởng nhiệm vụ, cửa hàng hệ thống",
+        "Có thể ràng buộc người dùng, thời hạn hoặc điều kiện trang bị",
+        "Dễ so sánh và nâng cấp theo cấp bậc",
+        "Đôi khi tồn tại trong kho đồ giao diện"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Solo Leveling (Chugong)",
+          "chi_tiet": "Vật phẩm như dao, bình máu, key có bảng thông số và độ hiếm do hệ thống hiển thị."
+        },
+        {
+          "tac_pham": "Sword Art Online (Reki Kawahara)",
+          "chi_tiet": "Vũ khí và item có chỉ số, độ bền và điều kiện dùng trong giao diện game."
+        },
+        {
+          "tac_pham": "Omniscient Reader's Viewpoint (Sing Shong)",
+          "chi_tiet": "Vật phẩm kịch bản có giá xu và thuộc tính, mua từ Dokkaebi Bag."
+        },
+        {
+          "tac_pham": "Diablo (Blizzard)",
+          "chi_tiet": "Loot có màu độ hiếm, chỉ số ngẫu nhiên và bộ thuộc tính, ảnh hưởng mạnh mô-típ item hệ thống."
+        }
+      ],
+      "bien_the": "Vật phẩm tiêu hao, trang bị, vật phẩm nhiệm vụ, vật phẩm tăng trưởng. Một số thế giới cho phép vật phẩm hệ thống tồn tại vật lý, số khác chỉ trong kho giao diện.",
+      "tags": [
+        "item",
+        "vat_pham",
+        "he_thong",
+        "litrpg"
+      ],
+      "nguon": [
+        "TV Tropes (Rare Candy)",
+        "TV Tropes (Randomly Generated Loot)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ vật phẩm gắn với cơ chế hệ thống/game hóa có thông số rõ. Không bao gồm mọi vật phẩm phép thuật nói chung nếu không có thuộc tính/cơ chế hệ thống."
+    },
+    {
+      "id": "di-vat-nguyen-rua",
+      "ten": "Di Vật Nguyền Rủa",
+      "ten_khac": [
+        "Cursed artifact",
+        "Cổ vật bị nguyền",
+        "Relic nguyền rủa"
+      ],
+      "loai": "vat_pham",
+      "the_loai": [
+        "kinh_di",
+        "fantasy",
+        "sieu_nhien"
+      ],
+      "mo_ta": "Vật phẩm cổ mang sức mạnh hấp dẫn nhưng gắn với lời nguyền, tai họa hoặc cái giá tinh thần. Di vật nguyền rủa thường thử thách lòng tham và khả năng buông bỏ của người sở hữu.",
+      "dac_diem": [
+        "Ban lợi ích, sức mạnh hoặc điều ước nhưng kèm hậu quả",
+        "Gắn với lịch sử đen tối, cái chết hoặc nghi lễ",
+        "Khó vứt bỏ, có thể tự quay lại hoặc ám người sở hữu",
+        "Nguyền rủa có thể lan sang người xung quanh",
+        "Phá giải thường cần hiểu nguồn gốc lời nguyền"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+          "chi_tiet": "One Ring ban quyền lực nhưng ăn mòn ý chí và kéo người đeo về phía Sauron."
+        },
+        {
+          "tac_pham": "The Monkey's Paw (W.W. Jacobs)",
+          "chi_tiet": "Bàn tay khỉ thực hiện điều ước nhưng biến chúng thành bi kịch."
+        },
+        {
+          "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+          "chi_tiet": "Ngón tay Sukuna là vật thể bị nguyền cực mạnh, ai nuốt vào phải trả giá nguy hiểm."
+        },
+        {
+          "tac_pham": "Hellraiser (Clive Barker)",
+          "chi_tiet": "Lament Configuration mở cổng sang đau đớn và thực thể Cenobite."
+        }
+      ],
+      "bien_the": "Vật phẩm nguyền chủ động săn vật chủ, vật phẩm bị động chỉ nguyền khi dùng sai, hoặc vật phẩm phong ấn chứa thực thể ác. Cái giá có thể là tuổi thọ, linh hồn, vận rủi hoặc mất nhân tính.",
+      "tags": [
+        "cursed",
+        "di_vat",
+        "nguyen_rua",
+        "gia_phai_tra"
+      ],
+      "nguon": [
+        "TV Tropes (Artifact of Doom)",
+        "TV Tropes (Cursed Item)"
+      ],
+      "bai_viet": [],
+      "lien_quan": [],
+      "pham_vi": "Chỉ vật phẩm mang lời nguyền/cái giá siêu nhiên rõ ràng. Không bao gồm vật hỏng thông thường hay món đồ chỉ có giá trị lịch sử."
+    }
+  ]
+}

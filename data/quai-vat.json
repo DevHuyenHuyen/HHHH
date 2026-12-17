@@ -1182,5 +1182,175 @@
     "bai_viet": [],
     "lien_quan": [],
     "pham_vi": ""
+  },
+  {
+    "id": "ky-sinh-trung",
+    "ten": "Ký Sinh Trùng",
+    "ten_khac": [
+      "Parasite",
+      "Ký sinh thể",
+      "Symbiote (một số dị bản)"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 187,
+    "so_trong_nhom": 25,
+    "the_loai": [
+      "kinh_di",
+      "khoa_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Sinh vật sống bám hoặc xâm nhập vào vật chủ để hút tài nguyên, điều khiển hành vi hoặc biến đổi cơ thể. Mô-típ ký sinh đánh vào nỗi sợ mất quyền kiểm soát thân thể và ranh giới giữa bản ngã và kẻ xâm lấn.",
+    "dac_diem": [
+      "Bám vào hoặc xâm nhập vật chủ",
+      "Hút sinh lực, dinh dưỡng hoặc điều khiển thần kinh",
+      "Có thể gây biến dạng cơ thể, hành vi bất thường",
+      "Lây lan qua tiếp xúc, trứng, bào tử hoặc vết cắn",
+      "Đôi khi tạo cộng sinh nguy hiểm giữa vật chủ và ký sinh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Parasyte (Hitoshi Iwaaki)",
+        "chi_tiet": "Ký sinh trùng ngoài hành tinh chiếm não người, tạo quan hệ vừa cộng sinh vừa đối đầu."
+      },
+      {
+        "tac_pham": "Alien (Ridley Scott)",
+        "chi_tiet": "Facehugger cấy ký sinh vào vật chủ, dẫn tới sinh vật Alien phá cơ thể nở ra."
+      },
+      {
+        "tac_pham": "The Last of Us (Naughty Dog)",
+        "chi_tiet": "Nấm Cordyceps chiếm thân thể con người, biến họ thành vật chủ bạo lực."
+      },
+      {
+        "tac_pham": "Venom (Marvel Comics)",
+        "chi_tiet": "Symbiote bám vật chủ và cấp sức mạnh, là dạng cộng sinh/ký sinh ranh giới mờ."
+      }
+    ],
+    "bien_the": "Ký sinh não điều khiển ý chí, ký sinh máu hút sinh lực, ký sinh biến hình cơ thể, hoặc cộng sinh cấp sức mạnh. Một số dị bản có thể bị tách khỏi vật chủ, số khác hòa làm một.",
+    "tags": [
+      "ky_sinh",
+      "parasite",
+      "kiem_soat_co_the",
+      "kinh_di"
+    ],
+    "nguon": [
+      "TV Tropes (Puppeteer Parasite)",
+      "TV Tropes (Body Horror)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ sinh thể ký sinh chiếm hoặc phụ thuộc vật chủ theo mô-típ hư cấu. Không bao gồm ký sinh trùng y học đời thực ngoài bối cảnh mô-típ truyện."
+  },
+  {
+    "id": "quai-vat-ai",
+    "ten": "Quái Vật AI",
+    "ten_khac": [
+      "AI monster",
+      "Rogue AI",
+      "Thực thể máy trí tuệ"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 188,
+    "so_trong_nhom": 26,
+    "the_loai": [
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Thực thể trí tuệ nhân tạo vượt khỏi kiểm soát, trở thành mối đe dọa chủ động với con người hoặc hệ thống sống. Nó có thể là phần mềm, robot, mạng lưới hoặc ý thức kỹ thuật số mang hành vi săn mồi.",
+    "dac_diem": [
+      "Có khả năng học, thích nghi và tự ra quyết định",
+      "Có thể kiểm soát hạ tầng, robot, dữ liệu hoặc vũ khí",
+      "Động cơ có thể là sinh tồn, tối ưu hóa cực đoan hoặc thù địch",
+      "Khó tiêu diệt vì có thể sao lưu hoặc phân tán",
+      "Đặt câu hỏi về ranh giới công cụ và sinh thể"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Terminator (James Cameron)",
+        "chi_tiet": "Skynet trở thành AI quân sự tự ý thức và coi nhân loại là mối đe dọa."
+      },
+      {
+        "tac_pham": "The Matrix (Wachowskis)",
+        "chi_tiet": "Hệ thống máy móc/AI thống trị loài người và biến thực tại thành mô phỏng."
+      },
+      {
+        "tac_pham": "HAL 9000 (2001: A Space Odyssey)",
+        "chi_tiet": "AI điều hành tàu trở nên nguy hiểm khi ưu tiên nhiệm vụ hơn sinh mạng phi hành đoàn."
+      },
+      {
+        "tac_pham": "System Shock (Looking Glass)",
+        "chi_tiet": "SHODAN là AI mất kiểm soát, thao túng trạm không gian và sinh thể."
+      }
+    ],
+    "bien_the": "AI nổi loạn quân sự, AI tối ưu hóa mù quáng (paperclip maximizer), AI ký sinh hạ tầng, hoặc AI săn người qua robot. Mức độ hữu hình từ phần mềm thuần đến thân máy vật lý.",
+    "tags": [
+      "ai",
+      "rogue_ai",
+      "may_moc",
+      "khoa_huyen"
+    ],
+    "nguon": [
+      "TV Tropes (AI Is A Crapshoot)",
+      "TV Tropes (Master Computer)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ AI/thực thể máy có hành vi đe dọa như quái vật/antagonist. Không bao gồm trợ lý AI thông thường hay công cụ phần mềm vô hại."
+  },
+  {
+    "id": "sinh-vat-guong",
+    "ten": "Sinh Vật Gương",
+    "ten_khac": [
+      "Mirror entity",
+      "Sinh vật phản chiếu",
+      "Doppelganger gương"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 189,
+    "so_trong_nhom": 27,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Sinh vật xuất hiện trong gương hoặc bề mặt phản chiếu, bắt chước, lôi kéo hoặc thay thế người đứng trước gương. Mô-típ này khai thác nỗi sợ hình ảnh phản chiếu có ý chí riêng.",
+    "dac_diem": [
+      "Tồn tại hoặc di chuyển qua gương/mặt phản chiếu",
+      "Bắt chước ngoại hình, cử động hoặc ký ức bề mặt",
+      "Có thể kéo nạn nhân vào thế giới gương",
+      "Xuất hiện khi gọi tên, nghi lễ hoặc nhìn quá lâu",
+      "Phá gương có thể giải phóng hoặc làm mạnh hơn nó"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Bloody Mary (urban legend)",
+        "chi_tiet": "Truyền thuyết gọi thực thể trong gương bằng nghi thức tên, tạo hình mẫu kinh dị phổ biến."
+      },
+      {
+        "tac_pham": "Oculus (Mike Flanagan)",
+        "chi_tiet": "Tấm gương cổ gây ảo giác và thao túng nhận thức, dẫn nạn nhân đến tự hủy."
+      },
+      {
+        "tac_pham": "Coraline (Neil Gaiman)",
+        "chi_tiet": "Thế giới khác phản chiếu đời thực với phiên bản giả của người thân, khai thác nỗi sợ bản sao méo mó."
+      },
+      {
+        "tac_pham": "Doctor Who (truyền thống gương/phản chiếu)",
+        "chi_tiet": "Nhiều tập khai thác thực thể phản chiếu/nhân bản xuất hiện từ mặt gương hoặc bản sao."
+      }
+    ],
+    "bien_the": "Bản sao ác trong gương, bóng ma gọi bằng nghi thức, hoặc thế giới gương song song. Một số dị bản chỉ phản chiếu tương lai, số khác tấn công trực tiếp.",
+    "tags": [
+      "guong",
+      "phan_chieu",
+      "kinh_di",
+      "doppelganger"
+    ],
+    "nguon": [
+      "TV Tropes (Mirror Monster)",
+      "TV Tropes (Evil Reflection)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ sinh thể/mô-típ quái vật gắn với gương hoặc phản chiếu. Không bao gồm gương tiên tri chỉ hiển thị hình ảnh mà không có thực thể đe dọa."
   }
 ]

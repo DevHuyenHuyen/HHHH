@@ -773,5 +773,176 @@
     "bai_viet": [],
     "lien_quan": [],
     "pham_vi": "Chỉ nhiệm vụ như cơ chế trong hệ thống/game hoặc cấu trúc truyện được hiển thị rõ. Không bao gồm mục tiêu đời thường mơ hồ không có điều kiện/phần thưởng rõ."
+  },
+  {
+    "id": "cua-hang-he-thong",
+    "ten": "Cửa Hàng Hệ Thống",
+    "ten_khac": [
+      "System shop",
+      "Shop hệ thống",
+      "Cửa hàng điểm"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 195,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "litrpg",
+      "huyen_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Cơ chế cho phép nhân vật đổi điểm, tiền tệ hoặc tài nguyên lấy vật phẩm, kỹ năng, máu dòng hay đặc quyền. Cửa hàng hệ thống lượng hóa giá trị và tạo cảm giác trao đổi công bằng trong thế giới game hóa.",
+    "dac_diem": [
+      "Danh mục vật phẩm/kỹ năng có giá rõ ràng",
+      "Tiền tệ có thể là điểm, vàng, xu hệ thống, điểm cống hiến",
+      "Có thể giới hạn theo cấp độ, quyền hạn hoặc lượt làm mới",
+      "Tạo lựa chọn chiến lược giữa tiết kiệm và tiêu dùng",
+      "Thường đi kèm vật phẩm khóa, giảm giá, gói ngẫu nhiên"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Cửa hàng hệ thống cho Sung Jin-Woo mua vật phẩm, vũ khí và tiện ích bằng vàng/điểm."
+      },
+      {
+        "tac_pham": "The Gamer (Sung Sang-Young)",
+        "chi_tiet": "Giao diện kiểu game cho phép mua kỹ năng/vật phẩm, củng cố cảm giác hệ thống."
+      },
+      {
+        "tac_pham": "Omniscient Reader's Viewpoint (Sing Shong)",
+        "chi_tiet": "Dokkaebi Bag hoạt động như cửa hàng trao đổi xu cho vật phẩm và hỗ trợ kịch bản."
+      },
+      {
+        "tac_pham": "KonoSuba (Natsume Akatsuki, yếu tố game)",
+        "chi_tiet": "Các hệ thống nghề/khả năng kiểu RPG cho thấy cơ chế trao đổi tài nguyên lấy sức mạnh."
+      }
+    ],
+    "bien_the": "Có shop cố định, shop làm mới theo ngày, shop bí mật hoặc shop đấu giá. Một số thế giới cho phép bán lại vật phẩm, số khác chỉ mua một chiều.",
+    "tags": [
+      "shop",
+      "cua_hang",
+      "he_thong",
+      "litrpg"
+    ],
+    "nguon": [
+      "TV Tropes (Global Currency)",
+      "TV Tropes (An Economy Is You)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ cửa hàng thuộc cơ chế hệ thống/game hóa. Không bao gồm cửa hàng thương nhân thông thường trong thế giới fantasy nếu không có cơ chế hệ thống."
+  },
+  {
+    "id": "diem-kinh-nghiem",
+    "ten": "Điểm Kinh Nghiệm",
+    "ten_khac": [
+      "EXP",
+      "XP",
+      "Experience points"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 196,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "litrpg",
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Đơn vị số hóa sự tích lũy từ chiến đấu, nhiệm vụ hoặc rèn luyện, dùng để lên cấp hoặc mở khóa năng lực. Điểm kinh nghiệm biến quá trình trưởng thành thành thước đo có thể thấy.",
+    "dac_diem": [
+      "Nhận từ đánh quái, hoàn thành nhiệm vụ, luyện tập hoặc khám phá",
+      "Tích đủ sẽ lên cấp hoặc mở khóa kỹ năng/chỉ số",
+      "Có thể có cấp bậc, ngưỡng hoặc đường cong tăng dần",
+      "Đôi khi có thể chia sẻ, bị cướp hoặc bị khóa",
+      "Tạo vòng lặp phần thưởng rõ ràng cho nhân vật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "XP là cơ chế kinh điển để nhân vật tăng cấp sau phiêu lưu và chiến đấu."
+      },
+      {
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Hệ thống thông báo tăng EXP và lên cấp sau khi vượt nhiệm vụ/hầm ngục."
+      },
+      {
+        "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
+        "chi_tiet": "Cơ chế tiến hóa và kỹ năng chịu ảnh hưởng bởi tích lũy sức mạnh và 'điểm' tăng trưởng."
+      },
+      {
+        "tac_pham": "Sword Art Online (Reki Kawahara)",
+        "chi_tiet": "Người chơi farm EXP để tăng level, sống sót trong thế giới game."
+      }
+    ],
+    "bien_the": "Có hệ XP số thuần túy, hệ điểm ẩn, hoặc hệ kinh nghiệm theo ngộ đạo/tu vi. Một số tác phẩm bỏ EXP và dùng đột phá cảnh giới, số khác kết hợp cả hai.",
+    "tags": [
+      "exp",
+      "kinh_nghiem",
+      "level_up",
+      "litrpg"
+    ],
+    "nguon": [
+      "TV Tropes (Experience Points)",
+      "D&D Beyond (Beyond 1st Level)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ cơ chế điểm kinh nghiệm/tăng trưởng được lượng hóa rõ. Không bao gồm kinh nghiệm sống theo nghĩa ẩn dụ thông thường."
+  },
+  {
+    "id": "hoi-chieu",
+    "ten": "Hồi Chiêu",
+    "ten_khac": [
+      "Cooldown",
+      "Thời gian hồi",
+      "CD"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 197,
+    "so_trong_nhom": 19,
+    "the_loai": [
+      "litrpg",
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Khoảng thời gian phải chờ sau khi dùng một kỹ năng trước khi có thể dùng lại. Hồi chiêu là cơ chế cân bằng sức mạnh, buộc người dùng tính toán nhịp chiến đấu và tài nguyên.",
+    "dac_diem": [
+      "Ngăn lặp kỹ năng mạnh liên tục",
+      "Có thể giảm bằng chỉ số, trang bị hoặc kỹ năng phụ",
+      "Tạo nhịp tấn công-thủ-phục hồi trong chiến đấu",
+      "Có thể tính theo giây, lượt hoặc điều kiện sự kiện",
+      "Kỹ năng càng mạnh thường hồi chiêu càng dài"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "League of Legends (Riot Games)",
+        "chi_tiet": "Mỗi kỹ năng có cooldown riêng, ảnh hưởng trực tiếp đến giao tranh và build đồ."
+      },
+      {
+        "tac_pham": "Overwatch (Blizzard)",
+        "chi_tiet": "Kỹ năng di chuyển và phòng thủ có hồi chiêu, định hình nhịp đội hình."
+      },
+      {
+        "tac_pham": "Solo Leveling (Chugong, yếu tố hệ thống)",
+        "chi_tiet": "Kỹ năng hệ thống có giới hạn sử dụng/điều kiện hồi, dù đôi khi thể hiện mềm hơn game."
+      },
+      {
+        "tac_pham": "Dota 2 (Valve)",
+        "chi_tiet": "Cooldown và mana là hai trục cân bằng chính của kỹ năng anh hùng."
+      }
+    ],
+    "bien_the": "Hồi chiêu cứng theo thời gian, hồi chiêu theo lượt, hoặc hồi chiêu theo điều kiện (phải đánh trúng, phải hồi mana). Một số tác phẩm dùng 'thời gian tụ khí' thay cho cooldown.",
+    "tags": [
+      "hoi_chieu",
+      "cooldown",
+      "can_bang",
+      "he_thong"
+    ],
+    "nguon": [
+      "TV Tropes (Cooldown)",
+      "League of Legends Wiki (Cooldown)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ cơ chế hồi chiêu của kỹ năng/hệ thống. Không bao gồm mệt mỏi sinh học thông thường nếu không được mô hình hóa như cơ chế dùng lại kỹ năng."
   }
 ]

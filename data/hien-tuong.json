@@ -1092,5 +1092,175 @@
     "bai_viet": [],
     "lien_quan": [],
     "pham_vi": "Chỉ hiện tượng hầm ngục/cổng quái vật xuất hiện hoặc tồn tại như cơ chế thế giới. Không bao gồm hang động tự nhiên bình thường không có quy luật quái vật/tài nguyên siêu nhiên."
+  },
+  {
+    "id": "isekai",
+    "ten": "Dị Giới Chuyển Sinh",
+    "ten_khac": [
+      "Isekai",
+      "Chuyển sinh dị giới",
+      "Dị thế giới"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 190,
+    "so_trong_nhom": 24,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "litrpg"
+    ],
+    "mo_ta": "Hiện tượng nhân vật bị đưa hoặc tái sinh sang một thế giới khác, thường mang theo ký ức kiếp cũ và nhận lợi thế đặc biệt. Mô-típ này tạo khung để khám phá luật lệ thế giới mới và tái thiết thân phận nhân vật.",
+    "dac_diem": [
+      "Chuyển thế giới bằng chết, triệu hồi, cổng hoặc tai nạn",
+      "Nhân vật thường giữ ký ức/tri thức từ thế giới cũ",
+      "Thường kèm năng lực đặc biệt, hệ thống hoặc kiến thức lợi thế",
+      "Xung đột giữa giá trị cũ và luật lệ thế giới mới",
+      "Có thể là chuyển sinh, xuyên không hoặc bị triệu hồi"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Mushoku Tensei (Rifujin na Magonote)",
+        "chi_tiet": "Nhân vật chính tái sinh ở thế giới phép thuật với ký ức kiếp trước và nỗ lực sống lại cuộc đời."
+      },
+      {
+        "tac_pham": "Re:Zero (Tappei Nagatsuki)",
+        "chi_tiet": "Subaru bị đưa tới dị giới và nhận năng lực 'Return by Death', nhấn mạnh cái giá tâm lý."
+      },
+      {
+        "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
+        "chi_tiet": "Nhân vật tái sinh thành slime ở dị giới và xây dựng quốc gia quái vật."
+      },
+      {
+        "tac_pham": "Digimon Adventure",
+        "chi_tiet": "Nhóm trẻ bị đưa sang Digital World, đại diện cho dạng isekai bị cuốn vào thế giới khác."
+      }
+    ],
+    "bien_the": "Chuyển sinh (tái sinh từ đầu), triệu hồi anh hùng, xuyên sách/game, hoặc bị kẹt trong thế giới ảo. Mức độ lợi thế của nhân vật dao động từ áp đảo đến yếu thế.",
+    "tags": [
+      "isekai",
+      "chuyen_sinh",
+      "di_gioi",
+      "xuyen_khong"
+    ],
+    "nguon": [
+      "Wikipedia (Isekai)",
+      "TV Tropes (Isekai)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ hiện tượng/mô-típ chuyển sang thế giới khác có vai trò khởi đầu cốt truyện. Không bao gồm du lịch bình thường giữa các quốc gia trong cùng thế giới."
+  },
+  {
+    "id": "thuc-tinh-toan-cau",
+    "ten": "Thức Tỉnh Toàn Cầu",
+    "ten_khac": [
+      "Global awakening",
+      "Đại thức tỉnh",
+      "Awakening event"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 191,
+    "so_trong_nhom": 25,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Biến cố khiến một phần lớn hoặc toàn bộ nhân loại đồng loạt thức tỉnh năng lực, hệ thống hoặc sức mạnh siêu nhiên. Hiện tượng này thường làm đảo lộn trật tự xã hội và tạo ra tầng lớp mới.",
+    "dac_diem": [
+      "Xảy ra trên quy mô xã hội hoặc toàn cầu",
+      "Nhiều người cùng nhận năng lực/hệ thống trong thời gian ngắn",
+      "Tạo phân tầng mới: người thức tỉnh, hạng năng lực, nghề nghiệp",
+      "Kéo theo luật pháp, kinh tế và tội phạm kiểu mới",
+      "Thường đi kèm quái vật, dungeon hoặc khủng hoảng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Thế giới thay đổi khi gate và hunter xuất hiện, tạo xã hội mới xoay quanh người thức tỉnh."
+      },
+      {
+        "tac_pham": "My Hero Academia (Kohei Horikoshi)",
+        "chi_tiet": "Sự xuất hiện quirk ở quy mô toàn nhân loại biến siêu năng lực thành chuẩn mực xã hội."
+      },
+      {
+        "tac_pham": "The Awakening (webnovel/manhwa genre)",
+        "chi_tiet": "Nhiều truyện hệ thống hiện đại dùng sự kiện 'awakening day' để mở đầu."
+      },
+      {
+        "tac_pham": "Heroes (NBC)",
+        "chi_tiet": "Nhiều người bình thường trên khắp thế giới thức tỉnh năng lực khác nhau."
+      }
+    ],
+    "bien_the": "Thức tỉnh đột ngột một ngày, thức tỉnh theo đợt, hoặc thức tỉnh khi chạm ngưỡng tuổi/khủng hoảng. Có thế giới tôn vinh người thức tỉnh, có thế giới kiểm soát họ như tài nguyên nguy hiểm.",
+    "tags": [
+      "thuc_tinh",
+      "awakening",
+      "toan_cau",
+      "sieu_nang_luc"
+    ],
+    "nguon": [
+      "TV Tropes (Mass Super-Empowering Event)",
+      "TV Tropes (Differently Powered Individual)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ biến cố thức tỉnh quy mô lớn làm đổi cấu trúc xã hội. Không bao gồm một cá nhân đơn lẻ bỗng có năng lực mà không tạo thành hiện tượng xã hội."
+  },
+  {
+    "id": "thien-kiep",
+    "ten": "Thiên Kiếp",
+    "ten_khac": [
+      "Tribulation",
+      "Lôi kiếp",
+      "Thiên phạt tu luyện"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 192,
+    "so_trong_nhom": 26,
+    "the_loai": [
+      "huyen_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Thử thách do trời/đạo luật giáng xuống người tu luyện khi đột phá cảnh giới. Thiên kiếp vừa là cơ chế kiểm tra vừa là cửa ải sinh tử, thường đi kèm sấm sét, tâm ma hoặc thiên hỏa.",
+    "dac_diem": [
+      "Xuất hiện khi nhân vật đột phá hoặc vượt giới hạn tu luyện",
+      "Thường có sấm kiếp, hỏa kiếp, phong kiếp hoặc tâm ma",
+      "Vượt qua thì tiến cảnh giới, thất bại có thể chết hoặc tàn phế",
+      "Có thể bị can thiệp bằng trận pháp, bảo vật, đồng môn",
+      "Củng cố quan niệm 'nghịch thiên' trong tu luyện"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "A Will Eternal (Er Gen)",
+        "chi_tiet": "Các đợt kiếp khi đột phá là thử thách nguy hiểm gắn với con đường tu tiên."
+      },
+      {
+        "tac_pham": "I Shall Seal the Heavens (Er Gen)",
+        "chi_tiet": "Lôi kiếp và thiên phạt xuất hiện khi tu sĩ chạm ngưỡng vượt giới hạn."
+      },
+      {
+        "tac_pham": "The Untamed / tu tiên genre (Mo Xiang Tong Xiu, mạch thể loại)",
+        "chi_tiet": "Mô-típ thiên kiếp phổ biến trong truyện tu tiên như một luật của thiên đạo."
+      },
+      {
+        "tac_pham": "Journey to the West (Ngô Thừa Ân)",
+        "chi_tiet": "Tu hành gặp kiếp nạn và thiên phạt là mô-típ sớm của truyền thống huyền ảo Đông Á."
+      }
+    ],
+    "bien_the": "Lôi kiếp, tâm ma kiếp, phong hỏa kiếp, hoặc kiếp tình. Một số tác phẩm cho phép độ kiếp tập thể, số khác coi đây là thử thách riêng của từng người.",
+    "tags": [
+      "thien_kiep",
+      "tribulation",
+      "tu_luyen",
+      "dot_pha"
+    ],
+    "nguon": [
+      "TV Tropes (Bolt of Divine Retribution)",
+      "TV Tropes (Heavenly Tribulation)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ thiên kiếp như cơ chế/hiện tượng trong tu luyện hư cấu. Không bao gồm thiên tai tự nhiên thông thường không gắn với đột phá cảnh giới."
   }
 ]

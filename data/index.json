@@ -1122,6 +1122,54 @@
     "so_muc": 0
   },
   {
+    "id": "ky-sinh-trung",
+    "ten": "Ký Sinh Trùng",
+    "loai": "quai_vat",
+    "so_toan_cuc": 187,
+    "so_trong_nhom": 25,
+    "ma_ho_so": "№187QV25",
+    "tags": [
+      "ky_sinh",
+      "parasite",
+      "kiem_soat_co_the",
+      "kinh_di"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "quai-vat-ai",
+    "ten": "Quái Vật AI",
+    "loai": "quai_vat",
+    "so_toan_cuc": 188,
+    "so_trong_nhom": 26,
+    "ma_ho_so": "№188QV26",
+    "tags": [
+      "ai",
+      "rogue_ai",
+      "may_moc",
+      "khoa_huyen"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "sinh-vat-guong",
+    "ten": "Sinh Vật Gương",
+    "loai": "quai_vat",
+    "so_toan_cuc": 189,
+    "so_trong_nhom": 27,
+    "ma_ho_so": "№189QV27",
+    "tags": [
+      "guong",
+      "phan_chieu",
+      "kinh_di",
+      "doppelganger"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
     "id": "van-menh",
     "ten": "Vận Mệnh",
     "loai": "khai_niem",
@@ -1848,6 +1896,54 @@
     "so_muc": 0
   },
   {
+    "id": "isekai",
+    "ten": "Dị Giới Chuyển Sinh",
+    "loai": "hien_tuong",
+    "so_toan_cuc": 190,
+    "so_trong_nhom": 24,
+    "ma_ho_so": "№190HT24",
+    "tags": [
+      "isekai",
+      "chuyen_sinh",
+      "di_gioi",
+      "xuyen_khong"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "thuc-tinh-toan-cau",
+    "ten": "Thức Tỉnh Toàn Cầu",
+    "loai": "hien_tuong",
+    "so_toan_cuc": 191,
+    "so_trong_nhom": 25,
+    "ma_ho_so": "№191HT25",
+    "tags": [
+      "thuc_tinh",
+      "awakening",
+      "toan_cau",
+      "sieu_nang_luc"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "thien-kiep",
+    "ten": "Thiên Kiếp",
+    "loai": "hien_tuong",
+    "so_toan_cuc": 192,
+    "so_trong_nhom": 26,
+    "ma_ho_so": "№192HT26",
+    "tags": [
+      "thien_kiep",
+      "tribulation",
+      "tu_luyen",
+      "dot_pha"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
     "id": "ma-thuat",
     "ten": "Ma Thuật",
     "loai": "he_thong",
@@ -2317,6 +2413,38 @@
     "so_muc": 0
   },
   {
+    "id": "xuyen-vat-chat",
+    "ten": "Xuyên Vật Chất",
+    "loai": "nang_luc",
+    "so_toan_cuc": 193,
+    "so_trong_nhom": 26,
+    "ma_ho_so": "№193NL26",
+    "tags": [
+      "xuyen_tuong",
+      "phasing",
+      "intangibility",
+      "nang_luc"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "dieu-khien-bong-toi",
+    "ten": "Điều Khiển Bóng Tối",
+    "loai": "nang_luc",
+    "so_toan_cuc": 194,
+    "so_trong_nhom": 27,
+    "ma_ho_so": "№194NL27",
+    "tags": [
+      "bong_toi",
+      "umbrakinesis",
+      "shadow",
+      "nang_luc"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
     "id": "tu-linh-thuat",
     "ten": "Tử Linh Thuật",
     "loai": "he_thong",
@@ -2442,6 +2570,54 @@
       "quest",
       "he_thong",
       "muc_tieu"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "cua-hang-he-thong",
+    "ten": "Cửa Hàng Hệ Thống",
+    "loai": "he_thong",
+    "so_toan_cuc": 195,
+    "so_trong_nhom": 17,
+    "ma_ho_so": "№195HE17",
+    "tags": [
+      "shop",
+      "cua_hang",
+      "he_thong",
+      "litrpg"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "diem-kinh-nghiem",
+    "ten": "Điểm Kinh Nghiệm",
+    "loai": "he_thong",
+    "so_toan_cuc": 196,
+    "so_trong_nhom": 18,
+    "ma_ho_so": "№196HE18",
+    "tags": [
+      "exp",
+      "kinh_nghiem",
+      "level_up",
+      "litrpg"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "hoi-chieu",
+    "ten": "Hồi Chiêu",
+    "loai": "he_thong",
+    "so_toan_cuc": 197,
+    "so_trong_nhom": 19,
+    "ma_ho_so": "№197HE19",
+    "tags": [
+      "hoi_chieu",
+      "cooldown",
+      "can_bang",
+      "he_thong"
     ],
     "so_vi_du": 4,
     "so_muc": 0
@@ -2697,6 +2873,38 @@
       "hy_vong"
     ],
     "so_vi_du": 3,
+    "so_muc": 0
+  },
+  {
+    "id": "vat-pham-he-thong",
+    "ten": "Vật Phẩm Hệ Thống",
+    "loai": "vat_pham",
+    "so_toan_cuc": 198,
+    "so_trong_nhom": 19,
+    "ma_ho_so": "№198VP19",
+    "tags": [
+      "item",
+      "vat_pham",
+      "he_thong",
+      "litrpg"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "di-vat-nguyen-rua",
+    "ten": "Di Vật Nguyền Rủa",
+    "loai": "vat_pham",
+    "so_toan_cuc": 199,
+    "so_trong_nhom": 20,
+    "ma_ho_so": "№199VP20",
+    "tags": [
+      "cursed",
+      "di_vat",
+      "nguyen_rua",
+      "gia_phai_tra"
+    ],
+    "so_vi_du": 4,
     "so_muc": 0
   }
 ]

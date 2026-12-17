@@ -840,5 +840,119 @@
     "bai_viet": [],
     "lien_quan": [],
     "pham_vi": ""
+  },
+  {
+    "id": "vat-pham-he-thong",
+    "ten": "Vật Phẩm Hệ Thống",
+    "ten_khac": [
+      "System item",
+      "Item hệ thống",
+      "Vật phẩm giao diện"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 198,
+    "so_trong_nhom": 19,
+    "the_loai": [
+      "litrpg",
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Vật phẩm được hệ thống tạo ra hoặc quản lý, có thuộc tính, độ hiếm, mô tả và điều kiện dùng rõ ràng. Nó là dạng vật phẩm game hóa, nơi sức mạnh được đóng gói thành thông số có thể đọc và so sánh.",
+    "dac_diem": [
+      "Có mô tả, chỉ số, cấp độ hoặc độ hiếm",
+      "Nhận từ rơi đồ, thưởng nhiệm vụ, cửa hàng hệ thống",
+      "Có thể ràng buộc người dùng, thời hạn hoặc điều kiện trang bị",
+      "Dễ so sánh và nâng cấp theo cấp bậc",
+      "Đôi khi tồn tại trong kho đồ giao diện"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Vật phẩm như dao, bình máu, key có bảng thông số và độ hiếm do hệ thống hiển thị."
+      },
+      {
+        "tac_pham": "Sword Art Online (Reki Kawahara)",
+        "chi_tiet": "Vũ khí và item có chỉ số, độ bền và điều kiện dùng trong giao diện game."
+      },
+      {
+        "tac_pham": "Omniscient Reader's Viewpoint (Sing Shong)",
+        "chi_tiet": "Vật phẩm kịch bản có giá xu và thuộc tính, mua từ Dokkaebi Bag."
+      },
+      {
+        "tac_pham": "Diablo (Blizzard)",
+        "chi_tiet": "Loot có màu độ hiếm, chỉ số ngẫu nhiên và bộ thuộc tính, ảnh hưởng mạnh mô-típ item hệ thống."
+      }
+    ],
+    "bien_the": "Vật phẩm tiêu hao, trang bị, vật phẩm nhiệm vụ, vật phẩm tăng trưởng. Một số thế giới cho phép vật phẩm hệ thống tồn tại vật lý, số khác chỉ trong kho giao diện.",
+    "tags": [
+      "item",
+      "vat_pham",
+      "he_thong",
+      "litrpg"
+    ],
+    "nguon": [
+      "TV Tropes (Rare Candy)",
+      "TV Tropes (Randomly Generated Loot)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ vật phẩm gắn với cơ chế hệ thống/game hóa có thông số rõ. Không bao gồm mọi vật phẩm phép thuật nói chung nếu không có thuộc tính/cơ chế hệ thống."
+  },
+  {
+    "id": "di-vat-nguyen-rua",
+    "ten": "Di Vật Nguyền Rủa",
+    "ten_khac": [
+      "Cursed artifact",
+      "Cổ vật bị nguyền",
+      "Relic nguyền rủa"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 199,
+    "so_trong_nhom": 20,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Vật phẩm cổ mang sức mạnh hấp dẫn nhưng gắn với lời nguyền, tai họa hoặc cái giá tinh thần. Di vật nguyền rủa thường thử thách lòng tham và khả năng buông bỏ của người sở hữu.",
+    "dac_diem": [
+      "Ban lợi ích, sức mạnh hoặc điều ước nhưng kèm hậu quả",
+      "Gắn với lịch sử đen tối, cái chết hoặc nghi lễ",
+      "Khó vứt bỏ, có thể tự quay lại hoặc ám người sở hữu",
+      "Nguyền rủa có thể lan sang người xung quanh",
+      "Phá giải thường cần hiểu nguồn gốc lời nguyền"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "One Ring ban quyền lực nhưng ăn mòn ý chí và kéo người đeo về phía Sauron."
+      },
+      {
+        "tac_pham": "The Monkey's Paw (W.W. Jacobs)",
+        "chi_tiet": "Bàn tay khỉ thực hiện điều ước nhưng biến chúng thành bi kịch."
+      },
+      {
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Ngón tay Sukuna là vật thể bị nguyền cực mạnh, ai nuốt vào phải trả giá nguy hiểm."
+      },
+      {
+        "tac_pham": "Hellraiser (Clive Barker)",
+        "chi_tiet": "Lament Configuration mở cổng sang đau đớn và thực thể Cenobite."
+      }
+    ],
+    "bien_the": "Vật phẩm nguyền chủ động săn vật chủ, vật phẩm bị động chỉ nguyền khi dùng sai, hoặc vật phẩm phong ấn chứa thực thể ác. Cái giá có thể là tuổi thọ, linh hồn, vận rủi hoặc mất nhân tính.",
+    "tags": [
+      "cursed",
+      "di_vat",
+      "nguyen_rua",
+      "gia_phai_tra"
+    ],
+    "nguon": [
+      "TV Tropes (Artifact of Doom)",
+      "TV Tropes (Cursed Item)"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Chỉ vật phẩm mang lời nguyền/cái giá siêu nhiên rõ ràng. Không bao gồm vật hỏng thông thường hay món đồ chỉ có giá trị lịch sử."
   }
 ]
