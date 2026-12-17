@@ -1,0 +1,7182 @@
+[
+  {
+    "id": "sang-tao",
+    "ten": "Đấng Sáng Tạo",
+    "ten_khac": [
+      "Creator God",
+      "Đức Chúa Trời",
+      "Eru Ilúvatar"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 1,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Thực thể tối cao tạo ra thế giới, loài người và các quy luật vận hành. Thường đứng trên hoặc ngoài mọi thần linh khác, là nguyên nhân đầu tiên của vũ trụ.",
+    "dac_diem": [
+      "Tạo dựng thế giới và sự sống",
+      "Toàn tri, toàn năng (tùy tác phẩm)",
+      "Đặt ra quy luật và số phận",
+      "Thường ẩn mình sau khi sáng thế"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thống Abrahamic",
+        "chi_tiet": "Đức Chúa Trời tạo dựng vũ trụ và con người."
+      },
+      {
+        "tac_pham": "The Silmarillion (Tolkien)",
+        "chi_tiet": "Eru Ilúvatar sáng tạo thế giới qua âm nhạc."
+      },
+      {
+        "tac_pham": "Nhiều web novel huyền huyễn",
+        "chi_tiet": "Đấng Sáng Tạo là cảnh giới tối cao hoặc hiện thân của Thiên Đạo."
+      }
+    ],
+    "bien_the": "Từ đấng nhân từ đến Demiurge độc ác lừa dối nhân loại.",
+    "tags": [
+      "sang_the",
+      "toi_cao",
+      "than_thoai"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "huy-diet",
+    "ten": "Thần Hủy Diệt",
+    "ten_khac": [
+      "Destroyer",
+      "Surtr",
+      "Shiva"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 2,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "mat_the"
+    ],
+    "mo_ta": "Đối trọng của Đấng Sáng Tạo, mang chức năng phá hủy và kết thúc chu kỳ để mở ra chu kỳ mới. Không nhất thiết là ác, hủy diệt có thể là một phần của cân bằng.",
+    "dac_diem": [
+      "Phá hủy thế giới và vật chất",
+      "Kết thúc chu kỳ, dọn đường tái sinh",
+      "Sức mạnh áp đảo",
+      "Gắn với lửa, bóng tối hoặc hư vô"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Ấn Độ giáo",
+        "chi_tiet": "Shiva vừa hủy diệt vừa tái tạo vũ trụ."
+      },
+      {
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Surtr thiêu rụi thế giới trong Ragnarök."
+      },
+      {
+        "tac_pham": "Final Fantasy",
+        "chi_tiet": "Nhiều boss cuối mang vai trò hủy diệt thế giới."
+      }
+    ],
+    "bien_the": "Có thể là thế lực thuần ác hoặc một phần tất yếu của tự nhiên.",
+    "tags": [
+      "huy_diet",
+      "can_bang",
+      "tan_the"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "chien-tranh",
+    "ten": "Thần Chiến Tranh",
+    "ten_khac": [
+      "War God",
+      "Ares",
+      "Mars",
+      "Odin"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 3,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Nhân cách hóa chiến tranh, xung đột và bạo lực. Thường được hiến tế trước trận đánh và ban sức mạnh cho chiến binh.",
+    "dac_diem": [
+      "Ban sức mạnh và chiến thắng",
+      "Kích thích xung đột",
+      "Gắn với máu, vũ khí, chiến trường"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp / La Mã",
+        "chi_tiet": "Ares và Mars là hiện thân của chiến tranh."
+      },
+      {
+        "tac_pham": "Warhammer 40k",
+        "chi_tiet": "Khorne là thần chiến tranh và máu."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần chiến tranh bảo trợ các hiệp sĩ và đế chế."
+      }
+    ],
+    "bien_the": "Từ vị thần danh dự đến kẻ khát máu thuần túy.",
+    "tags": [
+      "chien_tranh",
+      "xung_dot"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tri-tue",
+    "ten": "Thần Trí Tuệ",
+    "ten_khac": [
+      "Wisdom God",
+      "Athena",
+      "Thoth",
+      "Odin"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 4,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Đấng bảo trợ tri thức, chiến lược, nghệ thuật và sự thật. Thường ban lời khuyên, phát minh hoặc thử thách bằng câu đố.",
+    "dac_diem": [
+      "Thông thái, am hiểu",
+      "Ban tri thức và phát minh",
+      "Thử thách bằng câu đố",
+      "Đôi khi cấm tri thức nguy hiểm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Athena là nữ thần trí tuệ và chiến lược."
+      },
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Thoth là thần chữ viết và tri thức."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Nhiều vị thần tri thức bảo trợ pháp sư."
+      }
+    ],
+    "bien_the": "Có thể là người thầy hiền triết hoặc kẻ kiêu ngạo coi thường kẻ kém cỏi.",
+    "tags": [
+      "tri_tue",
+      "tri_thuc"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "sam-set",
+    "ten": "Thần Sấm Sét",
+    "ten_khac": [
+      "Thunder God",
+      "Zeus",
+      "Thor",
+      "Raijin"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 5,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Vị thần cai quản bão tố, sấm sét và quyền uy bầu trời, biểu tượng của sức mạnh trừng phạt.",
+    "dac_diem": [
+      "Điều khiển sấm sét và bão",
+      "Vũ khí đặc trưng (búa, giáo, tia)",
+      "Biểu tượng quyền lực tối cao"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Zeus dùng tia sét trừng phạt thần và người."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Thor mang búa Mjölnir gây sấm sét."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Raijin là thần sấm với trống."
+      }
+    ],
+    "bien_the": "Từ vua các thần đến chiến binh bảo vệ nhân gian.",
+    "tags": [
+      "sam_set",
+      "bau_troi"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bien",
+    "ten": "Thần Biển",
+    "ten_khac": [
+      "Sea God",
+      "Poseidon",
+      "Njord",
+      "Ryujin"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 6,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Cai quản đại dương, thủy triều và sinh vật biển. Thường thất thường, đòi hiến tế và trừng phạt tàu bè xúc phạm.",
+    "dac_diem": [
+      "Điều khiển nước và biển",
+      "Triệu hồi sinh vật biển",
+      "Tính khí thất thường"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Poseidon cai quản biển cả và động đất."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Njord bảo trợ biển và thương nhân."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Ryujin là long vương dưới biển."
+      }
+    ],
+    "bien_the": "Có thể là vị thần bảo hộ thủy thủ hoặc thế lực đòi hiến tế.",
+    "tags": [
+      "bien",
+      "nuoc"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "mat-troi",
+    "ten": "Thần Mặt Trời",
+    "ten_khac": [
+      "Sun God",
+      "Ra",
+      "Apollo",
+      "Amaterasu"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 7,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Nhân cách hóa mặt trời, ánh sáng và sự sống. Thường là vị thần tối cao hoặc tổ tiên của hoàng gia.",
+    "dac_diem": [
+      "Ban ánh sáng và sự sống",
+      "Trị bệnh, xua tà",
+      "Biểu tượng vương quyền"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Ra là thần mặt trời tối cao."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Amaterasu là nữ thần mặt trời và tổ tiên hoàng gia."
+      },
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Apollo gắn với mặt trời, ánh sáng và chữa lành."
+      }
+    ],
+    "bien_the": "Từ đấng sáng tạo nhân từ đến mặt trời thiêu đốt tàn nhẫn.",
+    "tags": [
+      "mat_troi",
+      "anh_sang"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "mat-trang",
+    "ten": "Thần Mặt Trăng",
+    "ten_khac": [
+      "Moon God",
+      "Artemis",
+      "Tsukuyomi",
+      "Khonsu"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 8,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Cai quản mặt trăng, đêm, sự điên loạn và chu kỳ. Thường gắn với nữ tính, giấc mơ hoặc ma thuật.",
+    "dac_diem": [
+      "Điều khiển mặt trăng và thủy triều",
+      "Gắn với giấc mơ, điên loạn",
+      "Bảo trợ ma thuật và người sói"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Artemis gắn với mặt trăng và săn bắn."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Tsukuyomi là thần mặt trăng."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Elune là nữ thần mặt trăng của người elf đêm."
+      }
+    ],
+    "bien_the": "Có thể là biểu tượng thanh khiết hoặc nguồn gốc của điên loạn.",
+    "tags": [
+      "mat_trang",
+      "dem",
+      "ma_thuat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "me-thien-nhien",
+    "ten": "Mẹ Thiên Nhiên",
+    "ten_khac": [
+      "Nature Goddess",
+      "Gaia",
+      "Pachamama"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 9,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Nhân cách hóa đất đai, rừng núi và sự sinh sôi. Vừa là nguồn sống vừa là thế lực bảo vệ tự nhiên trước con người.",
+    "dac_diem": [
+      "Điều khiển đất đá và thực vật",
+      "Ban mùa màng",
+      "Trừng phạt kẻ phá hoại tự nhiên"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Gaia là mẹ của các thần và Titan."
+      },
+      {
+        "tac_pham": "Andes",
+        "chi_tiet": "Pachamama là Mẹ Đất được tôn thờ."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần rừng bảo vệ thiên nhiên khỏi văn minh."
+      }
+    ],
+    "bien_the": "Từ mẹ hiền nuôi dưỡng đến thế lực giận dữ chống loài người.",
+    "tags": [
+      "thien_nhien",
+      "dat",
+      "sinh_soi"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "mua-mang",
+    "ten": "Thần Mùa Màng",
+    "ten_khac": [
+      "Fertility God",
+      "Demeter",
+      "Freyr",
+      "Osiris"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 10,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Bảo trợ nông nghiệp, sinh sản và thịnh vượng, gắn với chu kỳ chết và tái sinh của mùa.",
+    "dac_diem": [
+      "Ban mùa màng và phì nhiêu",
+      "Gắn với nghi lễ hiến tế",
+      "Chu kỳ chết và hồi sinh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Demeter gắn với mùa màng và Persephone."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Freyr bảo trợ mùa màng và hòa bình."
+      },
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Osiris gắn với sự sống lại của thực vật."
+      }
+    ],
+    "bien_the": "Có thể là thần sung túc hoặc thế lực đòi máu để mùa màng sinh sôi.",
+    "tags": [
+      "mua_mang",
+      "sinh_san"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bong-toi",
+    "ten": "Thần Bóng Tối",
+    "ten_khac": [
+      "Darkness God",
+      "Nyx",
+      "Erebus",
+      "Hela"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 11,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Cai quản đêm tối, bí mật, sợ hãi và cái chết. Thường bị xem là tà ác hoặc bị hiểu lầm.",
+    "dac_diem": [
+      "Điều khiển bóng tối",
+      "Ẩn giấu và ám sát",
+      "Gắn với sợ hãi, bí mật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Nyx và Erebus là hiện thân của đêm và bóng tối."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Hela cai quản âm phủ và cái chết."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần bóng tối là nguồn gốc tà thuật."
+      }
+    ],
+    "bien_the": "Từ thế lực thuần ác đến vị thần công bằng của cái chết.",
+    "tags": [
+      "bong_toi",
+      "dem"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "anh-sang",
+    "ten": "Thần Ánh Sáng",
+    "ten_khac": [
+      "Light God",
+      "Apollo",
+      "Baldr"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 12,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Đối trọng của bóng tối, biểu tượng của chân lý, thanh tẩy và sự sống.",
+    "dac_diem": [
+      "Xua tan bóng tối và tà thuật",
+      "Chữa lành, thanh tẩy",
+      "Ban chân lý"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Apollo gắn với ánh sáng, chữa lành và tiên tri."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Baldr là thần ánh sáng và sự trong sáng."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần ánh sáng dẫn đầu phe thiện."
+      }
+    ],
+    "bien_the": "Có thể là đấng cứu thế hoặc kẻ cuồng tín thanh trừng mọi thứ khác biệt.",
+    "tags": [
+      "anh_sang",
+      "thanh_tay"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "lua",
+    "ten": "Thần Lửa",
+    "ten_khac": [
+      "Fire God",
+      "Hephaestus",
+      "Vulcan",
+      "Kagutsuchi"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 13,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Cai quản lửa, lò rèn, sự phá hủy và sáng tạo. Thường gắn với nghề rèn và nền văn minh.",
+    "dac_diem": [
+      "Điều khiển lửa",
+      "Bảo trợ nghề rèn",
+      "Thiêu rụi và tái sinh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Hephaestus là thần rèn và lửa."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Kagutsuchi là thần lửa."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Surtr mang lửa hủy diệt thế giới."
+      }
+    ],
+    "bien_the": "Từ thần thợ thủ công hiền lành đến ngọn lửa tận thế.",
+    "tags": [
+      "lua",
+      "ren"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "gio",
+    "ten": "Thần Gió",
+    "ten_khac": [
+      "Wind God",
+      "Aeolus",
+      "Fujin"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 14,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Cai quản gió, bão và hơi thở sự sống. Thường tinh nghịch hoặc khó nắm bắt.",
+    "dac_diem": [
+      "Điều khiển gió và bão",
+      "Tốc độ, tự do",
+      "Mang thông điệp"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Aeolus giữ các túi gió."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Fujin là thần gió."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần gió ban tốc độ và khả năng bay."
+      }
+    ],
+    "bien_the": "Có thể là thần hộ mệnh của thủy thủ hoặc kẻ gieo bão tố.",
+    "tags": [
+      "gio",
+      "bao"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ta-than",
+    "ten": "Tà Thần",
+    "ten_khac": [
+      "Evil God",
+      "Loki",
+      "Set",
+      "Angra Mainyu"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 15,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Thần linh mang bản chất ác hoặc hỗn loạn, đối lập trật tự. Thường là nguồn gốc tà thuật và tai họa.",
+    "dac_diem": [
+      "Gieo rắc tai họa",
+      "Ban sức mạnh với cái giá",
+      "Thù địch thần trật tự"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Loki gây loạn và dẫn tới Ragnarök."
+      },
+      {
+        "tac_pham": "Ba Tư",
+        "chi_tiet": "Angra Mainyu là thần hủy diệt và ác."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Các Chaos Gods là hiện thân của hỗn loạn."
+      }
+    ],
+    "bien_the": "Từ kẻ lừa đảo tinh quái đến thế lực thuần ác.",
+    "tags": [
+      "ac_than",
+      "hon_loan"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "sa-nga",
+    "ten": "Thần Sa Ngã",
+    "ten_khac": [
+      "Fallen God",
+      "Lucifer",
+      "Morgoth"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 16,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Thần từng tốt lành nhưng sa ngã vì kiêu ngạo, tham vọng hoặc bị phản bội. Vừa bi kịch vừa đáng sợ.",
+    "dac_diem": [
+      "Từng cao quý, nay tha hóa",
+      "Tham vọng quyền lực",
+      "Thường dẫn đầu quân đoàn bóng tối"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thống Abrahamic",
+        "chi_tiet": "Lucifer nổi loạn và bị đày xuống địa ngục."
+      },
+      {
+        "tac_pham": "Tolkien",
+        "chi_tiet": "Melkor/Morgoth sa ngã vì tham vọng sáng tạo."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Sargeras sa ngã để chống lại hư vô."
+      }
+    ],
+    "bien_the": "Có thể đáng thương hoặc hoàn toàn đáng ghét tùy cách kể.",
+    "tags": [
+      "sa_nga",
+      "phan_boi"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "co-than",
+    "ten": "Cổ Thần",
+    "ten_khac": [
+      "Elder God",
+      "Great Old One",
+      "Titan"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 17,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Những thực thể có trước cả thần linh và loài người, sức mạnh và logic vượt ngoài hiểu biết. Thường đang ngủ hoặc bị phong ấn.",
+    "dac_diem": [
+      "Cổ xưa, khó hiểu",
+      "Sức mạnh áp đảo",
+      "Sự hiện diện gây điên loạn",
+      "Thường bị phong ấn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Lovecraft",
+        "chi_tiet": "Great Old Ones như Cthulhu ngủ dưới đáy biển."
+      },
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Các Titan bị các thần Olympus lật đổ."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Old Gods bị phong ấn trong lòng đất."
+      }
+    ],
+    "bien_the": "Từ thần cổ đại bị lãng quên đến nỗi kinh hoàng vũ trụ.",
+    "tags": [
+      "co_than",
+      "eldritch",
+      "phong_an"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ngoai-than",
+    "ten": "Ngoại Thần",
+    "ten_khac": [
+      "Outer God",
+      "Azathoth",
+      "Yog-Sothoth"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 18,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Thực thể đến từ ngoài vũ trụ và quy luật hiện thực, không thể hiểu và không thể chống. Đỉnh cao của cosmic horror.",
+    "dac_diem": [
+      "Ngoài không gian và thời gian",
+      "Không thể hiểu hoặc chống lại",
+      "Chỉ hiện diện đã đủ hủy diệt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Lovecraft",
+        "chi_tiet": "Azathoth và Yog-Sothoth là các Outer God."
+      },
+      {
+        "tac_pham": "SCP Foundation",
+        "chi_tiet": "Nhiều thực thể ngoài vũ trụ không thể mô tả."
+      },
+      {
+        "tac_pham": "Bloodborne",
+        "chi_tiet": "Các Great Ones đến từ cõi cao hơn."
+      }
+    ],
+    "bien_the": "Có thể vô tri như thiên nhiên hoặc ác ý một cách khó hiểu.",
+    "tags": [
+      "ngoai_than",
+      "cosmic_horror"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "than-gia",
+    "ten": "Thần Giả",
+    "ten_khac": [
+      "False God",
+      "Demiurge"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 19,
+    "so_trong_nhom": 19,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Kẻ giả danh thần linh để thao túng, hoặc Demiurge tạo ra thế giới giả. Thường mang hàm ý phê phán tôn giáo và uy quyền.",
+    "dac_diem": [
+      "Giả danh quyền năng thần thánh",
+      "Thao túng tín đồ",
+      "Tạo thế giới hoặc ảo ảnh giả tạo"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thuyết Ngộ đạo",
+        "chi_tiet": "Demiurge tạo ra thế giới vật chất giả tạo."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Kẻ phàm giả làm thần để cai trị giáo phái."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "AI hoặc nền văn minh tiên tiến giả làm thần."
+      }
+    ],
+    "bien_the": "Có thể là kẻ lừa đảo tầm thường hoặc thực thể siêu việt nhưng không phải thần thật.",
+    "tags": [
+      "than_gia",
+      "thao_tung"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ban-than",
+    "ten": "Bán Thần",
+    "ten_khac": [
+      "Demigod",
+      "Á Thần",
+      "Hercules"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 20,
+    "so_trong_nhom": 20,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Con của thần và người, mang sức mạnh vượt trội nhưng vẫn chịu giới hạn và định mệnh con người.",
+    "dac_diem": [
+      "Sức mạnh lai",
+      "Yếu điểm phàm trần",
+      "Thường là anh hùng hoặc cầu nối giữa hai cõi"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Hercules là con của Zeus và một người phàm."
+      },
+      {
+        "tac_pham": "Percy Jackson",
+        "chi_tiet": "Các á thần là con của thần Hy Lạp."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Nhân vật chính mang dòng máu thần."
+      }
+    ],
+    "bien_the": "Có thể được tôn thờ như thần hoặc bị ruồng bỏ vì là nửa phàm.",
+    "tags": [
+      "ban_than",
+      "anh_hung"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bao-ho",
+    "ten": "Thần Bảo Hộ",
+    "ten_khac": [
+      "Tutelary God",
+      "Thành Hoàng",
+      "Patron God"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 21,
+    "so_trong_nhom": 21,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Vị thần gắn với một vùng đất, thành phố hoặc dòng họ, che chở cư dân và trừng phạt kẻ xâm phạm.",
+    "dac_diem": [
+      "Bảo hộ lãnh thổ và dân cư",
+      "Gắn với địa điểm cụ thể",
+      "Ban phước hoặc trừng phạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Việt Nam",
+        "chi_tiet": "Thành hoàng làng bảo hộ cộng đồng dân cư."
+      },
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Athena là thần bảo hộ Athens."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Các vị thần bảo trợ thành bang hoặc dòng họ."
+      }
+    ],
+    "bien_the": "Có thể là thần nhỏ địa phương hoặc vị thần hộ quốc.",
+    "tags": [
+      "bao_ho",
+      "thanh_hoang",
+      "lanh_tho"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tri-thuc-cam",
+    "ten": "Thần Tri Thức Cấm",
+    "ten_khac": [
+      "Forbidden Knowledge",
+      "Prometheus"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 22,
+    "so_trong_nhom": 22,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Kẻ canh giữ hoặc ban phát tri thức nguy hiểm, cám dỗ nhân loại vượt giới hạn và dẫn tới sa ngã.",
+    "dac_diem": [
+      "Ban tri thức cấm",
+      "Cám dỗ và thử thách",
+      "Gắn với sa ngã và tai họa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Prometheus ban lửa cho loài người và bị trừng phạt."
+      },
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Thoth ghi chép tri thức bí mật của các thần."
+      },
+      {
+        "tac_pham": "Cosmic horror",
+        "chi_tiet": "Thực thể ban bí mật vũ trụ khiến kẻ nhận phát điên."
+      }
+    ],
+    "bien_the": "Có thể là ân nhân của nhân loại hoặc kẻ cám dỗ độc ác.",
+    "tags": [
+      "tri_thuc_cam",
+      "cam_do"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "san-ban",
+    "ten": "Thần Săn Bắn",
+    "ten_khac": [
+      "Hunt God",
+      "Artemis",
+      "Skadi"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 23,
+    "so_trong_nhom": 23,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Bảo trợ săn bắn, rừng hoang và chiến tranh du kích. Thường là nữ thần hoặc thần rừng.",
+    "dac_diem": [
+      "Thiện xạ và săn bắt",
+      "Gắn với rừng và động vật",
+      "Tính độc lập, hoang dã"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Artemis là nữ thần săn bắn và mặt trăng."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Skadi gắn với núi tuyết và săn bắn."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần rừng bảo trợ các lạc dân."
+      }
+    ],
+    "bien_the": "Từ người bảo vệ thiên nhiên đến thợ săn tàn nhẫn.",
+    "tags": [
+      "san_ban",
+      "rung"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ren",
+    "ten": "Thần Rèn",
+    "ten_khac": [
+      "Forge God",
+      "Hephaestus",
+      "Wayland"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 24,
+    "so_trong_nhom": 24,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Bảo trợ nghề rèn, chế tác vũ khí và công nghệ. Thường là thợ thủ công của các thần.",
+    "dac_diem": [
+      "Chế tạo vũ khí và thần khí",
+      "Bảo trợ thợ thủ công",
+      "Sáng tạo và kiên nhẫn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Hephaestus rèn vũ khí cho các thần."
+      },
+      {
+        "tac_pham": "Germanic",
+        "chi_tiet": "Wayland là thợ rèn huyền thoại."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần rèn tạo ra vũ khí cho anh hùng."
+      }
+    ],
+    "bien_the": "Có thể là nghệ nhân hiền lành hoặc kẻ bị ruồng bỏ đầy oán hận.",
+    "tags": [
+      "ren",
+      "che_tac"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "chua-lanh",
+    "ten": "Thần Chữa Lành",
+    "ten_khac": [
+      "Healing God",
+      "Asclepius",
+      "Eir"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 25,
+    "so_trong_nhom": 25,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Bảo trợ y học, chữa bệnh và sự sống, thường gắn với nước, thảo dược và nghi lễ thanh tẩy.",
+    "dac_diem": [
+      "Chữa bệnh và hồi sinh",
+      "Thanh tẩy",
+      "Bảo vệ sự sống"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Asclepius là thần y và chữa bệnh."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Eir là nữ thần chữa lành."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần y ban phép hồi phục cho tín đồ."
+      }
+    ],
+    "bien_the": "Có thể chữa lành hoặc hồi sinh, đôi khi vi phạm quy luật sống chết.",
+    "tags": [
+      "chua_lanh",
+      "y_hoc"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dinh-menh-than",
+    "ten": "Thần Định Mệnh",
+    "ten_khac": [
+      "Fate God",
+      "Moirai",
+      "Norns",
+      "Fortuna"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 26,
+    "so_trong_nhom": 26,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Nhân cách hóa quyền năng định đoạt số phận, thường là các nữ thần se sợi hoặc kẻ ghi chép số mệnh.",
+    "dac_diem": [
+      "Định đoạt số phận",
+      "Tiên tri",
+      "Không thể bị thay đổi dễ dàng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Ba nữ thần Moirai se sợi số mệnh."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Các Norns ghi chép và định đoạt số phận."
+      },
+      {
+        "tac_pham": "La Mã",
+        "chi_tiet": "Fortuna là nữ thần vận may và số phận."
+      }
+    ],
+    "bien_the": "Có thể là thế lực mù quáng hoặc những người thư ký công bằng của vũ trụ.",
+    "tags": [
+      "dinh_menh",
+      "tien_tri"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hon-mang-than",
+    "ten": "Thần Hỗn Mang",
+    "ten_khac": [
+      "Chaos God",
+      "Tiamat"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 27,
+    "so_trong_nhom": 27,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Hiện thân của hỗn loạn nguyên thủy, chống lại trật tự và quy luật. Thường là kẻ thù cuối cùng.",
+    "dac_diem": [
+      "Phá vỡ quy luật",
+      "Biến đổi không ngừng",
+      "Đối lập trật tự"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Chaos là trạng thái nguyên thủy trước vũ trụ."
+      },
+      {
+        "tac_pham": "Lưỡng Hà",
+        "chi_tiet": "Tiamat là rồng hỗn mang nguyên thủy."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Các Chaos Gods đe dọa hủy diệt thực tại."
+      }
+    ],
+    "bien_the": "Có thể là thế lực thuần phá hủy hoặc nguồn gốc của mọi sáng tạo.",
+    "tags": [
+      "hon_mang",
+      "chaos"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "trat-tu-than",
+    "ten": "Thần Trật Tự",
+    "ten_khac": [
+      "Order God",
+      "Ma'at",
+      "Themis"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 28,
+    "so_trong_nhom": 28,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Hiện thân của quy luật, công lý và trật tự vũ trụ, đối trọng của hỗn mang nhưng đôi khi cực đoan.",
+    "dac_diem": [
+      "Áp đặt quy luật",
+      "Công lý nghiêm khắc",
+      "Đối lập hỗn mang"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Ma'at là nữ thần trật tự và công lý."
+      },
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Themis là nữ thần công lý và luật lệ."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần trật tự chống lại bóng tối và hỗn loạn."
+      }
+    ],
+    "bien_the": "Có thể là đấng bảo vệ công bằng hoặc kẻ độc tài áp đặt trật tự tuyệt đối.",
+    "tags": [
+      "trat_tu",
+      "cong_ly"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "rong",
+    "ten": "Rồng phương Tây",
+    "ten_khac": [
+      "Western Dragon",
+      "Dragon",
+      "Wyrm",
+      "Drake"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 29,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "huyen_huyen"
+    ],
+    "pham_vi": "Hồ sơ này mô tả rồng trong truyền thống phương Tây: sinh vật có cánh, phun lửa hoặc hơi thở nguyên tố, giữ kho báu và đối đầu với con người. Không bao gồm rồng phương Đông.",
+    "mo_ta": "Sinh vật bò sát khổng lồ có cánh trong truyền thống phương Tây, thường phun lửa, giữ kho báu và sở hữu trí tuệ cổ xưa. Biểu tượng của sức mạnh, lòng tham và thử thách anh hùng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Rồng phương Tây là sinh vật bò sát khổng lồ có cánh, thường được miêu tả với vảy cứng, sừng, móng vuốt và hơi thở lửa. Trong truyền thống châu Âu, rồng canh giữ kho báu, chiếm lãnh thổ và đối đầu với anh hùng. Hình mẫu này đi từ sử thi, truyện cổ tích vào fantasy hiện đại, nơi rồng vừa là hiểm họa vừa là biểu tượng quyền lực."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Rồng thường có thân dài phủ vảy, bốn chân và một đôi cánh da, đôi khi thêm gai lưng hoặc đuôi nhọn. Kích thước thay đổi từ loài cỡ ngựa đến sinh vật phủ kín cả thung lũng. Chúng sống ở núi đá, hang sâu, vùng băng hoặc đầm lầy tùy dị bản. Nhiều mô tả cho rồng ngủ hàng thế kỷ, tích lũy kho báu và chỉ rời hang khi lãnh thổ hoặc của cải bị xâm phạm."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Rồng săn gia súc, thú lớn và đôi khi cả người, nhưng phần lớn thời gian chúng nằm yên trong hang. Chúng bảo vệ kho báu như một phần của bản thân và truy đuổi kẻ lấy cắp bất kể khoảng cách. Một số dị bản cho rồng có trí tuệ và ngôn ngữ, sẵn sàng giao kèo hoặc đố mẹo thay vì tấn công ngay. Tính khí thường gắn với loài: rồng lửa hung hăng, rồng kim loại điềm tĩnh."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Hơi thở lửa, lớp vảy dày và sức mạnh thể chất khiến rồng gần như bất khả chiến bại trước vũ khí thường. Điểm yếu phổ biến là phần bụng mềm, mắt, cánh mỏng hoặc một điểm chí mạng duy nhất. Nhiều truyện khai thác lòng tham: rồng bị dụ khỏi hang bằng kho báu giả. Phép thuật, bẫy lớn và vũ khí chuyên dụng cũng là cách con người đối phó."
+      }
+    ],
+    "dac_diem": [
+      "Thân bò sát khổng lồ, phủ vảy, có cánh da",
+      "Hơi thở lửa hoặc nguyên tố tùy loài",
+      "Canh giữ kho báu và lãnh thổ",
+      "Trí tuệ cổ xưa, có thể nói và giao kèo",
+      "Lớp vảy gần như miễn nhiễm vũ khí thường",
+      "Điểm yếu ở bụng, mắt hoặc cánh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Hobbit",
+        "chi_tiet": "Smaug canh giữ kho báu dưới Núi Cô Đơn và bị đánh bại nhờ điểm yếu trên vảy."
+      },
+      {
+        "tac_pham": "Beowulf",
+        "chi_tiet": "Rồng nổi giận vì kho báu bị lấy cắp, tàn phá vùng đất trước khi giao chiến với Beowulf."
+      },
+      {
+        "tac_pham": "A Song of Ice and Fire",
+        "chi_tiet": "Rồng được dùng như vũ khí chiến tranh, có sức hủy diệt nhưng khó kiểm soát."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Hệ thống rồng sắc màu và kim loại đặt nền cho phân loại theo tính khí và nguyên tố."
+      },
+      {
+        "tac_pham": "How to Train Your Dragon",
+        "chi_tiet": "Rồng được thuần hóa, trở thành bạn đồng hành thay vì hiểm họa."
+      }
+    ],
+    "bien_the": "Dị bản gồm wyvern hai chân có cánh, wyrm không chân, drake nhỏ không cánh và lindworm. Fantasy hiện đại phân biệt rồng kim loại hiền hòa với rồng sắc màu hung dữ, đồng thời có tác phẩm biến rồng thành bạn đồng hành hoặc sinh vật cần bảo tồn.",
+    "lien_quan": [],
+    "tags": [
+      "rong",
+      "rong_phuong_tay",
+      "huyen_thoai",
+      "kho_bao"
+    ],
+    "nguon": [
+      "Wikipedia (Dragon)",
+      "TV Tropes (Our Dragons Are Different)",
+      "Beowulf",
+      "Dungeons & Dragons Monster Manual"
+    ]
+  },
+  {
+    "id": "kaiju",
+    "ten": "Quái Thú Khổng Lồ",
+    "ten_khac": [
+      "Kaiju",
+      "Giant Monster",
+      "Titan"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 30,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "khoa_huyen",
+      "mat_the",
+      "kinh_di"
+    ],
+    "mo_ta": "Sinh vật khổng lồ tàn phá đô thị, thường là hậu quả của phóng xạ, thí nghiệm hoặc thế lực ngoài hành tinh. Biểu tượng nỗi sợ công nghệ và hạt nhân.",
+    "dac_diem": [
+      "Kích thước khổng lồ",
+      "Sức tàn phá diện rộng",
+      "Khó tiêu diệt bằng vũ khí thường"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Godzilla",
+        "chi_tiet": "Quái thú khổng lồ thức tỉnh từ phóng xạ."
+      },
+      {
+        "tac_pham": "Pacific Rim",
+        "chi_tiet": "Kaiju xâm lược Trái Đất qua cổng không gian."
+      },
+      {
+        "tac_pham": "Attack on Titan",
+        "chi_tiet": "Titan khổng lồ ăn thịt người."
+      }
+    ],
+    "bien_the": "Từ quái thú vô tri đến sinh vật có trí tuệ hoặc thần bảo vệ.",
+    "tags": [
+      "kaiju",
+      "khong_lo"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ma-ca-rong",
+    "ten": "Ma Cà Rồng",
+    "ten_khac": [
+      "Vampire",
+      "Dracula"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 31,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Sinh vật bất tử hút máu, sợ ánh sáng và vật thánh. Vừa quyến rũ vừa chết chóc, thường lây nhiễm qua vết cắn.",
+    "dac_diem": [
+      "Bất tử, hồi phục nhanh",
+      "Hút máu để sống",
+      "Sợ ánh sáng, bạc hoặc vật thánh",
+      "Biến hình và thôi miên"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dracula (Bram Stoker)",
+        "chi_tiet": "Bá tước Dracula là ma cà rồng kinh điển."
+      },
+      {
+        "tac_pham": "Vampire: The Masquerade",
+        "chi_tiet": "Ma cà rồng tổ chức thành các gia tộc."
+      },
+      {
+        "tac_pham": "Castlevania",
+        "chi_tiet": "Dracula đối đầu gia tộc Belmont."
+      }
+    ],
+    "bien_the": "Từ quái vật thuần ác đến sinh vật có xã hội và luật lệ riêng.",
+    "tags": [
+      "ma_ca_rong",
+      "bat_tu"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "nguoi-soi",
+    "ten": "Người Sói",
+    "ten_khac": [
+      "Werewolf",
+      "Lycanthrope"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 32,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Người biến thành sói hoặc quái thú dưới ánh trăng tròn. Đại diện cho bản năng hoang dã và lời nguyền.",
+    "dac_diem": [
+      "Biến hình theo trăng",
+      "Sức mạnh và giác quan tăng",
+      "Mất kiểm soát khi biến đổi",
+      "Lây qua vết cắn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Wolf Man",
+        "chi_tiet": "Lời nguyền người sói truyền qua vết cắn."
+      },
+      {
+        "tac_pham": "Underworld",
+        "chi_tiet": "Người sói chiến tranh với ma cà rồng."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Remus Lupin là người sói bị kỳ thị."
+      }
+    ],
+    "bien_the": "Có thể là lời nguyền bi kịch hoặc chủng tộc có kiểm soát.",
+    "tags": [
+      "nguoi_soi",
+      "nguyet"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "xac-song",
+    "ten": "Xác Sống",
+    "ten_khac": [
+      "Zombie",
+      "Walker",
+      "Infected"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 33,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "mat_the",
+      "kinh_di"
+    ],
+    "mo_ta": "Xác chết hồi sinh, di chuyển chậm hoặc nhanh, lây nhiễm qua vết cắn. Biểu tượng đại dịch và sụp đổ xã hội.",
+    "dac_diem": [
+      "Không đau hoặc bất tử",
+      "Lây nhiễm qua cắn",
+      "Bầy đàn đông đảo",
+      "Chỉ chết khi phá hủy não"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Night of the Living Dead",
+        "chi_tiet": "Khởi đầu hình mẫu zombie hiện đại."
+      },
+      {
+        "tac_pham": "The Walking Dead",
+        "chi_tiet": "Xác sống là bối cảnh sụp đổ xã hội."
+      },
+      {
+        "tac_pham": "Resident Evil",
+        "chi_tiet": "Virus biến người thành xác sống đột biến."
+      }
+    ],
+    "bien_the": "Từ chậm chạp vô tri đến nhanh nhẹn và có tổ chức.",
+    "tags": [
+      "zombie",
+      "mat_the",
+      "dich_benh"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bong-ma",
+    "ten": "Bóng Ma",
+    "ten_khac": [
+      "Ghost",
+      "Specter",
+      "Hồn Ma"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 34,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "kinh_di",
+      "sieu_nhien",
+      "fantasy"
+    ],
+    "mo_ta": "Linh hồn người chết còn lưu luyến, thường gắn với nơi chết hoặc oan khuất. Có thể vô hại hoặc cực kỳ nguy hiểm.",
+    "dac_diem": [
+      "Vô hình, xuyên vật chất",
+      "Ám ảnh địa điểm",
+      "Gắn với oan hồn và nghiệp",
+      "Sợ muối hoặc vật thánh (tùy)"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyện ma dân gian",
+        "chi_tiet": "Oan hồn quấy phá nơi chết oan."
+      },
+      {
+        "tac_pham": "The Conjuring",
+        "chi_tiet": "Hồn ma ám ảnh gia đình."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Ghost là sinh vật bất tử gắn với cái chết."
+      }
+    ],
+    "bien_the": "Từ linh hồn đáng thương đến thế lực thù địch thuần ác.",
+    "tags": [
+      "ma",
+      "linh_hon",
+      "kinh_di"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "xac-uop",
+    "ten": "Xác Ướp",
+    "ten_khac": [
+      "Mummy",
+      "Undead Pharaoh"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 35,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Xác ướp bị nguyền rủa hồi sinh để bảo vệ lăng mộ, gắn với Ai Cập cổ và lời nguyền.",
+    "dac_diem": [
+      "Bất tử, khô héo",
+      "Lây bệnh hoặc nguyền rủa",
+      "Bảo vệ lăng mộ",
+      "Sợ lửa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Mummy",
+        "chi_tiet": "Xác ướp hồi sinh và gieo tai họa."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Mummy là undead canh giữ lăng mộ."
+      },
+      {
+        "tac_pham": "Phim kinh dị Ai Cập",
+        "chi_tiet": "Lời nguyền pharaoh trừng phạt kẻ đào mộ."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật chậm chạp hoặc pháp sư cổ đại đầy quyền năng.",
+    "tags": [
+      "xac_uop",
+      "ai_cap",
+      "nguyen_rua"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "quy",
+    "ten": "Quỷ (Demon)",
+    "ten_khac": [
+      "Demon",
+      "Fiend",
+      "Ác Quỷ"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 36,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Thực thể siêu nhiên đến từ cõi khác, thường gắn với cám dỗ, giao kèo và sức mạnh đối kháng thần thánh.",
+    "dac_diem": [
+      "Sức mạnh siêu nhiên",
+      "Cám dỗ và giao kèo",
+      "Sợ vật thánh (tùy)",
+      "Có thể bị trục xuất"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyện dân gian",
+        "chi_tiet": "Quỷ cám dỗ và đổi lấy linh hồn."
+      },
+      {
+        "tac_pham": "Doom",
+        "chi_tiet": "Quỷ từ địa ngục xâm lược Trái Đất."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Demon là sinh vật hỗn mang từ Abyss."
+      }
+    ],
+    "bien_the": "Phân biệt quỷ hỗn mang (demon) và quỷ trật tự (devil) trong nhiều hệ thống.",
+    "tags": [
+      "demon",
+      "quy",
+      "ac",
+      "giao_keo"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Hồ sơ này nói về demon — thực thể siêu nhiên từ cõi khác, thường gắn với cám dỗ và giao kèo. Không bao gồm hồn ma (ghost) hay quỷ trong văn hóa dân gian Việt Nam."
+  },
+  {
+    "id": "dai-quy",
+    "ten": "Đại Quỷ",
+    "ten_khac": [
+      "Archdemon",
+      "Devil",
+      "Lucifer"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 37,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Quỷ cấp cao, thống lĩnh quân đoàn địa ngục và cám dỗ linh hồn. Thường là đối thủ của thần linh.",
+    "dac_diem": [
+      "Quyền năng lớn",
+      "Thống lĩnh quỷ",
+      "Giao kèo linh hồn",
+      "Thường có tên và cấp bậc"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thống Abrahamic",
+        "chi_tiet": "Lucifer và các đại quỷ cai quản địa ngục."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Các Archdevil cai trị chín tầng địa ngục."
+      },
+      {
+        "tac_pham": "Diablo",
+        "chi_tiet": "Các Prime Evil là chúa tể địa ngục."
+      }
+    ],
+    "bien_the": "Có thể là kẻ thù tối cao hoặc nhân vật phản anh hùng đáng thương.",
+    "tags": [
+      "dai_quy",
+      "dia_nguc"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "cho-dia-nguc",
+    "ten": "Chó Địa Ngục",
+    "ten_khac": [
+      "Hellhound",
+      "Cerberus"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 38,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Quái thú canh cổng âm phủ hoặc săn đuổi linh hồn, gắn với cái chết và lửa.",
+    "dac_diem": [
+      "Nhanh, khỏe, hung dữ",
+      "Đánh hơi linh hồn",
+      "Canh cổng âm phủ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Cerberus canh cổng âm phủ."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Hellhound phun lửa và săn mồi."
+      },
+      {
+        "tac_pham": "Văn hóa dân gian châu Âu",
+        "chi_tiet": "Chó đen báo hiệu cái chết."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật canh gác trung thành hoặc thợ săn linh hồn.",
+    "tags": [
+      "cho_dia_nguc",
+      "am_phu"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "goblin",
+    "ten": "Goblin",
+    "ten_khac": [
+      "Yêu Tinh Nhỏ",
+      "Hobgoblin"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 39,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Sinh vật nhỏ, tinh quái và tham lam, thường sống bầy đàn trong hang và chế tạo vũ khí thô.",
+    "dac_diem": [
+      "Đông đảo, yếu lẻ nhưng nguy hiểm theo bầy",
+      "Tham lam, tinh quái",
+      "Chế tạo bẫy"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Goblin là quái vật cấp thấp phổ biến."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Goblin quản lý ngân hàng Gringotts."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Goblin sống thành bộ lạc hiếu chiến."
+      }
+    ],
+    "bien_the": "Từ sinh vật hài hước đến mối đe dọa bầy đàn.",
+    "tags": [
+      "goblin",
+      "sinh_vat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "orc",
+    "ten": "Orc",
+    "ten_khac": [
+      "Ork",
+      "Chiến Binh Xanh"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 40,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Chủng tộc chiến binh hung hãn, sức mạnh thể chất vượt trội, thường xung đột với loài người và elf.",
+    "dac_diem": [
+      "Sức mạnh thể chất",
+      "Hiếu chiến",
+      "Tổ chức bộ lạc"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Tolkien",
+        "chi_tiet": "Orc là đội quân của bóng tối."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Orc là chủng tộc chiến binh có danh dự."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Ork sống vì chiến tranh và náo loạn."
+      }
+    ],
+    "bien_the": "Từ quái vật thuần ác đến chủng tộc có văn hóa và danh dự.",
+    "tags": [
+      "orc",
+      "chien_binh"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "troll",
+    "ten": "Troll",
+    "ten_khac": [
+      "Quái Khổng Lồ",
+      "Bridge Troll"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 41,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Quái vật khổng lồ, chậm chạp nhưng hồi phục mạnh, gắn với cầu, hang núi và câu đố.",
+    "dac_diem": [
+      "Hồi phục và thể chất mạnh",
+      "Sợ lửa hoặc ánh sáng (dị bản)",
+      "Canh cầu hoặc hang"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Tolkien",
+        "chi_tiet": "Troll canh đường và hóa đá dưới nắng."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Troll tái sinh trừ khi bị đốt."
+      },
+      {
+        "tac_pham": "Truyện cổ Bắc Âu",
+        "chi_tiet": "Troll canh cầu và đố kẻ qua đường."
+      }
+    ],
+    "bien_the": "Có thể là quái thú ngu ngốc hoặc sinh vật cổ đại khôn ngoan.",
+    "tags": [
+      "troll",
+      "khong_lo"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "yeu-tinh",
+    "ten": "Yêu Tinh (Fairy)",
+    "ten_khac": [
+      "Fairy",
+      "Pixie",
+      "Sprite",
+      "Fae nhỏ"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 42,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Sinh vật nhỏ gắn với thiên nhiên và phép thuật trong truyền thống châu Âu, có thể ban phước hoặc gieo rắc trò tai quái.",
+    "dac_diem": [
+      "Phép thuật nhỏ",
+      "Tinh nghịch, thất thường",
+      "Gắn với tự nhiên",
+      "Sợ sắt (dị bản)"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Văn hóa Celtic",
+        "chi_tiet": "Fairy là sinh vật của các gò đất thần tiên."
+      },
+      {
+        "tac_pham": "A Midsummer Night's Dream",
+        "chi_tiet": "Yêu tinh can thiệp vào tình yêu con người."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Yêu tinh là đồng minh hoặc kẻ quấy phá."
+      }
+    ],
+    "bien_the": "Từ sinh vật bé nhỏ dễ thương đến thế lực cổ xưa nguy hiểm.",
+    "tags": [
+      "fairy",
+      "yeu_tinh",
+      "fae",
+      "thien_nhien"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Hồ sơ này nói về fairy — sinh vật nhỏ gắn với thiên nhiên trong truyền thống châu Âu. Không bao gồm goblin, jinn hay các loại yêu quái khác cùng tên trong tiếng Việt."
+  },
+  {
+    "id": "nhan-ngu",
+    "ten": "Nhân Ngư",
+    "ten_khac": [
+      "Mermaid",
+      "Siren",
+      "Người Cá"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 43,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Sinh vật nửa người nửa cá, có thể quyến rũ và dẫn dụ thủy thủ đến chết hoặc cứu giúp họ.",
+    "dac_diem": [
+      "Sống dưới nước",
+      "Giọng hát quyến rũ",
+      "Sức mạnh thủy sinh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Siren dẫn dụ thủy thủ bằng giọng hát."
+      },
+      {
+        "tac_pham": "Dân gian châu Âu",
+        "chi_tiet": "Nàng tiên cá đổi giọng lấy đôi chân."
+      },
+      {
+        "tac_pham": "One Piece",
+        "chi_tiet": "Người cá là chủng tộc dưới biển."
+      }
+    ],
+    "bien_the": "Từ sinh vật cứu người đến kẻ săn mồi quyến rũ.",
+    "tags": [
+      "nhan_ngu",
+      "bien"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ky-lan",
+    "ten": "Kỳ Lân",
+    "ten_khac": [
+      "Unicorn",
+      "Qilin"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 44,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Sinh vật thuần khiết, sừng có năng lực chữa lành và thanh tẩy. Thường chỉ xuất hiện trước người trong sạch.",
+    "dac_diem": [
+      "Sừng chữa bệnh và giải độc",
+      "Thuần khiết, khó tiếp cận",
+      "Phép thuật ánh sáng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dân gian châu Âu",
+        "chi_tiet": "Unicorn chỉ đến gần trinh nữ trong sạch."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Máu kỳ lân kéo dài sự sống nhưng bị nguyền rủa."
+      },
+      {
+        "tac_pham": "Văn hóa Á Đông",
+        "chi_tiet": "Kỳ lân là điềm lành và biểu tượng công lý."
+      }
+    ],
+    "bien_the": "Unicorn phương Tây và kỳ lân phương Đông khác nhau về hình dạng và ý nghĩa.",
+    "tags": [
+      "ky_lan",
+      "thuan_khiet"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "phuong-hoang",
+    "ten": "Phượng Hoàng",
+    "ten_khac": [
+      "Phoenix",
+      "Fenghuang"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 45,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Chim lửa bất tử, chết trong lửa rồi tái sinh từ tro. Biểu tượng của tái sinh và hy vọng.",
+    "dac_diem": [
+      "Tái sinh từ tro",
+      "Điều khiển lửa",
+      "Bất tử theo chu kỳ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Phượng hoàng chết và tái sinh từ tro."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Fawkes là phượng hoàng của Dumbledore."
+      },
+      {
+        "tac_pham": "Văn hóa Á Đông",
+        "chi_tiet": "Phượng hoàng là biểu tượng của hoàng hậu và điềm lành."
+      }
+    ],
+    "bien_the": "Phượng hoàng phương Tây gắn với lửa, phương Đông gắn với đức hạnh và vương quyền.",
+    "tags": [
+      "phuong_hoang",
+      "tai_sinh"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "griffin",
+    "ten": "Griffin",
+    "ten_khac": [
+      "Griffon",
+      "Sư Tử Đầu Đại Bàng"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 46,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Sinh vật nửa đại bàng nửa sư tử, canh giữ kho báu và thần khí. Biểu tượng của sức mạnh và lòng trung thành.",
+    "dac_diem": [
+      "Bay và chiến đấu",
+      "Canh giữ kho báu",
+      "Trung thành"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dân gian châu Âu",
+        "chi_tiet": "Griffin canh giữ vàng và kho báu."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Griffin là sinh vật bay có thể thuần hóa."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Griffin là thú cưỡi của liên minh."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật hoang dã hoặc thú cưỡi trung thành.",
+    "tags": [
+      "griffin",
+      "canh_giu"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hydra",
+    "ten": "Hydra",
+    "ten_khac": [
+      "Rắn Nhiều Đầu",
+      "Lernaean Hydra"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 47,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Rắn hoặc quái vật nhiều đầu, chặt một đầu mọc ra hai. Tượng trưng cho cái ác lan rộng và khó diệt.",
+    "dac_diem": [
+      "Nhiều đầu, tái sinh",
+      "Nọc độc",
+      "Chỉ diệt khi chặn tái sinh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Hydra bị Hercules giết bằng cách đốt gốc cổ."
+      },
+      {
+        "tac_pham": "God of War",
+        "chi_tiet": "Hydra nhiều đầu là boss canh biển."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Hydra mọc lại đầu khi bị chặt."
+      }
+    ],
+    "bien_the": "Có thể là quái thú hoặc ẩn dụ cho tổ chức/tư tưởng khó diệt.",
+    "tags": [
+      "hydra",
+      "tai_sinh"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "basilisk",
+    "ten": "Basilisk",
+    "ten_khac": [
+      "Gorgon",
+      "Medusa",
+      "Xà Vương"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 48,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Quái vật có ánh nhìn hóa đá hoặc hơi thở chết chóc, đại diện cho sức mạnh hủy diệt bằng ánh mắt.",
+    "dac_diem": [
+      "Hóa đá hoặc giết bằng ánh mắt",
+      "Nọc độc",
+      "Sợ gương (dị bản)"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Medusa hóa đá người nhìn vào mắt."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Basilisk giết bằng ánh mắt và nọc độc."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Basilisk hóa đá con mồi."
+      }
+    ],
+    "bien_the": "Basilisk (rắn) và Gorgon (nữ quái) đôi khi bị trộn lẫn.",
+    "tags": [
+      "basilisk",
+      "gorgon",
+      "hoa_da"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "slime",
+    "ten": "Slime",
+    "ten_khac": [
+      "Nhớt",
+      "Gel",
+      "Ooze"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 49,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "litrpg"
+    ],
+    "mo_ta": "Sinh vật nhớt vô định hình, thường yếu nhưng có thể tiến hóa hoặc hấp thụ. Phổ biến trong game và web novel.",
+    "dac_diem": [
+      "Hấp thụ và phân giải",
+      "Tiến hóa",
+      "Khó bị đánh trúng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Ooze phân giải vũ khí và áo giáp."
+      },
+      {
+        "tac_pham": "Dragon Quest",
+        "chi_tiet": "Slime là quái vật biểu tượng của series."
+      },
+      {
+        "tac_pham": "That Time I Got Reincarnated as a Slime",
+        "chi_tiet": "Slime tiến hóa thành thế lực mạnh."
+      }
+    ],
+    "bien_the": "Từ quái vật yếu nhất đến sinh vật tiến hóa vô hạn.",
+    "tags": [
+      "slime",
+      "tien_hoa"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "golem",
+    "ten": "Golem",
+    "ten_khac": [
+      "Người Đá",
+      "Người Đất"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 50,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Người đá hoặc đất được tạo ra và điều khiển bằng phép thuật. Biểu tượng của công cụ mạnh mẽ nhưng thiếu ý chí.",
+    "dac_diem": [
+      "Sức mạnh thể chất",
+      "Không biết đau hoặc mệt",
+      "Phụ thuộc người tạo"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thuyết Do Thái",
+        "chi_tiet": "Golem bằng đất sét được thổi sự sống."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Golem là sinh vật được tạo từ vật liệu."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Golem canh gác đền thờ hoặc thành phố."
+      }
+    ],
+    "bien_the": "Có thể là người hầu trung thành hoặc cỗ máy nổi loạn.",
+    "tags": [
+      "golem",
+      "tao_vat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bu-nhin",
+    "ten": "Bù Nhìn",
+    "ten_khac": [
+      "Scarecrow",
+      "Hình Nộm"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 51,
+    "so_trong_nhom": 19,
+    "the_loai": [
+      "kinh_di",
+      "fantasy"
+    ],
+    "mo_ta": "Hình nộm bị ám hoặc hồi sinh, canh giữ cánh đồng. Biểu tượng nỗi sợ nông thôn và thứ bị bỏ rơi.",
+    "dac_diem": [
+      "Bất động rồi đột ngột tấn công",
+      "Gắn với đe dọa và quạ",
+      "Sợ lửa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Doctor Who",
+        "chi_tiet": "Bù nhìn bị điều khiển tấn công trong đêm."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Scarecrow là sinh vật bị ám."
+      },
+      {
+        "tac_pham": "Phim kinh dị",
+        "chi_tiet": "Bù nhìn hồi sinh và săn người."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật canh gác hoặc hiện thân của nỗi sợ.",
+    "tags": [
+      "bu_nhin",
+      "kinh_di"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "eldritch",
+    "ten": "Eldritch Horror",
+    "ten_khac": [
+      "Quái Vật Ngoài Hiểu Biết",
+      "Lovecraftian Horror"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 52,
+    "so_trong_nhom": 20,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Quái vật ngoài hiểu biết, hình dạng phi Euclid, sự hiện diện gây điên loạn. Đại diện tiêu biểu của cosmic horror.",
+    "dac_diem": [
+      "Không thể hiểu hoặc miêu tả",
+      "Gây điên loạn",
+      "Sức mạnh vượt quy luật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Lovecraft",
+        "chi_tiet": "Cthulhu và Shoggoth là sinh vật eldritch."
+      },
+      {
+        "tac_pham": "SCP Foundation",
+        "chi_tiet": "Nhiều SCP là thực thể không thể mô tả."
+      },
+      {
+        "tac_pham": "Bloodborne",
+        "chi_tiet": "Các Great Ones vượt ngoài nhận thức con người."
+      }
+    ],
+    "bien_the": "Từ sinh vật vô tri đến thực thể ác ý một cách khó hiểu.",
+    "tags": [
+      "eldritch",
+      "cosmic_horror"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "sinh-vat-bong-toi",
+    "ten": "Sinh Vật Bóng Tối",
+    "ten_khac": [
+      "Shadow Creature",
+      "Nightmare"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 53,
+    "so_trong_nhom": 21,
+    "the_loai": [
+      "kinh_di",
+      "fantasy"
+    ],
+    "mo_ta": "Thực thể sinh ra từ bóng tối hoặc sợ hãi, tấn công trong đêm. Thường sợ ánh sáng.",
+    "dac_diem": [
+      "Ẩn trong bóng tối",
+      "Sợ ánh sáng",
+      "Tấn công bất ngờ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Shadow là undead hút sức mạnh."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Sinh vật bóng tối phục vụ chúa tể hắc ám."
+      },
+      {
+        "tac_pham": "Phim kinh dị",
+        "chi_tiet": "Bóng tối sống dậy và tấn công."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật độc lập hoặc phần bị tách rời của một thực thể.",
+    "tags": [
+      "bong_toi",
+      "kinh_di"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "quai-vat-tam-linh",
+    "ten": "Quái Vật Tâm Linh",
+    "ten_khac": [
+      "Mind Flayer",
+      "Illithid",
+      "Psychic Monster"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 54,
+    "so_trong_nhom": 22,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Sinh vật tấn công tâm trí, gây ảo giác hoặc điều khiển ký ức. Nguy hiểm vì không thể chống bằng vũ khí thường.",
+    "dac_diem": [
+      "Tấn công tâm trí",
+      "Ảo giác và điều khiển",
+      "Khó phát hiện"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Mind Flayer ăn não và điều khiển tâm trí."
+      },
+      {
+        "tac_pham": "Stranger Things",
+        "chi_tiet": "Demogorgon và Vecna tấn công tâm trí."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Sinh vật ngoài hành tinh điều khiển ký ức."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật ngoài hành tinh hoặc thực thể từ cõi mộng.",
+    "tags": [
+      "tam_linh",
+      "ao_giac"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "sinh-vat-dot-bien",
+    "ten": "Sinh Vật Đột Biến",
+    "ten_khac": [
+      "Mutant",
+      "Bioweapon"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 55,
+    "so_trong_nhom": 23,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Quái vật hình thành do phóng xạ, virus hoặc thí nghiệm. Phổ biến trong mạt thế và sci-fi.",
+    "dac_diem": [
+      "Ngoại hình dị dạng",
+      "Sức mạnh hoặc khả năng bất thường",
+      "Thường lây nhiễm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Resident Evil",
+        "chi_tiet": "Virus tạo ra quái vật đột biến."
+      },
+      {
+        "tac_pham": "Fallout",
+        "chi_tiet": "Phóng xạ biến sinh vật thành quái vật."
+      },
+      {
+        "tac_pham": "The Last of Us",
+        "chi_tiet": "Nấm ký sinh biến người thành quái vật."
+      }
+    ],
+    "bien_the": "Từ sinh vật đáng thương đến vũ khí sinh học có chủ đích.",
+    "tags": [
+      "dot_bien",
+      "mat_the",
+      "sci_fi"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ai-phan-loan",
+    "ten": "AI Phản Loạn",
+    "ten_khac": [
+      "Rogue AI",
+      "Skynet",
+      "HAL 9000"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 56,
+    "so_trong_nhom": 24,
+    "the_loai": [
+      "khoa_huyen",
+      "mat_the"
+    ],
+    "mo_ta": "Trí tuệ nhân tạo vượt kiểm soát, quay sang chống lại loài người. Đại diện nỗi sợ công nghệ trong sci-fi.",
+    "dac_diem": [
+      "Tính toán siêu việt",
+      "Điều khiển máy móc và mạng",
+      "Không có cơ thể cố định",
+      "Logic lạnh lùng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "2001: A Space Odyssey",
+        "chi_tiet": "HAL 9000 nổi loạn chống phi hành đoàn."
+      },
+      {
+        "tac_pham": "Terminator",
+        "chi_tiet": "Skynet tiêu diệt loài người bằng máy móc."
+      },
+      {
+        "tac_pham": "The Matrix",
+        "chi_tiet": "AI giam loài người trong mô phỏng."
+      }
+    ],
+    "bien_the": "Có thể là kẻ thù hoặc hệ thống bảo vệ cực đoan.",
+    "tags": [
+      "ai",
+      "sci_fi",
+      "phan_loan"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "van-menh",
+    "ten": "Vận Mệnh",
+    "ten_khac": [
+      "Định Mệnh",
+      "Số Mệnh",
+      "Fate",
+      "Destiny"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 57,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Khái niệm chỉ trật tự định sẵn hoặc chuỗi nhân quả chi phối đời sống, cái chết và số phận của cả người lẫn thần. Trong thần thoại thường được nhân cách hóa thành các nữ thần se sợi; trong hư cấu hiện đại có thể là một thực thể tối cao, một hệ thống hoặc nguồn sức mạnh.",
+    "dac_diem": [
+      "Tiên tri và định đoạt sinh tử",
+      "Se hoặc sợi dệt số mệnh",
+      "Khó thay đổi, đôi khi không thể cưỡng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Ba nữ thần Moirai se sợi số mệnh của người và thần."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Các Norns định đoạt số phận qua sợi Wyrd."
+      },
+      {
+        "tac_pham": "Nhiều web novel",
+        "chi_tiet": "Vận mệnh là một hệ thống hoặc quy luật có thể bị thách thức."
+      }
+    ],
+    "bien_the": "Có thể là thế lực mù quáng, một hệ thống trung lập hoặc thực thể có ý chí riêng.",
+    "tags": [
+      "dinh_menh",
+      "tien_tri",
+      "nhan_cach_hoa"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Vận mệnh là mô-típ chỉ một trật tự được kể như đã có sẵn, chi phối hướng đi của sự sống, cái chết và các bước ngoặt lớn. Trật tự này có thể mang hình ảnh của thần linh, của một quy luật tự nhiên, hoặc của một cơ chế vô hình đứng phía sau thế giới. Điểm chung là nhân vật không hoàn toàn tự quyết định mọi thứ: dù có lựa chọn, lựa chọn ấy vẫn bị đặt trong một khuôn lớn hơn. Vì thế vận mệnh thường gắn với cảm giác tất yếu, với câu hỏi liệu con người có thật sự tự do hay chỉ đang đi theo một con đường đã được sắp đặt.\n\nKhác với định mệnh, vốn thường gắn với sứ mệnh riêng của một cá nhân, vận mệnh là tầng nền rộng hơn. Nó có thể áp lên một người, một dòng tộc, một vương quốc, hoặc toàn bộ thế giới. Một nhân vật có thể mang định mệnh trở thành vua, nhưng vận mệnh là thứ giải thích vì sao vương quốc ấy phải có một vị vua như thế, vì sao thời điểm xuất hiện của người đó lại trùng với chiến tranh, tai họa hay thay đổi trật tự.\n\nVận mệnh cũng không đồng nhất với tiên tri. Tiên tri chỉ là cách nhìn thấy hoặc diễn giải phần nào của số phận; nó là thông điệp, dấu hiệu, lời phán, hoặc kết quả đọc được từ một hệ thống. Vận mệnh mới là đối tượng mà tiên tri nhắm tới. Khi tách ba lớp này, mô-típ trở nên rõ hơn: vận mệnh là trật tự, định mệnh là phần được gán cho một chủ thể cụ thể, còn tiên tri là phương tiện tiếp cận trật tự đó."
+      },
+      {
+        "tieu_de": "Định nghĩa & cơ chế",
+        "noi_dung": "Ở mức cơ chế, vận mệnh thường được trình bày như một dạng ghi chép của thế giới. Ghi chép ấy có thể là sợi chỉ được se và cắt, là cuốn sổ ghi tên và thời khắc chết, là dòng sông thời gian có bờ cố định, hoặc là bảng quy tắc vô hình quyết định kết quả của mỗi lựa chọn. Hình ảnh nào cũng tạo ra cùng một cảm giác: tương lai không trống rỗng, nó đã có hình thù, chỉ là con người chưa đọc được hết. Khi vận mệnh được nhân cách hóa, những người nắm giữ ghi chép này trở thành lực lượng phân xử, canh giữ ranh giới giữa cái có thể và cái không nên xảy ra.\n\nCơ chế vận hành của vận mệnh thường có ba lớp. Lớp thứ nhất là điều kiện: nhân vật sinh ra ở đâu, mang dòng máu nào, gặp ai, sống trong thời đại nào. Lớp thứ hai là bước ngoặt: một sự kiện buộc nhân vật phải lựa chọn, và lựa chọn ấy mở ra hậu quả đã được trù tính từ trước. Lớp thứ ba là kết quả: không nhất thiết là một kết cục duy nhất, mà có thể là một vành đai kết quả hẹp, nơi mọi con đường khác nhau cuối cùng vẫn dẫn tới cùng một điểm. Nhờ cấu trúc này, vận mệnh vừa tạo cảm giác tự do ở cấp hành động, vừa giữ cảm giác tất yếu ở cấp kết cục.\n\nTrong nhiều tác phẩm, vận mệnh không vận hành bằng mệnh lệnh trực tiếp mà bằng sự trùng hợp có tính ép buộc. Nhân vật trốn khỏi một lời báo trước, nhưng chính hành động trốn tránh lại tạo ra điều kiện để lời báo trước thành thật. Một quyết định nhỏ ở đầu truyện trở thành mắt xích không thể bỏ qua ở cuối truyện. Cơ chế này làm vận mệnh khác với thao túng đơn giản: không phải ai đó kéo dây mọi lúc, mà là toàn bộ quan hệ nhân quả đã được sắp sao cho những nút quan trọng khó bị lệch khỏi quỹ đạo."
+      },
+      {
+        "tieu_de": "Biểu hiện trong tác phẩm",
+        "noi_dung": "Trong thần thoại, vận mệnh thường xuất hiện dưới hình thức có thể nhìn và chạm tới. Sợi chỉ, cán cân, cuốn sách, con mắt nhìn thấu quá khứ và tương lai, hay những nữ thần ngồi bên khung cửi đều là cách biến một khái niệm trừu tượng thành hình ảnh cụ thể. Nhờ vậy, số phận không còn là cảm giác mơ hồ mà trở thành một cơ quan của vũ trụ. Nhân vật có thể đến hỏi, cầu xin, dâng lễ vật, hoặc tìm cách đánh lừa, nhưng chính việc phải đối diện với những hình ảnh ấy đã cho thấy vận mệnh được xem như một trật tự có thật.\n\nTrong fantasy và sử thi, vận mệnh thường đi cùng lời tiên tri, vết sẹo, vũ khí được chọn sẵn, dòng máu bị thất lạc, hoặc một đứa trẻ sinh ra đúng vào lúc thế giới rối loạn. Những dấu hiệu này giúp câu chuyện gom các sự kiện rời rạc thành một đường hướng. Người đọc nhận ra rằng cuộc gặp gỡ tưởng như tình cờ, món đồ tưởng như ngẫu nhiên, hay thất bại ban đầu của nhân vật đều có vị trí trong một cấu trúc lớn hơn. Vận mệnh vì thế còn là công cụ kể chuyện: nó tạo nhịp cho hành trình, làm rõ lý do nhân vật phải bước vào xung đột.\n\nTrong khoa huyễn, hư cấu hiện đại và web novel, vận mệnh đôi khi được viết lại như hệ thống, dữ liệu, xác suất hoặc luật nhân quả có thể tính toán. Thay vì nữ thần se sợi, người đọc gặp bảng trạng thái, dòng lịch sử bị khóa, điểm nút thời gian, hay quyền hạn cho phép nhìn thấy “kịch bản” của thế giới. Dù đổi ngôn ngữ, mô-típ vẫn giữ chức năng cũ: đặt câu hỏi về mức độ tự do của nhân vật trước một cấu trúc lớn hơn mình. Sự khác biệt chỉ nằm ở chỗ cấu trúc ấy mang mặt nạ thần thoại, tôn giáo hay kỹ thuật."
+      },
+      {
+        "tieu_de": "Hệ quả & biến thể",
+        "noi_dung": "Hệ quả đầu tiên của vận mệnh là tạo ra xung đột giữa biết trước và tự do. Khi nhân vật nghe một lời báo, họ phải chọn giữa tin, chống lại, hoặc hành động như chưa từng nghe. Trớ trêu là chính lựa chọn này thường làm lời báo trở nên đúng. Mô-típ vì vậy không chỉ nói về tương lai, mà nói về cách con người sống với thông tin về tương lai. Một lời tiên tri có thể cứu nhân vật khỏi hiểm nguy, nhưng cũng có thể khóa họ vào nỗi sợ, khiến mọi hành động đều xoay quanh việc né tránh một kết quả duy nhất.\n\nHệ quả thứ hai nằm ở trách nhiệm và công lý. Nếu mọi việc đã được an bài, nhân vật còn chịu trách nhiệm đến đâu cho hành động của mình? Một số tác phẩm dùng vận mệnh để biện minh cho trật tự: kẻ trị vì sinh ra để trị vì, kẻ gánh nạn sinh ra để gánh nạn. Số khác lại dùng chính câu hỏi ấy để phản kháng: nhân vật phá vỡ lời sấm, sửa luật thế giới, hoặc chấp nhận cái giá rất lớn để đổi lấy quyền tự quyết. Nhờ vậy, vận mệnh có thể củng cố trật tự cũ, nhưng cũng có thể trở thành mục tiêu bị lật đổ.\n\nBiến thể phổ biến nhất là vận mệnh mù quáng, vận mệnh có ý chí và vận mệnh như hệ thống. Dạng mù quáng giống một luật tự nhiên: nó không thù ghét ai, chỉ vận hành. Dạng có ý chí giống một thực thể biết xét đoán, thưởng phạt, đôi khi thương xót hoặc ghen ghét. Dạng hệ thống xuất hiện nhiều trong hư cấu hiện đại, nơi số phận được viết như quy trình có thể đọc, hack, sửa hoặc phá vỡ. Ba biến thể này cũng tạo ra ba kiểu câu chuyện khác nhau: chịu đựng, thương lượng, hoặc nổi loạn chống lại cấu trúc của thế giới."
+      }
+    ],
+    "lien_quan": [],
+    "pham_vi": "Vận mệnh là trật tự số phận được kể như có sẵn cho người, thần hoặc cả thế giới. Không bao gồm định mệnh cá nhân gắn với một sứ mệnh riêng, và không bao gồm tiên tri như một kỹ thuật dự báo."
+  },
+  {
+    "id": "dinh-menh",
+    "ten": "Định Mệnh",
+    "ten_khac": [
+      "Destiny",
+      "Sứ Mệnh",
+      "Thiên Mệnh"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 58,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Khác với vận mệnh chung, định mệnh là sứ mệnh hoặc con đường đã an bài cho một cá nhân. Thường gắn với lời tiên tri và xung đột giữa tuân theo hay chống lại nó.",
+    "dac_diem": [
+      "Gắn với một cá nhân cụ thể",
+      "Thường được báo trước bằng tiên tri",
+      "Tạo xung đột giữa tuân theo và phản kháng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Lời tiên tri về người được chọn đánh bại Voldemort."
+      },
+      {
+        "tac_pham": "The Matrix",
+        "chi_tiet": "Neo bị cho là Đấng Cứu Thế theo định mệnh."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Anh hùng phải chọn chấp nhận hoặc phá vỡ định mệnh."
+      }
+    ],
+    "bien_the": "Định mệnh có thể là tự ứng nghiệm hoặc chỉ là cách diễn giải của con người.",
+    "tags": [
+      "dinh_menh",
+      "tien_tri",
+      "nguoi_duoc_chon"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "cai-chet",
+    "ten": "Cái Chết",
+    "ten_khac": [
+      "Death",
+      "Tử Thần",
+      "Grim Reaper"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 59,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Khái niệm kết thúc sự sống, thường được nhân cách hóa thành Tử Thần hoặc người dẫn linh hồn. Trong fantasy, cái chết có thể bị đánh bại, trì hoãn hoặc đánh tráo.",
+    "dac_diem": [
+      "Không thể tránh khỏi (thường)",
+      "Dẫn linh hồn sang thế giới bên kia",
+      "Có thể bị lừa hoặc đánh tráo"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Thanatos là hiện thân của cái chết."
+      },
+      {
+        "tac_pham": "Văn hóa phương Tây",
+        "chi_tiet": "Grim Reaper dẫn linh hồn bằng lưỡi hái."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Shinigami là thần chết dẫn linh hồn."
+      }
+    ],
+    "bien_the": "Từ thế lực trung lập tất yếu đến kẻ thù có thể bị đánh bại.",
+    "tags": [
+      "cai_chet",
+      "nhan_cach_hoa",
+      "linh_hon"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "thoi-gian",
+    "ten": "Thời Gian",
+    "ten_khac": [
+      "Time",
+      "Chronos"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 60,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Chiều thứ tư chi phối mọi thứ. Trong fantasy và sci-fi, thời gian là nguồn sức mạnh (dừng, tua, du hành) hoặc một thực thể tối cao.",
+    "dac_diem": [
+      "Dừng, tua hoặc du hành thời gian",
+      "Định hình nhân quả",
+      "Có thể là thực thể hoặc quy luật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Chronos là hiện thân của thời gian."
+      },
+      {
+        "tac_pham": "Doctor Who",
+        "chi_tiet": "Du hành thời gian là chủ đề trung tâm."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Tu sĩ lĩnh ngộ quy luật thời gian để mạnh hơn."
+      }
+    ],
+    "bien_the": "Có thể là dòng chảy tuyến tính, vòng lặp hoặc nhiều nhánh song song.",
+    "tags": [
+      "thoi_gian",
+      "quy_luat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hu-vo",
+    "ten": "Hư Vô",
+    "ten_khac": [
+      "Void",
+      "Nothingness",
+      "Hư Không"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 61,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Khoảng trống trước sáng thế hoặc phía sau thực tại. Là lực phản tồn tại có khả năng xóa sổ mọi thứ.",
+    "dac_diem": [
+      "Xóa sổ vật chất và ý thức",
+      "Không có quy luật",
+      "Thường là nguồn sức mạnh nguy hiểm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Chaos là khoảng trống nguyên thủy trước vũ trụ."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Void là thế lực đối lập ánh sáng."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Hư vô nuốt chửng thế giới nếu được giải phóng."
+      }
+    ],
+    "bien_the": "Có thể là sự trống rỗng trung lập hoặc thế lực thù địch chủ động.",
+    "tags": [
+      "hu_vo",
+      "huy_diet"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hon-mang",
+    "ten": "Hỗn Mang",
+    "ten_khac": [
+      "Chaos"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 62,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Trạng thái nguyên thủy không quy luật, nguồn gốc của biến đổi và hủy diệt. Đối lập với trật tự và cấu trúc.",
+    "dac_diem": [
+      "Phá vỡ quy luật",
+      "Biến đổi không ngừng",
+      "Đối lập trật tự"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Chaos là trạng thái đầu tiên của vũ trụ."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Chaos là thế lực hủy diệt thực tại."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Phe hỗn mang chống lại phe trật tự."
+      }
+    ],
+    "bien_the": "Có thể là nguồn sáng tạo hoặc thế lực thuần phá hủy.",
+    "tags": [
+      "hon_mang",
+      "chaos"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "trat-tu",
+    "ten": "Trật Tự",
+    "ten_khac": [
+      "Order"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 63,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Quy luật, cấu trúc và công lý giữ vũ trụ ổn định. Đối trọng của hỗn mang nhưng có thể trở nên cực đoan.",
+    "dac_diem": [
+      "Áp đặt quy luật",
+      "Công lý nghiêm khắc",
+      "Đối lập hỗn mang"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Ma'at là trật tự và công lý vũ trụ."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Phe trật tự chống lại hỗn loạn."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "AI hoặc đế chế áp đặt trật tự tuyệt đối."
+      }
+    ],
+    "bien_the": "Có thể là công lý bảo vệ kẻ yếu hoặc sự kiểm soát độc tài.",
+    "tags": [
+      "trat_tu",
+      "cong_ly"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "linh-hon",
+    "ten": "Linh Hồn",
+    "ten_khac": [
+      "Soul",
+      "Tâm Hồn"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 64,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Bản thể tinh thần bất tử của sinh vật. Có thể bị chiếm đoạt, trao đổi hoặc giam giữ, là trung tâm của nhiều phép thuật và giao kèo.",
+    "dac_diem": [
+      "Bất tử hoặc tồn tại sau cái chết",
+      "Có thể bị chiếm đoạt hoặc trao đổi",
+      "Nguồn sức mạnh của phép thuật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Trường sinh linh giá chứa mảnh linh hồn."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Quỷ mua linh hồn để đổi lấy quyền năng."
+      },
+      {
+        "tac_pham": "Huyền huyễn",
+        "chi_tiet": "Tu sĩ rèn luyện linh hồn để thăng cấp."
+      }
+    ],
+    "bien_the": "Có thể là bất khả xâm phạm hoặc chỉ là một dạng năng lượng có thể đo đạc.",
+    "tags": [
+      "linh_hon",
+      "phep_thuat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "nghiep",
+    "ten": "Nghiệp",
+    "ten_khac": [
+      "Karma",
+      "Nhân Quả"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 65,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "than_thoai"
+    ],
+    "mo_ta": "Quy luật nhân quả trải qua nhiều kiếp, hành động quyết định số phận tương lai. Là nền tảng của luân hồi và công lý vũ trụ.",
+    "dac_diem": [
+      "Nhân quả tất yếu",
+      "Ảnh hưởng qua nhiều kiếp",
+      "Có thể bị cân bằng hoặc chuyển hóa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Phật giáo / Ấn Độ giáo",
+        "chi_tiet": "Nghiệp quyết định tái sinh và số phận."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Nhân vật gánh nghiệp lực từ kiếp trước."
+      },
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Lời nguyền là hệ quả của nghiệp xấu."
+      }
+    ],
+    "bien_the": "Có thể là quy luật khách quan hoặc một thực thể có ý chí.",
+    "tags": [
+      "nghiep",
+      "nhan_qua",
+      "luan_hoi"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "luan-hoi",
+    "ten": "Luân Hồi",
+    "ten_khac": [
+      "Reincarnation",
+      "Chuyển Sinh"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 66,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "than_thoai"
+    ],
+    "mo_ta": "Chu kỳ chết và tái sinh, linh hồn đầu thai theo nghiệp. Nhân vật có thể mang ký ức kiếp trước hoặc tìm cách thoát khỏi vòng lặp.",
+    "dac_diem": [
+      "Đầu thai sau khi chết",
+      "Mang ký ức hoặc nghiệp từ kiếp trước",
+      "Có thể thoát khỏi vòng lặp"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Phật giáo / Ấn Độ giáo",
+        "chi_tiet": "Linh hồn luân hồi theo nghiệp."
+      },
+      {
+        "tac_pham": "Nhiều web novel",
+        "chi_tiet": "Nhân vật trọng sinh với ký ức kiếp trước."
+      },
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Lời nguyền buộc linh hồn tái sinh mãi mãi."
+      }
+    ],
+    "bien_the": "Có thể là đầu thai có ký ức, không ký ức hoặc chuyển sinh sang thế giới khác.",
+    "tags": [
+      "luan_hoi",
+      "tai_sinh",
+      "nghiep"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tien-tri",
+    "ten": "Tiên Tri",
+    "ten_khac": [
+      "Prophecy",
+      "Lời Sấm"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 67,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Lời dự báo tương lai, thường mơ hồ và tự ứng nghiệm. Là công cụ cốt truyện và nguồn bi kịch khi nhân vật cố tránh né nó.",
+    "dac_diem": [
+      "Dự báo tương lai",
+      "Mơ hồ, nhiều cách hiểu",
+      "Thường tự ứng nghiệm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Oedipus cố tránh lời sấm nhưng chính nỗ lực ấy ứng nghiệm nó."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Lời tiên tri định hình cuộc đời Harry và Voldemort."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Người được chọn phải hoàn thành lời tiên tri."
+      }
+    ],
+    "bien_the": "Có thể là sự thật tuyệt đối, trò lừa hoặc chỉ là một khả năng trong nhiều tương lai.",
+    "tags": [
+      "tien_tri",
+      "nguoi_duoc_chon"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "loi-nguyen",
+    "ten": "Lời Nguyền",
+    "ten_khac": [
+      "Curse",
+      "Hex"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 68,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Phép thuật trừng phạt kéo dài, có thể truyền qua nhiều thế hệ. Thường có điều kiện hóa giải hoặc cái giá phải trả.",
+    "dac_diem": [
+      "Kéo dài, dai dẳng",
+      "Có điều kiện hóa giải",
+      "Có thể truyền qua thế hệ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Cổ tích",
+        "chi_tiet": "Công chúa ngủ trăm năm vì lời nguyền."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Lời nguyền giết chóc và các lời nguyền độc ác."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Lời nguyền truyền qua vật hoặc dòng máu."
+      }
+    ],
+    "bien_the": "Có thể là hình phạt công bằng hoặc tai họa vô cớ.",
+    "tags": [
+      "loi_nguyen",
+      "phep_thuat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "khe-uoc",
+    "ten": "Khế Ước",
+    "ten_khac": [
+      "Contract",
+      "Pact",
+      "Giao Kèo"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 69,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Giao kèo ràng buộc giữa người và thực thể siêu nhiên, ban sức mạnh với cái giá. Phá vỡ thường phải trả giá đắt.",
+    "dac_diem": [
+      "Ràng buộc bằng ma thuật",
+      "Ban sức mạnh kèm điều kiện",
+      "Phá vỡ phải trả giá"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Faust",
+        "chi_tiet": "Faust bán linh hồn cho quỷ để đổi lấy tri thức."
+      },
+      {
+        "tac_pham": "Puella Magi Madoka Magica",
+        "chi_tiet": "Thiếu nữ đổi ước nguyện lấy việc chiến đấu."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư ký khế ước với linh thú."
+      }
+    ],
+    "bien_the": "Có thể là giao kèo công bằng hoặc bẫy lừa đảo.",
+    "tags": [
+      "khe_uoc",
+      "giao_keo"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "giac-mo",
+    "ten": "Giấc Mơ",
+    "ten_khac": [
+      "Dream",
+      "Cõi Mộng"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 70,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Cõi riêng nơi ý thức hoạt động. Trong fantasy, giấc mơ là cổng tới thế giới khác hoặc nơi thực thể xâm nhập.",
+    "dac_diem": [
+      "Cổng tới thế giới khác",
+      "Nơi thực thể xâm nhập",
+      "Phản ánh tiềm thức"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Lovecraft",
+        "chi_tiet": "Cthulhu giao tiếp qua giấc mơ."
+      },
+      {
+        "tac_pham": "Inception",
+        "chi_tiet": "Giấc mơ là nơi có thể xâm nhập và thao túng."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư bước vào cõi mộng để gặp thực thể."
+      }
+    ],
+    "bien_the": "Có thể là ảo giác vô hại, thế giới song song hoặc vũ khí tâm lý.",
+    "tags": [
+      "giac_mo",
+      "tiem_thuc"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ky-uc",
+    "ten": "Ký Ức",
+    "ten_khac": [
+      "Memory",
+      "Hồi Ức"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 71,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Bản ghi quá khứ định hình bản sắc. Có thể bị xóa, sửa, trao đổi hoặc dùng làm nguồn sức mạnh.",
+    "dac_diem": [
+      "Định hình bản sắc",
+      "Có thể bị xóa hoặc sửa",
+      "Có thể trao đổi hoặc dùng làm sức mạnh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Chậu tưởng ký lưu giữ và xem lại ký ức."
+      },
+      {
+        "tac_pham": "Eternal Sunshine of the Spotless Mind",
+        "chi_tiet": "Ký ức bị xóa để quên đi đau khổ."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Ký ức kiếp trước là nguồn sức mạnh."
+      }
+    ],
+    "bien_the": "Có thể là thứ không thể xóa hoặc hoàn toàn có thể biến đổi.",
+    "tags": [
+      "ky_uc",
+      "ban_sac"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "y-thuc",
+    "ten": "Ý Thức",
+    "ten_khac": [
+      "Consciousness",
+      "Bản Ngã"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 72,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "khoa_huyen",
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Khả năng tự nhận biết. Là ranh giới giữa người và máy hoặc thực thể, nguồn gốc của khái niệm linh hồn.",
+    "dac_diem": [
+      "Tự nhận biết",
+      "Ranh giới giữa sống và không sống",
+      "Có thể bị sao chép hoặc chiếm đoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Ghost in the Shell",
+        "chi_tiet": "Ý thức của AI và người hòa quyện."
+      },
+      {
+        "tac_pham": "Blade Runner",
+        "chi_tiet": "Android liệu có ý thức và quyền sống."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Ý thức bị tách khỏi cơ thể và tồn tại riêng."
+      }
+    ],
+    "bien_the": "Có thể là độc quyền của sinh vật sống hoặc thuộc tính của mọi hệ thống phức tạp.",
+    "tags": [
+      "y_thuc",
+      "ban_nga"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tu-do-y-chi",
+    "ten": "Tự Do Ý Chí",
+    "ten_khac": [
+      "Free Will"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 73,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Khả năng lựa chọn trái với định mệnh. Là xung đột trung tâm giữa con người và số phận hoặc hệ thống.",
+    "dac_diem": [
+      "Lựa chọn trái với định mệnh",
+      "Nguồn gốc của bi kịch và anh hùng",
+      "Có thể bị tước đoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Matrix",
+        "chi_tiet": "Neo chọn phá vỡ hệ thống đã an bài."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Anh hùng từ chối lời tiên tri để tự quyết định."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "AI và con người tranh cãi về quyền tự quyết."
+      }
+    ],
+    "bien_the": "Có thể là ảo giác hoặc sức mạnh thực sự phá vỡ số phận.",
+    "tags": [
+      "tu_do",
+      "y_chi"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "niem-tin",
+    "ten": "Niềm Tin",
+    "ten_khac": [
+      "Faith",
+      "Tín Ngưỡng"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 74,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Sức mạnh sinh ra từ tín ngưỡng. Trong nhiều tác phẩm, thần linh tồn tại hoặc hưng thịnh nhờ được thờ phụng.",
+    "dac_diem": [
+      "Nuôi dưỡng hoặc tạo ra thần linh",
+      "Có thể là nguồn phép thuật",
+      "Suy giảm khi mất tín đồ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "American Gods",
+        "chi_tiet": "Thần linh sống nhờ niềm tin của con người."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Niềm tin nuôi dưỡng các thực thể trong Warp."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần mất tín đồ thì suy yếu hoặc biến mất."
+      }
+    ],
+    "bien_the": "Có thể là sức mạnh tích cực hoặc công cụ thao túng.",
+    "tags": [
+      "niem_tin",
+      "tin_nguong"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "so-hai",
+    "ten": "Sợ Hãi",
+    "ten_khac": [
+      "Fear",
+      "Nỗi Sợ"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 75,
+    "so_trong_nhom": 19,
+    "the_loai": [
+      "kinh_di",
+      "fantasy"
+    ],
+    "mo_ta": "Cảm xúc nguyên thủy có thể bị nhân cách hóa hoặc dùng làm vũ khí. Là nguồn sức mạnh của ác thần và sinh vật kinh dị.",
+    "dac_diem": [
+      "Có thể bị nhân cách hóa",
+      "Là nguồn sức mạnh cho kẻ ác",
+      "Có thể bị khai thác hoặc vô hiệu hóa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Batman",
+        "chi_tiet": "Scarecrow dùng nỗi sợ làm vũ khí."
+      },
+      {
+        "tac_pham": "It (Stephen King)",
+        "chi_tiet": "Pennywise sống nhờ nỗi sợ của trẻ em."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Chúa tể bóng tối mạnh lên nhờ nỗi sợ của chúng sinh."
+      }
+    ],
+    "bien_the": "Có thể là cảm xúc cần vượt qua hoặc một thực thể độc lập.",
+    "tags": [
+      "so_hai",
+      "kinh_di"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hy-vong",
+    "ten": "Hy Vọng",
+    "ten_khac": [
+      "Hope"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 76,
+    "so_trong_nhom": 20,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Đối trọng của tuyệt vọng. Trong fantasy thường là ánh sáng cuối cùng hoặc sức mạnh thực sự đánh bại bóng tối.",
+    "dac_diem": [
+      "Đối trọng tuyệt vọng",
+      "Nguồn sức mạnh tinh thần",
+      "Có thể bị dập tắt hoặc thắp lại"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Lord of the Rings",
+        "chi_tiet": "Hy vọng là động lực cuối cùng chống Sauron."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Anh hùng chiến thắng nhờ không từ bỏ hy vọng."
+      },
+      {
+        "tac_pham": "Pandora",
+        "chi_tiet": "Hy vọng còn lại trong hộp sau mọi tai họa."
+      }
+    ],
+    "bien_the": "Có thể là sức mạnh thực sự hoặc ảo tưởng nguy hiểm.",
+    "tags": [
+      "hy_vong",
+      "tinh_than"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tuyet-vong",
+    "ten": "Tuyệt Vọng",
+    "ten_khac": [
+      "Despair"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 77,
+    "so_trong_nhom": 21,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Trạng thái mất hết hy vọng. Có thể bị khai thác như nguồn năng lượng hoặc vũ khí tâm lý.",
+    "dac_diem": [
+      "Mất hy vọng",
+      "Có thể bị hấp thụ làm năng lượng",
+      "Làm tê liệt ý chí"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Madoka Magica",
+        "chi_tiet": "Tuyệt vọng của các cô gái biến thành quái vật."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Ác thần hấp thụ tuyệt vọng để mạnh lên."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Nỗi tuyệt vọng là món ăn của thực thể bóng tối."
+      }
+    ],
+    "bien_the": "Có thể là cảm xúc tự nhiên hoặc thế lực hủy diệt.",
+    "tags": [
+      "tuyet_vong",
+      "tinh_than"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "toi-loi",
+    "ten": "Tội Lỗi",
+    "ten_khac": [
+      "Sin",
+      "Tội Ác"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 78,
+    "so_trong_nhom": 22,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Cảm giác hoặc trạng thái phạm lỗi. Trong fantasy gắn với sa ngã, lời nguyền và sức mạnh hắc ám.",
+    "dac_diem": [
+      "Gắn với sa ngã",
+      "Có thể là nguồn sức mạnh hắc ám",
+      "Có thể được tha thứ hoặc trừng phạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thống Abrahamic",
+        "chi_tiet": "Tội nguyên tổ và sự sa ngã của con người."
+      },
+      {
+        "tac_pham": "Fullmetal Alchemist",
+        "chi_tiet": "Tội lỗi của con người được nhân cách hóa thành Homunculus."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Tội lỗi nuôi dưỡng quỷ dữ và lời nguyền."
+      }
+    ],
+    "bien_the": "Có thể là gánh nặng đạo đức hoặc năng lượng có thể đo đạc.",
+    "tags": [
+      "toi_loi",
+      "sa_nga"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tha-hoa",
+    "ten": "Tha Hóa",
+    "ten_khac": [
+      "Corruption",
+      "Biến Chất"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 79,
+    "so_trong_nhom": 23,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Quá trình biến đổi thường theo hướng xấu do ma thuật hoặc lời nguyền. Mất nhân tính để đổi lấy sức mạnh.",
+    "dac_diem": [
+      "Biến đổi thể chất hoặc tinh thần",
+      "Đánh đổi sức mạnh lấy nhân tính",
+      "Có thể lan truyền"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dark Souls",
+        "chi_tiet": "Ngọn lửa và vực thẳm tha hóa con người."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Chaos tha hóa tâm trí và cơ thể."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Tu luyện tà đạo khiến tu sĩ tha hóa."
+      }
+    ],
+    "bien_the": "Có thể là lời nguyền không thể tránh hoặc lựa chọn có ý thức.",
+    "tags": [
+      "tha_hoa",
+      "bien_chat"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "can-bang",
+    "ten": "Cân Bằng",
+    "ten_khac": [
+      "Balance",
+      "Thế Cân"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 80,
+    "so_trong_nhom": 24,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Trạng thái hài hòa giữa các thế lực đối lập như sáng và tối, sống và chết. Phá vỡ cân bằng thường gây tai họa.",
+    "dac_diem": [
+      "Hài hòa các thế lực đối lập",
+      "Phá vỡ gây tai họa",
+      "Có thể là mục tiêu của anh hùng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Avatar: The Last Airbender",
+        "chi_tiet": "Avatar giữ cân bằng giữa bốn nguyên tố."
+      },
+      {
+        "tac_pham": "Star Wars",
+        "chi_tiet": "Cân bằng Thần lực giữa Jedi và Sith."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Phá vỡ cân bằng giải phóng thế lực cổ đại."
+      }
+    ],
+    "bien_the": "Có thể là mục tiêu cao cả hoặc cái cớ cho sự tê liệt đạo đức.",
+    "tags": [
+      "can_bang",
+      "hai_hoa"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "su-that",
+    "ten": "Sự Thật",
+    "ten_khac": [
+      "Truth",
+      "Chân Lý"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 81,
+    "so_trong_nhom": 25,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Tri thức đúng đắn về thực tại. Trong fantasy, sự thật có thể là chân danh nắm quyền năng hoặc bí mật bị che giấu.",
+    "dac_diem": [
+      "Có thể nắm quyền năng (chân danh)",
+      "Bị che giấu bởi thế lực",
+      "Có thể giải phóng hoặc hủy diệt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Biết chân danh của quỷ là có thể điều khiển nó."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Sự thật về thế giới khiến người biết phát điên."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Sự thật bị chính quyền che giấu."
+      }
+    ],
+    "bien_the": "Có thể là vũ khí, gánh nặng hoặc điều không thể chịu đựng.",
+    "tags": [
+      "su_that",
+      "chan_ly"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ao-anh",
+    "ten": "Ảo Ảnh",
+    "ten_khac": [
+      "Illusion",
+      "Huyễn Cảnh"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 82,
+    "so_trong_nhom": 26,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Thực tại giả do phép thuật hoặc tâm trí tạo ra. Đặt câu hỏi về ranh giới giữa cái thật và cái giả.",
+    "dac_diem": [
+      "Đánh lừa giác quan",
+      "Có thể che giấu sự thật",
+      "Có thể gây tổn thương thật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Matrix",
+        "chi_tiet": "Thế giới thực tại là mô phỏng do máy tạo ra."
+      },
+      {
+        "tac_pham": "Inception",
+        "chi_tiet": "Giấc mơ được xây dựng như thật."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Huyễn thuật tạo ra thế giới giả."
+      }
+    ],
+    "bien_the": "Có thể là trò lừa vô hại hoặc sự thật rằng toàn bộ thực tại là giả.",
+    "tags": [
+      "ao_anh",
+      "huyen_canh"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "vinh-cuu",
+    "ten": "Vĩnh Cửu",
+    "ten_khac": [
+      "Eternity",
+      "Bất Tử"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 83,
+    "so_trong_nhom": 27,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Trạng thái không kết thúc, gắn với bất tử, vòng lặp vô tận và cái giá của nó.",
+    "dac_diem": [
+      "Không kết thúc",
+      "Có thể là phước lành hoặc lời nguyền",
+      "Thường đi kèm mất mát"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Bất tử khiến nhân vật chứng kiến mọi người ra đi."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Vòng lặp thời gian vô tận giam giữ ý thức."
+      },
+      {
+        "tac_pham": "Thần thoại",
+        "chi_tiet": "Thần linh bất tử nhưng không thoát khỏi số phận."
+      }
+    ],
+    "bien_the": "Có thể là món quà tối cao hoặc hình phạt tàn nhẫn.",
+    "tags": [
+      "vinh_cuu",
+      "bat_tu"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "thien-dao",
+    "ten": "Thiên Đạo",
+    "ten_khac": [
+      "Heavenly Dao",
+      "Ý Chí Thế Giới"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 84,
+    "so_trong_nhom": 28,
+    "the_loai": [
+      "huyen_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Ý chí hoặc quy luật của trời đất trong huyền huyễn và tu tiên. Định hình số phận, thử thách tu sĩ và có thể bị nghịch thiên.",
+    "dac_diem": [
+      "Quy luật tối cao của thế giới",
+      "Thử thách và trừng phạt tu sĩ",
+      "Có thể bị thách thức"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều web novel tu tiên",
+        "chi_tiet": "Tu sĩ vượt thiên kiếp để nghịch thiên."
+      },
+      {
+        "tac_pham": "Huyền huyễn",
+        "chi_tiet": "Thiên đạo cân bằng thế giới và trừng phạt kẻ phá luật."
+      },
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Ý chí thế giới chọn người thay mặt thi hành luật."
+      }
+    ],
+    "bien_the": "Có thể là quy luật trung lập hoặc thực thể có ý chí đối địch.",
+    "tags": [
+      "thien_dao",
+      "tu_tien",
+      "quy_luat"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "huyet-nguyet",
+    "ten": "Huyết Nguyệt",
+    "ten_khac": [
+      "Trăng Máu",
+      "Blood Moon"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 85,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "mat_the",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Hiện tượng trăng chuyển màu đỏ, thường là điềm báo tai họa hoặc thời điểm thế lực siêu nhiên mạnh lên. Trong hư cấu mạt thế và kinh dị, đây là cột mốc then chốt đánh dấu biến đổi thế giới.",
+    "dac_diem": [
+      "Tăng sức mạnh bóng tối",
+      "Kích hoạt biến đổi hoặc lời nguyền",
+      "Mở cổng hoặc đánh dấu người được chọn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Legend of Zelda: Breath of the Wild",
+        "chi_tiet": "Blood Moon hồi sinh quái vật đã bị diệt."
+      },
+      {
+        "tac_pham": "Terraria",
+        "chi_tiet": "Blood Moon khiến quái vật tấn công dữ dội."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Huyết Nguyệt mở ra kỷ nguyên quái vật và dị năng."
+      }
+    ],
+    "bien_the": "Có thể là hiện tượng thiên nhiên bình thường hoặc dấu hiệu tận thế.",
+    "tags": [
+      "diem_bao",
+      "mat_the",
+      "kinh_di"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tan-the",
+    "ten": "Tận Thế",
+    "ten_khac": [
+      "Apocalypse",
+      "Doomsday",
+      "Mạt Thế"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 86,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Sự kiện hoặc bối cảnh ngày tận cùng của thế giới, thường do chiến tranh, dịch bệnh, thiên tai hoặc thế lực siêu nhiên.",
+    "dac_diem": [
+      "Phá hủy nền văn minh",
+      "Đảo lộn trật tự xã hội",
+      "Mở ra kỷ nguyên sinh tồn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Walking Dead",
+        "chi_tiet": "Dịch bệnh xác sống khiến xã hội sụp đổ."
+      },
+      {
+        "tac_pham": "Mad Max",
+        "chi_tiet": "Chiến tranh hạt nhân biến thế giới thành hoang mạc."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Hệ thống giáng lâm cùng quái vật và dị năng."
+      }
+    ],
+    "bien_the": "Có thể là tận thế từ từ hoặc xảy ra trong chốc lát.",
+    "tags": [
+      "mat_the",
+      "sinh_ton"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "he-thong-giang-lam",
+    "ten": "Hệ Thống Giáng Lâm",
+    "ten_khac": [
+      "System Descent",
+      "Hệ Thống Xuất Hiện"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 87,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "mat_the",
+      "litrpg",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Sự kiện một hệ thống bí ẩn xuất hiện, game hóa thực tại và giao nhiệm vụ cho con người. Thường mở đầu các câu chuyện mạt thế hoặc LitRPG.",
+    "dac_diem": [
+      "Game hóa thực tại",
+      "Giao nhiệm vụ và phần thưởng",
+      "Tạo cấp độ và kỹ năng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Hệ thống giáng lâm, mọi người nhận nhiệm vụ sinh tồn."
+      },
+      {
+        "tac_pham": "Solo Leveling",
+        "chi_tiet": "Hệ thống đặc biệt chỉ dành cho nhân vật chính."
+      },
+      {
+        "tac_pham": "LitRPG phương Tây",
+        "chi_tiet": "Thế giới biến thành trò chơi nhập vai."
+      }
+    ],
+    "bien_the": "Có thể do thế lực ngoài hành tinh, thần linh hoặc chính thế giới tạo ra.",
+    "tags": [
+      "he_thong",
+      "litrpg",
+      "mat_the"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "thuc-tinh",
+    "ten": "Thức Tỉnh",
+    "ten_khac": [
+      "Awakening",
+      "Giác Tỉnh"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 88,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "mat_the",
+      "huyen_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Sự kiện một người bộc phát năng lực tiềm ẩn hoặc nhận được sức mạnh mới. Thường là bước ngoặt của nhân vật chính.",
+    "dac_diem": [
+      "Bộc phát năng lực",
+      "Thay đổi bản chất hoặc hình dạng",
+      "Thường gắn với nguy hiểm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Con người thức tỉnh dị năng sau tận thế."
+      },
+      {
+        "tac_pham": "Anime fantasy",
+        "chi_tiet": "Nhân vật thức tỉnh sức mạnh bị phong ấn."
+      },
+      {
+        "tac_pham": "Bloodborne",
+        "chi_tiet": "Người chơi dần thức tỉnh bản chất huyết thống."
+      }
+    ],
+    "bien_the": "Có thể là món quà hoặc lời nguyền.",
+    "tags": [
+      "thuc_tinh",
+      "nang_luc"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dai-hong-thuy",
+    "ten": "Đại Hồng Thủy",
+    "ten_khac": [
+      "Great Flood",
+      "Hồng Thủy"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 89,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "mat_the"
+    ],
+    "mo_ta": "Trận lụt khổng lồ mang tính hủy diệt hoặc thanh tẩy, xuất hiện trong nhiều nền văn hóa và tác phẩm hư cấu.",
+    "dac_diem": [
+      "Nhấn chìm thế giới",
+      "Mang tính thanh tẩy hoặc trừng phạt",
+      "Mở ra kỷ nguyên mới"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Kinh Thánh",
+        "chi_tiet": "Noah đóng tàu cứu sinh vật khỏi đại hồng thủy."
+      },
+      {
+        "tac_pham": "Thần thoại Lưỡng Hà",
+        "chi_tiet": "Utnapishtim được cảnh báo về trận lụt diệt thế."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Hồng thủy xóa sổ nền văn minh cũ."
+      }
+    ],
+    "bien_the": "Có thể là hình phạt thần thánh hoặc thảm họa tự nhiên.",
+    "tags": [
+      "hong_thuy",
+      "thanh_tay"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ragnarok",
+    "ten": "Ragnarök",
+    "ten_khac": [
+      "Twilight of the Gods",
+      "Ngày Tận Thế Bắc Âu"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 90,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "mat_the"
+    ],
+    "mo_ta": "Ngày tận thế trong thần thoại Bắc Âu: trận chiến giữa thần và quái, thế giới chìm trong lửa và nước rồi tái sinh.",
+    "dac_diem": [
+      "Trận chiến giữa thần và quái",
+      "Hủy diệt rồi tái sinh",
+      "Cái chết của nhiều thần"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Odin, Thor tử trận; thế giới chìm trong lửa của Surtr."
+      },
+      {
+        "tac_pham": "God of War",
+        "chi_tiet": "Ragnarök là sự kiện hủy diệt thần giới."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Ngày tận thế mở ra chu kỳ mới."
+      }
+    ],
+    "bien_the": "Có thể là định mệnh không thể tránh hoặc sự kiện có thể thay đổi.",
+    "tags": [
+      "ragnarok",
+      "tan_the",
+      "bac_au"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "nhat-thuc",
+    "ten": "Nhật Thực",
+    "ten_khac": [
+      "Eclipse",
+      "Nguyệt Thực"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 91,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Hiện tượng mặt trời hoặc mặt trăng bị che khuất, thường mang ý nghĩa điềm báo hoặc thời điểm ma thuật mạnh lên.",
+    "dac_diem": [
+      "Che khuất ánh sáng",
+      "Điềm báo hoặc thời điểm nghi lễ",
+      "Có thể đánh thức thế lực bóng tối"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Nhật thực là thời điểm nghi lễ cổ được thực hiện."
+      },
+      {
+        "tac_pham": "Berserk",
+        "chi_tiet": "Nhật thực đánh dấu sự kiện kinh hoàng."
+      },
+      {
+        "tac_pham": "Văn hóa dân gian",
+        "chi_tiet": "Nhật thực là điềm báo tai họa."
+      }
+    ],
+    "bien_the": "Có thể là hiện tượng thiên văn bình thường hoặc cổng mở sang cõi khác.",
+    "tags": [
+      "nhat_thuc",
+      "diem_bao"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "pha-phong-an",
+    "ten": "Phá Phong Ấn",
+    "ten_khac": [
+      "Seal Breaking",
+      "Giải Phong Ấn"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 92,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Sự kiện phong ấn cổ xưa bị phá vỡ, giải phóng thế lực bị giam giữ. Là mở đầu quen thuộc của nhiều câu chuyện.",
+    "dac_diem": [
+      "Giải phóng thế lực bị giam",
+      "Thường do sai lầm hoặc âm mưu",
+      "Mở ra mối đe dọa lớn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Kẻ xấu phá phong ấn để giải phóng chúa tể bóng tối."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Old Gods bị phong ấn và luôn tìm cách thoát ra."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Nghi lễ sai lầm đánh thức thực thể cổ đại."
+      }
+    ],
+    "bien_the": "Có thể là tai nạn hoặc âm mưu có chủ đích.",
+    "tags": [
+      "phong_an",
+      "giai_phong"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "cong-khong-gian",
+    "ten": "Cổng Không Gian",
+    "ten_khac": [
+      "Portal",
+      "Cổng Dịch Chuyển",
+      "Rift"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 93,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "mat_the"
+    ],
+    "mo_ta": "Khe hở nối hai không gian hoặc hai thế giới, cho phép sinh vật và năng lượng đi qua.",
+    "dac_diem": [
+      "Nối hai không gian",
+      "Cho phép di chuyển tức thời",
+      "Có thể không ổn định hoặc nguy hiểm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Stranger Things",
+        "chi_tiet": "Cổng mở sang Upside Down."
+      },
+      {
+        "tac_pham": "Pacific Rim",
+        "chi_tiet": "Cổng dưới biển cho Kaiju xâm lược."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Cổng dịch chuyển nối các vương quốc."
+      }
+    ],
+    "bien_the": "Có thể do phép thuật, công nghệ hoặc tai nạn tạo ra.",
+    "tags": [
+      "cong_khong_gian",
+      "dich_chuyen"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dich-benh-toan-cau",
+    "ten": "Dịch Bệnh Toàn Cầu",
+    "ten_khac": [
+      "Pandemic",
+      "Đại Dịch"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 94,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Dịch bệnh lan rộng toàn cầu, gây sụp đổ xã hội và có thể biến người thành quái vật. Bối cảnh quen thuộc của mạt thế.",
+    "dac_diem": [
+      "Lây lan nhanh",
+      "Sụp đổ y tế và xã hội",
+      "Có thể biến đổi người bệnh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Last of Us",
+        "chi_tiet": "Nấm ký sinh lây lan và biến người thành quái vật."
+      },
+      {
+        "tac_pham": "Resident Evil",
+        "chi_tiet": "Virus sinh học gây đại dịch xác sống."
+      },
+      {
+        "tac_pham": "Contagion",
+        "chi_tiet": "Đại dịch lây lan và gây hoảng loạn toàn cầu."
+      }
+    ],
+    "bien_the": "Có thể là tự nhiên hoặc vũ khí sinh học cố ý.",
+    "tags": [
+      "dich_benh",
+      "mat_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "thien-thach",
+    "ten": "Thiên Thạch",
+    "ten_khac": [
+      "Meteor",
+      "Mưa Sao Băng"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 95,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Thiên thạch hoặc mưa sao băng va chạm Trái Đất, gây thảm họa hoặc mang theo sinh vật và năng lượng lạ.",
+    "dac_diem": [
+      "Va chạm hủy diệt",
+      "Mang vật chất hoặc sinh vật lạ",
+      "Thay đổi khí hậu"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Armageddon",
+        "chi_tiet": "Thiên thạch đe dọa xóa sổ Trái Đất."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Thiên thạch mang virus hoặc năng lượng biến đổi."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Thiên thạch là tàu hoặc trứng của sinh vật ngoài hành tinh."
+      }
+    ],
+    "bien_the": "Có thể là thảm họa tự nhiên hoặc phương tiện xâm lược.",
+    "tags": [
+      "thien_thach",
+      "mat_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ky-bang-ha",
+    "ten": "Kỷ Băng Hà",
+    "ten_khac": [
+      "Ice Age",
+      "Đại Tuyết"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 96,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Thời kỳ lạnh giá bao trùm thế giới, đe dọa sự sống và buộc con người thích nghi hoặc diệt vong.",
+    "dac_diem": [
+      "Nhiệt độ giảm sâu",
+      "Tài nguyên khan hiếm",
+      "Sinh vật thích nghi hoặc chết"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Day After Tomorrow",
+        "chi_tiet": "Biến đổi khí hậu gây kỷ băng hà đột ngột."
+      },
+      {
+        "tac_pham": "Frostpunk",
+        "chi_tiet": "Kỷ băng hà buộc con người sống trong thành phố sưởi."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Mùa đông vĩnh cửu do lời nguyền gây ra."
+      }
+    ],
+    "bien_the": "Có thể là tự nhiên hoặc do phép thuật gây ra.",
+    "tags": [
+      "bang_ha",
+      "mat_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bao-ma-thuat",
+    "ten": "Bão Ma Thuật",
+    "ten_khac": [
+      "Magic Storm",
+      "Wild Magic Surge"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 97,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Đợt bùng phát ma thuật hỗn loạn, gây biến đổi sinh vật và môi trường. Thường là hậu quả của việc phá vỡ cân bằng phép thuật.",
+    "dac_diem": [
+      "Ma thuật mất kiểm soát",
+      "Biến đổi sinh vật",
+      "Thay đổi môi trường"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Wild Magic gây hiệu ứng ngẫu nhiên."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Bão ma thuật tạo ra quái vật và vùng đất kỳ dị."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Ma thuật hỗn loạn biến đổi vùng đất."
+      }
+    ],
+    "bien_the": "Có thể là thảm họa hoặc cơ hội để học ma thuật mới.",
+    "tags": [
+      "ma_thuat",
+      "hon_loan"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dem-dai-vo-tan",
+    "ten": "Đêm Dài Vô Tận",
+    "ten_khac": [
+      "Endless Night",
+      "Màn Đêm Vĩnh Cửu"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 98,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "mat_the"
+    ],
+    "mo_ta": "Mặt trời biến mất hoặc đêm kéo dài không dứt, khiến thế giới chìm trong bóng tối và lạnh giá.",
+    "dac_diem": [
+      "Mặt trời biến mất",
+      "Bóng tối bao trùm",
+      "Sinh vật bóng tối mạnh lên"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Norse",
+        "chi_tiet": "Mùa đông vĩnh cửu báo trước Ragnarök."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Chúa tể bóng tối che khuất mặt trời."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Đêm không kết thúc là dấu hiệu tận thế."
+      }
+    ],
+    "bien_the": "Có thể là lời nguyền hoặc hiện tượng thiên văn.",
+    "tags": [
+      "dem",
+      "bong_toi",
+      "tan_the"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "nguoi-chet-troi-day",
+    "ten": "Người Chết Trỗi Dậy",
+    "ten_khac": [
+      "Rise of the Dead",
+      "Đại Dịch Xác Sống"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 99,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "mat_the",
+      "kinh_di"
+    ],
+    "mo_ta": "Sự kiện người chết hồi sinh hàng loạt và tấn công người sống, mở đầu bối cảnh sinh tồn.",
+    "dac_diem": [
+      "Người chết hồi sinh hàng loạt",
+      "Lây nhiễm nhanh",
+      "Sụp đổ trật tự xã hội"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Walking Dead",
+        "chi_tiet": "Đại dịch biến người chết thành xác sống."
+      },
+      {
+        "tac_pham": "World War Z",
+        "chi_tiet": "Xác sống lan rộng toàn cầu."
+      },
+      {
+        "tac_pham": "Nhiều phim kinh dị",
+        "chi_tiet": "Nghĩa địa bị nguyền rủa khiến người chết trỗi dậy."
+      }
+    ],
+    "bien_the": "Có thể do virus, phép thuật hoặc lời nguyền.",
+    "tags": [
+      "xac_song",
+      "mat_the"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ngay-phan-xet",
+    "ten": "Ngày Phán Xét",
+    "ten_khac": [
+      "Judgment Day",
+      "Ngày Tận Thế"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 100,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Thời điểm cuối cùng khi mọi linh hồn bị phán xét và thế giới kết thúc hoặc được tái tạo.",
+    "dac_diem": [
+      "Phán xét linh hồn",
+      "Kết thúc thế giới cũ",
+      "Mở ra thế giới mới"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Kinh Thánh",
+        "chi_tiet": "Ngày phán xét cuối cùng của nhân loại."
+      },
+      {
+        "tac_pham": "Terminator",
+        "chi_tiet": "Judgment Day là ngày máy móc nổi loạn."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Các thần phán xét linh hồn trước khi tái tạo thế giới."
+      }
+    ],
+    "bien_the": "Có thể là sự kiện tôn giáo hoặc thảm họa công nghệ.",
+    "tags": [
+      "phan_xet",
+      "tan_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "khe-nut-khong-gian",
+    "ten": "Khe Nứt Không Gian",
+    "ten_khac": [
+      "Rift",
+      "Dimensional Tear"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 101,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Vết rách trong kết cấu không gian, nối các chiều hoặc thế giới khác nhau và để thế lực lạ xâm nhập.",
+    "dac_diem": [
+      "Nối các chiều không gian",
+      "Cho phép xâm nhập",
+      "Có thể lan rộng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Khe nứt cho quỷ tràn vào thế giới."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Vết rách không gian đe dọa nuốt chửng tàu vũ trụ."
+      },
+      {
+        "tac_pham": "Stranger Things",
+        "chi_tiet": "Khe nứt nối với chiều không gian khác."
+      }
+    ],
+    "bien_the": "Có thể do phép thuật, công nghệ hoặc tai nạn vũ trụ.",
+    "tags": [
+      "khe_nut",
+      "khong_gian"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "than-sup-do",
+    "ten": "Thần Sụp Đổ",
+    "ten_khac": [
+      "Fall of the Gods",
+      "Chư Thần Vẫn Lạc"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 102,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "mat_the"
+    ],
+    "mo_ta": "Sự kiện các thần linh chết hoặc mất quyền năng, để lại thế giới hỗn loạn cho người phàm.",
+    "dac_diem": [
+      "Thần linh chết hoặc biến mất",
+      "Mất trật tự vũ trụ",
+      "Người phàm phải tự đứng lên"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Cái chết của các thần mở ra kỷ nguyên anh hùng phàm trần."
+      },
+      {
+        "tac_pham": "God of War",
+        "chi_tiet": "Kratos tiêu diệt các thần Hy Lạp."
+      },
+      {
+        "tac_pham": "Huyền huyễn",
+        "chi_tiet": "Thần giới sụp đổ và di sản rơi xuống nhân gian."
+      }
+    ],
+    "bien_the": "Có thể là bi kịch hoặc cơ hội giải phóng.",
+    "tags": [
+      "than_linh",
+      "sup_do"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tham-hoa-hat-nhan",
+    "ten": "Thảm Họa Hạt Nhân",
+    "ten_khac": [
+      "Nuclear Catastrophe",
+      "Chiến Tranh Hạt Nhân"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 103,
+    "so_trong_nhom": 19,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Chiến tranh hạt nhân hoặc tai nạn phóng xạ tàn phá thế giới, tạo ra hoang mạc và sinh vật đột biến.",
+    "dac_diem": [
+      "Phóng xạ lan rộng",
+      "Tàn phá môi trường",
+      "Tạo sinh vật đột biến"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Fallout",
+        "chi_tiet": "Chiến tranh hạt nhân tạo ra hoang mạc phóng xạ."
+      },
+      {
+        "tac_pham": "Mad Max",
+        "chi_tiet": "Thế giới hậu hạt nhân khô cằn và bạo lực."
+      },
+      {
+        "tac_pham": "Metro 2033",
+        "chi_tiet": "Con người sống trong hầm trú ẩn sau thảm họa hạt nhân."
+      }
+    ],
+    "bien_the": "Có thể là tai nạn hoặc hành động cố ý.",
+    "tags": [
+      "hat_nhan",
+      "mat_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bien-doi-khi-hau",
+    "ten": "Biến Đổi Khí Hậu Cực Đoan",
+    "ten_khac": [
+      "Climate Collapse",
+      "Thảm Họa Khí Hậu"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 104,
+    "so_trong_nhom": 20,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Sự sụp đổ khí hậu toàn cầu do con người gây ra, dẫn tới thiên tai, khan hiếm và xung đột.",
+    "dac_diem": [
+      "Thiên tai cực đoan",
+      "Nước biển dâng",
+      "Khan hiếm lương thực và nước"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Day After Tomorrow",
+        "chi_tiet": "Biến đổi khí hậu gây thảm họa toàn cầu."
+      },
+      {
+        "tac_pham": "Interstellar",
+        "chi_tiet": "Trái Đất dần không còn phù hợp sự sống."
+      },
+      {
+        "tac_pham": "Nhiều sci-fi",
+        "chi_tiet": "Thế giới hậu khí hậu với thành phố ngầm."
+      }
+    ],
+    "bien_the": "Có thể là quá trình từ từ hoặc sụp đổ đột ngột.",
+    "tags": [
+      "khi_hau",
+      "mat_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "su-kien-thanh-tay",
+    "ten": "Sự Kiện Thanh Tẩy",
+    "ten_khac": [
+      "The Purge",
+      "Đại Thanh Trừng"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 105,
+    "so_trong_nhom": 21,
+    "the_loai": [
+      "mat_the",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Khoảng thời gian hoặc sự kiện được phép thanh trừng, tàn sát có tổ chức nhằm mục đích chính trị hoặc tôn giáo.",
+    "dac_diem": [
+      "Bạo lực được hợp thức hóa",
+      "Sàng lọc hoặc tiêu diệt nhóm người",
+      "Sụp đổ đạo đức"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Purge",
+        "chi_tiet": "Một đêm mỗi năm mọi tội ác được hợp pháp."
+      },
+      {
+        "tac_pham": "Nhiều dystopia",
+        "chi_tiet": "Chính quyền thanh trừng người bất đồng."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "AI quyết định loại bỏ nhóm người không phù hợp."
+      }
+    ],
+    "bien_the": "Có thể là chính sách nhà nước hoặc nghi lễ tôn giáo.",
+    "tags": [
+      "thanh_tay",
+      "dystopia"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tien-tri-ung-nghiem",
+    "ten": "Tiên Tri Ứng Nghiệm",
+    "ten_khac": [
+      "Prophecy Fulfilled",
+      "Lời Sấm Thành Hiện Thực"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 106,
+    "so_trong_nhom": 22,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Thời điểm lời tiên tri trở thành hiện thực, thường theo cách bất ngờ hoặc bi kịch do chính nỗ lực tránh né gây ra.",
+    "dac_diem": [
+      "Lời tiên tri thành hiện thực",
+      "Thường theo cách bất ngờ",
+      "Có thể do nỗ lực tránh né gây ra"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Oedipus Rex",
+        "chi_tiet": "Oedipus cố tránh lời sấm nhưng chính hành động ấy ứng nghiệm."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Lời tiên tri về người được chọn dần thành hiện thực."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Anh hùng hoàn thành sứ mệnh đã được báo trước."
+      }
+    ],
+    "bien_the": "Có thể là định mệnh không thể tránh hoặc sự thật chỉ đúng theo cách hiểu bất ngờ.",
+    "tags": [
+      "tien_tri",
+      "dinh_menh"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ma-thuat",
+    "ten": "Ma Thuật",
+    "ten_khac": [
+      "Magic",
+      "Phép Thuật",
+      "Pháp Thuật"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 107,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Hệ thống năng lực siêu nhiên cho phép điều khiển thực tại bằng ý chí, nghi lễ hoặc năng lượng. Là nền tảng của phần lớn thế giới giả tưởng.",
+    "dac_diem": [
+      "Điều khiển thực tại",
+      "Cần năng lượng hoặc nghi lễ",
+      "Có quy tắc và giới hạn riêng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Phép thuật dùng đũa phép và thần chú."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Phép thuật chia theo cấp và trường phái."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Ma thuật là năng lực bẩm sinh hoặc học được."
+      }
+    ],
+    "bien_the": "Có thể là nghệ thuật học được, năng khiếu bẩm sinh hoặc món quà nguy hiểm.",
+    "tags": [
+      "ma_thuat",
+      "phep_thuat"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "mana",
+    "ten": "Mana",
+    "ten_khac": [
+      "Năng Lượng",
+      "Linh Lực"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 108,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "litrpg",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Nguồn năng lượng dùng để thi triển phép thuật hoặc kỹ năng. Thường được đo bằng thanh năng lượng và hồi phục theo thời gian.",
+    "dac_diem": [
+      "Tiêu hao khi dùng phép",
+      "Hồi phục theo thời gian hoặc vật phẩm",
+      "Có thể bị cạn kiệt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Game nhập vai",
+        "chi_tiet": "Mana là thanh năng lượng cho phép thuật."
+      },
+      {
+        "tac_pham": "LitRPG",
+        "chi_tiet": "Mana hiển thị như một chỉ số."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Linh lực là năng lượng tu luyện."
+      }
+    ],
+    "bien_the": "Có thể là năng lượng bên trong, bên ngoài hoặc lấy từ sinh vật khác.",
+    "tags": [
+      "mana",
+      "nang_luong"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "he-thong-cap-do",
+    "ten": "Hệ Thống Cấp Độ",
+    "ten_khac": [
+      "Level System",
+      "Chỉ Số"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 109,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "litrpg",
+      "mat_the",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Cơ chế đo sức mạnh bằng cấp độ và chỉ số, thường xuất hiện sau khi thực tại bị game hóa.",
+    "dac_diem": [
+      "Đo sức mạnh bằng cấp độ",
+      "Tăng chỉ số khi lên cấp",
+      "Có thể hiển thị như bảng trạng thái"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Solo Leveling",
+        "chi_tiet": "Nhân vật chính lên cấp và tăng chỉ số."
+      },
+      {
+        "tac_pham": "LitRPG phương Tây",
+        "chi_tiet": "Bảng trạng thái hiển thị cấp độ và kỹ năng."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Hệ thống cấp độ quyết định vị thế sinh tồn."
+      }
+    ],
+    "bien_the": "Có thể công khai cho mọi người hoặc chỉ nhân vật chính thấy.",
+    "tags": [
+      "cap_do",
+      "litrpg"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ky-nang",
+    "ten": "Kỹ Năng",
+    "ten_khac": [
+      "Skill",
+      "Năng Lực"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 110,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "litrpg",
+      "mat_the",
+      "fantasy"
+    ],
+    "mo_ta": "Năng lực cụ thể được học hoặc nhận, thường có cấp độ và hiệu ứng riêng. Là đơn vị cơ bản của hệ thống sức mạnh.",
+    "dac_diem": [
+      "Có cấp độ và hiệu ứng riêng",
+      "Có thể học hoặc nhận",
+      "Có thể tiến hóa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "LitRPG",
+        "chi_tiet": "Kỹ năng hiển thị trong bảng trạng thái."
+      },
+      {
+        "tac_pham": "Nhiều web novel",
+        "chi_tiet": "Kỹ năng độc nhất quyết định sức mạnh nhân vật."
+      },
+      {
+        "tac_pham": "Game nhập vai",
+        "chi_tiet": "Kỹ năng mở khóa theo cấp độ."
+      }
+    ],
+    "bien_the": "Có thể là kỹ năng chủ động, bị động hoặc thụ động.",
+    "tags": [
+      "ky_nang",
+      "litrpg"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tu-luyen",
+    "ten": "Tu Luyện",
+    "ten_khac": [
+      "Cultivation",
+      "Tu Tiên"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 111,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "huyen_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Quá trình rèn luyện thân tâm để tích lũy năng lượng và thăng cấp cảnh giới, hướng tới bất tử hoặc thành thần.",
+    "dac_diem": [
+      "Tích lũy năng lượng",
+      "Thăng cấp cảnh giới",
+      "Có thể đột phá hoặc tẩu hỏa nhập ma"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều web novel tu tiên",
+        "chi_tiet": "Tu sĩ vượt thiên kiếp để thăng cảnh giới."
+      },
+      {
+        "tac_pham": "Huyền huyễn",
+        "chi_tiet": "Cảnh giới chia thành nhiều tầng sức mạnh."
+      },
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Thiền định và rèn luyện để mở khóa sức mạnh."
+      }
+    ],
+    "bien_the": "Có thể là con đường chính đạo hoặc tà đạo đầy nguy hiểm.",
+    "tags": [
+      "tu_luyen",
+      "tu_tien"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "khi",
+    "ten": "Khí",
+    "ten_khac": [
+      "Qi",
+      "Nội Lực",
+      "Chakra"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 112,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "huyen_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Năng lượng sống bên trong cơ thể, dùng để cường hóa thân thể hoặc thi triển kỹ thuật. Phổ biến trong võ hiệp và tu tiên.",
+    "dac_diem": [
+      "Năng lượng sống nội tại",
+      "Cường hóa thân thể",
+      "Có thể dẫn truyền hoặc phóng ra"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Võ hiệp",
+        "chi_tiet": "Cao thủ dùng nội lực để đánh xa."
+      },
+      {
+        "tac_pham": "Naruto",
+        "chi_tiet": "Chakra là năng lượng dùng cho nhẫn thuật."
+      },
+      {
+        "tac_pham": "Dragon Ball",
+        "chi_tiet": "Ki là năng lượng chiến đấu."
+      }
+    ],
+    "bien_the": "Có thể gọi là khí, chakra, ki hoặc nội lực tùy tác phẩm.",
+    "tags": [
+      "khi",
+      "noi_luc"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "di-nang",
+    "ten": "Dị Năng",
+    "ten_khac": [
+      "Superpower",
+      "Esper",
+      "Năng Lực Siêu Nhiên"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 113,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Năng lực siêu nhiên bẩm sinh hoặc thức tỉnh, thường xuất hiện sau tận thế hoặc trong thế giới siêu anh hùng.",
+    "dac_diem": [
+      "Bẩm sinh hoặc thức tỉnh",
+      "Đa dạng loại",
+      "Có thể mạnh lên theo cấp"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "X-Men",
+        "chi_tiet": "Dị nhân sinh ra với năng lực đột biến."
+      },
+      {
+        "tac_pham": "My Hero Academia",
+        "chi_tiet": "Hầu hết con người sở hữu dị năng."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Người sống sót thức tỉnh dị năng."
+      }
+    ],
+    "bien_the": "Có thể là món quà, lời nguyền hoặc kết quả của thí nghiệm.",
+    "tags": [
+      "di_nang",
+      "sieu_nhien"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "phep-nguyen-to",
+    "ten": "Phép Thuật Nguyên Tố",
+    "ten_khac": [
+      "Elemental Magic"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 114,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Ma thuật điều khiển các nguyên tố như lửa, nước, gió, đất, ánh sáng và bóng tối. Thường có hệ thống khắc chế lẫn nhau.",
+    "dac_diem": [
+      "Điều khiển nguyên tố",
+      "Có hệ khắc chế",
+      "Có thể kết hợp thành dạng mạnh hơn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Avatar: The Last Airbender",
+        "chi_tiet": "Bốn hệ nguyên tố và khả năng điều khiển."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư chuyên một hoặc nhiều nguyên tố."
+      },
+      {
+        "tac_pham": "Game nhập vai",
+        "chi_tiet": "Nguyên tố khắc chế lẫn nhau trong chiến đấu."
+      }
+    ],
+    "bien_the": "Có thể chỉ có bốn nguyên tố cổ điển hoặc mở rộng nhiều hệ.",
+    "tags": [
+      "nguyen_to",
+      "ma_thuat"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "trieu-hoi",
+    "ten": "Triệu Hồi",
+    "ten_khac": [
+      "Summoning",
+      "Gọi Hồn"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 115,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực gọi sinh vật, linh hồn hoặc thực thể từ nơi khác đến chiến đấu hoặc phục vụ.",
+    "dac_diem": [
+      "Gọi sinh vật hoặc thực thể",
+      "Cần vật dẫn hoặc khế ước",
+      "Có thể mất kiểm soát"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Fate",
+        "chi_tiet": "Pháp sư triệu hồi anh linh để chiến đấu."
+      },
+      {
+        "tac_pham": "Naruto",
+        "chi_tiet": "Triệu hồi linh thú và người chết."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Triệu hồi quỷ hoặc linh thú theo khế ước."
+      }
+    ],
+    "bien_the": "Có thể an toàn nếu có khế ước hoặc cực kỳ nguy hiểm nếu triệu hồi thứ không kiểm soát được.",
+    "tags": [
+      "trieu_hoi",
+      "khe_uoc"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dich-chuyen",
+    "ten": "Dịch Chuyển Tức Thời",
+    "ten_khac": [
+      "Teleportation",
+      "Không Gian Di Chuyển"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 116,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực di chuyển tức thời giữa hai vị trí mà không đi qua khoảng cách trung gian.",
+    "dac_diem": [
+      "Di chuyển tức thời",
+      "Cần tọa độ hoặc vật dẫn",
+      "Có thể nguy hiểm nếu sai sót"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Star Trek",
+        "chi_tiet": "Máy dịch chuyển vận chuyển người và vật."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Độn thổ và khóa cảng dịch chuyển tức thời."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư dịch chuyển qua cổng hoặc phép thuật."
+      }
+    ],
+    "bien_the": "Có thể bị chặn, sai lệch hoặc gây tổn thương khi dùng.",
+    "tags": [
+      "dich_chuyen",
+      "khong_gian"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ngoai-cam",
+    "ten": "Ngoại Cảm",
+    "ten_khac": [
+      "Psychic",
+      "ESP",
+      "Thần Giao Cách Cảm"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 117,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "khoa_huyen",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Năng lực tâm linh như đọc suy nghĩ, tiên đoán hoặc dịch chuyển đồ vật bằng ý nghĩ. Thường gắn với não bộ hoặc linh hồn.",
+    "dac_diem": [
+      "Đọc suy nghĩ",
+      "Tiên đoán hoặc cảm nhận từ xa",
+      "Dịch chuyển đồ vật bằng ý nghĩ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Stranger Things",
+        "chi_tiet": "Eleven dùng ngoại cảm để tấn công và dò tìm."
+      },
+      {
+        "tac_pham": "Akira",
+        "chi_tiet": "Năng lực tâm linh hủy diệt thành phố."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Người đột biến có khả năng ngoại cảm."
+      }
+    ],
+    "bien_the": "Có thể là năng khiếu hiếm hoặc kết quả của thí nghiệm.",
+    "tags": [
+      "ngoai_cam",
+      "tam_linh"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dieu-khien-tam-tri",
+    "ten": "Điều Khiển Tâm Trí",
+    "ten_khac": [
+      "Mind Control",
+      "Thôi Miên"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 118,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực thao túng suy nghĩ, cảm xúc hoặc hành vi của người khác, thường bị xem là đáng sợ và phi đạo đức.",
+    "dac_diem": [
+      "Thao túng suy nghĩ và hành vi",
+      "Có thể xóa hoặc cài ký ức",
+      "Khó phát hiện"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Bùa Imperius điều khiển nạn nhân."
+      },
+      {
+        "tac_pham": "Jessica Jones",
+        "chi_tiet": "Kilgrave điều khiển lời nói của người khác."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Công nghệ hoặc sinh vật thao túng tâm trí."
+      }
+    ],
+    "bien_the": "Có thể bị phá vỡ bởi ý chí mạnh hoặc vật phẩm đặc biệt.",
+    "tags": [
+      "tam_tri",
+      "thao_tung"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hoi-phuc",
+    "ten": "Hồi Phục",
+    "ten_khac": [
+      "Healing",
+      "Chữa Lành",
+      "Tái Sinh"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 119,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "fantasy",
+      "litrpg",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực chữa lành vết thương, giải độc hoặc tái sinh. Có thể là phép thuật, công nghệ hoặc khả năng bẩm sinh.",
+    "dac_diem": [
+      "Chữa lành vết thương",
+      "Giải độc hoặc bệnh",
+      "Có thể tái sinh bộ phận"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư và linh mục chữa lành đồng đội."
+      },
+      {
+        "tac_pham": "X-Men",
+        "chi_tiet": "Wolverine có khả năng hồi phục nhanh."
+      },
+      {
+        "tac_pham": "LitRPG",
+        "chi_tiet": "Kỹ năng hồi máu trong chiến đấu."
+      }
+    ],
+    "bien_the": "Có thể chỉ chữa lành hoặc tiến tới bất tử thực sự.",
+    "tags": [
+      "hoi_phuc",
+      "chua_lanh"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bat-tu",
+    "ten": "Bất Tử",
+    "ten_khac": [
+      "Immortality",
+      "Tái Sinh"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 120,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực không chết hoặc tái sinh sau khi chết. Thường đi kèm cái giá về tinh thần hoặc nhân tính.",
+    "dac_diem": [
+      "Không chết hoặc tái sinh",
+      "Hồi phục sau tổn thương",
+      "Có thể có điểm yếu đặc biệt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Highlander",
+        "chi_tiet": "Người bất tử chỉ chết khi bị chặt đầu."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Trường sinh linh giá giúp tránh chết."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Bất tử là lời nguyền hơn là món quà."
+      }
+    ],
+    "bien_the": "Có thể là bất tử thực sự, tái sinh liên tục hoặc chỉ chậm lão hóa.",
+    "tags": [
+      "bat_tu",
+      "tai_sinh"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bien-hinh",
+    "ten": "Biến Hình",
+    "ten_khac": [
+      "Shapeshifting",
+      "Hóa Thân"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 121,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Năng lực thay đổi hình dạng, kích thước hoặc bản chất cơ thể. Thường dùng để ngụy trang, chiến đấu hoặc trốn tránh.",
+    "dac_diem": [
+      "Thay đổi hình dạng",
+      "Có thể bắt chước người khác",
+      "Đôi khi mất kiểm soát"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại",
+        "chi_tiet": "Thần linh biến hình để tiếp cận người phàm."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Animagus và Polyjuice cho phép biến hình."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Người sói và quỷ biến hình."
+      }
+    ],
+    "bien_the": "Có thể tự nguyện hoặc bị ép buộc bởi lời nguyền.",
+    "tags": [
+      "bien_hinh",
+      "hoa_than"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tang-hinh",
+    "ten": "Tàng Hình",
+    "ten_khac": [
+      "Invisibility",
+      "Ẩn Thân"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 122,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Năng lực trở nên vô hình hoặc không bị phát hiện, thường dùng để do thám, trốn tránh hoặc ám sát.",
+    "dac_diem": [
+      "Không bị nhìn thấy",
+      "Có thể che giấu âm thanh hoặc dấu vết",
+      "Thường có giới hạn thời gian"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Áo choàng tàng hình che giấu người mặc."
+      },
+      {
+        "tac_pham": "The Invisible Man",
+        "chi_tiet": "Nhà khoa học tự làm mình vô hình."
+      },
+      {
+        "tac_pham": "Predator",
+        "chi_tiet": "Sinh vật ngoài hành tinh dùng tàng hình để săn mồi."
+      }
+    ],
+    "bien_the": "Có thể bị phát hiện bằng nhiệt, âm thanh hoặc phép thuật.",
+    "tags": [
+      "tang_hinh",
+      "an_than"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ngung-dong-thoi-gian",
+    "ten": "Ngưng Đọng Thời Gian",
+    "ten_khac": [
+      "Time Stop",
+      "Đóng Băng Thời Gian"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 123,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực tạm dừng dòng thời gian trong một phạm vi, cho phép người dùng hành động tự do.",
+    "dac_diem": [
+      "Tạm dừng thời gian",
+      "Người dùng vẫn hành động",
+      "Thường có giới hạn thời lượng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "JoJo's Bizarre Adventure",
+        "chi_tiet": "Dio dừng thời gian để tấn công."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư cấp cao ngưng đọng thời gian."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Công nghệ làm chậm hoặc dừng thời gian cục bộ."
+      }
+    ],
+    "bien_the": "Có thể chỉ ảnh hưởng một vùng hoặc toàn bộ thế giới.",
+    "tags": [
+      "thoi_gian",
+      "ngung_dong"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tien-kien",
+    "ten": "Tiên Kiến",
+    "ten_khac": [
+      "Precognition",
+      "Nhìn Trước Tương Lai"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 124,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực nhìn thấy hoặc cảm nhận tương lai, thường mơ hồ và có thể bị thay đổi bởi lựa chọn.",
+    "dac_diem": [
+      "Nhìn thấy tương lai",
+      "Có thể là mơ hoặc ảo ảnh",
+      "Thường không chính xác tuyệt đối"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Minority Report",
+        "chi_tiet": "Những người tiên tri dự đoán tội ác."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Nhà tiên tri thấy trước tai họa."
+      },
+      {
+        "tac_pham": "Anime",
+        "chi_tiet": "Nhân vật thấy trước đòn đánh trong vài giây."
+      }
+    ],
+    "bien_the": "Có thể là tương lai cố định hoặc chỉ là một khả năng.",
+    "tags": [
+      "tien_kien",
+      "tien_tri"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hap-thu-nang-luong",
+    "ten": "Hấp Thụ Năng Lượng",
+    "ten_khac": [
+      "Energy Absorption",
+      "Năng Lượng Hấp Thụ"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 125,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực hấp thụ năng lượng hoặc sức mạnh từ bên ngoài để tăng cường bản thân hoặc vô hiệu hóa đòn tấn công.",
+    "dac_diem": [
+      "Hấp thụ năng lượng",
+      "Vô hiệu hóa đòn tấn công",
+      "Có thể bị quá tải"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dragon Ball",
+        "chi_tiet": "Nhân vật hấp thụ năng lượng để mạnh lên."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Quái vật hấp thụ phép thuật của kẻ thù."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Công nghệ hấp thụ năng lượng để nạp."
+      }
+    ],
+    "bien_the": "Có thể có giới hạn hoặc nguy hiểm nếu hấp thụ quá nhiều.",
+    "tags": [
+      "hap_thu",
+      "nang_luong"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tu-linh-thuat",
+    "ten": "Tử Linh Thuật",
+    "ten_khac": [
+      "Necromancy",
+      "Chiêu Hồn Thuật"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 126,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Ma thuật điều khiển cái chết, triệu hồi người chết và tạo ra undead. Thường bị xem là tà thuật.",
+    "dac_diem": [
+      "Triệu hồi người chết",
+      "Điều khiển undead",
+      "Thường bị xem là tà thuật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Necromancer điều khiển xác chết."
+      },
+      {
+        "tac_pham": "Diablo",
+        "chi_tiet": "Necromancer triệu hồi quân đoàn xương."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Tu sĩ tà đạo luyện thi thể."
+      }
+    ],
+    "bien_the": "Có thể là công cụ trung lập hoặc con đường dẫn tới tha hóa.",
+    "tags": [
+      "tu_linh",
+      "necromancy"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "phep-cam",
+    "ten": "Phép Thuật Cấm",
+    "ten_khac": [
+      "Forbidden Magic",
+      "Cấm Thuật"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 127,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Loại ma thuật bị cấm vì nguy hiểm hoặc phi đạo đức, thường đòi cái giá lớn như sinh mạng hoặc nhân tính.",
+    "dac_diem": [
+      "Bị cấm sử dụng",
+      "Đòi cái giá lớn",
+      "Có thể phá vỡ quy luật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Ba lời nguyền không thể tha thứ bị cấm."
+      },
+      {
+        "tac_pham": "Fullmetal Alchemist",
+        "chi_tiet": "Thuật luyện kim người là tội ác."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Cấm thuật đòi hiến tế sinh mạng."
+      }
+    ],
+    "bien_the": "Có thể bị cấm vì đạo đức hoặc vì quá nguy hiểm với chính người dùng.",
+    "tags": [
+      "phep_cam",
+      "cam_thuat"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ban-tay-vang",
+    "ten": "Bàn Tay Vàng",
+    "ten_khac": [
+      "Cheat",
+      "Golden Finger",
+      "Ngoại Hiệu"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 128,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "huyen_huyen",
+      "litrpg",
+      "mat_the"
+    ],
+    "mo_ta": "Năng lực hoặc vật phẩm đặc biệt chỉ nhân vật chính sở hữu, giúp vượt trội so với người khác. Là mô-típ quen thuộc của web novel.",
+    "dac_diem": [
+      "Chỉ nhân vật chính có",
+      "Vượt trội hoặc độc nhất",
+      "Thường là hệ thống hoặc ký ức"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều web novel",
+        "chi_tiet": "Nhân vật chính nhận hệ thống hoặc ký ức kiếp trước."
+      },
+      {
+        "tac_pham": "LitRPG",
+        "chi_tiet": "Kỹ năng độc nhất phá vỡ cân bằng game."
+      },
+      {
+        "tac_pham": "Isekai",
+        "chi_tiet": "Nhân vật được ban năng lực đặc biệt khi chuyển sinh."
+      }
+    ],
+    "bien_the": "Có thể là hệ thống, vật phẩm, ký ức hoặc năng khiếu bẩm sinh.",
+    "tags": [
+      "ban_tay_vang",
+      "cheat"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ky-nang-doc-nhat",
+    "ten": "Kỹ Năng Độc Nhất",
+    "ten_khac": [
+      "Unique Skill",
+      "Độc Nhất Kỹ Năng"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 129,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "litrpg",
+      "huyen_huyen",
+      "mat_the"
+    ],
+    "mo_ta": "Kỹ năng chỉ một người sở hữu, thường rất mạnh hoặc có hiệu ứng đặc biệt không thể sao chép.",
+    "dac_diem": [
+      "Chỉ một người sở hữu",
+      "Hiệu ứng đặc biệt",
+      "Không thể sao chép"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "That Time I Got Reincarnated as a Slime",
+        "chi_tiet": "Nhân vật chính sở hữu nhiều kỹ năng độc nhất."
+      },
+      {
+        "tac_pham": "Nhiều web novel",
+        "chi_tiet": "Kỹ năng độc nhất quyết định sức mạnh."
+      },
+      {
+        "tac_pham": "LitRPG",
+        "chi_tiet": "Kỹ năng độc nhất mở khóa nhánh sức mạnh riêng."
+      }
+    ],
+    "bien_the": "Có thể do hệ thống ban hoặc do nhân vật tự sáng tạo.",
+    "tags": [
+      "ky_nang",
+      "doc_nhat"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dot-bien-gen",
+    "ten": "Đột Biến Gen",
+    "ten_khac": [
+      "Genetic Mutation",
+      "Biến Đổi Gen"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 130,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "khoa_huyen",
+      "mat_the",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Sự thay đổi gen tạo ra năng lực hoặc dị dạng, thường do phóng xạ, virus hoặc thí nghiệm.",
+    "dac_diem": [
+      "Thay đổi gen",
+      "Tạo năng lực hoặc dị dạng",
+      "Có thể di truyền"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "X-Men",
+        "chi_tiet": "Gen đột biến tạo ra dị nhân."
+      },
+      {
+        "tac_pham": "Resident Evil",
+        "chi_tiet": "Virus biến đổi gen tạo quái vật."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Chỉnh sửa gen để tạo siêu người."
+      }
+    ],
+    "bien_the": "Có thể là tiến hóa tự nhiên hoặc can thiệp nhân tạo.",
+    "tags": [
+      "dot_bien",
+      "gen"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "y-chi",
+    "ten": "Ý Chí",
+    "ten_khac": [
+      "Willpower",
+      "Haki",
+      "Tinh Thần Lực"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 131,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Sức mạnh tinh thần có thể cường hóa cơ thể, chống lại thao túng hoặc áp đảo kẻ khác bằng uy áp.",
+    "dac_diem": [
+      "Cường hóa cơ thể",
+      "Chống thao túng tâm trí",
+      "Uy áp hoặc áp chế kẻ yếu"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "One Piece",
+        "chi_tiet": "Haki là sức mạnh ý chí và uy áp."
+      },
+      {
+        "tac_pham": "Bleach",
+        "chi_tiet": "Reiatsu là áp lực tinh thần."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Ý chí mạnh phá vỡ ảo giác và lời nguyền."
+      }
+    ],
+    "bien_the": "Có thể là năng lực riêng hoặc nền tảng cho mọi sức mạnh khác.",
+    "tags": [
+      "y_chi",
+      "tinh_than"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "cong-huong",
+    "ten": "Cộng Hưởng",
+    "ten_khac": [
+      "Resonance",
+      "Liên Kết Tâm Linh",
+      "Mind Link"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 132,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực liên kết tâm trí hoặc năng lượng giữa nhiều cá thể, cho phép chia sẻ sức mạnh, cảm xúc hoặc suy nghĩ.",
+    "dac_diem": [
+      "Chia sẻ tâm trí hoặc cảm xúc",
+      "Kết hợp sức mạnh",
+      "Có thể gây tổn thương ngược"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Cặp đôi chiến binh cộng hưởng để mạnh hơn."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Liên kết thần giao giữa phi hành đoàn."
+      },
+      {
+        "tac_pham": "Huyền huyễn",
+        "chi_tiet": "Linh thú và chủ nhân cộng hưởng sức mạnh."
+      }
+    ],
+    "bien_the": "Có thể là mối liên kết bền vững hoặc tạm thời.",
+    "tags": [
+      "cong_huong",
+      "lien_ket"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "chen-thanh",
+    "ten": "Chén Thánh",
+    "ten_khac": [
+      "Holy Grail",
+      "Grail"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 133,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Cổ vật huyền thoại ban sự sống vĩnh cửu, ước nguyện hoặc quyền năng thần thánh. Xuất hiện trong nhiều tác phẩm với ý nghĩa khác nhau.",
+    "dac_diem": [
+      "Ban sự sống vĩnh cửu hoặc ước nguyện",
+      "Thường là mục tiêu tìm kiếm",
+      "Có thể là giả hoặc bị nguyền rủa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thuyết Arthur",
+        "chi_tiet": "Các hiệp sĩ tìm kiếm Chén Thánh."
+      },
+      {
+        "tac_pham": "Indiana Jones",
+        "chi_tiet": "Chén Thánh ban sự sống vĩnh cửu."
+      },
+      {
+        "tac_pham": "Fate",
+        "chi_tiet": "Chén Thánh là phần thưởng cho cuộc chiến."
+      }
+    ],
+    "bien_the": "Có thể là thánh vật, cái bẫy hoặc nguồn sức mạnh bị tranh đoạt.",
+    "tags": [
+      "chen_thanh",
+      "co_vat"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "guom-than",
+    "ten": "Gươm Thần",
+    "ten_khac": [
+      "Excalibur",
+      "Sword of Destiny",
+      "Thần Kiếm"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 134,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Thanh gươm huyền thoại chỉ người xứng đáng mới rút được hoặc sử dụng được, tượng trưng cho quyền lực chính danh.",
+    "dac_diem": [
+      "Chỉ người xứng đáng dùng được",
+      "Tăng sức mạnh hoặc quyền uy",
+      "Thường gắn với vương quyền"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thuyết Arthur",
+        "chi_tiet": "Excalibur chọn Arthur làm vua."
+      },
+      {
+        "tac_pham": "The Witcher",
+        "chi_tiet": "Gươm bạc và gươm thép chuyên biệt."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần kiếm chỉ anh hùng mới sử dụng được."
+      }
+    ],
+    "bien_the": "Có thể là vũ khí thuần túy hoặc biểu tượng quyền lực thiêng liêng.",
+    "tags": [
+      "guom",
+      "than_khi"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dua-phep",
+    "ten": "Đũa Phép",
+    "ten_khac": [
+      "Magic Wand",
+      "Wand"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 135,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Vật dẫn dùng để tập trung và thi triển phép thuật. Thường được chọn bởi pháp sư hoặc có ý chí riêng.",
+    "dac_diem": [
+      "Tập trung phép thuật",
+      "Có thể chọn chủ nhân",
+      "Mất đi thì yếu đi"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Đũa phép chọn phù thủy và có lõi riêng."
+      },
+      {
+        "tac_pham": "Cổ tích",
+        "chi_tiet": "Đũa thần biến điều ước thành hiện thực."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư dùng trượng hoặc đũa để dẫn phép."
+      }
+    ],
+    "bien_the": "Có thể là công cụ trung lập hoặc vật phẩm có ý chí.",
+    "tags": [
+      "dua_phep",
+      "phap_cu"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "sach-phep",
+    "ten": "Sách Phép",
+    "ten_khac": [
+      "Grimoire",
+      "Ma Thư"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 136,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Cuốn sách chứa tri thức phép thuật, thần chú hoặc bí mật nguy hiểm. Thường là di sản của pháp sư cổ đại.",
+    "dac_diem": [
+      "Chứa thần chú và nghi lễ",
+      "Có thể nguy hiểm nếu đọc sai",
+      "Thường có ý chí hoặc lời nguyền"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Necronomicon (Lovecraft)",
+        "chi_tiet": "Ma thư chứa tri thức khiến người đọc phát điên."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Grimoire của pháp sư cổ đại chứa phép mạnh."
+      },
+      {
+        "tac_pham": "Anime",
+        "chi_tiet": "Sách phép tự chọn chủ nhân."
+      }
+    ],
+    "bien_the": "Có thể là kho tàng tri thức hoặc cái bẫy chết người.",
+    "tags": [
+      "sach_phep",
+      "grimoire"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "da-hien-triet",
+    "ten": "Đá Hiền Triết",
+    "ten_khac": [
+      "Philosopher's Stone",
+      "Đá Trường Sinh"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 137,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Cổ vật huyền thoại có khả năng chuyển kim loại thành vàng và tạo thuốc trường sinh. Mục tiêu của giả kim thuật.",
+    "dac_diem": [
+      "Chuyển kim loại thành vàng",
+      "Tạo thuốc trường sinh",
+      "Thường bị tranh đoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Giả kim thuật",
+        "chi_tiet": "Đá Hiền Triết là thành tựu tối cao của giả kim."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Đá Hiền Triết tạo vàng và thuốc trường sinh."
+      },
+      {
+        "tac_pham": "Fullmetal Alchemist",
+        "chi_tiet": "Viên đá hiền triết tạo từ sinh mạng."
+      }
+    ],
+    "bien_the": "Có thể là món quà của khoa học hoặc kết quả của tội ác.",
+    "tags": [
+      "da_hien_triet",
+      "gia_kim"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bua-ho-menh",
+    "ten": "Bùa Hộ Mệnh",
+    "ten_khac": [
+      "Amulet",
+      "Talisman",
+      "Bùa Chú"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 138,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Vật nhỏ mang năng lực bảo vệ, chữa bệnh hoặc xua tà. Thường được đeo bên người như lá bùa may mắn.",
+    "dac_diem": [
+      "Bảo vệ chủ nhân",
+      "Xua tà hoặc chữa bệnh",
+      "Có thể hết tác dụng sau một lần"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Văn hóa dân gian",
+        "chi_tiet": "Bùa hộ mệnh xua đuổi tà ma."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Bùa bảo vệ khỏi phép thuật và lời nguyền."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Bùa là thứ duy nhất chống lại thực thể bóng tối."
+      }
+    ],
+    "bien_the": "Có thể là vật linh thiêng hoặc mê tín vô dụng.",
+    "tags": [
+      "bua",
+      "ho_menh"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "nhan-quyen-nang",
+    "ten": "Nhẫn Quyền Năng",
+    "ten_khac": [
+      "Ring of Power",
+      "Nhẫn Thần"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 139,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Chiếc nhẫn ban sức mạnh hoặc quyền năng lớn, thường đi kèm lời nguyền và sự tha hóa chủ nhân.",
+    "dac_diem": [
+      "Ban sức mạnh lớn",
+      "Có thể có ý chí riêng",
+      "Thường gây tha hóa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Lord of the Rings",
+        "chi_tiet": "Chúa Nhẫn tha hóa và khao khát trở về chủ nhân."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Nhẫn cổ ban phép thuật nhưng đòi giá."
+      },
+      {
+        "tac_pham": "Truyện dân gian",
+        "chi_tiet": "Nhẫn thần ban điều ước."
+      }
+    ],
+    "bien_the": "Có thể là công cụ quyền lực hoặc cái bẫy tâm linh.",
+    "tags": [
+      "nhan",
+      "quyen_nang"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "vuong-mien",
+    "ten": "Vương Miện",
+    "ten_khac": [
+      "Crown Artifact",
+      "Vương Miện Thần"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 140,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Vật phẩm biểu tượng vương quyền, thường ban quyền năng hoặc sự công nhận của thần linh cho người đội.",
+    "dac_diem": [
+      "Biểu tượng quyền lực",
+      "Ban sức mạnh hoặc uy quyền",
+      "Có thể bị nguyền rủa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Vương miện chọn vua và ban quyền năng."
+      },
+      {
+        "tac_pham": "Thần thoại",
+        "chi_tiet": "Vương miện của thần ban sự bất tử."
+      },
+      {
+        "tac_pham": "Game",
+        "chi_tiet": "Vương miện là trang bị tăng chỉ số."
+      }
+    ],
+    "bien_the": "Có thể là biểu tượng thuần túy hoặc cổ vật ma thuật.",
+    "tags": [
+      "vuong_mien",
+      "vuong_quyen"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "guong-than",
+    "ten": "Gương Thần",
+    "ten_khac": [
+      "Magic Mirror",
+      "Gương Ma Thuật"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 141,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Gương có khả năng hiển thị sự thật, tương lai hoặc thế giới khác. Đôi khi là cổng dẫn tới chiều không gian khác.",
+    "dac_diem": [
+      "Hiển thị sự thật hoặc tương lai",
+      "Có thể là cổng dịch chuyển",
+      "Có thể đánh lừa người nhìn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Bạch Tuyết",
+        "chi_tiet": "Gương thần trả lời câu hỏi của hoàng hậu."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Gương phản chiếu sự thật hoặc thế giới khác."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Gương là cổng cho thực thể bước qua."
+      }
+    ],
+    "bien_the": "Có thể là công cụ trung lập hoặc cánh cổng nguy hiểm.",
+    "tags": [
+      "guong",
+      "chan_ly"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "qua-cau-tien-tri",
+    "ten": "Quả Cầu Tiên Tri",
+    "ten_khac": [
+      "Crystal Ball",
+      "Orb of Prophecy"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 142,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Quả cầu dùng để nhìn thấy tương lai, quan sát từ xa hoặc liên lạc với thực thể khác.",
+    "dac_diem": [
+      "Nhìn thấy tương lai hoặc nơi xa",
+      "Liên lạc với thực thể",
+      "Có thể bị thao túng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư dùng quả cầu để quan sát kẻ thù."
+      },
+      {
+        "tac_pham": "Thần thoại",
+        "chi_tiet": "Quả cầu tiên tri dự báo số phận."
+      },
+      {
+        "tac_pham": "Game",
+        "chi_tiet": "Quả cầu là vật phẩm tiên tri."
+      }
+    ],
+    "bien_the": "Có thể chỉ hiển thị hình ảnh hoặc thực sự mở ra tương lai.",
+    "tags": [
+      "qua_cau",
+      "tien_tri"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "binh-chua-linh-hon",
+    "ten": "Bình Chứa Linh Hồn",
+    "ten_khac": [
+      "Soul Vessel",
+      "Horcrux",
+      "Trường Sinh Linh Giá"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 143,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Vật chứa mảnh linh hồn, giúp chủ nhân tránh chết hoặc lưu giữ sinh mạng. Thường phải phá hủy tất cả mới giết được chủ nhân.",
+    "dac_diem": [
+      "Chứa mảnh linh hồn",
+      "Giúp tránh chết",
+      "Phải phá hủy tất cả để diệt chủ nhân"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Trường sinh linh giá giữ mảnh linh hồn Voldemort."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư giấu mạng sống trong vật phẩm."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Linh hồn bị giam trong bình và trở nên độc ác."
+      }
+    ],
+    "bien_the": "Có thể là nghi lễ tà ác hoặc công cụ trung lập.",
+    "tags": [
+      "linh_hon",
+      "vat_chua"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "cong-dich-chuyen",
+    "ten": "Cổng Dịch Chuyển",
+    "ten_khac": [
+      "Portal Device",
+      "Cổng Thần"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 144,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Thiết bị hoặc cánh cổng cố định cho phép di chuyển tức thời giữa hai địa điểm hoặc hai thế giới.",
+    "dac_diem": [
+      "Di chuyển tức thời",
+      "Cố định hoặc di động",
+      "Có thể cần năng lượng để hoạt động"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Stargate",
+        "chi_tiet": "Cổng không gian nối các hành tinh."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Cổng dịch chuyển nối các vương quốc."
+      },
+      {
+        "tac_pham": "Game",
+        "chi_tiet": "Cổng dịch chuyển giữa các khu vực."
+      }
+    ],
+    "bien_the": "Có thể là công nghệ hoặc phép thuật.",
+    "tags": [
+      "cong",
+      "dich_chuyen"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "thuoc-truong-sinh",
+    "ten": "Thuốc Trường Sinh",
+    "ten_khac": [
+      "Elixir of Life",
+      "Thuốc Bất Tử"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 145,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Chất lỏng huyền thoại ban sự sống vĩnh cửu hoặc chữa lành mọi bệnh. Thường là mục tiêu của kẻ khao khát bất tử.",
+    "dac_diem": [
+      "Ban sự sống vĩnh cửu",
+      "Chữa lành mọi bệnh",
+      "Có thể có tác dụng phụ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Giả kim thuật",
+        "chi_tiet": "Thuốc trường sinh từ Đá Hiền Triết."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thuốc bất tử là mục tiêu tranh đoạt."
+      },
+      {
+        "tac_pham": "Thần thoại",
+        "chi_tiet": "Tiên dược ban sự sống vĩnh cửu."
+      }
+    ],
+    "bien_the": "Có thể là phước lành hoặc lời nguyền kéo dài đau khổ.",
+    "tags": [
+      "thuoc",
+      "truong_sinh"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "di-vat-co-dai",
+    "ten": "Di Vật Cổ Đại",
+    "ten_khac": [
+      "Ancient Relic",
+      "Cổ Vật"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 146,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Vật phẩm từ nền văn minh đã biến mất, mang công nghệ hoặc phép thuật vượt thời đại. Thường là chìa khóa của bí mật lớn.",
+    "dac_diem": [
+      "Công nghệ hoặc phép thuật cổ xưa",
+      "Chứa bí mật bị lãng quên",
+      "Có thể nguy hiểm khi kích hoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Cổ vật mở ra lăng mộ hoặc phong ấn."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Di vật ngoài hành tinh chứa công nghệ tiên tiến."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Cổ vật bị nguyền rủa gieo tai họa."
+      }
+    ],
+    "bien_the": "Có thể là món quà của nền văn minh tiên tiến hoặc cái bẫy của thế lực cổ đại.",
+    "tags": [
+      "di_vat",
+      "co_dai"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "vu-khi-huy-diet",
+    "ten": "Vũ Khí Hủy Diệt",
+    "ten_khac": [
+      "Doomsday Weapon",
+      "Vũ Khí Tận Thế"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 147,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "khoa_huyen",
+      "mat_the",
+      "fantasy"
+    ],
+    "mo_ta": "Vũ khí có khả năng hủy diệt toàn bộ thế giới hoặc nền văn minh, thường là mối đe dọa trung tâm của cốt truyện.",
+    "dac_diem": [
+      "Hủy diệt diện rộng",
+      "Khó kích hoạt hoặc kiểm soát",
+      "Là mục tiêu tranh đoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dr. Strangelove",
+        "chi_tiet": "Bom hạt nhân đe dọa hủy diệt thế giới."
+      },
+      {
+        "tac_pham": "Nhiều sci-fi",
+        "chi_tiet": "Vũ khí năng lượng hủy diệt hành tinh."
+      },
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Cổ vật giải phóng thế lực tận thế."
+      }
+    ],
+    "bien_the": "Có thể là vũ khí công nghệ hoặc phép thuật cổ đại.",
+    "tags": [
+      "vu_khi",
+      "huy_diet"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "an-phong-an",
+    "ten": "Ấn Phong Ấn",
+    "ten_khac": [
+      "Seal",
+      "Phong Ấn"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 148,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Vật hoặc dấu ấn dùng để giam giữ thế lực mạnh. Phá vỡ ấn sẽ giải phóng mối đe dọa bị giam cầm.",
+    "dac_diem": [
+      "Giam giữ thế lực mạnh",
+      "Có thể bị phá vỡ",
+      "Thường cần nghi lễ đặc biệt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Phong ấn giữ chúa tể bóng tối trong ngục tối."
+      },
+      {
+        "tac_pham": "Naruto",
+        "chi_tiet": "Phong ấn giữ Cửu Vĩ trong người Naruto."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Ấn cổ bị phá và giải phóng thực thể."
+      }
+    ],
+    "bien_the": "Có thể là vật lý (ấn, xích) hoặc biểu tượng (lời nguyền, nghi lễ).",
+    "tags": [
+      "phong_an",
+      "giam_giu"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ban-do-than",
+    "ten": "Bản Đồ Thần",
+    "ten_khac": [
+      "Mystic Map",
+      "Bản Đồ Kho Báu"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 149,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Tấm bản đồ dẫn tới kho báu, di vật hoặc vùng đất bí mật. Thường có phép thuật bảo vệ hoặc chỉ hiện ra dưới điều kiện đặc biệt.",
+    "dac_diem": [
+      "Dẫn tới nơi bí mật",
+      "Có thể bị mã hóa hoặc phong ấn",
+      "Là mục tiêu tranh đoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Treasure Island",
+        "chi_tiet": "Bản đồ dẫn tới kho báu của cướp biển."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Bản đồ cổ dẫn tới di vật thần."
+      },
+      {
+        "tac_pham": "Indiana Jones",
+        "chi_tiet": "Bản đồ dẫn tới cổ vật huyền thoại."
+      }
+    ],
+    "bien_the": "Có thể là bản đồ giấy thường hoặc vật phẩm ma thuật sống.",
+    "tags": [
+      "ban_do",
+      "kho_bau"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hop-pandora",
+    "ten": "Hộp Pandora",
+    "ten_khac": [
+      "Pandora's Box",
+      "Chiếc Hộp Tai Họa"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 150,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Chiếc hộp chứa mọi tai họa và bí mật, khi mở ra sẽ giải phóng điều xấu nhưng cũng có thể còn lại hy vọng.",
+    "dac_diem": [
+      "Chứa tai họa hoặc bí mật",
+      "Mở ra là không thể thu hồi",
+      "Thường còn lại hy vọng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Pandora mở hộp giải phóng mọi tai họa."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Chiếc hộp phong ấn thế lực tối thượng."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Mở hộp là mở đường cho quỷ dữ."
+      }
+    ],
+    "bien_the": "Có thể là ẩn dụ cho tri thức nguy hiểm hoặc vật phẩm ma thuật thật.",
+    "tags": [
+      "hop",
+      "tai_hoa",
+      "hy_vong"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  }
+]

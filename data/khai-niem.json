@@ -1,0 +1,1326 @@
+[
+  {
+    "id": "van-menh",
+    "ten": "Vận Mệnh",
+    "ten_khac": [
+      "Định Mệnh",
+      "Số Mệnh",
+      "Fate",
+      "Destiny"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 57,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Khái niệm chỉ trật tự định sẵn hoặc chuỗi nhân quả chi phối đời sống, cái chết và số phận của cả người lẫn thần. Trong thần thoại thường được nhân cách hóa thành các nữ thần se sợi; trong hư cấu hiện đại có thể là một thực thể tối cao, một hệ thống hoặc nguồn sức mạnh.",
+    "dac_diem": [
+      "Tiên tri và định đoạt sinh tử",
+      "Se hoặc sợi dệt số mệnh",
+      "Khó thay đổi, đôi khi không thể cưỡng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Ba nữ thần Moirai se sợi số mệnh của người và thần."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Các Norns định đoạt số phận qua sợi Wyrd."
+      },
+      {
+        "tac_pham": "Nhiều web novel",
+        "chi_tiet": "Vận mệnh là một hệ thống hoặc quy luật có thể bị thách thức."
+      }
+    ],
+    "bien_the": "Có thể là thế lực mù quáng, một hệ thống trung lập hoặc thực thể có ý chí riêng.",
+    "tags": [
+      "dinh_menh",
+      "tien_tri",
+      "nhan_cach_hoa"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dinh-menh",
+    "ten": "Định Mệnh",
+    "ten_khac": [
+      "Destiny",
+      "Sứ Mệnh",
+      "Thiên Mệnh"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 58,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Khác với vận mệnh chung, định mệnh là sứ mệnh hoặc con đường đã an bài cho một cá nhân. Thường gắn với lời tiên tri và xung đột giữa tuân theo hay chống lại nó.",
+    "dac_diem": [
+      "Gắn với một cá nhân cụ thể",
+      "Thường được báo trước bằng tiên tri",
+      "Tạo xung đột giữa tuân theo và phản kháng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Lời tiên tri về người được chọn đánh bại Voldemort."
+      },
+      {
+        "tac_pham": "The Matrix",
+        "chi_tiet": "Neo bị cho là Đấng Cứu Thế theo định mệnh."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Anh hùng phải chọn chấp nhận hoặc phá vỡ định mệnh."
+      }
+    ],
+    "bien_the": "Định mệnh có thể là tự ứng nghiệm hoặc chỉ là cách diễn giải của con người.",
+    "tags": [
+      "dinh_menh",
+      "tien_tri",
+      "nguoi_duoc_chon"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "cai-chet",
+    "ten": "Cái Chết",
+    "ten_khac": [
+      "Death",
+      "Tử Thần",
+      "Grim Reaper"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 59,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Khái niệm kết thúc sự sống, thường được nhân cách hóa thành Tử Thần hoặc người dẫn linh hồn. Trong fantasy, cái chết có thể bị đánh bại, trì hoãn hoặc đánh tráo.",
+    "dac_diem": [
+      "Không thể tránh khỏi (thường)",
+      "Dẫn linh hồn sang thế giới bên kia",
+      "Có thể bị lừa hoặc đánh tráo"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Thanatos là hiện thân của cái chết."
+      },
+      {
+        "tac_pham": "Văn hóa phương Tây",
+        "chi_tiet": "Grim Reaper dẫn linh hồn bằng lưỡi hái."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Shinigami là thần chết dẫn linh hồn."
+      }
+    ],
+    "bien_the": "Từ thế lực trung lập tất yếu đến kẻ thù có thể bị đánh bại.",
+    "tags": [
+      "cai_chet",
+      "nhan_cach_hoa",
+      "linh_hon"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "thoi-gian",
+    "ten": "Thời Gian",
+    "ten_khac": [
+      "Time",
+      "Chronos"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 60,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Chiều thứ tư chi phối mọi thứ. Trong fantasy và sci-fi, thời gian là nguồn sức mạnh (dừng, tua, du hành) hoặc một thực thể tối cao.",
+    "dac_diem": [
+      "Dừng, tua hoặc du hành thời gian",
+      "Định hình nhân quả",
+      "Có thể là thực thể hoặc quy luật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Chronos là hiện thân của thời gian."
+      },
+      {
+        "tac_pham": "Doctor Who",
+        "chi_tiet": "Du hành thời gian là chủ đề trung tâm."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Tu sĩ lĩnh ngộ quy luật thời gian để mạnh hơn."
+      }
+    ],
+    "bien_the": "Có thể là dòng chảy tuyến tính, vòng lặp hoặc nhiều nhánh song song.",
+    "tags": [
+      "thoi_gian",
+      "quy_luat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hu-vo",
+    "ten": "Hư Vô",
+    "ten_khac": [
+      "Void",
+      "Nothingness",
+      "Hư Không"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 61,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Khoảng trống trước sáng thế hoặc phía sau thực tại. Là lực phản tồn tại có khả năng xóa sổ mọi thứ.",
+    "dac_diem": [
+      "Xóa sổ vật chất và ý thức",
+      "Không có quy luật",
+      "Thường là nguồn sức mạnh nguy hiểm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Chaos là khoảng trống nguyên thủy trước vũ trụ."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Void là thế lực đối lập ánh sáng."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Hư vô nuốt chửng thế giới nếu được giải phóng."
+      }
+    ],
+    "bien_the": "Có thể là sự trống rỗng trung lập hoặc thế lực thù địch chủ động.",
+    "tags": [
+      "hu_vo",
+      "huy_diet"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hon-mang",
+    "ten": "Hỗn Mang",
+    "ten_khac": [
+      "Chaos"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 62,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Trạng thái nguyên thủy không quy luật, nguồn gốc của biến đổi và hủy diệt. Đối lập với trật tự và cấu trúc.",
+    "dac_diem": [
+      "Phá vỡ quy luật",
+      "Biến đổi không ngừng",
+      "Đối lập trật tự"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Chaos là trạng thái đầu tiên của vũ trụ."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Chaos là thế lực hủy diệt thực tại."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Phe hỗn mang chống lại phe trật tự."
+      }
+    ],
+    "bien_the": "Có thể là nguồn sáng tạo hoặc thế lực thuần phá hủy.",
+    "tags": [
+      "hon_mang",
+      "chaos"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "trat-tu",
+    "ten": "Trật Tự",
+    "ten_khac": [
+      "Order"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 63,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Quy luật, cấu trúc và công lý giữ vũ trụ ổn định. Đối trọng của hỗn mang nhưng có thể trở nên cực đoan.",
+    "dac_diem": [
+      "Áp đặt quy luật",
+      "Công lý nghiêm khắc",
+      "Đối lập hỗn mang"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Ma'at là trật tự và công lý vũ trụ."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Phe trật tự chống lại hỗn loạn."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "AI hoặc đế chế áp đặt trật tự tuyệt đối."
+      }
+    ],
+    "bien_the": "Có thể là công lý bảo vệ kẻ yếu hoặc sự kiểm soát độc tài.",
+    "tags": [
+      "trat_tu",
+      "cong_ly"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "linh-hon",
+    "ten": "Linh Hồn",
+    "ten_khac": [
+      "Soul",
+      "Tâm Hồn"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 64,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Bản thể tinh thần bất tử của sinh vật. Có thể bị chiếm đoạt, trao đổi hoặc giam giữ, là trung tâm của nhiều phép thuật và giao kèo.",
+    "dac_diem": [
+      "Bất tử hoặc tồn tại sau cái chết",
+      "Có thể bị chiếm đoạt hoặc trao đổi",
+      "Nguồn sức mạnh của phép thuật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Trường sinh linh giá chứa mảnh linh hồn."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Quỷ mua linh hồn để đổi lấy quyền năng."
+      },
+      {
+        "tac_pham": "Huyền huyễn",
+        "chi_tiet": "Tu sĩ rèn luyện linh hồn để thăng cấp."
+      }
+    ],
+    "bien_the": "Có thể là bất khả xâm phạm hoặc chỉ là một dạng năng lượng có thể đo đạc.",
+    "tags": [
+      "linh_hon",
+      "phep_thuat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "nghiep",
+    "ten": "Nghiệp",
+    "ten_khac": [
+      "Karma",
+      "Nhân Quả"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 65,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "than_thoai"
+    ],
+    "mo_ta": "Quy luật nhân quả trải qua nhiều kiếp, hành động quyết định số phận tương lai. Là nền tảng của luân hồi và công lý vũ trụ.",
+    "dac_diem": [
+      "Nhân quả tất yếu",
+      "Ảnh hưởng qua nhiều kiếp",
+      "Có thể bị cân bằng hoặc chuyển hóa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Phật giáo / Ấn Độ giáo",
+        "chi_tiet": "Nghiệp quyết định tái sinh và số phận."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Nhân vật gánh nghiệp lực từ kiếp trước."
+      },
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Lời nguyền là hệ quả của nghiệp xấu."
+      }
+    ],
+    "bien_the": "Có thể là quy luật khách quan hoặc một thực thể có ý chí.",
+    "tags": [
+      "nghiep",
+      "nhan_qua",
+      "luan_hoi"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "luan-hoi",
+    "ten": "Luân Hồi",
+    "ten_khac": [
+      "Reincarnation",
+      "Chuyển Sinh"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 66,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "than_thoai"
+    ],
+    "mo_ta": "Chu kỳ chết và tái sinh, linh hồn đầu thai theo nghiệp. Nhân vật có thể mang ký ức kiếp trước hoặc tìm cách thoát khỏi vòng lặp.",
+    "dac_diem": [
+      "Đầu thai sau khi chết",
+      "Mang ký ức hoặc nghiệp từ kiếp trước",
+      "Có thể thoát khỏi vòng lặp"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Phật giáo / Ấn Độ giáo",
+        "chi_tiet": "Linh hồn luân hồi theo nghiệp."
+      },
+      {
+        "tac_pham": "Nhiều web novel",
+        "chi_tiet": "Nhân vật trọng sinh với ký ức kiếp trước."
+      },
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Lời nguyền buộc linh hồn tái sinh mãi mãi."
+      }
+    ],
+    "bien_the": "Có thể là đầu thai có ký ức, không ký ức hoặc chuyển sinh sang thế giới khác.",
+    "tags": [
+      "luan_hoi",
+      "tai_sinh",
+      "nghiep"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tien-tri",
+    "ten": "Tiên Tri",
+    "ten_khac": [
+      "Prophecy",
+      "Lời Sấm"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 67,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Lời dự báo tương lai, thường mơ hồ và tự ứng nghiệm. Là công cụ cốt truyện và nguồn bi kịch khi nhân vật cố tránh né nó.",
+    "dac_diem": [
+      "Dự báo tương lai",
+      "Mơ hồ, nhiều cách hiểu",
+      "Thường tự ứng nghiệm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Oedipus cố tránh lời sấm nhưng chính nỗ lực ấy ứng nghiệm nó."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Lời tiên tri định hình cuộc đời Harry và Voldemort."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Người được chọn phải hoàn thành lời tiên tri."
+      }
+    ],
+    "bien_the": "Có thể là sự thật tuyệt đối, trò lừa hoặc chỉ là một khả năng trong nhiều tương lai.",
+    "tags": [
+      "tien_tri",
+      "nguoi_duoc_chon"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "loi-nguyen",
+    "ten": "Lời Nguyền",
+    "ten_khac": [
+      "Curse",
+      "Hex"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 68,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Phép thuật trừng phạt kéo dài, có thể truyền qua nhiều thế hệ. Thường có điều kiện hóa giải hoặc cái giá phải trả.",
+    "dac_diem": [
+      "Kéo dài, dai dẳng",
+      "Có điều kiện hóa giải",
+      "Có thể truyền qua thế hệ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Cổ tích",
+        "chi_tiet": "Công chúa ngủ trăm năm vì lời nguyền."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Lời nguyền giết chóc và các lời nguyền độc ác."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Lời nguyền truyền qua vật hoặc dòng máu."
+      }
+    ],
+    "bien_the": "Có thể là hình phạt công bằng hoặc tai họa vô cớ.",
+    "tags": [
+      "loi_nguyen",
+      "phep_thuat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "khe-uoc",
+    "ten": "Khế Ước",
+    "ten_khac": [
+      "Contract",
+      "Pact",
+      "Giao Kèo"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 69,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Giao kèo ràng buộc giữa người và thực thể siêu nhiên, ban sức mạnh với cái giá. Phá vỡ thường phải trả giá đắt.",
+    "dac_diem": [
+      "Ràng buộc bằng ma thuật",
+      "Ban sức mạnh kèm điều kiện",
+      "Phá vỡ phải trả giá"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Faust",
+        "chi_tiet": "Faust bán linh hồn cho quỷ để đổi lấy tri thức."
+      },
+      {
+        "tac_pham": "Puella Magi Madoka Magica",
+        "chi_tiet": "Thiếu nữ đổi ước nguyện lấy việc chiến đấu."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư ký khế ước với linh thú."
+      }
+    ],
+    "bien_the": "Có thể là giao kèo công bằng hoặc bẫy lừa đảo.",
+    "tags": [
+      "khe_uoc",
+      "giao_keo"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "giac-mo",
+    "ten": "Giấc Mơ",
+    "ten_khac": [
+      "Dream",
+      "Cõi Mộng"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 70,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Cõi riêng nơi ý thức hoạt động. Trong fantasy, giấc mơ là cổng tới thế giới khác hoặc nơi thực thể xâm nhập.",
+    "dac_diem": [
+      "Cổng tới thế giới khác",
+      "Nơi thực thể xâm nhập",
+      "Phản ánh tiềm thức"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Lovecraft",
+        "chi_tiet": "Cthulhu giao tiếp qua giấc mơ."
+      },
+      {
+        "tac_pham": "Inception",
+        "chi_tiet": "Giấc mơ là nơi có thể xâm nhập và thao túng."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư bước vào cõi mộng để gặp thực thể."
+      }
+    ],
+    "bien_the": "Có thể là ảo giác vô hại, thế giới song song hoặc vũ khí tâm lý.",
+    "tags": [
+      "giac_mo",
+      "tiem_thuc"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ky-uc",
+    "ten": "Ký Ức",
+    "ten_khac": [
+      "Memory",
+      "Hồi Ức"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 71,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Bản ghi quá khứ định hình bản sắc. Có thể bị xóa, sửa, trao đổi hoặc dùng làm nguồn sức mạnh.",
+    "dac_diem": [
+      "Định hình bản sắc",
+      "Có thể bị xóa hoặc sửa",
+      "Có thể trao đổi hoặc dùng làm sức mạnh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Chậu tưởng ký lưu giữ và xem lại ký ức."
+      },
+      {
+        "tac_pham": "Eternal Sunshine of the Spotless Mind",
+        "chi_tiet": "Ký ức bị xóa để quên đi đau khổ."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Ký ức kiếp trước là nguồn sức mạnh."
+      }
+    ],
+    "bien_the": "Có thể là thứ không thể xóa hoặc hoàn toàn có thể biến đổi.",
+    "tags": [
+      "ky_uc",
+      "ban_sac"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "y-thuc",
+    "ten": "Ý Thức",
+    "ten_khac": [
+      "Consciousness",
+      "Bản Ngã"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 72,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "khoa_huyen",
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Khả năng tự nhận biết. Là ranh giới giữa người và máy hoặc thực thể, nguồn gốc của khái niệm linh hồn.",
+    "dac_diem": [
+      "Tự nhận biết",
+      "Ranh giới giữa sống và không sống",
+      "Có thể bị sao chép hoặc chiếm đoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Ghost in the Shell",
+        "chi_tiet": "Ý thức của AI và người hòa quyện."
+      },
+      {
+        "tac_pham": "Blade Runner",
+        "chi_tiet": "Android liệu có ý thức và quyền sống."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Ý thức bị tách khỏi cơ thể và tồn tại riêng."
+      }
+    ],
+    "bien_the": "Có thể là độc quyền của sinh vật sống hoặc thuộc tính của mọi hệ thống phức tạp.",
+    "tags": [
+      "y_thuc",
+      "ban_nga"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tu-do-y-chi",
+    "ten": "Tự Do Ý Chí",
+    "ten_khac": [
+      "Free Will"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 73,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Khả năng lựa chọn trái với định mệnh. Là xung đột trung tâm giữa con người và số phận hoặc hệ thống.",
+    "dac_diem": [
+      "Lựa chọn trái với định mệnh",
+      "Nguồn gốc của bi kịch và anh hùng",
+      "Có thể bị tước đoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Matrix",
+        "chi_tiet": "Neo chọn phá vỡ hệ thống đã an bài."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Anh hùng từ chối lời tiên tri để tự quyết định."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "AI và con người tranh cãi về quyền tự quyết."
+      }
+    ],
+    "bien_the": "Có thể là ảo giác hoặc sức mạnh thực sự phá vỡ số phận.",
+    "tags": [
+      "tu_do",
+      "y_chi"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "niem-tin",
+    "ten": "Niềm Tin",
+    "ten_khac": [
+      "Faith",
+      "Tín Ngưỡng"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 74,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Sức mạnh sinh ra từ tín ngưỡng. Trong nhiều tác phẩm, thần linh tồn tại hoặc hưng thịnh nhờ được thờ phụng.",
+    "dac_diem": [
+      "Nuôi dưỡng hoặc tạo ra thần linh",
+      "Có thể là nguồn phép thuật",
+      "Suy giảm khi mất tín đồ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "American Gods",
+        "chi_tiet": "Thần linh sống nhờ niềm tin của con người."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Niềm tin nuôi dưỡng các thực thể trong Warp."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần mất tín đồ thì suy yếu hoặc biến mất."
+      }
+    ],
+    "bien_the": "Có thể là sức mạnh tích cực hoặc công cụ thao túng.",
+    "tags": [
+      "niem_tin",
+      "tin_nguong"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "so-hai",
+    "ten": "Sợ Hãi",
+    "ten_khac": [
+      "Fear",
+      "Nỗi Sợ"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 75,
+    "so_trong_nhom": 19,
+    "the_loai": [
+      "kinh_di",
+      "fantasy"
+    ],
+    "mo_ta": "Cảm xúc nguyên thủy có thể bị nhân cách hóa hoặc dùng làm vũ khí. Là nguồn sức mạnh của ác thần và sinh vật kinh dị.",
+    "dac_diem": [
+      "Có thể bị nhân cách hóa",
+      "Là nguồn sức mạnh cho kẻ ác",
+      "Có thể bị khai thác hoặc vô hiệu hóa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Batman",
+        "chi_tiet": "Scarecrow dùng nỗi sợ làm vũ khí."
+      },
+      {
+        "tac_pham": "It (Stephen King)",
+        "chi_tiet": "Pennywise sống nhờ nỗi sợ của trẻ em."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Chúa tể bóng tối mạnh lên nhờ nỗi sợ của chúng sinh."
+      }
+    ],
+    "bien_the": "Có thể là cảm xúc cần vượt qua hoặc một thực thể độc lập.",
+    "tags": [
+      "so_hai",
+      "kinh_di"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hy-vong",
+    "ten": "Hy Vọng",
+    "ten_khac": [
+      "Hope"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 76,
+    "so_trong_nhom": 20,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Đối trọng của tuyệt vọng. Trong fantasy thường là ánh sáng cuối cùng hoặc sức mạnh thực sự đánh bại bóng tối.",
+    "dac_diem": [
+      "Đối trọng tuyệt vọng",
+      "Nguồn sức mạnh tinh thần",
+      "Có thể bị dập tắt hoặc thắp lại"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Lord of the Rings",
+        "chi_tiet": "Hy vọng là động lực cuối cùng chống Sauron."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Anh hùng chiến thắng nhờ không từ bỏ hy vọng."
+      },
+      {
+        "tac_pham": "Pandora",
+        "chi_tiet": "Hy vọng còn lại trong hộp sau mọi tai họa."
+      }
+    ],
+    "bien_the": "Có thể là sức mạnh thực sự hoặc ảo tưởng nguy hiểm.",
+    "tags": [
+      "hy_vong",
+      "tinh_than"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tuyet-vong",
+    "ten": "Tuyệt Vọng",
+    "ten_khac": [
+      "Despair"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 77,
+    "so_trong_nhom": 21,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Trạng thái mất hết hy vọng. Có thể bị khai thác như nguồn năng lượng hoặc vũ khí tâm lý.",
+    "dac_diem": [
+      "Mất hy vọng",
+      "Có thể bị hấp thụ làm năng lượng",
+      "Làm tê liệt ý chí"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Madoka Magica",
+        "chi_tiet": "Tuyệt vọng của các cô gái biến thành quái vật."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Ác thần hấp thụ tuyệt vọng để mạnh lên."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Nỗi tuyệt vọng là món ăn của thực thể bóng tối."
+      }
+    ],
+    "bien_the": "Có thể là cảm xúc tự nhiên hoặc thế lực hủy diệt.",
+    "tags": [
+      "tuyet_vong",
+      "tinh_than"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "toi-loi",
+    "ten": "Tội Lỗi",
+    "ten_khac": [
+      "Sin",
+      "Tội Ác"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 78,
+    "so_trong_nhom": 22,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Cảm giác hoặc trạng thái phạm lỗi. Trong fantasy gắn với sa ngã, lời nguyền và sức mạnh hắc ám.",
+    "dac_diem": [
+      "Gắn với sa ngã",
+      "Có thể là nguồn sức mạnh hắc ám",
+      "Có thể được tha thứ hoặc trừng phạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thống Abrahamic",
+        "chi_tiet": "Tội nguyên tổ và sự sa ngã của con người."
+      },
+      {
+        "tac_pham": "Fullmetal Alchemist",
+        "chi_tiet": "Tội lỗi của con người được nhân cách hóa thành Homunculus."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Tội lỗi nuôi dưỡng quỷ dữ và lời nguyền."
+      }
+    ],
+    "bien_the": "Có thể là gánh nặng đạo đức hoặc năng lượng có thể đo đạc.",
+    "tags": [
+      "toi_loi",
+      "sa_nga"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tha-hoa",
+    "ten": "Tha Hóa",
+    "ten_khac": [
+      "Corruption",
+      "Biến Chất"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 79,
+    "so_trong_nhom": 23,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Quá trình biến đổi thường theo hướng xấu do ma thuật hoặc lời nguyền. Mất nhân tính để đổi lấy sức mạnh.",
+    "dac_diem": [
+      "Biến đổi thể chất hoặc tinh thần",
+      "Đánh đổi sức mạnh lấy nhân tính",
+      "Có thể lan truyền"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dark Souls",
+        "chi_tiet": "Ngọn lửa và vực thẳm tha hóa con người."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Chaos tha hóa tâm trí và cơ thể."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Tu luyện tà đạo khiến tu sĩ tha hóa."
+      }
+    ],
+    "bien_the": "Có thể là lời nguyền không thể tránh hoặc lựa chọn có ý thức.",
+    "tags": [
+      "tha_hoa",
+      "bien_chat"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "can-bang",
+    "ten": "Cân Bằng",
+    "ten_khac": [
+      "Balance",
+      "Thế Cân"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 80,
+    "so_trong_nhom": 24,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Trạng thái hài hòa giữa các thế lực đối lập như sáng và tối, sống và chết. Phá vỡ cân bằng thường gây tai họa.",
+    "dac_diem": [
+      "Hài hòa các thế lực đối lập",
+      "Phá vỡ gây tai họa",
+      "Có thể là mục tiêu của anh hùng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Avatar: The Last Airbender",
+        "chi_tiet": "Avatar giữ cân bằng giữa bốn nguyên tố."
+      },
+      {
+        "tac_pham": "Star Wars",
+        "chi_tiet": "Cân bằng Thần lực giữa Jedi và Sith."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Phá vỡ cân bằng giải phóng thế lực cổ đại."
+      }
+    ],
+    "bien_the": "Có thể là mục tiêu cao cả hoặc cái cớ cho sự tê liệt đạo đức.",
+    "tags": [
+      "can_bang",
+      "hai_hoa"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "su-that",
+    "ten": "Sự Thật",
+    "ten_khac": [
+      "Truth",
+      "Chân Lý"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 81,
+    "so_trong_nhom": 25,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Tri thức đúng đắn về thực tại. Trong fantasy, sự thật có thể là chân danh nắm quyền năng hoặc bí mật bị che giấu.",
+    "dac_diem": [
+      "Có thể nắm quyền năng (chân danh)",
+      "Bị che giấu bởi thế lực",
+      "Có thể giải phóng hoặc hủy diệt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Biết chân danh của quỷ là có thể điều khiển nó."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Sự thật về thế giới khiến người biết phát điên."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Sự thật bị chính quyền che giấu."
+      }
+    ],
+    "bien_the": "Có thể là vũ khí, gánh nặng hoặc điều không thể chịu đựng.",
+    "tags": [
+      "su_that",
+      "chan_ly"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ao-anh",
+    "ten": "Ảo Ảnh",
+    "ten_khac": [
+      "Illusion",
+      "Huyễn Cảnh"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 82,
+    "so_trong_nhom": 26,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Thực tại giả do phép thuật hoặc tâm trí tạo ra. Đặt câu hỏi về ranh giới giữa cái thật và cái giả.",
+    "dac_diem": [
+      "Đánh lừa giác quan",
+      "Có thể che giấu sự thật",
+      "Có thể gây tổn thương thật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Matrix",
+        "chi_tiet": "Thế giới thực tại là mô phỏng do máy tạo ra."
+      },
+      {
+        "tac_pham": "Inception",
+        "chi_tiet": "Giấc mơ được xây dựng như thật."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Huyễn thuật tạo ra thế giới giả."
+      }
+    ],
+    "bien_the": "Có thể là trò lừa vô hại hoặc sự thật rằng toàn bộ thực tại là giả.",
+    "tags": [
+      "ao_anh",
+      "huyen_canh"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "vinh-cuu",
+    "ten": "Vĩnh Cửu",
+    "ten_khac": [
+      "Eternity",
+      "Bất Tử"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 83,
+    "so_trong_nhom": 27,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Trạng thái không kết thúc, gắn với bất tử, vòng lặp vô tận và cái giá của nó.",
+    "dac_diem": [
+      "Không kết thúc",
+      "Có thể là phước lành hoặc lời nguyền",
+      "Thường đi kèm mất mát"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Bất tử khiến nhân vật chứng kiến mọi người ra đi."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Vòng lặp thời gian vô tận giam giữ ý thức."
+      },
+      {
+        "tac_pham": "Thần thoại",
+        "chi_tiet": "Thần linh bất tử nhưng không thoát khỏi số phận."
+      }
+    ],
+    "bien_the": "Có thể là món quà tối cao hoặc hình phạt tàn nhẫn.",
+    "tags": [
+      "vinh_cuu",
+      "bat_tu"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "thien-dao",
+    "ten": "Thiên Đạo",
+    "ten_khac": [
+      "Heavenly Dao",
+      "Ý Chí Thế Giới"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 84,
+    "so_trong_nhom": 28,
+    "the_loai": [
+      "huyen_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Ý chí hoặc quy luật của trời đất trong huyền huyễn và tu tiên. Định hình số phận, thử thách tu sĩ và có thể bị nghịch thiên.",
+    "dac_diem": [
+      "Quy luật tối cao của thế giới",
+      "Thử thách và trừng phạt tu sĩ",
+      "Có thể bị thách thức"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều web novel tu tiên",
+        "chi_tiet": "Tu sĩ vượt thiên kiếp để nghịch thiên."
+      },
+      {
+        "tac_pham": "Huyền huyễn",
+        "chi_tiet": "Thiên đạo cân bằng thế giới và trừng phạt kẻ phá luật."
+      },
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Ý chí thế giới chọn người thay mặt thi hành luật."
+      }
+    ],
+    "bien_the": "Có thể là quy luật trung lập hoặc thực thể có ý chí đối địch.",
+    "tags": [
+      "thien_dao",
+      "tu_tien",
+      "quy_luat"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  }
+]

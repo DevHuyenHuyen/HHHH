@@ -1,0 +1,844 @@
+[
+  {
+    "id": "chen-thanh",
+    "ten": "Chén Thánh",
+    "ten_khac": [
+      "Holy Grail",
+      "Grail"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 133,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Cổ vật huyền thoại ban sự sống vĩnh cửu, ước nguyện hoặc quyền năng thần thánh. Xuất hiện trong nhiều tác phẩm với ý nghĩa khác nhau.",
+    "dac_diem": [
+      "Ban sự sống vĩnh cửu hoặc ước nguyện",
+      "Thường là mục tiêu tìm kiếm",
+      "Có thể là giả hoặc bị nguyền rủa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thuyết Arthur",
+        "chi_tiet": "Các hiệp sĩ tìm kiếm Chén Thánh."
+      },
+      {
+        "tac_pham": "Indiana Jones",
+        "chi_tiet": "Chén Thánh ban sự sống vĩnh cửu."
+      },
+      {
+        "tac_pham": "Fate",
+        "chi_tiet": "Chén Thánh là phần thưởng cho cuộc chiến."
+      }
+    ],
+    "bien_the": "Có thể là thánh vật, cái bẫy hoặc nguồn sức mạnh bị tranh đoạt.",
+    "tags": [
+      "chen_thanh",
+      "co_vat"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "guom-than",
+    "ten": "Gươm Thần",
+    "ten_khac": [
+      "Excalibur",
+      "Sword of Destiny",
+      "Thần Kiếm"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 134,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Thanh gươm huyền thoại chỉ người xứng đáng mới rút được hoặc sử dụng được, tượng trưng cho quyền lực chính danh.",
+    "dac_diem": [
+      "Chỉ người xứng đáng dùng được",
+      "Tăng sức mạnh hoặc quyền uy",
+      "Thường gắn với vương quyền"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thuyết Arthur",
+        "chi_tiet": "Excalibur chọn Arthur làm vua."
+      },
+      {
+        "tac_pham": "The Witcher",
+        "chi_tiet": "Gươm bạc và gươm thép chuyên biệt."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần kiếm chỉ anh hùng mới sử dụng được."
+      }
+    ],
+    "bien_the": "Có thể là vũ khí thuần túy hoặc biểu tượng quyền lực thiêng liêng.",
+    "tags": [
+      "guom",
+      "than_khi"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dua-phep",
+    "ten": "Đũa Phép",
+    "ten_khac": [
+      "Magic Wand",
+      "Wand"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 135,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Vật dẫn dùng để tập trung và thi triển phép thuật. Thường được chọn bởi pháp sư hoặc có ý chí riêng.",
+    "dac_diem": [
+      "Tập trung phép thuật",
+      "Có thể chọn chủ nhân",
+      "Mất đi thì yếu đi"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Đũa phép chọn phù thủy và có lõi riêng."
+      },
+      {
+        "tac_pham": "Cổ tích",
+        "chi_tiet": "Đũa thần biến điều ước thành hiện thực."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư dùng trượng hoặc đũa để dẫn phép."
+      }
+    ],
+    "bien_the": "Có thể là công cụ trung lập hoặc vật phẩm có ý chí.",
+    "tags": [
+      "dua_phep",
+      "phap_cu"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "sach-phep",
+    "ten": "Sách Phép",
+    "ten_khac": [
+      "Grimoire",
+      "Ma Thư"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 136,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Cuốn sách chứa tri thức phép thuật, thần chú hoặc bí mật nguy hiểm. Thường là di sản của pháp sư cổ đại.",
+    "dac_diem": [
+      "Chứa thần chú và nghi lễ",
+      "Có thể nguy hiểm nếu đọc sai",
+      "Thường có ý chí hoặc lời nguyền"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Necronomicon (Lovecraft)",
+        "chi_tiet": "Ma thư chứa tri thức khiến người đọc phát điên."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Grimoire của pháp sư cổ đại chứa phép mạnh."
+      },
+      {
+        "tac_pham": "Anime",
+        "chi_tiet": "Sách phép tự chọn chủ nhân."
+      }
+    ],
+    "bien_the": "Có thể là kho tàng tri thức hoặc cái bẫy chết người.",
+    "tags": [
+      "sach_phep",
+      "grimoire"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "da-hien-triet",
+    "ten": "Đá Hiền Triết",
+    "ten_khac": [
+      "Philosopher's Stone",
+      "Đá Trường Sinh"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 137,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Cổ vật huyền thoại có khả năng chuyển kim loại thành vàng và tạo thuốc trường sinh. Mục tiêu của giả kim thuật.",
+    "dac_diem": [
+      "Chuyển kim loại thành vàng",
+      "Tạo thuốc trường sinh",
+      "Thường bị tranh đoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Giả kim thuật",
+        "chi_tiet": "Đá Hiền Triết là thành tựu tối cao của giả kim."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Đá Hiền Triết tạo vàng và thuốc trường sinh."
+      },
+      {
+        "tac_pham": "Fullmetal Alchemist",
+        "chi_tiet": "Viên đá hiền triết tạo từ sinh mạng."
+      }
+    ],
+    "bien_the": "Có thể là món quà của khoa học hoặc kết quả của tội ác.",
+    "tags": [
+      "da_hien_triet",
+      "gia_kim"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bua-ho-menh",
+    "ten": "Bùa Hộ Mệnh",
+    "ten_khac": [
+      "Amulet",
+      "Talisman",
+      "Bùa Chú"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 138,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Vật nhỏ mang năng lực bảo vệ, chữa bệnh hoặc xua tà. Thường được đeo bên người như lá bùa may mắn.",
+    "dac_diem": [
+      "Bảo vệ chủ nhân",
+      "Xua tà hoặc chữa bệnh",
+      "Có thể hết tác dụng sau một lần"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Văn hóa dân gian",
+        "chi_tiet": "Bùa hộ mệnh xua đuổi tà ma."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Bùa bảo vệ khỏi phép thuật và lời nguyền."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Bùa là thứ duy nhất chống lại thực thể bóng tối."
+      }
+    ],
+    "bien_the": "Có thể là vật linh thiêng hoặc mê tín vô dụng.",
+    "tags": [
+      "bua",
+      "ho_menh"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "nhan-quyen-nang",
+    "ten": "Nhẫn Quyền Năng",
+    "ten_khac": [
+      "Ring of Power",
+      "Nhẫn Thần"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 139,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Chiếc nhẫn ban sức mạnh hoặc quyền năng lớn, thường đi kèm lời nguyền và sự tha hóa chủ nhân.",
+    "dac_diem": [
+      "Ban sức mạnh lớn",
+      "Có thể có ý chí riêng",
+      "Thường gây tha hóa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Lord of the Rings",
+        "chi_tiet": "Chúa Nhẫn tha hóa và khao khát trở về chủ nhân."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Nhẫn cổ ban phép thuật nhưng đòi giá."
+      },
+      {
+        "tac_pham": "Truyện dân gian",
+        "chi_tiet": "Nhẫn thần ban điều ước."
+      }
+    ],
+    "bien_the": "Có thể là công cụ quyền lực hoặc cái bẫy tâm linh.",
+    "tags": [
+      "nhan",
+      "quyen_nang"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "vuong-mien",
+    "ten": "Vương Miện",
+    "ten_khac": [
+      "Crown Artifact",
+      "Vương Miện Thần"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 140,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Vật phẩm biểu tượng vương quyền, thường ban quyền năng hoặc sự công nhận của thần linh cho người đội.",
+    "dac_diem": [
+      "Biểu tượng quyền lực",
+      "Ban sức mạnh hoặc uy quyền",
+      "Có thể bị nguyền rủa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Vương miện chọn vua và ban quyền năng."
+      },
+      {
+        "tac_pham": "Thần thoại",
+        "chi_tiet": "Vương miện của thần ban sự bất tử."
+      },
+      {
+        "tac_pham": "Game",
+        "chi_tiet": "Vương miện là trang bị tăng chỉ số."
+      }
+    ],
+    "bien_the": "Có thể là biểu tượng thuần túy hoặc cổ vật ma thuật.",
+    "tags": [
+      "vuong_mien",
+      "vuong_quyen"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "guong-than",
+    "ten": "Gương Thần",
+    "ten_khac": [
+      "Magic Mirror",
+      "Gương Ma Thuật"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 141,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Gương có khả năng hiển thị sự thật, tương lai hoặc thế giới khác. Đôi khi là cổng dẫn tới chiều không gian khác.",
+    "dac_diem": [
+      "Hiển thị sự thật hoặc tương lai",
+      "Có thể là cổng dịch chuyển",
+      "Có thể đánh lừa người nhìn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Bạch Tuyết",
+        "chi_tiet": "Gương thần trả lời câu hỏi của hoàng hậu."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Gương phản chiếu sự thật hoặc thế giới khác."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Gương là cổng cho thực thể bước qua."
+      }
+    ],
+    "bien_the": "Có thể là công cụ trung lập hoặc cánh cổng nguy hiểm.",
+    "tags": [
+      "guong",
+      "chan_ly"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "qua-cau-tien-tri",
+    "ten": "Quả Cầu Tiên Tri",
+    "ten_khac": [
+      "Crystal Ball",
+      "Orb of Prophecy"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 142,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Quả cầu dùng để nhìn thấy tương lai, quan sát từ xa hoặc liên lạc với thực thể khác.",
+    "dac_diem": [
+      "Nhìn thấy tương lai hoặc nơi xa",
+      "Liên lạc với thực thể",
+      "Có thể bị thao túng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư dùng quả cầu để quan sát kẻ thù."
+      },
+      {
+        "tac_pham": "Thần thoại",
+        "chi_tiet": "Quả cầu tiên tri dự báo số phận."
+      },
+      {
+        "tac_pham": "Game",
+        "chi_tiet": "Quả cầu là vật phẩm tiên tri."
+      }
+    ],
+    "bien_the": "Có thể chỉ hiển thị hình ảnh hoặc thực sự mở ra tương lai.",
+    "tags": [
+      "qua_cau",
+      "tien_tri"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "binh-chua-linh-hon",
+    "ten": "Bình Chứa Linh Hồn",
+    "ten_khac": [
+      "Soul Vessel",
+      "Horcrux",
+      "Trường Sinh Linh Giá"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 143,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Vật chứa mảnh linh hồn, giúp chủ nhân tránh chết hoặc lưu giữ sinh mạng. Thường phải phá hủy tất cả mới giết được chủ nhân.",
+    "dac_diem": [
+      "Chứa mảnh linh hồn",
+      "Giúp tránh chết",
+      "Phải phá hủy tất cả để diệt chủ nhân"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Trường sinh linh giá giữ mảnh linh hồn Voldemort."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư giấu mạng sống trong vật phẩm."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Linh hồn bị giam trong bình và trở nên độc ác."
+      }
+    ],
+    "bien_the": "Có thể là nghi lễ tà ác hoặc công cụ trung lập.",
+    "tags": [
+      "linh_hon",
+      "vat_chua"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "cong-dich-chuyen",
+    "ten": "Cổng Dịch Chuyển",
+    "ten_khac": [
+      "Portal Device",
+      "Cổng Thần"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 144,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Thiết bị hoặc cánh cổng cố định cho phép di chuyển tức thời giữa hai địa điểm hoặc hai thế giới.",
+    "dac_diem": [
+      "Di chuyển tức thời",
+      "Cố định hoặc di động",
+      "Có thể cần năng lượng để hoạt động"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Stargate",
+        "chi_tiet": "Cổng không gian nối các hành tinh."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Cổng dịch chuyển nối các vương quốc."
+      },
+      {
+        "tac_pham": "Game",
+        "chi_tiet": "Cổng dịch chuyển giữa các khu vực."
+      }
+    ],
+    "bien_the": "Có thể là công nghệ hoặc phép thuật.",
+    "tags": [
+      "cong",
+      "dich_chuyen"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "thuoc-truong-sinh",
+    "ten": "Thuốc Trường Sinh",
+    "ten_khac": [
+      "Elixir of Life",
+      "Thuốc Bất Tử"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 145,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Chất lỏng huyền thoại ban sự sống vĩnh cửu hoặc chữa lành mọi bệnh. Thường là mục tiêu của kẻ khao khát bất tử.",
+    "dac_diem": [
+      "Ban sự sống vĩnh cửu",
+      "Chữa lành mọi bệnh",
+      "Có thể có tác dụng phụ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Giả kim thuật",
+        "chi_tiet": "Thuốc trường sinh từ Đá Hiền Triết."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thuốc bất tử là mục tiêu tranh đoạt."
+      },
+      {
+        "tac_pham": "Thần thoại",
+        "chi_tiet": "Tiên dược ban sự sống vĩnh cửu."
+      }
+    ],
+    "bien_the": "Có thể là phước lành hoặc lời nguyền kéo dài đau khổ.",
+    "tags": [
+      "thuoc",
+      "truong_sinh"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "di-vat-co-dai",
+    "ten": "Di Vật Cổ Đại",
+    "ten_khac": [
+      "Ancient Relic",
+      "Cổ Vật"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 146,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Vật phẩm từ nền văn minh đã biến mất, mang công nghệ hoặc phép thuật vượt thời đại. Thường là chìa khóa của bí mật lớn.",
+    "dac_diem": [
+      "Công nghệ hoặc phép thuật cổ xưa",
+      "Chứa bí mật bị lãng quên",
+      "Có thể nguy hiểm khi kích hoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Cổ vật mở ra lăng mộ hoặc phong ấn."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Di vật ngoài hành tinh chứa công nghệ tiên tiến."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Cổ vật bị nguyền rủa gieo tai họa."
+      }
+    ],
+    "bien_the": "Có thể là món quà của nền văn minh tiên tiến hoặc cái bẫy của thế lực cổ đại.",
+    "tags": [
+      "di_vat",
+      "co_dai"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "vu-khi-huy-diet",
+    "ten": "Vũ Khí Hủy Diệt",
+    "ten_khac": [
+      "Doomsday Weapon",
+      "Vũ Khí Tận Thế"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 147,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "khoa_huyen",
+      "mat_the",
+      "fantasy"
+    ],
+    "mo_ta": "Vũ khí có khả năng hủy diệt toàn bộ thế giới hoặc nền văn minh, thường là mối đe dọa trung tâm của cốt truyện.",
+    "dac_diem": [
+      "Hủy diệt diện rộng",
+      "Khó kích hoạt hoặc kiểm soát",
+      "Là mục tiêu tranh đoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dr. Strangelove",
+        "chi_tiet": "Bom hạt nhân đe dọa hủy diệt thế giới."
+      },
+      {
+        "tac_pham": "Nhiều sci-fi",
+        "chi_tiet": "Vũ khí năng lượng hủy diệt hành tinh."
+      },
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Cổ vật giải phóng thế lực tận thế."
+      }
+    ],
+    "bien_the": "Có thể là vũ khí công nghệ hoặc phép thuật cổ đại.",
+    "tags": [
+      "vu_khi",
+      "huy_diet"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "an-phong-an",
+    "ten": "Ấn Phong Ấn",
+    "ten_khac": [
+      "Seal",
+      "Phong Ấn"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 148,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Vật hoặc dấu ấn dùng để giam giữ thế lực mạnh. Phá vỡ ấn sẽ giải phóng mối đe dọa bị giam cầm.",
+    "dac_diem": [
+      "Giam giữ thế lực mạnh",
+      "Có thể bị phá vỡ",
+      "Thường cần nghi lễ đặc biệt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Phong ấn giữ chúa tể bóng tối trong ngục tối."
+      },
+      {
+        "tac_pham": "Naruto",
+        "chi_tiet": "Phong ấn giữ Cửu Vĩ trong người Naruto."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Ấn cổ bị phá và giải phóng thực thể."
+      }
+    ],
+    "bien_the": "Có thể là vật lý (ấn, xích) hoặc biểu tượng (lời nguyền, nghi lễ).",
+    "tags": [
+      "phong_an",
+      "giam_giu"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ban-do-than",
+    "ten": "Bản Đồ Thần",
+    "ten_khac": [
+      "Mystic Map",
+      "Bản Đồ Kho Báu"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 149,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Tấm bản đồ dẫn tới kho báu, di vật hoặc vùng đất bí mật. Thường có phép thuật bảo vệ hoặc chỉ hiện ra dưới điều kiện đặc biệt.",
+    "dac_diem": [
+      "Dẫn tới nơi bí mật",
+      "Có thể bị mã hóa hoặc phong ấn",
+      "Là mục tiêu tranh đoạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Treasure Island",
+        "chi_tiet": "Bản đồ dẫn tới kho báu của cướp biển."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Bản đồ cổ dẫn tới di vật thần."
+      },
+      {
+        "tac_pham": "Indiana Jones",
+        "chi_tiet": "Bản đồ dẫn tới cổ vật huyền thoại."
+      }
+    ],
+    "bien_the": "Có thể là bản đồ giấy thường hoặc vật phẩm ma thuật sống.",
+    "tags": [
+      "ban_do",
+      "kho_bau"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hop-pandora",
+    "ten": "Hộp Pandora",
+    "ten_khac": [
+      "Pandora's Box",
+      "Chiếc Hộp Tai Họa"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 150,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Chiếc hộp chứa mọi tai họa và bí mật, khi mở ra sẽ giải phóng điều xấu nhưng cũng có thể còn lại hy vọng.",
+    "dac_diem": [
+      "Chứa tai họa hoặc bí mật",
+      "Mở ra là không thể thu hồi",
+      "Thường còn lại hy vọng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Pandora mở hộp giải phóng mọi tai họa."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Chiếc hộp phong ấn thế lực tối thượng."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Mở hộp là mở đường cho quỷ dữ."
+      }
+    ],
+    "bien_the": "Có thể là ẩn dụ cho tri thức nguy hiểm hoặc vật phẩm ma thuật thật.",
+    "tags": [
+      "hop",
+      "tai_hoa",
+      "hy_vong"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  }
+]

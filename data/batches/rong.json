@@ -1,0 +1,68 @@
+[
+  {
+    "id": "rong",
+    "ten": "Rồng phương Tây",
+    "ten_khac": ["Western Dragon", "Dragon", "Wyrm", "Drake"],
+    "loai": "quai_vat",
+    "the_loai": ["fantasy", "than_thoai", "huyen_huyen"],
+    "pham_vi": "Hồ sơ này mô tả rồng trong truyền thống phương Tây: sinh vật có cánh, phun lửa hoặc hơi thở nguyên tố, giữ kho báu và đối đầu với con người. Không bao gồm rồng phương Đông.",
+    "mo_ta": "Sinh vật bò sát khổng lồ có cánh trong truyền thống phương Tây, thường phun lửa, giữ kho báu và sở hữu trí tuệ cổ xưa. Biểu tượng của sức mạnh, lòng tham và thử thách anh hùng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Rồng phương Tây là sinh vật bò sát khổng lồ có cánh, thường được miêu tả với vảy cứng, sừng, móng vuốt và hơi thở lửa. Trong truyền thống châu Âu, rồng canh giữ kho báu, chiếm lãnh thổ và đối đầu với anh hùng. Hình mẫu này đi từ sử thi, truyện cổ tích vào fantasy hiện đại, nơi rồng vừa là hiểm họa vừa là biểu tượng quyền lực."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Rồng thường có thân dài phủ vảy, bốn chân và một đôi cánh da, đôi khi thêm gai lưng hoặc đuôi nhọn. Kích thước thay đổi từ loài cỡ ngựa đến sinh vật phủ kín cả thung lũng. Chúng sống ở núi đá, hang sâu, vùng băng hoặc đầm lầy tùy dị bản. Nhiều mô tả cho rồng ngủ hàng thế kỷ, tích lũy kho báu và chỉ rời hang khi lãnh thổ hoặc của cải bị xâm phạm."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Rồng săn gia súc, thú lớn và đôi khi cả người, nhưng phần lớn thời gian chúng nằm yên trong hang. Chúng bảo vệ kho báu như một phần của bản thân và truy đuổi kẻ lấy cắp bất kể khoảng cách. Một số dị bản cho rồng có trí tuệ và ngôn ngữ, sẵn sàng giao kèo hoặc đố mẹo thay vì tấn công ngay. Tính khí thường gắn với loài: rồng lửa hung hăng, rồng kim loại điềm tĩnh."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Hơi thở lửa, lớp vảy dày và sức mạnh thể chất khiến rồng gần như bất khả chiến bại trước vũ khí thường. Điểm yếu phổ biến là phần bụng mềm, mắt, cánh mỏng hoặc một điểm chí mạng duy nhất. Nhiều truyện khai thác lòng tham: rồng bị dụ khỏi hang bằng kho báu giả. Phép thuật, bẫy lớn và vũ khí chuyên dụng cũng là cách con người đối phó."
+      }
+    ],
+    "dac_diem": [
+      "Thân bò sát khổng lồ, phủ vảy, có cánh da",
+      "Hơi thở lửa hoặc nguyên tố tùy loài",
+      "Canh giữ kho báu và lãnh thổ",
+      "Trí tuệ cổ xưa, có thể nói và giao kèo",
+      "Lớp vảy gần như miễn nhiễm vũ khí thường",
+      "Điểm yếu ở bụng, mắt hoặc cánh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Hobbit",
+        "chi_tiet": "Smaug canh giữ kho báu dưới Núi Cô Đơn và bị đánh bại nhờ điểm yếu trên vảy."
+      },
+      {
+        "tac_pham": "Beowulf",
+        "chi_tiet": "Rồng nổi giận vì kho báu bị lấy cắp, tàn phá vùng đất trước khi giao chiến với Beowulf."
+      },
+      {
+        "tac_pham": "A Song of Ice and Fire",
+        "chi_tiet": "Rồng được dùng như vũ khí chiến tranh, có sức hủy diệt nhưng khó kiểm soát."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Hệ thống rồng sắc màu và kim loại đặt nền cho phân loại theo tính khí và nguyên tố."
+      },
+      {
+        "tac_pham": "How to Train Your Dragon",
+        "chi_tiet": "Rồng được thuần hóa, trở thành bạn đồng hành thay vì hiểm họa."
+      }
+    ],
+    "bien_the": "Dị bản gồm wyvern hai chân có cánh, wyrm không chân, drake nhỏ không cánh và lindworm. Fantasy hiện đại phân biệt rồng kim loại hiền hòa với rồng sắc màu hung dữ, đồng thời có tác phẩm biến rồng thành bạn đồng hành hoặc sinh vật cần bảo tồn.",
+    "lien_quan": [],
+    "tags": ["rong", "rong_phuong_tay", "huyen_thoai", "kho_bao"],
+    "nguon": [
+      "Wikipedia (Dragon)",
+      "TV Tropes (Our Dragons Are Different)",
+      "Beowulf",
+      "Dungeons & Dragons Monster Manual"
+    ]
+  }
+]

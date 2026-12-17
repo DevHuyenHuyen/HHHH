@@ -1,0 +1,19 @@
+{
+  "tong_muc": 150,
+  "theo_loai": {
+    "than_linh": 28,
+    "chung_toc": 4,
+    "quai_vat": 24,
+    "khai_niem": 28,
+    "hien_tuong": 22,
+    "he_thong": 14,
+    "nang_luc": 12,
+    "vat_pham": 18
+  },
+  "so_tu_mo_ta": 3510,
+  "so_muc_chi_tiet": 4,
+  "so_tu_chi_tiet": 303,
+  "so_vi_du": 452,
+  "so_tag": 238,
+  "trung_binh_tu_moi_muc": 25.4
+}

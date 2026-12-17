@@ -1,0 +1,664 @@
+[
+  {
+    "id": "ma-thuat",
+    "ten": "Ma Thuật",
+    "ten_khac": [
+      "Magic",
+      "Phép Thuật",
+      "Pháp Thuật"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 107,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Hệ thống năng lực siêu nhiên cho phép điều khiển thực tại bằng ý chí, nghi lễ hoặc năng lượng. Là nền tảng của phần lớn thế giới giả tưởng.",
+    "dac_diem": [
+      "Điều khiển thực tại",
+      "Cần năng lượng hoặc nghi lễ",
+      "Có quy tắc và giới hạn riêng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Phép thuật dùng đũa phép và thần chú."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Phép thuật chia theo cấp và trường phái."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Ma thuật là năng lực bẩm sinh hoặc học được."
+      }
+    ],
+    "bien_the": "Có thể là nghệ thuật học được, năng khiếu bẩm sinh hoặc món quà nguy hiểm.",
+    "tags": [
+      "ma_thuat",
+      "phep_thuat"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "mana",
+    "ten": "Mana",
+    "ten_khac": [
+      "Năng Lượng",
+      "Linh Lực"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 108,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "litrpg",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Nguồn năng lượng dùng để thi triển phép thuật hoặc kỹ năng. Thường được đo bằng thanh năng lượng và hồi phục theo thời gian.",
+    "dac_diem": [
+      "Tiêu hao khi dùng phép",
+      "Hồi phục theo thời gian hoặc vật phẩm",
+      "Có thể bị cạn kiệt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Game nhập vai",
+        "chi_tiet": "Mana là thanh năng lượng cho phép thuật."
+      },
+      {
+        "tac_pham": "LitRPG",
+        "chi_tiet": "Mana hiển thị như một chỉ số."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Linh lực là năng lượng tu luyện."
+      }
+    ],
+    "bien_the": "Có thể là năng lượng bên trong, bên ngoài hoặc lấy từ sinh vật khác.",
+    "tags": [
+      "mana",
+      "nang_luong"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "he-thong-cap-do",
+    "ten": "Hệ Thống Cấp Độ",
+    "ten_khac": [
+      "Level System",
+      "Chỉ Số"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 109,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "litrpg",
+      "mat_the",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Cơ chế đo sức mạnh bằng cấp độ và chỉ số, thường xuất hiện sau khi thực tại bị game hóa.",
+    "dac_diem": [
+      "Đo sức mạnh bằng cấp độ",
+      "Tăng chỉ số khi lên cấp",
+      "Có thể hiển thị như bảng trạng thái"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Solo Leveling",
+        "chi_tiet": "Nhân vật chính lên cấp và tăng chỉ số."
+      },
+      {
+        "tac_pham": "LitRPG phương Tây",
+        "chi_tiet": "Bảng trạng thái hiển thị cấp độ và kỹ năng."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Hệ thống cấp độ quyết định vị thế sinh tồn."
+      }
+    ],
+    "bien_the": "Có thể công khai cho mọi người hoặc chỉ nhân vật chính thấy.",
+    "tags": [
+      "cap_do",
+      "litrpg"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ky-nang",
+    "ten": "Kỹ Năng",
+    "ten_khac": [
+      "Skill",
+      "Năng Lực"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 110,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "litrpg",
+      "mat_the",
+      "fantasy"
+    ],
+    "mo_ta": "Năng lực cụ thể được học hoặc nhận, thường có cấp độ và hiệu ứng riêng. Là đơn vị cơ bản của hệ thống sức mạnh.",
+    "dac_diem": [
+      "Có cấp độ và hiệu ứng riêng",
+      "Có thể học hoặc nhận",
+      "Có thể tiến hóa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "LitRPG",
+        "chi_tiet": "Kỹ năng hiển thị trong bảng trạng thái."
+      },
+      {
+        "tac_pham": "Nhiều web novel",
+        "chi_tiet": "Kỹ năng độc nhất quyết định sức mạnh nhân vật."
+      },
+      {
+        "tac_pham": "Game nhập vai",
+        "chi_tiet": "Kỹ năng mở khóa theo cấp độ."
+      }
+    ],
+    "bien_the": "Có thể là kỹ năng chủ động, bị động hoặc thụ động.",
+    "tags": [
+      "ky_nang",
+      "litrpg"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tu-luyen",
+    "ten": "Tu Luyện",
+    "ten_khac": [
+      "Cultivation",
+      "Tu Tiên"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 111,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "huyen_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Quá trình rèn luyện thân tâm để tích lũy năng lượng và thăng cấp cảnh giới, hướng tới bất tử hoặc thành thần.",
+    "dac_diem": [
+      "Tích lũy năng lượng",
+      "Thăng cấp cảnh giới",
+      "Có thể đột phá hoặc tẩu hỏa nhập ma"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều web novel tu tiên",
+        "chi_tiet": "Tu sĩ vượt thiên kiếp để thăng cảnh giới."
+      },
+      {
+        "tac_pham": "Huyền huyễn",
+        "chi_tiet": "Cảnh giới chia thành nhiều tầng sức mạnh."
+      },
+      {
+        "tac_pham": "Fantasy",
+        "chi_tiet": "Thiền định và rèn luyện để mở khóa sức mạnh."
+      }
+    ],
+    "bien_the": "Có thể là con đường chính đạo hoặc tà đạo đầy nguy hiểm.",
+    "tags": [
+      "tu_luyen",
+      "tu_tien"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "khi",
+    "ten": "Khí",
+    "ten_khac": [
+      "Qi",
+      "Nội Lực",
+      "Chakra"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 112,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "huyen_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Năng lượng sống bên trong cơ thể, dùng để cường hóa thân thể hoặc thi triển kỹ thuật. Phổ biến trong võ hiệp và tu tiên.",
+    "dac_diem": [
+      "Năng lượng sống nội tại",
+      "Cường hóa thân thể",
+      "Có thể dẫn truyền hoặc phóng ra"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Võ hiệp",
+        "chi_tiet": "Cao thủ dùng nội lực để đánh xa."
+      },
+      {
+        "tac_pham": "Naruto",
+        "chi_tiet": "Chakra là năng lượng dùng cho nhẫn thuật."
+      },
+      {
+        "tac_pham": "Dragon Ball",
+        "chi_tiet": "Ki là năng lượng chiến đấu."
+      }
+    ],
+    "bien_the": "Có thể gọi là khí, chakra, ki hoặc nội lực tùy tác phẩm.",
+    "tags": [
+      "khi",
+      "noi_luc"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "phep-nguyen-to",
+    "ten": "Phép Thuật Nguyên Tố",
+    "ten_khac": [
+      "Elemental Magic"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 114,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Ma thuật điều khiển các nguyên tố như lửa, nước, gió, đất, ánh sáng và bóng tối. Thường có hệ thống khắc chế lẫn nhau.",
+    "dac_diem": [
+      "Điều khiển nguyên tố",
+      "Có hệ khắc chế",
+      "Có thể kết hợp thành dạng mạnh hơn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Avatar: The Last Airbender",
+        "chi_tiet": "Bốn hệ nguyên tố và khả năng điều khiển."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư chuyên một hoặc nhiều nguyên tố."
+      },
+      {
+        "tac_pham": "Game nhập vai",
+        "chi_tiet": "Nguyên tố khắc chế lẫn nhau trong chiến đấu."
+      }
+    ],
+    "bien_the": "Có thể chỉ có bốn nguyên tố cổ điển hoặc mở rộng nhiều hệ.",
+    "tags": [
+      "nguyen_to",
+      "ma_thuat"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tu-linh-thuat",
+    "ten": "Tử Linh Thuật",
+    "ten_khac": [
+      "Necromancy",
+      "Chiêu Hồn Thuật"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 126,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Ma thuật điều khiển cái chết, triệu hồi người chết và tạo ra undead. Thường bị xem là tà thuật.",
+    "dac_diem": [
+      "Triệu hồi người chết",
+      "Điều khiển undead",
+      "Thường bị xem là tà thuật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Necromancer điều khiển xác chết."
+      },
+      {
+        "tac_pham": "Diablo",
+        "chi_tiet": "Necromancer triệu hồi quân đoàn xương."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Tu sĩ tà đạo luyện thi thể."
+      }
+    ],
+    "bien_the": "Có thể là công cụ trung lập hoặc con đường dẫn tới tha hóa.",
+    "tags": [
+      "tu_linh",
+      "necromancy"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "phep-cam",
+    "ten": "Phép Thuật Cấm",
+    "ten_khac": [
+      "Forbidden Magic",
+      "Cấm Thuật"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 127,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Loại ma thuật bị cấm vì nguy hiểm hoặc phi đạo đức, thường đòi cái giá lớn như sinh mạng hoặc nhân tính.",
+    "dac_diem": [
+      "Bị cấm sử dụng",
+      "Đòi cái giá lớn",
+      "Có thể phá vỡ quy luật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Ba lời nguyền không thể tha thứ bị cấm."
+      },
+      {
+        "tac_pham": "Fullmetal Alchemist",
+        "chi_tiet": "Thuật luyện kim người là tội ác."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Cấm thuật đòi hiến tế sinh mạng."
+      }
+    ],
+    "bien_the": "Có thể bị cấm vì đạo đức hoặc vì quá nguy hiểm với chính người dùng.",
+    "tags": [
+      "phep_cam",
+      "cam_thuat"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ban-tay-vang",
+    "ten": "Bàn Tay Vàng",
+    "ten_khac": [
+      "Cheat",
+      "Golden Finger",
+      "Ngoại Hiệu"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 128,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "huyen_huyen",
+      "litrpg",
+      "mat_the"
+    ],
+    "mo_ta": "Năng lực hoặc vật phẩm đặc biệt chỉ nhân vật chính sở hữu, giúp vượt trội so với người khác. Là mô-típ quen thuộc của web novel.",
+    "dac_diem": [
+      "Chỉ nhân vật chính có",
+      "Vượt trội hoặc độc nhất",
+      "Thường là hệ thống hoặc ký ức"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều web novel",
+        "chi_tiet": "Nhân vật chính nhận hệ thống hoặc ký ức kiếp trước."
+      },
+      {
+        "tac_pham": "LitRPG",
+        "chi_tiet": "Kỹ năng độc nhất phá vỡ cân bằng game."
+      },
+      {
+        "tac_pham": "Isekai",
+        "chi_tiet": "Nhân vật được ban năng lực đặc biệt khi chuyển sinh."
+      }
+    ],
+    "bien_the": "Có thể là hệ thống, vật phẩm, ký ức hoặc năng khiếu bẩm sinh.",
+    "tags": [
+      "ban_tay_vang",
+      "cheat"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ky-nang-doc-nhat",
+    "ten": "Kỹ Năng Độc Nhất",
+    "ten_khac": [
+      "Unique Skill",
+      "Độc Nhất Kỹ Năng"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 129,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "litrpg",
+      "huyen_huyen",
+      "mat_the"
+    ],
+    "mo_ta": "Kỹ năng chỉ một người sở hữu, thường rất mạnh hoặc có hiệu ứng đặc biệt không thể sao chép.",
+    "dac_diem": [
+      "Chỉ một người sở hữu",
+      "Hiệu ứng đặc biệt",
+      "Không thể sao chép"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "That Time I Got Reincarnated as a Slime",
+        "chi_tiet": "Nhân vật chính sở hữu nhiều kỹ năng độc nhất."
+      },
+      {
+        "tac_pham": "Nhiều web novel",
+        "chi_tiet": "Kỹ năng độc nhất quyết định sức mạnh."
+      },
+      {
+        "tac_pham": "LitRPG",
+        "chi_tiet": "Kỹ năng độc nhất mở khóa nhánh sức mạnh riêng."
+      }
+    ],
+    "bien_the": "Có thể do hệ thống ban hoặc do nhân vật tự sáng tạo.",
+    "tags": [
+      "ky_nang",
+      "doc_nhat"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dot-bien-gen",
+    "ten": "Đột Biến Gen",
+    "ten_khac": [
+      "Genetic Mutation",
+      "Biến Đổi Gen"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 130,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "khoa_huyen",
+      "mat_the",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Sự thay đổi gen tạo ra năng lực hoặc dị dạng, thường do phóng xạ, virus hoặc thí nghiệm.",
+    "dac_diem": [
+      "Thay đổi gen",
+      "Tạo năng lực hoặc dị dạng",
+      "Có thể di truyền"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "X-Men",
+        "chi_tiet": "Gen đột biến tạo ra dị nhân."
+      },
+      {
+        "tac_pham": "Resident Evil",
+        "chi_tiet": "Virus biến đổi gen tạo quái vật."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Chỉnh sửa gen để tạo siêu người."
+      }
+    ],
+    "bien_the": "Có thể là tiến hóa tự nhiên hoặc can thiệp nhân tạo.",
+    "tags": [
+      "dot_bien",
+      "gen"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "y-chi",
+    "ten": "Ý Chí",
+    "ten_khac": [
+      "Willpower",
+      "Haki",
+      "Tinh Thần Lực"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 131,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Sức mạnh tinh thần có thể cường hóa cơ thể, chống lại thao túng hoặc áp đảo kẻ khác bằng uy áp.",
+    "dac_diem": [
+      "Cường hóa cơ thể",
+      "Chống thao túng tâm trí",
+      "Uy áp hoặc áp chế kẻ yếu"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "One Piece",
+        "chi_tiet": "Haki là sức mạnh ý chí và uy áp."
+      },
+      {
+        "tac_pham": "Bleach",
+        "chi_tiet": "Reiatsu là áp lực tinh thần."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Ý chí mạnh phá vỡ ảo giác và lời nguyền."
+      }
+    ],
+    "bien_the": "Có thể là năng lực riêng hoặc nền tảng cho mọi sức mạnh khác.",
+    "tags": [
+      "y_chi",
+      "tinh_than"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "cong-huong",
+    "ten": "Cộng Hưởng",
+    "ten_khac": [
+      "Resonance",
+      "Liên Kết Tâm Linh",
+      "Mind Link"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 132,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực liên kết tâm trí hoặc năng lượng giữa nhiều cá thể, cho phép chia sẻ sức mạnh, cảm xúc hoặc suy nghĩ.",
+    "dac_diem": [
+      "Chia sẻ tâm trí hoặc cảm xúc",
+      "Kết hợp sức mạnh",
+      "Có thể gây tổn thương ngược"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Cặp đôi chiến binh cộng hưởng để mạnh hơn."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Liên kết thần giao giữa phi hành đoàn."
+      },
+      {
+        "tac_pham": "Huyền huyễn",
+        "chi_tiet": "Linh thú và chủ nhân cộng hưởng sức mạnh."
+      }
+    ],
+    "bien_the": "Có thể là mối liên kết bền vững hoặc tạm thời.",
+    "tags": [
+      "cong_huong",
+      "lien_ket"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  }
+]

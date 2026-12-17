@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "huyet-nguyet",
+    "ten": "Huyết Nguyệt",
+    "ten_khac": [
+      "Trăng Máu",
+      "Blood Moon"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 85,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "mat_the",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Hiện tượng trăng chuyển màu đỏ, thường là điềm báo tai họa hoặc thời điểm thế lực siêu nhiên mạnh lên. Trong hư cấu mạt thế và kinh dị, đây là cột mốc then chốt đánh dấu biến đổi thế giới.",
+    "dac_diem": [
+      "Tăng sức mạnh bóng tối",
+      "Kích hoạt biến đổi hoặc lời nguyền",
+      "Mở cổng hoặc đánh dấu người được chọn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Legend of Zelda: Breath of the Wild",
+        "chi_tiet": "Blood Moon hồi sinh quái vật đã bị diệt."
+      },
+      {
+        "tac_pham": "Terraria",
+        "chi_tiet": "Blood Moon khiến quái vật tấn công dữ dội."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Huyết Nguyệt mở ra kỷ nguyên quái vật và dị năng."
+      }
+    ],
+    "bien_the": "Có thể là hiện tượng thiên nhiên bình thường hoặc dấu hiệu tận thế.",
+    "tags": [
+      "diem_bao",
+      "mat_the",
+      "kinh_di"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tan-the",
+    "ten": "Tận Thế",
+    "ten_khac": [
+      "Apocalypse",
+      "Doomsday",
+      "Mạt Thế"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 86,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Sự kiện hoặc bối cảnh ngày tận cùng của thế giới, thường do chiến tranh, dịch bệnh, thiên tai hoặc thế lực siêu nhiên.",
+    "dac_diem": [
+      "Phá hủy nền văn minh",
+      "Đảo lộn trật tự xã hội",
+      "Mở ra kỷ nguyên sinh tồn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Walking Dead",
+        "chi_tiet": "Dịch bệnh xác sống khiến xã hội sụp đổ."
+      },
+      {
+        "tac_pham": "Mad Max",
+        "chi_tiet": "Chiến tranh hạt nhân biến thế giới thành hoang mạc."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Hệ thống giáng lâm cùng quái vật và dị năng."
+      }
+    ],
+    "bien_the": "Có thể là tận thế từ từ hoặc xảy ra trong chốc lát.",
+    "tags": [
+      "mat_the",
+      "sinh_ton"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "he-thong-giang-lam",
+    "ten": "Hệ Thống Giáng Lâm",
+    "ten_khac": [
+      "System Descent",
+      "Hệ Thống Xuất Hiện"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 87,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "mat_the",
+      "litrpg",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Sự kiện một hệ thống bí ẩn xuất hiện, game hóa thực tại và giao nhiệm vụ cho con người. Thường mở đầu các câu chuyện mạt thế hoặc LitRPG.",
+    "dac_diem": [
+      "Game hóa thực tại",
+      "Giao nhiệm vụ và phần thưởng",
+      "Tạo cấp độ và kỹ năng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Hệ thống giáng lâm, mọi người nhận nhiệm vụ sinh tồn."
+      },
+      {
+        "tac_pham": "Solo Leveling",
+        "chi_tiet": "Hệ thống đặc biệt chỉ dành cho nhân vật chính."
+      },
+      {
+        "tac_pham": "LitRPG phương Tây",
+        "chi_tiet": "Thế giới biến thành trò chơi nhập vai."
+      }
+    ],
+    "bien_the": "Có thể do thế lực ngoài hành tinh, thần linh hoặc chính thế giới tạo ra.",
+    "tags": [
+      "he_thong",
+      "litrpg",
+      "mat_the"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "thuc-tinh",
+    "ten": "Thức Tỉnh",
+    "ten_khac": [
+      "Awakening",
+      "Giác Tỉnh"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 88,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "mat_the",
+      "huyen_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Sự kiện một người bộc phát năng lực tiềm ẩn hoặc nhận được sức mạnh mới. Thường là bước ngoặt của nhân vật chính.",
+    "dac_diem": [
+      "Bộc phát năng lực",
+      "Thay đổi bản chất hoặc hình dạng",
+      "Thường gắn với nguy hiểm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Con người thức tỉnh dị năng sau tận thế."
+      },
+      {
+        "tac_pham": "Anime fantasy",
+        "chi_tiet": "Nhân vật thức tỉnh sức mạnh bị phong ấn."
+      },
+      {
+        "tac_pham": "Bloodborne",
+        "chi_tiet": "Người chơi dần thức tỉnh bản chất huyết thống."
+      }
+    ],
+    "bien_the": "Có thể là món quà hoặc lời nguyền.",
+    "tags": [
+      "thuc_tinh",
+      "nang_luc"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dai-hong-thuy",
+    "ten": "Đại Hồng Thủy",
+    "ten_khac": [
+      "Great Flood",
+      "Hồng Thủy"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 89,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "mat_the"
+    ],
+    "mo_ta": "Trận lụt khổng lồ mang tính hủy diệt hoặc thanh tẩy, xuất hiện trong nhiều nền văn hóa và tác phẩm hư cấu.",
+    "dac_diem": [
+      "Nhấn chìm thế giới",
+      "Mang tính thanh tẩy hoặc trừng phạt",
+      "Mở ra kỷ nguyên mới"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Kinh Thánh",
+        "chi_tiet": "Noah đóng tàu cứu sinh vật khỏi đại hồng thủy."
+      },
+      {
+        "tac_pham": "Thần thoại Lưỡng Hà",
+        "chi_tiet": "Utnapishtim được cảnh báo về trận lụt diệt thế."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Hồng thủy xóa sổ nền văn minh cũ."
+      }
+    ],
+    "bien_the": "Có thể là hình phạt thần thánh hoặc thảm họa tự nhiên.",
+    "tags": [
+      "hong_thuy",
+      "thanh_tay"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ragnarok",
+    "ten": "Ragnarök",
+    "ten_khac": [
+      "Twilight of the Gods",
+      "Ngày Tận Thế Bắc Âu"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 90,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "mat_the"
+    ],
+    "mo_ta": "Ngày tận thế trong thần thoại Bắc Âu: trận chiến giữa thần và quái, thế giới chìm trong lửa và nước rồi tái sinh.",
+    "dac_diem": [
+      "Trận chiến giữa thần và quái",
+      "Hủy diệt rồi tái sinh",
+      "Cái chết của nhiều thần"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Odin, Thor tử trận; thế giới chìm trong lửa của Surtr."
+      },
+      {
+        "tac_pham": "God of War",
+        "chi_tiet": "Ragnarök là sự kiện hủy diệt thần giới."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Ngày tận thế mở ra chu kỳ mới."
+      }
+    ],
+    "bien_the": "Có thể là định mệnh không thể tránh hoặc sự kiện có thể thay đổi.",
+    "tags": [
+      "ragnarok",
+      "tan_the",
+      "bac_au"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "nhat-thuc",
+    "ten": "Nhật Thực",
+    "ten_khac": [
+      "Eclipse",
+      "Nguyệt Thực"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 91,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Hiện tượng mặt trời hoặc mặt trăng bị che khuất, thường mang ý nghĩa điềm báo hoặc thời điểm ma thuật mạnh lên.",
+    "dac_diem": [
+      "Che khuất ánh sáng",
+      "Điềm báo hoặc thời điểm nghi lễ",
+      "Có thể đánh thức thế lực bóng tối"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Nhật thực là thời điểm nghi lễ cổ được thực hiện."
+      },
+      {
+        "tac_pham": "Berserk",
+        "chi_tiet": "Nhật thực đánh dấu sự kiện kinh hoàng."
+      },
+      {
+        "tac_pham": "Văn hóa dân gian",
+        "chi_tiet": "Nhật thực là điềm báo tai họa."
+      }
+    ],
+    "bien_the": "Có thể là hiện tượng thiên văn bình thường hoặc cổng mở sang cõi khác.",
+    "tags": [
+      "nhat_thuc",
+      "diem_bao"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "pha-phong-an",
+    "ten": "Phá Phong Ấn",
+    "ten_khac": [
+      "Seal Breaking",
+      "Giải Phong Ấn"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 92,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Sự kiện phong ấn cổ xưa bị phá vỡ, giải phóng thế lực bị giam giữ. Là mở đầu quen thuộc của nhiều câu chuyện.",
+    "dac_diem": [
+      "Giải phóng thế lực bị giam",
+      "Thường do sai lầm hoặc âm mưu",
+      "Mở ra mối đe dọa lớn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Kẻ xấu phá phong ấn để giải phóng chúa tể bóng tối."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Old Gods bị phong ấn và luôn tìm cách thoát ra."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Nghi lễ sai lầm đánh thức thực thể cổ đại."
+      }
+    ],
+    "bien_the": "Có thể là tai nạn hoặc âm mưu có chủ đích.",
+    "tags": [
+      "phong_an",
+      "giai_phong"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "cong-khong-gian",
+    "ten": "Cổng Không Gian",
+    "ten_khac": [
+      "Portal",
+      "Cổng Dịch Chuyển",
+      "Rift"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 93,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "mat_the"
+    ],
+    "mo_ta": "Khe hở nối hai không gian hoặc hai thế giới, cho phép sinh vật và năng lượng đi qua.",
+    "dac_diem": [
+      "Nối hai không gian",
+      "Cho phép di chuyển tức thời",
+      "Có thể không ổn định hoặc nguy hiểm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Stranger Things",
+        "chi_tiet": "Cổng mở sang Upside Down."
+      },
+      {
+        "tac_pham": "Pacific Rim",
+        "chi_tiet": "Cổng dưới biển cho Kaiju xâm lược."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Cổng dịch chuyển nối các vương quốc."
+      }
+    ],
+    "bien_the": "Có thể do phép thuật, công nghệ hoặc tai nạn tạo ra.",
+    "tags": [
+      "cong_khong_gian",
+      "dich_chuyen"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dich-benh-toan-cau",
+    "ten": "Dịch Bệnh Toàn Cầu",
+    "ten_khac": [
+      "Pandemic",
+      "Đại Dịch"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 94,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Dịch bệnh lan rộng toàn cầu, gây sụp đổ xã hội và có thể biến người thành quái vật. Bối cảnh quen thuộc của mạt thế.",
+    "dac_diem": [
+      "Lây lan nhanh",
+      "Sụp đổ y tế và xã hội",
+      "Có thể biến đổi người bệnh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Last of Us",
+        "chi_tiet": "Nấm ký sinh lây lan và biến người thành quái vật."
+      },
+      {
+        "tac_pham": "Resident Evil",
+        "chi_tiet": "Virus sinh học gây đại dịch xác sống."
+      },
+      {
+        "tac_pham": "Contagion",
+        "chi_tiet": "Đại dịch lây lan và gây hoảng loạn toàn cầu."
+      }
+    ],
+    "bien_the": "Có thể là tự nhiên hoặc vũ khí sinh học cố ý.",
+    "tags": [
+      "dich_benh",
+      "mat_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "thien-thach",
+    "ten": "Thiên Thạch",
+    "ten_khac": [
+      "Meteor",
+      "Mưa Sao Băng"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 95,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Thiên thạch hoặc mưa sao băng va chạm Trái Đất, gây thảm họa hoặc mang theo sinh vật và năng lượng lạ.",
+    "dac_diem": [
+      "Va chạm hủy diệt",
+      "Mang vật chất hoặc sinh vật lạ",
+      "Thay đổi khí hậu"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Armageddon",
+        "chi_tiet": "Thiên thạch đe dọa xóa sổ Trái Đất."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Thiên thạch mang virus hoặc năng lượng biến đổi."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Thiên thạch là tàu hoặc trứng của sinh vật ngoài hành tinh."
+      }
+    ],
+    "bien_the": "Có thể là thảm họa tự nhiên hoặc phương tiện xâm lược.",
+    "tags": [
+      "thien_thach",
+      "mat_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ky-bang-ha",
+    "ten": "Kỷ Băng Hà",
+    "ten_khac": [
+      "Ice Age",
+      "Đại Tuyết"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 96,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "fantasy"
+    ],
+    "mo_ta": "Thời kỳ lạnh giá bao trùm thế giới, đe dọa sự sống và buộc con người thích nghi hoặc diệt vong.",
+    "dac_diem": [
+      "Nhiệt độ giảm sâu",
+      "Tài nguyên khan hiếm",
+      "Sinh vật thích nghi hoặc chết"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Day After Tomorrow",
+        "chi_tiet": "Biến đổi khí hậu gây kỷ băng hà đột ngột."
+      },
+      {
+        "tac_pham": "Frostpunk",
+        "chi_tiet": "Kỷ băng hà buộc con người sống trong thành phố sưởi."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Mùa đông vĩnh cửu do lời nguyền gây ra."
+      }
+    ],
+    "bien_the": "Có thể là tự nhiên hoặc do phép thuật gây ra.",
+    "tags": [
+      "bang_ha",
+      "mat_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bao-ma-thuat",
+    "ten": "Bão Ma Thuật",
+    "ten_khac": [
+      "Magic Storm",
+      "Wild Magic Surge"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 97,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Đợt bùng phát ma thuật hỗn loạn, gây biến đổi sinh vật và môi trường. Thường là hậu quả của việc phá vỡ cân bằng phép thuật.",
+    "dac_diem": [
+      "Ma thuật mất kiểm soát",
+      "Biến đổi sinh vật",
+      "Thay đổi môi trường"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Wild Magic gây hiệu ứng ngẫu nhiên."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Bão ma thuật tạo ra quái vật và vùng đất kỳ dị."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Ma thuật hỗn loạn biến đổi vùng đất."
+      }
+    ],
+    "bien_the": "Có thể là thảm họa hoặc cơ hội để học ma thuật mới.",
+    "tags": [
+      "ma_thuat",
+      "hon_loan"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dem-dai-vo-tan",
+    "ten": "Đêm Dài Vô Tận",
+    "ten_khac": [
+      "Endless Night",
+      "Màn Đêm Vĩnh Cửu"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 98,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "mat_the"
+    ],
+    "mo_ta": "Mặt trời biến mất hoặc đêm kéo dài không dứt, khiến thế giới chìm trong bóng tối và lạnh giá.",
+    "dac_diem": [
+      "Mặt trời biến mất",
+      "Bóng tối bao trùm",
+      "Sinh vật bóng tối mạnh lên"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Norse",
+        "chi_tiet": "Mùa đông vĩnh cửu báo trước Ragnarök."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Chúa tể bóng tối che khuất mặt trời."
+      },
+      {
+        "tac_pham": "Kinh dị",
+        "chi_tiet": "Đêm không kết thúc là dấu hiệu tận thế."
+      }
+    ],
+    "bien_the": "Có thể là lời nguyền hoặc hiện tượng thiên văn.",
+    "tags": [
+      "dem",
+      "bong_toi",
+      "tan_the"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "nguoi-chet-troi-day",
+    "ten": "Người Chết Trỗi Dậy",
+    "ten_khac": [
+      "Rise of the Dead",
+      "Đại Dịch Xác Sống"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 99,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "mat_the",
+      "kinh_di"
+    ],
+    "mo_ta": "Sự kiện người chết hồi sinh hàng loạt và tấn công người sống, mở đầu bối cảnh sinh tồn.",
+    "dac_diem": [
+      "Người chết hồi sinh hàng loạt",
+      "Lây nhiễm nhanh",
+      "Sụp đổ trật tự xã hội"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Walking Dead",
+        "chi_tiet": "Đại dịch biến người chết thành xác sống."
+      },
+      {
+        "tac_pham": "World War Z",
+        "chi_tiet": "Xác sống lan rộng toàn cầu."
+      },
+      {
+        "tac_pham": "Nhiều phim kinh dị",
+        "chi_tiet": "Nghĩa địa bị nguyền rủa khiến người chết trỗi dậy."
+      }
+    ],
+    "bien_the": "Có thể do virus, phép thuật hoặc lời nguyền.",
+    "tags": [
+      "xac_song",
+      "mat_the"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ngay-phan-xet",
+    "ten": "Ngày Phán Xét",
+    "ten_khac": [
+      "Judgment Day",
+      "Ngày Tận Thế"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 100,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "kinh_di"
+    ],
+    "mo_ta": "Thời điểm cuối cùng khi mọi linh hồn bị phán xét và thế giới kết thúc hoặc được tái tạo.",
+    "dac_diem": [
+      "Phán xét linh hồn",
+      "Kết thúc thế giới cũ",
+      "Mở ra thế giới mới"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Kinh Thánh",
+        "chi_tiet": "Ngày phán xét cuối cùng của nhân loại."
+      },
+      {
+        "tac_pham": "Terminator",
+        "chi_tiet": "Judgment Day là ngày máy móc nổi loạn."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Các thần phán xét linh hồn trước khi tái tạo thế giới."
+      }
+    ],
+    "bien_the": "Có thể là sự kiện tôn giáo hoặc thảm họa công nghệ.",
+    "tags": [
+      "phan_xet",
+      "tan_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "khe-nut-khong-gian",
+    "ten": "Khe Nứt Không Gian",
+    "ten_khac": [
+      "Rift",
+      "Dimensional Tear"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 101,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Vết rách trong kết cấu không gian, nối các chiều hoặc thế giới khác nhau và để thế lực lạ xâm nhập.",
+    "dac_diem": [
+      "Nối các chiều không gian",
+      "Cho phép xâm nhập",
+      "Có thể lan rộng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Khe nứt cho quỷ tràn vào thế giới."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Vết rách không gian đe dọa nuốt chửng tàu vũ trụ."
+      },
+      {
+        "tac_pham": "Stranger Things",
+        "chi_tiet": "Khe nứt nối với chiều không gian khác."
+      }
+    ],
+    "bien_the": "Có thể do phép thuật, công nghệ hoặc tai nạn vũ trụ.",
+    "tags": [
+      "khe_nut",
+      "khong_gian"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "than-sup-do",
+    "ten": "Thần Sụp Đổ",
+    "ten_khac": [
+      "Fall of the Gods",
+      "Chư Thần Vẫn Lạc"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 102,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "mat_the"
+    ],
+    "mo_ta": "Sự kiện các thần linh chết hoặc mất quyền năng, để lại thế giới hỗn loạn cho người phàm.",
+    "dac_diem": [
+      "Thần linh chết hoặc biến mất",
+      "Mất trật tự vũ trụ",
+      "Người phàm phải tự đứng lên"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Cái chết của các thần mở ra kỷ nguyên anh hùng phàm trần."
+      },
+      {
+        "tac_pham": "God of War",
+        "chi_tiet": "Kratos tiêu diệt các thần Hy Lạp."
+      },
+      {
+        "tac_pham": "Huyền huyễn",
+        "chi_tiet": "Thần giới sụp đổ và di sản rơi xuống nhân gian."
+      }
+    ],
+    "bien_the": "Có thể là bi kịch hoặc cơ hội giải phóng.",
+    "tags": [
+      "than_linh",
+      "sup_do"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tham-hoa-hat-nhan",
+    "ten": "Thảm Họa Hạt Nhân",
+    "ten_khac": [
+      "Nuclear Catastrophe",
+      "Chiến Tranh Hạt Nhân"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 103,
+    "so_trong_nhom": 19,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Chiến tranh hạt nhân hoặc tai nạn phóng xạ tàn phá thế giới, tạo ra hoang mạc và sinh vật đột biến.",
+    "dac_diem": [
+      "Phóng xạ lan rộng",
+      "Tàn phá môi trường",
+      "Tạo sinh vật đột biến"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Fallout",
+        "chi_tiet": "Chiến tranh hạt nhân tạo ra hoang mạc phóng xạ."
+      },
+      {
+        "tac_pham": "Mad Max",
+        "chi_tiet": "Thế giới hậu hạt nhân khô cằn và bạo lực."
+      },
+      {
+        "tac_pham": "Metro 2033",
+        "chi_tiet": "Con người sống trong hầm trú ẩn sau thảm họa hạt nhân."
+      }
+    ],
+    "bien_the": "Có thể là tai nạn hoặc hành động cố ý.",
+    "tags": [
+      "hat_nhan",
+      "mat_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bien-doi-khi-hau",
+    "ten": "Biến Đổi Khí Hậu Cực Đoan",
+    "ten_khac": [
+      "Climate Collapse",
+      "Thảm Họa Khí Hậu"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 104,
+    "so_trong_nhom": 20,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Sự sụp đổ khí hậu toàn cầu do con người gây ra, dẫn tới thiên tai, khan hiếm và xung đột.",
+    "dac_diem": [
+      "Thiên tai cực đoan",
+      "Nước biển dâng",
+      "Khan hiếm lương thực và nước"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Day After Tomorrow",
+        "chi_tiet": "Biến đổi khí hậu gây thảm họa toàn cầu."
+      },
+      {
+        "tac_pham": "Interstellar",
+        "chi_tiet": "Trái Đất dần không còn phù hợp sự sống."
+      },
+      {
+        "tac_pham": "Nhiều sci-fi",
+        "chi_tiet": "Thế giới hậu khí hậu với thành phố ngầm."
+      }
+    ],
+    "bien_the": "Có thể là quá trình từ từ hoặc sụp đổ đột ngột.",
+    "tags": [
+      "khi_hau",
+      "mat_the"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "su-kien-thanh-tay",
+    "ten": "Sự Kiện Thanh Tẩy",
+    "ten_khac": [
+      "The Purge",
+      "Đại Thanh Trừng"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 105,
+    "so_trong_nhom": 21,
+    "the_loai": [
+      "mat_the",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Khoảng thời gian hoặc sự kiện được phép thanh trừng, tàn sát có tổ chức nhằm mục đích chính trị hoặc tôn giáo.",
+    "dac_diem": [
+      "Bạo lực được hợp thức hóa",
+      "Sàng lọc hoặc tiêu diệt nhóm người",
+      "Sụp đổ đạo đức"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Purge",
+        "chi_tiet": "Một đêm mỗi năm mọi tội ác được hợp pháp."
+      },
+      {
+        "tac_pham": "Nhiều dystopia",
+        "chi_tiet": "Chính quyền thanh trừng người bất đồng."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "AI quyết định loại bỏ nhóm người không phù hợp."
+      }
+    ],
+    "bien_the": "Có thể là chính sách nhà nước hoặc nghi lễ tôn giáo.",
+    "tags": [
+      "thanh_tay",
+      "dystopia"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tien-tri-ung-nghiem",
+    "ten": "Tiên Tri Ứng Nghiệm",
+    "ten_khac": [
+      "Prophecy Fulfilled",
+      "Lời Sấm Thành Hiện Thực"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 106,
+    "so_trong_nhom": 22,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Thời điểm lời tiên tri trở thành hiện thực, thường theo cách bất ngờ hoặc bi kịch do chính nỗ lực tránh né gây ra.",
+    "dac_diem": [
+      "Lời tiên tri thành hiện thực",
+      "Thường theo cách bất ngờ",
+      "Có thể do nỗ lực tránh né gây ra"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Oedipus Rex",
+        "chi_tiet": "Oedipus cố tránh lời sấm nhưng chính hành động ấy ứng nghiệm."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Lời tiên tri về người được chọn dần thành hiện thực."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Anh hùng hoàn thành sứ mệnh đã được báo trước."
+      }
+    ],
+    "bien_the": "Có thể là định mệnh không thể tránh hoặc sự thật chỉ đúng theo cách hiểu bất ngờ.",
+    "tags": [
+      "tien_tri",
+      "dinh_menh"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  }
+]

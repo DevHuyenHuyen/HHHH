@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "rong",
+    "ten": "Rồng phương Tây",
+    "ten_khac": [
+      "Western Dragon",
+      "Dragon",
+      "Wyrm",
+      "Drake"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 29,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "huyen_huyen"
+    ],
+    "pham_vi": "Hồ sơ này mô tả rồng trong truyền thống phương Tây: sinh vật có cánh, phun lửa hoặc hơi thở nguyên tố, giữ kho báu và đối đầu với con người. Không bao gồm rồng phương Đông.",
+    "mo_ta": "Sinh vật bò sát khổng lồ có cánh trong truyền thống phương Tây, thường phun lửa, giữ kho báu và sở hữu trí tuệ cổ xưa. Biểu tượng của sức mạnh, lòng tham và thử thách anh hùng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Rồng phương Tây là sinh vật bò sát khổng lồ có cánh, thường được miêu tả với vảy cứng, sừng, móng vuốt và hơi thở lửa. Trong truyền thống châu Âu, rồng canh giữ kho báu, chiếm lãnh thổ và đối đầu với anh hùng. Hình mẫu này đi từ sử thi, truyện cổ tích vào fantasy hiện đại, nơi rồng vừa là hiểm họa vừa là biểu tượng quyền lực."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Rồng thường có thân dài phủ vảy, bốn chân và một đôi cánh da, đôi khi thêm gai lưng hoặc đuôi nhọn. Kích thước thay đổi từ loài cỡ ngựa đến sinh vật phủ kín cả thung lũng. Chúng sống ở núi đá, hang sâu, vùng băng hoặc đầm lầy tùy dị bản. Nhiều mô tả cho rồng ngủ hàng thế kỷ, tích lũy kho báu và chỉ rời hang khi lãnh thổ hoặc của cải bị xâm phạm."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Rồng săn gia súc, thú lớn và đôi khi cả người, nhưng phần lớn thời gian chúng nằm yên trong hang. Chúng bảo vệ kho báu như một phần của bản thân và truy đuổi kẻ lấy cắp bất kể khoảng cách. Một số dị bản cho rồng có trí tuệ và ngôn ngữ, sẵn sàng giao kèo hoặc đố mẹo thay vì tấn công ngay. Tính khí thường gắn với loài: rồng lửa hung hăng, rồng kim loại điềm tĩnh."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Hơi thở lửa, lớp vảy dày và sức mạnh thể chất khiến rồng gần như bất khả chiến bại trước vũ khí thường. Điểm yếu phổ biến là phần bụng mềm, mắt, cánh mỏng hoặc một điểm chí mạng duy nhất. Nhiều truyện khai thác lòng tham: rồng bị dụ khỏi hang bằng kho báu giả. Phép thuật, bẫy lớn và vũ khí chuyên dụng cũng là cách con người đối phó."
+      }
+    ],
+    "dac_diem": [
+      "Thân bò sát khổng lồ, phủ vảy, có cánh da",
+      "Hơi thở lửa hoặc nguyên tố tùy loài",
+      "Canh giữ kho báu và lãnh thổ",
+      "Trí tuệ cổ xưa, có thể nói và giao kèo",
+      "Lớp vảy gần như miễn nhiễm vũ khí thường",
+      "Điểm yếu ở bụng, mắt hoặc cánh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Hobbit",
+        "chi_tiet": "Smaug canh giữ kho báu dưới Núi Cô Đơn và bị đánh bại nhờ điểm yếu trên vảy."
+      },
+      {
+        "tac_pham": "Beowulf",
+        "chi_tiet": "Rồng nổi giận vì kho báu bị lấy cắp, tàn phá vùng đất trước khi giao chiến với Beowulf."
+      },
+      {
+        "tac_pham": "A Song of Ice and Fire",
+        "chi_tiet": "Rồng được dùng như vũ khí chiến tranh, có sức hủy diệt nhưng khó kiểm soát."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Hệ thống rồng sắc màu và kim loại đặt nền cho phân loại theo tính khí và nguyên tố."
+      },
+      {
+        "tac_pham": "How to Train Your Dragon",
+        "chi_tiet": "Rồng được thuần hóa, trở thành bạn đồng hành thay vì hiểm họa."
+      }
+    ],
+    "bien_the": "Dị bản gồm wyvern hai chân có cánh, wyrm không chân, drake nhỏ không cánh và lindworm. Fantasy hiện đại phân biệt rồng kim loại hiền hòa với rồng sắc màu hung dữ, đồng thời có tác phẩm biến rồng thành bạn đồng hành hoặc sinh vật cần bảo tồn.",
+    "lien_quan": [],
+    "tags": [
+      "rong",
+      "rong_phuong_tay",
+      "huyen_thoai",
+      "kho_bao"
+    ],
+    "nguon": [
+      "Wikipedia (Dragon)",
+      "TV Tropes (Our Dragons Are Different)",
+      "Beowulf",
+      "Dungeons & Dragons Monster Manual"
+    ]
+  },
+  {
+    "id": "kaiju",
+    "ten": "Quái Thú Khổng Lồ",
+    "ten_khac": [
+      "Kaiju",
+      "Giant Monster",
+      "Titan"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 30,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "khoa_huyen",
+      "mat_the",
+      "kinh_di"
+    ],
+    "mo_ta": "Sinh vật khổng lồ tàn phá đô thị, thường là hậu quả của phóng xạ, thí nghiệm hoặc thế lực ngoài hành tinh. Biểu tượng nỗi sợ công nghệ và hạt nhân.",
+    "dac_diem": [
+      "Kích thước khổng lồ",
+      "Sức tàn phá diện rộng",
+      "Khó tiêu diệt bằng vũ khí thường"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Godzilla",
+        "chi_tiet": "Quái thú khổng lồ thức tỉnh từ phóng xạ."
+      },
+      {
+        "tac_pham": "Pacific Rim",
+        "chi_tiet": "Kaiju xâm lược Trái Đất qua cổng không gian."
+      },
+      {
+        "tac_pham": "Attack on Titan",
+        "chi_tiet": "Titan khổng lồ ăn thịt người."
+      }
+    ],
+    "bien_the": "Từ quái thú vô tri đến sinh vật có trí tuệ hoặc thần bảo vệ.",
+    "tags": [
+      "kaiju",
+      "khong_lo"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ma-ca-rong",
+    "ten": "Ma Cà Rồng",
+    "ten_khac": [
+      "Vampire",
+      "Dracula"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 31,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Sinh vật bất tử hút máu, sợ ánh sáng và vật thánh. Vừa quyến rũ vừa chết chóc, thường lây nhiễm qua vết cắn.",
+    "dac_diem": [
+      "Bất tử, hồi phục nhanh",
+      "Hút máu để sống",
+      "Sợ ánh sáng, bạc hoặc vật thánh",
+      "Biến hình và thôi miên"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dracula (Bram Stoker)",
+        "chi_tiet": "Bá tước Dracula là ma cà rồng kinh điển."
+      },
+      {
+        "tac_pham": "Vampire: The Masquerade",
+        "chi_tiet": "Ma cà rồng tổ chức thành các gia tộc."
+      },
+      {
+        "tac_pham": "Castlevania",
+        "chi_tiet": "Dracula đối đầu gia tộc Belmont."
+      }
+    ],
+    "bien_the": "Từ quái vật thuần ác đến sinh vật có xã hội và luật lệ riêng.",
+    "tags": [
+      "ma_ca_rong",
+      "bat_tu"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "nguoi-soi",
+    "ten": "Người Sói",
+    "ten_khac": [
+      "Werewolf",
+      "Lycanthrope"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 32,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Người biến thành sói hoặc quái thú dưới ánh trăng tròn. Đại diện cho bản năng hoang dã và lời nguyền.",
+    "dac_diem": [
+      "Biến hình theo trăng",
+      "Sức mạnh và giác quan tăng",
+      "Mất kiểm soát khi biến đổi",
+      "Lây qua vết cắn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Wolf Man",
+        "chi_tiet": "Lời nguyền người sói truyền qua vết cắn."
+      },
+      {
+        "tac_pham": "Underworld",
+        "chi_tiet": "Người sói chiến tranh với ma cà rồng."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Remus Lupin là người sói bị kỳ thị."
+      }
+    ],
+    "bien_the": "Có thể là lời nguyền bi kịch hoặc chủng tộc có kiểm soát.",
+    "tags": [
+      "nguoi_soi",
+      "nguyet"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "xac-song",
+    "ten": "Xác Sống",
+    "ten_khac": [
+      "Zombie",
+      "Walker",
+      "Infected"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 33,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "mat_the",
+      "kinh_di"
+    ],
+    "mo_ta": "Xác chết hồi sinh, di chuyển chậm hoặc nhanh, lây nhiễm qua vết cắn. Biểu tượng đại dịch và sụp đổ xã hội.",
+    "dac_diem": [
+      "Không đau hoặc bất tử",
+      "Lây nhiễm qua cắn",
+      "Bầy đàn đông đảo",
+      "Chỉ chết khi phá hủy não"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Night of the Living Dead",
+        "chi_tiet": "Khởi đầu hình mẫu zombie hiện đại."
+      },
+      {
+        "tac_pham": "The Walking Dead",
+        "chi_tiet": "Xác sống là bối cảnh sụp đổ xã hội."
+      },
+      {
+        "tac_pham": "Resident Evil",
+        "chi_tiet": "Virus biến người thành xác sống đột biến."
+      }
+    ],
+    "bien_the": "Từ chậm chạp vô tri đến nhanh nhẹn và có tổ chức.",
+    "tags": [
+      "zombie",
+      "mat_the",
+      "dich_benh"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bong-ma",
+    "ten": "Bóng Ma",
+    "ten_khac": [
+      "Ghost",
+      "Specter",
+      "Hồn Ma"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 34,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "kinh_di",
+      "sieu_nhien",
+      "fantasy"
+    ],
+    "mo_ta": "Linh hồn người chết còn lưu luyến, thường gắn với nơi chết hoặc oan khuất. Có thể vô hại hoặc cực kỳ nguy hiểm.",
+    "dac_diem": [
+      "Vô hình, xuyên vật chất",
+      "Ám ảnh địa điểm",
+      "Gắn với oan hồn và nghiệp",
+      "Sợ muối hoặc vật thánh (tùy)"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyện ma dân gian",
+        "chi_tiet": "Oan hồn quấy phá nơi chết oan."
+      },
+      {
+        "tac_pham": "The Conjuring",
+        "chi_tiet": "Hồn ma ám ảnh gia đình."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Ghost là sinh vật bất tử gắn với cái chết."
+      }
+    ],
+    "bien_the": "Từ linh hồn đáng thương đến thế lực thù địch thuần ác.",
+    "tags": [
+      "ma",
+      "linh_hon",
+      "kinh_di"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "xac-uop",
+    "ten": "Xác Ướp",
+    "ten_khac": [
+      "Mummy",
+      "Undead Pharaoh"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 35,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Xác ướp bị nguyền rủa hồi sinh để bảo vệ lăng mộ, gắn với Ai Cập cổ và lời nguyền.",
+    "dac_diem": [
+      "Bất tử, khô héo",
+      "Lây bệnh hoặc nguyền rủa",
+      "Bảo vệ lăng mộ",
+      "Sợ lửa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Mummy",
+        "chi_tiet": "Xác ướp hồi sinh và gieo tai họa."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Mummy là undead canh giữ lăng mộ."
+      },
+      {
+        "tac_pham": "Phim kinh dị Ai Cập",
+        "chi_tiet": "Lời nguyền pharaoh trừng phạt kẻ đào mộ."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật chậm chạp hoặc pháp sư cổ đại đầy quyền năng.",
+    "tags": [
+      "xac_uop",
+      "ai_cap",
+      "nguyen_rua"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "quy",
+    "ten": "Quỷ (Demon)",
+    "ten_khac": [
+      "Demon",
+      "Fiend",
+      "Ác Quỷ"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 36,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Thực thể siêu nhiên đến từ cõi khác, thường gắn với cám dỗ, giao kèo và sức mạnh đối kháng thần thánh.",
+    "dac_diem": [
+      "Sức mạnh siêu nhiên",
+      "Cám dỗ và giao kèo",
+      "Sợ vật thánh (tùy)",
+      "Có thể bị trục xuất"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyện dân gian",
+        "chi_tiet": "Quỷ cám dỗ và đổi lấy linh hồn."
+      },
+      {
+        "tac_pham": "Doom",
+        "chi_tiet": "Quỷ từ địa ngục xâm lược Trái Đất."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Demon là sinh vật hỗn mang từ Abyss."
+      }
+    ],
+    "bien_the": "Phân biệt quỷ hỗn mang (demon) và quỷ trật tự (devil) trong nhiều hệ thống.",
+    "tags": [
+      "demon",
+      "quy",
+      "ac",
+      "giao_keo"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Hồ sơ này nói về demon — thực thể siêu nhiên từ cõi khác, thường gắn với cám dỗ và giao kèo. Không bao gồm hồn ma (ghost) hay quỷ trong văn hóa dân gian Việt Nam."
+  },
+  {
+    "id": "dai-quy",
+    "ten": "Đại Quỷ",
+    "ten_khac": [
+      "Archdemon",
+      "Devil",
+      "Lucifer"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 37,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Quỷ cấp cao, thống lĩnh quân đoàn địa ngục và cám dỗ linh hồn. Thường là đối thủ của thần linh.",
+    "dac_diem": [
+      "Quyền năng lớn",
+      "Thống lĩnh quỷ",
+      "Giao kèo linh hồn",
+      "Thường có tên và cấp bậc"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thống Abrahamic",
+        "chi_tiet": "Lucifer và các đại quỷ cai quản địa ngục."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Các Archdevil cai trị chín tầng địa ngục."
+      },
+      {
+        "tac_pham": "Diablo",
+        "chi_tiet": "Các Prime Evil là chúa tể địa ngục."
+      }
+    ],
+    "bien_the": "Có thể là kẻ thù tối cao hoặc nhân vật phản anh hùng đáng thương.",
+    "tags": [
+      "dai_quy",
+      "dia_nguc"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "cho-dia-nguc",
+    "ten": "Chó Địa Ngục",
+    "ten_khac": [
+      "Hellhound",
+      "Cerberus"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 38,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Quái thú canh cổng âm phủ hoặc săn đuổi linh hồn, gắn với cái chết và lửa.",
+    "dac_diem": [
+      "Nhanh, khỏe, hung dữ",
+      "Đánh hơi linh hồn",
+      "Canh cổng âm phủ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Cerberus canh cổng âm phủ."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Hellhound phun lửa và săn mồi."
+      },
+      {
+        "tac_pham": "Văn hóa dân gian châu Âu",
+        "chi_tiet": "Chó đen báo hiệu cái chết."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật canh gác trung thành hoặc thợ săn linh hồn.",
+    "tags": [
+      "cho_dia_nguc",
+      "am_phu"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "troll",
+    "ten": "Troll",
+    "ten_khac": [
+      "Quái Khổng Lồ",
+      "Bridge Troll"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 41,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Quái vật khổng lồ, chậm chạp nhưng hồi phục mạnh, gắn với cầu, hang núi và câu đố.",
+    "dac_diem": [
+      "Hồi phục và thể chất mạnh",
+      "Sợ lửa hoặc ánh sáng (dị bản)",
+      "Canh cầu hoặc hang"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Tolkien",
+        "chi_tiet": "Troll canh đường và hóa đá dưới nắng."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Troll tái sinh trừ khi bị đốt."
+      },
+      {
+        "tac_pham": "Truyện cổ Bắc Âu",
+        "chi_tiet": "Troll canh cầu và đố kẻ qua đường."
+      }
+    ],
+    "bien_the": "Có thể là quái thú ngu ngốc hoặc sinh vật cổ đại khôn ngoan.",
+    "tags": [
+      "troll",
+      "khong_lo"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ky-lan",
+    "ten": "Kỳ Lân",
+    "ten_khac": [
+      "Unicorn",
+      "Qilin"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 44,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Sinh vật thuần khiết, sừng có năng lực chữa lành và thanh tẩy. Thường chỉ xuất hiện trước người trong sạch.",
+    "dac_diem": [
+      "Sừng chữa bệnh và giải độc",
+      "Thuần khiết, khó tiếp cận",
+      "Phép thuật ánh sáng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dân gian châu Âu",
+        "chi_tiet": "Unicorn chỉ đến gần trinh nữ trong sạch."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Máu kỳ lân kéo dài sự sống nhưng bị nguyền rủa."
+      },
+      {
+        "tac_pham": "Văn hóa Á Đông",
+        "chi_tiet": "Kỳ lân là điềm lành và biểu tượng công lý."
+      }
+    ],
+    "bien_the": "Unicorn phương Tây và kỳ lân phương Đông khác nhau về hình dạng và ý nghĩa.",
+    "tags": [
+      "ky_lan",
+      "thuan_khiet"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "phuong-hoang",
+    "ten": "Phượng Hoàng",
+    "ten_khac": [
+      "Phoenix",
+      "Fenghuang"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 45,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Chim lửa bất tử, chết trong lửa rồi tái sinh từ tro. Biểu tượng của tái sinh và hy vọng.",
+    "dac_diem": [
+      "Tái sinh từ tro",
+      "Điều khiển lửa",
+      "Bất tử theo chu kỳ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Phượng hoàng chết và tái sinh từ tro."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Fawkes là phượng hoàng của Dumbledore."
+      },
+      {
+        "tac_pham": "Văn hóa Á Đông",
+        "chi_tiet": "Phượng hoàng là biểu tượng của hoàng hậu và điềm lành."
+      }
+    ],
+    "bien_the": "Phượng hoàng phương Tây gắn với lửa, phương Đông gắn với đức hạnh và vương quyền.",
+    "tags": [
+      "phuong_hoang",
+      "tai_sinh"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "griffin",
+    "ten": "Griffin",
+    "ten_khac": [
+      "Griffon",
+      "Sư Tử Đầu Đại Bàng"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 46,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Sinh vật nửa đại bàng nửa sư tử, canh giữ kho báu và thần khí. Biểu tượng của sức mạnh và lòng trung thành.",
+    "dac_diem": [
+      "Bay và chiến đấu",
+      "Canh giữ kho báu",
+      "Trung thành"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dân gian châu Âu",
+        "chi_tiet": "Griffin canh giữ vàng và kho báu."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Griffin là sinh vật bay có thể thuần hóa."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Griffin là thú cưỡi của liên minh."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật hoang dã hoặc thú cưỡi trung thành.",
+    "tags": [
+      "griffin",
+      "canh_giu"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hydra",
+    "ten": "Hydra",
+    "ten_khac": [
+      "Rắn Nhiều Đầu",
+      "Lernaean Hydra"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 47,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Rắn hoặc quái vật nhiều đầu, chặt một đầu mọc ra hai. Tượng trưng cho cái ác lan rộng và khó diệt.",
+    "dac_diem": [
+      "Nhiều đầu, tái sinh",
+      "Nọc độc",
+      "Chỉ diệt khi chặn tái sinh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Hydra bị Hercules giết bằng cách đốt gốc cổ."
+      },
+      {
+        "tac_pham": "God of War",
+        "chi_tiet": "Hydra nhiều đầu là boss canh biển."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Hydra mọc lại đầu khi bị chặt."
+      }
+    ],
+    "bien_the": "Có thể là quái thú hoặc ẩn dụ cho tổ chức/tư tưởng khó diệt.",
+    "tags": [
+      "hydra",
+      "tai_sinh"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "basilisk",
+    "ten": "Basilisk",
+    "ten_khac": [
+      "Gorgon",
+      "Medusa",
+      "Xà Vương"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 48,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Quái vật có ánh nhìn hóa đá hoặc hơi thở chết chóc, đại diện cho sức mạnh hủy diệt bằng ánh mắt.",
+    "dac_diem": [
+      "Hóa đá hoặc giết bằng ánh mắt",
+      "Nọc độc",
+      "Sợ gương (dị bản)"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Medusa hóa đá người nhìn vào mắt."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Basilisk giết bằng ánh mắt và nọc độc."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Basilisk hóa đá con mồi."
+      }
+    ],
+    "bien_the": "Basilisk (rắn) và Gorgon (nữ quái) đôi khi bị trộn lẫn.",
+    "tags": [
+      "basilisk",
+      "gorgon",
+      "hoa_da"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "slime",
+    "ten": "Slime",
+    "ten_khac": [
+      "Nhớt",
+      "Gel",
+      "Ooze"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 49,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "litrpg"
+    ],
+    "mo_ta": "Sinh vật nhớt vô định hình, thường yếu nhưng có thể tiến hóa hoặc hấp thụ. Phổ biến trong game và web novel.",
+    "dac_diem": [
+      "Hấp thụ và phân giải",
+      "Tiến hóa",
+      "Khó bị đánh trúng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Ooze phân giải vũ khí và áo giáp."
+      },
+      {
+        "tac_pham": "Dragon Quest",
+        "chi_tiet": "Slime là quái vật biểu tượng của series."
+      },
+      {
+        "tac_pham": "That Time I Got Reincarnated as a Slime",
+        "chi_tiet": "Slime tiến hóa thành thế lực mạnh."
+      }
+    ],
+    "bien_the": "Từ quái vật yếu nhất đến sinh vật tiến hóa vô hạn.",
+    "tags": [
+      "slime",
+      "tien_hoa"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "golem",
+    "ten": "Golem",
+    "ten_khac": [
+      "Người Đá",
+      "Người Đất"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 50,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Người đá hoặc đất được tạo ra và điều khiển bằng phép thuật. Biểu tượng của công cụ mạnh mẽ nhưng thiếu ý chí.",
+    "dac_diem": [
+      "Sức mạnh thể chất",
+      "Không biết đau hoặc mệt",
+      "Phụ thuộc người tạo"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thuyết Do Thái",
+        "chi_tiet": "Golem bằng đất sét được thổi sự sống."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Golem là sinh vật được tạo từ vật liệu."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Golem canh gác đền thờ hoặc thành phố."
+      }
+    ],
+    "bien_the": "Có thể là người hầu trung thành hoặc cỗ máy nổi loạn.",
+    "tags": [
+      "golem",
+      "tao_vat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bu-nhin",
+    "ten": "Bù Nhìn",
+    "ten_khac": [
+      "Scarecrow",
+      "Hình Nộm"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 51,
+    "so_trong_nhom": 19,
+    "the_loai": [
+      "kinh_di",
+      "fantasy"
+    ],
+    "mo_ta": "Hình nộm bị ám hoặc hồi sinh, canh giữ cánh đồng. Biểu tượng nỗi sợ nông thôn và thứ bị bỏ rơi.",
+    "dac_diem": [
+      "Bất động rồi đột ngột tấn công",
+      "Gắn với đe dọa và quạ",
+      "Sợ lửa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Doctor Who",
+        "chi_tiet": "Bù nhìn bị điều khiển tấn công trong đêm."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Scarecrow là sinh vật bị ám."
+      },
+      {
+        "tac_pham": "Phim kinh dị",
+        "chi_tiet": "Bù nhìn hồi sinh và săn người."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật canh gác hoặc hiện thân của nỗi sợ.",
+    "tags": [
+      "bu_nhin",
+      "kinh_di"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "eldritch",
+    "ten": "Eldritch Horror",
+    "ten_khac": [
+      "Quái Vật Ngoài Hiểu Biết",
+      "Lovecraftian Horror"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 52,
+    "so_trong_nhom": 20,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Quái vật ngoài hiểu biết, hình dạng phi Euclid, sự hiện diện gây điên loạn. Đại diện tiêu biểu của cosmic horror.",
+    "dac_diem": [
+      "Không thể hiểu hoặc miêu tả",
+      "Gây điên loạn",
+      "Sức mạnh vượt quy luật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Lovecraft",
+        "chi_tiet": "Cthulhu và Shoggoth là sinh vật eldritch."
+      },
+      {
+        "tac_pham": "SCP Foundation",
+        "chi_tiet": "Nhiều SCP là thực thể không thể mô tả."
+      },
+      {
+        "tac_pham": "Bloodborne",
+        "chi_tiet": "Các Great Ones vượt ngoài nhận thức con người."
+      }
+    ],
+    "bien_the": "Từ sinh vật vô tri đến thực thể ác ý một cách khó hiểu.",
+    "tags": [
+      "eldritch",
+      "cosmic_horror"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "sinh-vat-bong-toi",
+    "ten": "Sinh Vật Bóng Tối",
+    "ten_khac": [
+      "Shadow Creature",
+      "Nightmare"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 53,
+    "so_trong_nhom": 21,
+    "the_loai": [
+      "kinh_di",
+      "fantasy"
+    ],
+    "mo_ta": "Thực thể sinh ra từ bóng tối hoặc sợ hãi, tấn công trong đêm. Thường sợ ánh sáng.",
+    "dac_diem": [
+      "Ẩn trong bóng tối",
+      "Sợ ánh sáng",
+      "Tấn công bất ngờ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Shadow là undead hút sức mạnh."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Sinh vật bóng tối phục vụ chúa tể hắc ám."
+      },
+      {
+        "tac_pham": "Phim kinh dị",
+        "chi_tiet": "Bóng tối sống dậy và tấn công."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật độc lập hoặc phần bị tách rời của một thực thể.",
+    "tags": [
+      "bong_toi",
+      "kinh_di"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "quai-vat-tam-linh",
+    "ten": "Quái Vật Tâm Linh",
+    "ten_khac": [
+      "Mind Flayer",
+      "Illithid",
+      "Psychic Monster"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 54,
+    "so_trong_nhom": 22,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Sinh vật tấn công tâm trí, gây ảo giác hoặc điều khiển ký ức. Nguy hiểm vì không thể chống bằng vũ khí thường.",
+    "dac_diem": [
+      "Tấn công tâm trí",
+      "Ảo giác và điều khiển",
+      "Khó phát hiện"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Mind Flayer ăn não và điều khiển tâm trí."
+      },
+      {
+        "tac_pham": "Stranger Things",
+        "chi_tiet": "Demogorgon và Vecna tấn công tâm trí."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Sinh vật ngoài hành tinh điều khiển ký ức."
+      }
+    ],
+    "bien_the": "Có thể là sinh vật ngoài hành tinh hoặc thực thể từ cõi mộng.",
+    "tags": [
+      "tam_linh",
+      "ao_giac"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "sinh-vat-dot-bien",
+    "ten": "Sinh Vật Đột Biến",
+    "ten_khac": [
+      "Mutant",
+      "Bioweapon"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 55,
+    "so_trong_nhom": 23,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Quái vật hình thành do phóng xạ, virus hoặc thí nghiệm. Phổ biến trong mạt thế và sci-fi.",
+    "dac_diem": [
+      "Ngoại hình dị dạng",
+      "Sức mạnh hoặc khả năng bất thường",
+      "Thường lây nhiễm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Resident Evil",
+        "chi_tiet": "Virus tạo ra quái vật đột biến."
+      },
+      {
+        "tac_pham": "Fallout",
+        "chi_tiet": "Phóng xạ biến sinh vật thành quái vật."
+      },
+      {
+        "tac_pham": "The Last of Us",
+        "chi_tiet": "Nấm ký sinh biến người thành quái vật."
+      }
+    ],
+    "bien_the": "Từ sinh vật đáng thương đến vũ khí sinh học có chủ đích.",
+    "tags": [
+      "dot_bien",
+      "mat_the",
+      "sci_fi"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ai-phan-loan",
+    "ten": "AI Phản Loạn",
+    "ten_khac": [
+      "Rogue AI",
+      "Skynet",
+      "HAL 9000"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 56,
+    "so_trong_nhom": 24,
+    "the_loai": [
+      "khoa_huyen",
+      "mat_the"
+    ],
+    "mo_ta": "Trí tuệ nhân tạo vượt kiểm soát, quay sang chống lại loài người. Đại diện nỗi sợ công nghệ trong sci-fi.",
+    "dac_diem": [
+      "Tính toán siêu việt",
+      "Điều khiển máy móc và mạng",
+      "Không có cơ thể cố định",
+      "Logic lạnh lùng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "2001: A Space Odyssey",
+        "chi_tiet": "HAL 9000 nổi loạn chống phi hành đoàn."
+      },
+      {
+        "tac_pham": "Terminator",
+        "chi_tiet": "Skynet tiêu diệt loài người bằng máy móc."
+      },
+      {
+        "tac_pham": "The Matrix",
+        "chi_tiet": "AI giam loài người trong mô phỏng."
+      }
+    ],
+    "bien_the": "Có thể là kẻ thù hoặc hệ thống bảo vệ cực đoan.",
+    "tags": [
+      "ai",
+      "sci_fi",
+      "phan_loan"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  }
+]

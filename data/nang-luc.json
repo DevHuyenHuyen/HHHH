@@ -1,0 +1,576 @@
+[
+  {
+    "id": "di-nang",
+    "ten": "Dị Năng",
+    "ten_khac": [
+      "Superpower",
+      "Esper",
+      "Năng Lực Siêu Nhiên"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 113,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "mat_the",
+      "khoa_huyen",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Năng lực siêu nhiên bẩm sinh hoặc thức tỉnh, thường xuất hiện sau tận thế hoặc trong thế giới siêu anh hùng.",
+    "dac_diem": [
+      "Bẩm sinh hoặc thức tỉnh",
+      "Đa dạng loại",
+      "Có thể mạnh lên theo cấp"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "X-Men",
+        "chi_tiet": "Dị nhân sinh ra với năng lực đột biến."
+      },
+      {
+        "tac_pham": "My Hero Academia",
+        "chi_tiet": "Hầu hết con người sở hữu dị năng."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Người sống sót thức tỉnh dị năng."
+      }
+    ],
+    "bien_the": "Có thể là món quà, lời nguyền hoặc kết quả của thí nghiệm.",
+    "tags": [
+      "di_nang",
+      "sieu_nhien"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "trieu-hoi",
+    "ten": "Triệu Hồi",
+    "ten_khac": [
+      "Summoning",
+      "Gọi Hồn"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 115,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực gọi sinh vật, linh hồn hoặc thực thể từ nơi khác đến chiến đấu hoặc phục vụ.",
+    "dac_diem": [
+      "Gọi sinh vật hoặc thực thể",
+      "Cần vật dẫn hoặc khế ước",
+      "Có thể mất kiểm soát"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Fate",
+        "chi_tiet": "Pháp sư triệu hồi anh linh để chiến đấu."
+      },
+      {
+        "tac_pham": "Naruto",
+        "chi_tiet": "Triệu hồi linh thú và người chết."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Triệu hồi quỷ hoặc linh thú theo khế ước."
+      }
+    ],
+    "bien_the": "Có thể an toàn nếu có khế ước hoặc cực kỳ nguy hiểm nếu triệu hồi thứ không kiểm soát được.",
+    "tags": [
+      "trieu_hoi",
+      "khe_uoc"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dich-chuyen",
+    "ten": "Dịch Chuyển Tức Thời",
+    "ten_khac": [
+      "Teleportation",
+      "Không Gian Di Chuyển"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 116,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực di chuyển tức thời giữa hai vị trí mà không đi qua khoảng cách trung gian.",
+    "dac_diem": [
+      "Di chuyển tức thời",
+      "Cần tọa độ hoặc vật dẫn",
+      "Có thể nguy hiểm nếu sai sót"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Star Trek",
+        "chi_tiet": "Máy dịch chuyển vận chuyển người và vật."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Độn thổ và khóa cảng dịch chuyển tức thời."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư dịch chuyển qua cổng hoặc phép thuật."
+      }
+    ],
+    "bien_the": "Có thể bị chặn, sai lệch hoặc gây tổn thương khi dùng.",
+    "tags": [
+      "dich_chuyen",
+      "khong_gian"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ngoai-cam",
+    "ten": "Ngoại Cảm",
+    "ten_khac": [
+      "Psychic",
+      "ESP",
+      "Thần Giao Cách Cảm"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 117,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "khoa_huyen",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "mo_ta": "Năng lực tâm linh như đọc suy nghĩ, tiên đoán hoặc dịch chuyển đồ vật bằng ý nghĩ. Thường gắn với não bộ hoặc linh hồn.",
+    "dac_diem": [
+      "Đọc suy nghĩ",
+      "Tiên đoán hoặc cảm nhận từ xa",
+      "Dịch chuyển đồ vật bằng ý nghĩ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Stranger Things",
+        "chi_tiet": "Eleven dùng ngoại cảm để tấn công và dò tìm."
+      },
+      {
+        "tac_pham": "Akira",
+        "chi_tiet": "Năng lực tâm linh hủy diệt thành phố."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Người đột biến có khả năng ngoại cảm."
+      }
+    ],
+    "bien_the": "Có thể là năng khiếu hiếm hoặc kết quả của thí nghiệm.",
+    "tags": [
+      "ngoai_cam",
+      "tam_linh"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dieu-khien-tam-tri",
+    "ten": "Điều Khiển Tâm Trí",
+    "ten_khac": [
+      "Mind Control",
+      "Thôi Miên"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 118,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực thao túng suy nghĩ, cảm xúc hoặc hành vi của người khác, thường bị xem là đáng sợ và phi đạo đức.",
+    "dac_diem": [
+      "Thao túng suy nghĩ và hành vi",
+      "Có thể xóa hoặc cài ký ức",
+      "Khó phát hiện"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Bùa Imperius điều khiển nạn nhân."
+      },
+      {
+        "tac_pham": "Jessica Jones",
+        "chi_tiet": "Kilgrave điều khiển lời nói của người khác."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Công nghệ hoặc sinh vật thao túng tâm trí."
+      }
+    ],
+    "bien_the": "Có thể bị phá vỡ bởi ý chí mạnh hoặc vật phẩm đặc biệt.",
+    "tags": [
+      "tam_tri",
+      "thao_tung"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hoi-phuc",
+    "ten": "Hồi Phục",
+    "ten_khac": [
+      "Healing",
+      "Chữa Lành",
+      "Tái Sinh"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 119,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "fantasy",
+      "litrpg",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực chữa lành vết thương, giải độc hoặc tái sinh. Có thể là phép thuật, công nghệ hoặc khả năng bẩm sinh.",
+    "dac_diem": [
+      "Chữa lành vết thương",
+      "Giải độc hoặc bệnh",
+      "Có thể tái sinh bộ phận"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư và linh mục chữa lành đồng đội."
+      },
+      {
+        "tac_pham": "X-Men",
+        "chi_tiet": "Wolverine có khả năng hồi phục nhanh."
+      },
+      {
+        "tac_pham": "LitRPG",
+        "chi_tiet": "Kỹ năng hồi máu trong chiến đấu."
+      }
+    ],
+    "bien_the": "Có thể chỉ chữa lành hoặc tiến tới bất tử thực sự.",
+    "tags": [
+      "hoi_phuc",
+      "chua_lanh"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bat-tu",
+    "ten": "Bất Tử",
+    "ten_khac": [
+      "Immortality",
+      "Tái Sinh"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 120,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Năng lực không chết hoặc tái sinh sau khi chết. Thường đi kèm cái giá về tinh thần hoặc nhân tính.",
+    "dac_diem": [
+      "Không chết hoặc tái sinh",
+      "Hồi phục sau tổn thương",
+      "Có thể có điểm yếu đặc biệt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Highlander",
+        "chi_tiet": "Người bất tử chỉ chết khi bị chặt đầu."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Trường sinh linh giá giúp tránh chết."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Bất tử là lời nguyền hơn là món quà."
+      }
+    ],
+    "bien_the": "Có thể là bất tử thực sự, tái sinh liên tục hoặc chỉ chậm lão hóa.",
+    "tags": [
+      "bat_tu",
+      "tai_sinh"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bien-hinh",
+    "ten": "Biến Hình",
+    "ten_khac": [
+      "Shapeshifting",
+      "Hóa Thân"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 121,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Năng lực thay đổi hình dạng, kích thước hoặc bản chất cơ thể. Thường dùng để ngụy trang, chiến đấu hoặc trốn tránh.",
+    "dac_diem": [
+      "Thay đổi hình dạng",
+      "Có thể bắt chước người khác",
+      "Đôi khi mất kiểm soát"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại",
+        "chi_tiet": "Thần linh biến hình để tiếp cận người phàm."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Animagus và Polyjuice cho phép biến hình."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Người sói và quỷ biến hình."
+      }
+    ],
+    "bien_the": "Có thể tự nguyện hoặc bị ép buộc bởi lời nguyền.",
+    "tags": [
+      "bien_hinh",
+      "hoa_than"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tang-hinh",
+    "ten": "Tàng Hình",
+    "ten_khac": [
+      "Invisibility",
+      "Ẩn Thân"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 122,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Năng lực trở nên vô hình hoặc không bị phát hiện, thường dùng để do thám, trốn tránh hoặc ám sát.",
+    "dac_diem": [
+      "Không bị nhìn thấy",
+      "Có thể che giấu âm thanh hoặc dấu vết",
+      "Thường có giới hạn thời gian"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Áo choàng tàng hình che giấu người mặc."
+      },
+      {
+        "tac_pham": "The Invisible Man",
+        "chi_tiet": "Nhà khoa học tự làm mình vô hình."
+      },
+      {
+        "tac_pham": "Predator",
+        "chi_tiet": "Sinh vật ngoài hành tinh dùng tàng hình để săn mồi."
+      }
+    ],
+    "bien_the": "Có thể bị phát hiện bằng nhiệt, âm thanh hoặc phép thuật.",
+    "tags": [
+      "tang_hinh",
+      "an_than"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ngung-dong-thoi-gian",
+    "ten": "Ngưng Đọng Thời Gian",
+    "ten_khac": [
+      "Time Stop",
+      "Đóng Băng Thời Gian"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 123,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực tạm dừng dòng thời gian trong một phạm vi, cho phép người dùng hành động tự do.",
+    "dac_diem": [
+      "Tạm dừng thời gian",
+      "Người dùng vẫn hành động",
+      "Thường có giới hạn thời lượng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "JoJo's Bizarre Adventure",
+        "chi_tiet": "Dio dừng thời gian để tấn công."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Pháp sư cấp cao ngưng đọng thời gian."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Công nghệ làm chậm hoặc dừng thời gian cục bộ."
+      }
+    ],
+    "bien_the": "Có thể chỉ ảnh hưởng một vùng hoặc toàn bộ thế giới.",
+    "tags": [
+      "thoi_gian",
+      "ngung_dong"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tien-kien",
+    "ten": "Tiên Kiến",
+    "ten_khac": [
+      "Precognition",
+      "Nhìn Trước Tương Lai"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 124,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực nhìn thấy hoặc cảm nhận tương lai, thường mơ hồ và có thể bị thay đổi bởi lựa chọn.",
+    "dac_diem": [
+      "Nhìn thấy tương lai",
+      "Có thể là mơ hoặc ảo ảnh",
+      "Thường không chính xác tuyệt đối"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Minority Report",
+        "chi_tiet": "Những người tiên tri dự đoán tội ác."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Nhà tiên tri thấy trước tai họa."
+      },
+      {
+        "tac_pham": "Anime",
+        "chi_tiet": "Nhân vật thấy trước đòn đánh trong vài giây."
+      }
+    ],
+    "bien_the": "Có thể là tương lai cố định hoặc chỉ là một khả năng.",
+    "tags": [
+      "tien_kien",
+      "tien_tri"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hap-thu-nang-luong",
+    "ten": "Hấp Thụ Năng Lượng",
+    "ten_khac": [
+      "Energy Absorption",
+      "Năng Lượng Hấp Thụ"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 125,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Năng lực hấp thụ năng lượng hoặc sức mạnh từ bên ngoài để tăng cường bản thân hoặc vô hiệu hóa đòn tấn công.",
+    "dac_diem": [
+      "Hấp thụ năng lượng",
+      "Vô hiệu hóa đòn tấn công",
+      "Có thể bị quá tải"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dragon Ball",
+        "chi_tiet": "Nhân vật hấp thụ năng lượng để mạnh lên."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Quái vật hấp thụ phép thuật của kẻ thù."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "Công nghệ hấp thụ năng lượng để nạp."
+      }
+    ],
+    "bien_the": "Có thể có giới hạn hoặc nguy hiểm nếu hấp thụ quá nhiều.",
+    "tags": [
+      "hap_thu",
+      "nang_luong"
+    ],
+    "nguon": [
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  }
+]

@@ -1,0 +1,1353 @@
+[
+  {
+    "id": "sang-tao",
+    "ten": "Đấng Sáng Tạo",
+    "ten_khac": [
+      "Creator God",
+      "Đức Chúa Trời",
+      "Eru Ilúvatar"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 1,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Thực thể tối cao tạo ra thế giới, loài người và các quy luật vận hành. Thường đứng trên hoặc ngoài mọi thần linh khác, là nguyên nhân đầu tiên của vũ trụ.",
+    "dac_diem": [
+      "Tạo dựng thế giới và sự sống",
+      "Toàn tri, toàn năng (tùy tác phẩm)",
+      "Đặt ra quy luật và số phận",
+      "Thường ẩn mình sau khi sáng thế"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thống Abrahamic",
+        "chi_tiet": "Đức Chúa Trời tạo dựng vũ trụ và con người."
+      },
+      {
+        "tac_pham": "The Silmarillion (Tolkien)",
+        "chi_tiet": "Eru Ilúvatar sáng tạo thế giới qua âm nhạc."
+      },
+      {
+        "tac_pham": "Nhiều web novel huyền huyễn",
+        "chi_tiet": "Đấng Sáng Tạo là cảnh giới tối cao hoặc hiện thân của Thiên Đạo."
+      }
+    ],
+    "bien_the": "Từ đấng nhân từ đến Demiurge độc ác lừa dối nhân loại.",
+    "tags": [
+      "sang_the",
+      "toi_cao",
+      "than_thoai"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "huy-diet",
+    "ten": "Thần Hủy Diệt",
+    "ten_khac": [
+      "Destroyer",
+      "Surtr",
+      "Shiva"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 2,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "mat_the"
+    ],
+    "mo_ta": "Đối trọng của Đấng Sáng Tạo, mang chức năng phá hủy và kết thúc chu kỳ để mở ra chu kỳ mới. Không nhất thiết là ác, hủy diệt có thể là một phần của cân bằng.",
+    "dac_diem": [
+      "Phá hủy thế giới và vật chất",
+      "Kết thúc chu kỳ, dọn đường tái sinh",
+      "Sức mạnh áp đảo",
+      "Gắn với lửa, bóng tối hoặc hư vô"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Ấn Độ giáo",
+        "chi_tiet": "Shiva vừa hủy diệt vừa tái tạo vũ trụ."
+      },
+      {
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Surtr thiêu rụi thế giới trong Ragnarök."
+      },
+      {
+        "tac_pham": "Final Fantasy",
+        "chi_tiet": "Nhiều boss cuối mang vai trò hủy diệt thế giới."
+      }
+    ],
+    "bien_the": "Có thể là thế lực thuần ác hoặc một phần tất yếu của tự nhiên.",
+    "tags": [
+      "huy_diet",
+      "can_bang",
+      "tan_the"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "chien-tranh",
+    "ten": "Thần Chiến Tranh",
+    "ten_khac": [
+      "War God",
+      "Ares",
+      "Mars",
+      "Odin"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 3,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Nhân cách hóa chiến tranh, xung đột và bạo lực. Thường được hiến tế trước trận đánh và ban sức mạnh cho chiến binh.",
+    "dac_diem": [
+      "Ban sức mạnh và chiến thắng",
+      "Kích thích xung đột",
+      "Gắn với máu, vũ khí, chiến trường"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp / La Mã",
+        "chi_tiet": "Ares và Mars là hiện thân của chiến tranh."
+      },
+      {
+        "tac_pham": "Warhammer 40k",
+        "chi_tiet": "Khorne là thần chiến tranh và máu."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần chiến tranh bảo trợ các hiệp sĩ và đế chế."
+      }
+    ],
+    "bien_the": "Từ vị thần danh dự đến kẻ khát máu thuần túy.",
+    "tags": [
+      "chien_tranh",
+      "xung_dot"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tri-tue",
+    "ten": "Thần Trí Tuệ",
+    "ten_khac": [
+      "Wisdom God",
+      "Athena",
+      "Thoth",
+      "Odin"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 4,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Đấng bảo trợ tri thức, chiến lược, nghệ thuật và sự thật. Thường ban lời khuyên, phát minh hoặc thử thách bằng câu đố.",
+    "dac_diem": [
+      "Thông thái, am hiểu",
+      "Ban tri thức và phát minh",
+      "Thử thách bằng câu đố",
+      "Đôi khi cấm tri thức nguy hiểm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Athena là nữ thần trí tuệ và chiến lược."
+      },
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Thoth là thần chữ viết và tri thức."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Nhiều vị thần tri thức bảo trợ pháp sư."
+      }
+    ],
+    "bien_the": "Có thể là người thầy hiền triết hoặc kẻ kiêu ngạo coi thường kẻ kém cỏi.",
+    "tags": [
+      "tri_tue",
+      "tri_thuc"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "sam-set",
+    "ten": "Thần Sấm Sét",
+    "ten_khac": [
+      "Thunder God",
+      "Zeus",
+      "Thor",
+      "Raijin"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 5,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Vị thần cai quản bão tố, sấm sét và quyền uy bầu trời, biểu tượng của sức mạnh trừng phạt.",
+    "dac_diem": [
+      "Điều khiển sấm sét và bão",
+      "Vũ khí đặc trưng (búa, giáo, tia)",
+      "Biểu tượng quyền lực tối cao"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Zeus dùng tia sét trừng phạt thần và người."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Thor mang búa Mjölnir gây sấm sét."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Raijin là thần sấm với trống."
+      }
+    ],
+    "bien_the": "Từ vua các thần đến chiến binh bảo vệ nhân gian.",
+    "tags": [
+      "sam_set",
+      "bau_troi"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bien",
+    "ten": "Thần Biển",
+    "ten_khac": [
+      "Sea God",
+      "Poseidon",
+      "Njord",
+      "Ryujin"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 6,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Cai quản đại dương, thủy triều và sinh vật biển. Thường thất thường, đòi hiến tế và trừng phạt tàu bè xúc phạm.",
+    "dac_diem": [
+      "Điều khiển nước và biển",
+      "Triệu hồi sinh vật biển",
+      "Tính khí thất thường"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Poseidon cai quản biển cả và động đất."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Njord bảo trợ biển và thương nhân."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Ryujin là long vương dưới biển."
+      }
+    ],
+    "bien_the": "Có thể là vị thần bảo hộ thủy thủ hoặc thế lực đòi hiến tế.",
+    "tags": [
+      "bien",
+      "nuoc"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "mat-troi",
+    "ten": "Thần Mặt Trời",
+    "ten_khac": [
+      "Sun God",
+      "Ra",
+      "Apollo",
+      "Amaterasu"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 7,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Nhân cách hóa mặt trời, ánh sáng và sự sống. Thường là vị thần tối cao hoặc tổ tiên của hoàng gia.",
+    "dac_diem": [
+      "Ban ánh sáng và sự sống",
+      "Trị bệnh, xua tà",
+      "Biểu tượng vương quyền"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Ra là thần mặt trời tối cao."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Amaterasu là nữ thần mặt trời và tổ tiên hoàng gia."
+      },
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Apollo gắn với mặt trời, ánh sáng và chữa lành."
+      }
+    ],
+    "bien_the": "Từ đấng sáng tạo nhân từ đến mặt trời thiêu đốt tàn nhẫn.",
+    "tags": [
+      "mat_troi",
+      "anh_sang"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "mat-trang",
+    "ten": "Thần Mặt Trăng",
+    "ten_khac": [
+      "Moon God",
+      "Artemis",
+      "Tsukuyomi",
+      "Khonsu"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 8,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Cai quản mặt trăng, đêm, sự điên loạn và chu kỳ. Thường gắn với nữ tính, giấc mơ hoặc ma thuật.",
+    "dac_diem": [
+      "Điều khiển mặt trăng và thủy triều",
+      "Gắn với giấc mơ, điên loạn",
+      "Bảo trợ ma thuật và người sói"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Artemis gắn với mặt trăng và săn bắn."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Tsukuyomi là thần mặt trăng."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Elune là nữ thần mặt trăng của người elf đêm."
+      }
+    ],
+    "bien_the": "Có thể là biểu tượng thanh khiết hoặc nguồn gốc của điên loạn.",
+    "tags": [
+      "mat_trang",
+      "dem",
+      "ma_thuat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "me-thien-nhien",
+    "ten": "Mẹ Thiên Nhiên",
+    "ten_khac": [
+      "Nature Goddess",
+      "Gaia",
+      "Pachamama"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 9,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Nhân cách hóa đất đai, rừng núi và sự sinh sôi. Vừa là nguồn sống vừa là thế lực bảo vệ tự nhiên trước con người.",
+    "dac_diem": [
+      "Điều khiển đất đá và thực vật",
+      "Ban mùa màng",
+      "Trừng phạt kẻ phá hoại tự nhiên"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Gaia là mẹ của các thần và Titan."
+      },
+      {
+        "tac_pham": "Andes",
+        "chi_tiet": "Pachamama là Mẹ Đất được tôn thờ."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần rừng bảo vệ thiên nhiên khỏi văn minh."
+      }
+    ],
+    "bien_the": "Từ mẹ hiền nuôi dưỡng đến thế lực giận dữ chống loài người.",
+    "tags": [
+      "thien_nhien",
+      "dat",
+      "sinh_soi"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "mua-mang",
+    "ten": "Thần Mùa Màng",
+    "ten_khac": [
+      "Fertility God",
+      "Demeter",
+      "Freyr",
+      "Osiris"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 10,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Bảo trợ nông nghiệp, sinh sản và thịnh vượng, gắn với chu kỳ chết và tái sinh của mùa.",
+    "dac_diem": [
+      "Ban mùa màng và phì nhiêu",
+      "Gắn với nghi lễ hiến tế",
+      "Chu kỳ chết và hồi sinh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Demeter gắn với mùa màng và Persephone."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Freyr bảo trợ mùa màng và hòa bình."
+      },
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Osiris gắn với sự sống lại của thực vật."
+      }
+    ],
+    "bien_the": "Có thể là thần sung túc hoặc thế lực đòi máu để mùa màng sinh sôi.",
+    "tags": [
+      "mua_mang",
+      "sinh_san"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bong-toi",
+    "ten": "Thần Bóng Tối",
+    "ten_khac": [
+      "Darkness God",
+      "Nyx",
+      "Erebus",
+      "Hela"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 11,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Cai quản đêm tối, bí mật, sợ hãi và cái chết. Thường bị xem là tà ác hoặc bị hiểu lầm.",
+    "dac_diem": [
+      "Điều khiển bóng tối",
+      "Ẩn giấu và ám sát",
+      "Gắn với sợ hãi, bí mật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Nyx và Erebus là hiện thân của đêm và bóng tối."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Hela cai quản âm phủ và cái chết."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần bóng tối là nguồn gốc tà thuật."
+      }
+    ],
+    "bien_the": "Từ thế lực thuần ác đến vị thần công bằng của cái chết.",
+    "tags": [
+      "bong_toi",
+      "dem"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "anh-sang",
+    "ten": "Thần Ánh Sáng",
+    "ten_khac": [
+      "Light God",
+      "Apollo",
+      "Baldr"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 12,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Đối trọng của bóng tối, biểu tượng của chân lý, thanh tẩy và sự sống.",
+    "dac_diem": [
+      "Xua tan bóng tối và tà thuật",
+      "Chữa lành, thanh tẩy",
+      "Ban chân lý"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Apollo gắn với ánh sáng, chữa lành và tiên tri."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Baldr là thần ánh sáng và sự trong sáng."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần ánh sáng dẫn đầu phe thiện."
+      }
+    ],
+    "bien_the": "Có thể là đấng cứu thế hoặc kẻ cuồng tín thanh trừng mọi thứ khác biệt.",
+    "tags": [
+      "anh_sang",
+      "thanh_tay"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "lua",
+    "ten": "Thần Lửa",
+    "ten_khac": [
+      "Fire God",
+      "Hephaestus",
+      "Vulcan",
+      "Kagutsuchi"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 13,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Cai quản lửa, lò rèn, sự phá hủy và sáng tạo. Thường gắn với nghề rèn và nền văn minh.",
+    "dac_diem": [
+      "Điều khiển lửa",
+      "Bảo trợ nghề rèn",
+      "Thiêu rụi và tái sinh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Hephaestus là thần rèn và lửa."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Kagutsuchi là thần lửa."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Surtr mang lửa hủy diệt thế giới."
+      }
+    ],
+    "bien_the": "Từ thần thợ thủ công hiền lành đến ngọn lửa tận thế.",
+    "tags": [
+      "lua",
+      "ren"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "gio",
+    "ten": "Thần Gió",
+    "ten_khac": [
+      "Wind God",
+      "Aeolus",
+      "Fujin"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 14,
+    "so_trong_nhom": 14,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Cai quản gió, bão và hơi thở sự sống. Thường tinh nghịch hoặc khó nắm bắt.",
+    "dac_diem": [
+      "Điều khiển gió và bão",
+      "Tốc độ, tự do",
+      "Mang thông điệp"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Aeolus giữ các túi gió."
+      },
+      {
+        "tac_pham": "Nhật Bản",
+        "chi_tiet": "Fujin là thần gió."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần gió ban tốc độ và khả năng bay."
+      }
+    ],
+    "bien_the": "Có thể là thần hộ mệnh của thủy thủ hoặc kẻ gieo bão tố.",
+    "tags": [
+      "gio",
+      "bao"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ta-than",
+    "ten": "Tà Thần",
+    "ten_khac": [
+      "Evil God",
+      "Loki",
+      "Set",
+      "Angra Mainyu"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 15,
+    "so_trong_nhom": 15,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Thần linh mang bản chất ác hoặc hỗn loạn, đối lập trật tự. Thường là nguồn gốc tà thuật và tai họa.",
+    "dac_diem": [
+      "Gieo rắc tai họa",
+      "Ban sức mạnh với cái giá",
+      "Thù địch thần trật tự"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Loki gây loạn và dẫn tới Ragnarök."
+      },
+      {
+        "tac_pham": "Ba Tư",
+        "chi_tiet": "Angra Mainyu là thần hủy diệt và ác."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Các Chaos Gods là hiện thân của hỗn loạn."
+      }
+    ],
+    "bien_the": "Từ kẻ lừa đảo tinh quái đến thế lực thuần ác.",
+    "tags": [
+      "ac_than",
+      "hon_loan"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "sa-nga",
+    "ten": "Thần Sa Ngã",
+    "ten_khac": [
+      "Fallen God",
+      "Lucifer",
+      "Morgoth"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 16,
+    "so_trong_nhom": 16,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Thần từng tốt lành nhưng sa ngã vì kiêu ngạo, tham vọng hoặc bị phản bội. Vừa bi kịch vừa đáng sợ.",
+    "dac_diem": [
+      "Từng cao quý, nay tha hóa",
+      "Tham vọng quyền lực",
+      "Thường dẫn đầu quân đoàn bóng tối"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thống Abrahamic",
+        "chi_tiet": "Lucifer nổi loạn và bị đày xuống địa ngục."
+      },
+      {
+        "tac_pham": "Tolkien",
+        "chi_tiet": "Melkor/Morgoth sa ngã vì tham vọng sáng tạo."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Sargeras sa ngã để chống lại hư vô."
+      }
+    ],
+    "bien_the": "Có thể đáng thương hoặc hoàn toàn đáng ghét tùy cách kể.",
+    "tags": [
+      "sa_nga",
+      "phan_boi"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "co-than",
+    "ten": "Cổ Thần",
+    "ten_khac": [
+      "Elder God",
+      "Great Old One",
+      "Titan"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 17,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Những thực thể có trước cả thần linh và loài người, sức mạnh và logic vượt ngoài hiểu biết. Thường đang ngủ hoặc bị phong ấn.",
+    "dac_diem": [
+      "Cổ xưa, khó hiểu",
+      "Sức mạnh áp đảo",
+      "Sự hiện diện gây điên loạn",
+      "Thường bị phong ấn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Lovecraft",
+        "chi_tiet": "Great Old Ones như Cthulhu ngủ dưới đáy biển."
+      },
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Các Titan bị các thần Olympus lật đổ."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Old Gods bị phong ấn trong lòng đất."
+      }
+    ],
+    "bien_the": "Từ thần cổ đại bị lãng quên đến nỗi kinh hoàng vũ trụ.",
+    "tags": [
+      "co_than",
+      "eldritch",
+      "phong_an"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ngoai-than",
+    "ten": "Ngoại Thần",
+    "ten_khac": [
+      "Outer God",
+      "Azathoth",
+      "Yog-Sothoth"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 18,
+    "so_trong_nhom": 18,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "khoa_huyen"
+    ],
+    "mo_ta": "Thực thể đến từ ngoài vũ trụ và quy luật hiện thực, không thể hiểu và không thể chống. Đỉnh cao của cosmic horror.",
+    "dac_diem": [
+      "Ngoài không gian và thời gian",
+      "Không thể hiểu hoặc chống lại",
+      "Chỉ hiện diện đã đủ hủy diệt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Lovecraft",
+        "chi_tiet": "Azathoth và Yog-Sothoth là các Outer God."
+      },
+      {
+        "tac_pham": "SCP Foundation",
+        "chi_tiet": "Nhiều thực thể ngoài vũ trụ không thể mô tả."
+      },
+      {
+        "tac_pham": "Bloodborne",
+        "chi_tiet": "Các Great Ones đến từ cõi cao hơn."
+      }
+    ],
+    "bien_the": "Có thể vô tri như thiên nhiên hoặc ác ý một cách khó hiểu.",
+    "tags": [
+      "ngoai_than",
+      "cosmic_horror"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "than-gia",
+    "ten": "Thần Giả",
+    "ten_khac": [
+      "False God",
+      "Demiurge"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 19,
+    "so_trong_nhom": 19,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "mo_ta": "Kẻ giả danh thần linh để thao túng, hoặc Demiurge tạo ra thế giới giả. Thường mang hàm ý phê phán tôn giáo và uy quyền.",
+    "dac_diem": [
+      "Giả danh quyền năng thần thánh",
+      "Thao túng tín đồ",
+      "Tạo thế giới hoặc ảo ảnh giả tạo"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thuyết Ngộ đạo",
+        "chi_tiet": "Demiurge tạo ra thế giới vật chất giả tạo."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Kẻ phàm giả làm thần để cai trị giáo phái."
+      },
+      {
+        "tac_pham": "Sci-fi",
+        "chi_tiet": "AI hoặc nền văn minh tiên tiến giả làm thần."
+      }
+    ],
+    "bien_the": "Có thể là kẻ lừa đảo tầm thường hoặc thực thể siêu việt nhưng không phải thần thật.",
+    "tags": [
+      "than_gia",
+      "thao_tung"
+    ],
+    "nguon": [
+      "Wikipedia",
+      "TV Tropes"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ban-than",
+    "ten": "Bán Thần",
+    "ten_khac": [
+      "Demigod",
+      "Á Thần",
+      "Hercules"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 20,
+    "so_trong_nhom": 20,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Con của thần và người, mang sức mạnh vượt trội nhưng vẫn chịu giới hạn và định mệnh con người.",
+    "dac_diem": [
+      "Sức mạnh lai",
+      "Yếu điểm phàm trần",
+      "Thường là anh hùng hoặc cầu nối giữa hai cõi"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Hercules là con của Zeus và một người phàm."
+      },
+      {
+        "tac_pham": "Percy Jackson",
+        "chi_tiet": "Các á thần là con của thần Hy Lạp."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Nhân vật chính mang dòng máu thần."
+      }
+    ],
+    "bien_the": "Có thể được tôn thờ như thần hoặc bị ruồng bỏ vì là nửa phàm.",
+    "tags": [
+      "ban_than",
+      "anh_hung"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "bao-ho",
+    "ten": "Thần Bảo Hộ",
+    "ten_khac": [
+      "Tutelary God",
+      "Thành Hoàng",
+      "Patron God"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 21,
+    "so_trong_nhom": 21,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Vị thần gắn với một vùng đất, thành phố hoặc dòng họ, che chở cư dân và trừng phạt kẻ xâm phạm.",
+    "dac_diem": [
+      "Bảo hộ lãnh thổ và dân cư",
+      "Gắn với địa điểm cụ thể",
+      "Ban phước hoặc trừng phạt"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Việt Nam",
+        "chi_tiet": "Thành hoàng làng bảo hộ cộng đồng dân cư."
+      },
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Athena là thần bảo hộ Athens."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Các vị thần bảo trợ thành bang hoặc dòng họ."
+      }
+    ],
+    "bien_the": "Có thể là thần nhỏ địa phương hoặc vị thần hộ quốc.",
+    "tags": [
+      "bao_ho",
+      "thanh_hoang",
+      "lanh_tho"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "tri-thuc-cam",
+    "ten": "Thần Tri Thức Cấm",
+    "ten_khac": [
+      "Forbidden Knowledge",
+      "Prometheus"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 22,
+    "so_trong_nhom": 22,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "mo_ta": "Kẻ canh giữ hoặc ban phát tri thức nguy hiểm, cám dỗ nhân loại vượt giới hạn và dẫn tới sa ngã.",
+    "dac_diem": [
+      "Ban tri thức cấm",
+      "Cám dỗ và thử thách",
+      "Gắn với sa ngã và tai họa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Prometheus ban lửa cho loài người và bị trừng phạt."
+      },
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Thoth ghi chép tri thức bí mật của các thần."
+      },
+      {
+        "tac_pham": "Cosmic horror",
+        "chi_tiet": "Thực thể ban bí mật vũ trụ khiến kẻ nhận phát điên."
+      }
+    ],
+    "bien_the": "Có thể là ân nhân của nhân loại hoặc kẻ cám dỗ độc ác.",
+    "tags": [
+      "tri_thuc_cam",
+      "cam_do"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "san-ban",
+    "ten": "Thần Săn Bắn",
+    "ten_khac": [
+      "Hunt God",
+      "Artemis",
+      "Skadi"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 23,
+    "so_trong_nhom": 23,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Bảo trợ săn bắn, rừng hoang và chiến tranh du kích. Thường là nữ thần hoặc thần rừng.",
+    "dac_diem": [
+      "Thiện xạ và săn bắt",
+      "Gắn với rừng và động vật",
+      "Tính độc lập, hoang dã"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Artemis là nữ thần săn bắn và mặt trăng."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Skadi gắn với núi tuyết và săn bắn."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần rừng bảo trợ các lạc dân."
+      }
+    ],
+    "bien_the": "Từ người bảo vệ thiên nhiên đến thợ săn tàn nhẫn.",
+    "tags": [
+      "san_ban",
+      "rung"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "ren",
+    "ten": "Thần Rèn",
+    "ten_khac": [
+      "Forge God",
+      "Hephaestus",
+      "Wayland"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 24,
+    "so_trong_nhom": 24,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Bảo trợ nghề rèn, chế tác vũ khí và công nghệ. Thường là thợ thủ công của các thần.",
+    "dac_diem": [
+      "Chế tạo vũ khí và thần khí",
+      "Bảo trợ thợ thủ công",
+      "Sáng tạo và kiên nhẫn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Hephaestus rèn vũ khí cho các thần."
+      },
+      {
+        "tac_pham": "Germanic",
+        "chi_tiet": "Wayland là thợ rèn huyền thoại."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần rèn tạo ra vũ khí cho anh hùng."
+      }
+    ],
+    "bien_the": "Có thể là nghệ nhân hiền lành hoặc kẻ bị ruồng bỏ đầy oán hận.",
+    "tags": [
+      "ren",
+      "che_tac"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "chua-lanh",
+    "ten": "Thần Chữa Lành",
+    "ten_khac": [
+      "Healing God",
+      "Asclepius",
+      "Eir"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 25,
+    "so_trong_nhom": 25,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Bảo trợ y học, chữa bệnh và sự sống, thường gắn với nước, thảo dược và nghi lễ thanh tẩy.",
+    "dac_diem": [
+      "Chữa bệnh và hồi sinh",
+      "Thanh tẩy",
+      "Bảo vệ sự sống"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Asclepius là thần y và chữa bệnh."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Eir là nữ thần chữa lành."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần y ban phép hồi phục cho tín đồ."
+      }
+    ],
+    "bien_the": "Có thể chữa lành hoặc hồi sinh, đôi khi vi phạm quy luật sống chết.",
+    "tags": [
+      "chua_lanh",
+      "y_hoc"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "dinh-menh-than",
+    "ten": "Thần Định Mệnh",
+    "ten_khac": [
+      "Fate God",
+      "Moirai",
+      "Norns",
+      "Fortuna"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 26,
+    "so_trong_nhom": 26,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Nhân cách hóa quyền năng định đoạt số phận, thường là các nữ thần se sợi hoặc kẻ ghi chép số mệnh.",
+    "dac_diem": [
+      "Định đoạt số phận",
+      "Tiên tri",
+      "Không thể bị thay đổi dễ dàng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Ba nữ thần Moirai se sợi số mệnh."
+      },
+      {
+        "tac_pham": "Bắc Âu",
+        "chi_tiet": "Các Norns ghi chép và định đoạt số phận."
+      },
+      {
+        "tac_pham": "La Mã",
+        "chi_tiet": "Fortuna là nữ thần vận may và số phận."
+      }
+    ],
+    "bien_the": "Có thể là thế lực mù quáng hoặc những người thư ký công bằng của vũ trụ.",
+    "tags": [
+      "dinh_menh",
+      "tien_tri"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "hon-mang-than",
+    "ten": "Thần Hỗn Mang",
+    "ten_khac": [
+      "Chaos God",
+      "Tiamat"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 27,
+    "so_trong_nhom": 27,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Hiện thân của hỗn loạn nguyên thủy, chống lại trật tự và quy luật. Thường là kẻ thù cuối cùng.",
+    "dac_diem": [
+      "Phá vỡ quy luật",
+      "Biến đổi không ngừng",
+      "Đối lập trật tự"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Chaos là trạng thái nguyên thủy trước vũ trụ."
+      },
+      {
+        "tac_pham": "Lưỡng Hà",
+        "chi_tiet": "Tiamat là rồng hỗn mang nguyên thủy."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Các Chaos Gods đe dọa hủy diệt thực tại."
+      }
+    ],
+    "bien_the": "Có thể là thế lực thuần phá hủy hoặc nguồn gốc của mọi sáng tạo.",
+    "tags": [
+      "hon_mang",
+      "chaos"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "trat-tu-than",
+    "ten": "Thần Trật Tự",
+    "ten_khac": [
+      "Order God",
+      "Ma'at",
+      "Themis"
+    ],
+    "loai": "than_linh",
+    "so_toan_cuc": 28,
+    "so_trong_nhom": 28,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Hiện thân của quy luật, công lý và trật tự vũ trụ, đối trọng của hỗn mang nhưng đôi khi cực đoan.",
+    "dac_diem": [
+      "Áp đặt quy luật",
+      "Công lý nghiêm khắc",
+      "Đối lập hỗn mang"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Ai Cập",
+        "chi_tiet": "Ma'at là nữ thần trật tự và công lý."
+      },
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Themis là nữ thần công lý và luật lệ."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Thần trật tự chống lại bóng tối và hỗn loạn."
+      }
+    ],
+    "bien_the": "Có thể là đấng bảo vệ công bằng hoặc kẻ độc tài áp đặt trật tự tuyệt đối.",
+    "tags": [
+      "trat_tu",
+      "cong_ly"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  }
+]

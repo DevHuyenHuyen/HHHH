@@ -1,0 +1,191 @@
+[
+  {
+    "id": "goblin",
+    "ten": "Goblin",
+    "ten_khac": [
+      "Yêu Tinh Nhỏ",
+      "Hobgoblin"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 39,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Sinh vật nhỏ, tinh quái và tham lam, thường sống bầy đàn trong hang và chế tạo vũ khí thô.",
+    "dac_diem": [
+      "Đông đảo, yếu lẻ nhưng nguy hiểm theo bầy",
+      "Tham lam, tinh quái",
+      "Chế tạo bẫy"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Goblin là quái vật cấp thấp phổ biến."
+      },
+      {
+        "tac_pham": "Harry Potter",
+        "chi_tiet": "Goblin quản lý ngân hàng Gringotts."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Goblin sống thành bộ lạc hiếu chiến."
+      }
+    ],
+    "bien_the": "Từ sinh vật hài hước đến mối đe dọa bầy đàn.",
+    "tags": [
+      "goblin",
+      "sinh_vat"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "orc",
+    "ten": "Orc",
+    "ten_khac": [
+      "Ork",
+      "Chiến Binh Xanh"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 40,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy"
+    ],
+    "mo_ta": "Chủng tộc chiến binh hung hãn, sức mạnh thể chất vượt trội, thường xung đột với loài người và elf.",
+    "dac_diem": [
+      "Sức mạnh thể chất",
+      "Hiếu chiến",
+      "Tổ chức bộ lạc"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Tolkien",
+        "chi_tiet": "Orc là đội quân của bóng tối."
+      },
+      {
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Orc là chủng tộc chiến binh có danh dự."
+      },
+      {
+        "tac_pham": "Warhammer",
+        "chi_tiet": "Ork sống vì chiến tranh và náo loạn."
+      }
+    ],
+    "bien_the": "Từ quái vật thuần ác đến chủng tộc có văn hóa và danh dự.",
+    "tags": [
+      "orc",
+      "chien_binh"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  },
+  {
+    "id": "yeu-tinh",
+    "ten": "Yêu Tinh (Fairy)",
+    "ten_khac": [
+      "Fairy",
+      "Pixie",
+      "Sprite",
+      "Fae nhỏ"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 42,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "mo_ta": "Sinh vật nhỏ gắn với thiên nhiên và phép thuật trong truyền thống châu Âu, có thể ban phước hoặc gieo rắc trò tai quái.",
+    "dac_diem": [
+      "Phép thuật nhỏ",
+      "Tinh nghịch, thất thường",
+      "Gắn với tự nhiên",
+      "Sợ sắt (dị bản)"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Văn hóa Celtic",
+        "chi_tiet": "Fairy là sinh vật của các gò đất thần tiên."
+      },
+      {
+        "tac_pham": "A Midsummer Night's Dream",
+        "chi_tiet": "Yêu tinh can thiệp vào tình yêu con người."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Yêu tinh là đồng minh hoặc kẻ quấy phá."
+      }
+    ],
+    "bien_the": "Từ sinh vật bé nhỏ dễ thương đến thế lực cổ xưa nguy hiểm.",
+    "tags": [
+      "fairy",
+      "yeu_tinh",
+      "fae",
+      "thien_nhien"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": "Hồ sơ này nói về fairy — sinh vật nhỏ gắn với thiên nhiên trong truyền thống châu Âu. Không bao gồm goblin, jinn hay các loại yêu quái khác cùng tên trong tiếng Việt."
+  },
+  {
+    "id": "nhan-ngu",
+    "ten": "Nhân Ngư",
+    "ten_khac": [
+      "Mermaid",
+      "Siren",
+      "Người Cá"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 43,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "mo_ta": "Sinh vật nửa người nửa cá, có thể quyến rũ và dẫn dụ thủy thủ đến chết hoặc cứu giúp họ.",
+    "dac_diem": [
+      "Sống dưới nước",
+      "Giọng hát quyến rũ",
+      "Sức mạnh thủy sinh"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Hy Lạp",
+        "chi_tiet": "Siren dẫn dụ thủy thủ bằng giọng hát."
+      },
+      {
+        "tac_pham": "Dân gian châu Âu",
+        "chi_tiet": "Nàng tiên cá đổi giọng lấy đôi chân."
+      },
+      {
+        "tac_pham": "One Piece",
+        "chi_tiet": "Người cá là chủng tộc dưới biển."
+      }
+    ],
+    "bien_the": "Từ sinh vật cứu người đến kẻ săn mồi quyến rũ.",
+    "tags": [
+      "nhan_ngu",
+      "bien"
+    ],
+    "nguon": [
+      "Wikipedia"
+    ],
+    "bai_viet": [],
+    "lien_quan": [],
+    "pham_vi": ""
+  }
+]

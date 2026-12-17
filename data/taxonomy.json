@@ -1,0 +1,116 @@
+{
+  "than_linh": {
+    "label": "Thần linh",
+    "plural": "thần linh",
+    "accent": "#d0a457",
+    "glyph": "01",
+    "code": "TL",
+    "desc": "Đấng sáng tạo, thần bản mệnh, cổ thần, ngoại thần và những quyền năng cai quản thế giới.",
+    "order": 1,
+    "sections": [
+      "Nguồn gốc & uy quyền",
+      "Chức năng & quyền năng",
+      "Tín ngưỡng & nghi lễ",
+      "Quan hệ thần hệ"
+    ]
+  },
+  "chung_toc": {
+    "label": "Chủng tộc",
+    "plural": "chủng tộc",
+    "accent": "#9cb36a",
+    "glyph": "02",
+    "code": "CT",
+    "desc": "Các tộc người, bán nhân, fae, long nhân và những cộng đồng có xã hội, văn hóa riêng.",
+    "order": 2,
+    "sections": [
+      "Sinh học & hình thái",
+      "Văn hóa & xã hội",
+      "Năng lực & giới hạn",
+      "Quan hệ với các loài"
+    ]
+  },
+  "quai_vat": {
+    "label": "Quái vật",
+    "plural": "quái vật",
+    "accent": "#d9735f",
+    "glyph": "03",
+    "code": "QV",
+    "desc": "Từ rồng, ma cà rồng, xác sống đến kaiju, eldritch horror và AI phản loạn.",
+    "order": 3,
+    "sections": [
+      "Hình thái & sinh thái",
+      "Tập tính & săn mồi",
+      "Sức mạnh & điểm yếu"
+    ]
+  },
+  "khai_niem": {
+    "label": "Khái niệm",
+    "plural": "khái niệm trừu tượng",
+    "accent": "#a68ed6",
+    "glyph": "04",
+    "code": "KN",
+    "desc": "Vận mệnh, cái chết, linh hồn, nghiệp, hỗn mang — những quy luật vô hình chi phối câu chuyện.",
+    "order": 4,
+    "sections": [
+      "Định nghĩa & cơ chế",
+      "Biểu hiện trong tác phẩm",
+      "Hệ quả & biến thể"
+    ]
+  },
+  "hien_tuong": {
+    "label": "Hiện tượng",
+    "plural": "hiện tượng & sự kiện",
+    "accent": "#6fb3ba",
+    "glyph": "05",
+    "code": "HT",
+    "desc": "Tận thế, huyết nguyệt, hệ thống giáng lâm, phong ấn vỡ — biến cố mở ra thế giới mới.",
+    "order": 5,
+    "sections": [
+      "Nguyên nhân & diễn biến",
+      "Quy mô & hệ quả",
+      "Cách ứng phó"
+    ]
+  },
+  "he_thong": {
+    "label": "Hệ thống",
+    "plural": "hệ thống & quy tắc",
+    "accent": "#7fb894",
+    "glyph": "06",
+    "code": "HE",
+    "desc": "Ma thuật, tu luyện, cấp độ, kỹ năng, nhiệm vụ — các quy tắc vận hành sức mạnh.",
+    "order": 6,
+    "sections": [
+      "Quy tắc vận hành",
+      "Tài nguyên & tiến trình",
+      "Giới hạn & cái giá"
+    ]
+  },
+  "nang_luc": {
+    "label": "Năng lực",
+    "plural": "năng lực",
+    "accent": "#cf85a6",
+    "glyph": "07",
+    "code": "NL",
+    "desc": "Dị năng, ngoại cảm, niệm lực, tàng hình, tiên kiến — khả năng cá nhân có cơ chế và cái giá.",
+    "order": 7,
+    "sections": [
+      "Cơ chế & biểu hiện",
+      "Cấp độ & điều kiện",
+      "Cái giá & giới hạn"
+    ]
+  },
+  "vat_pham": {
+    "label": "Vật phẩm",
+    "plural": "vật phẩm & di vật",
+    "accent": "#d9955c",
+    "glyph": "08",
+    "code": "VP",
+    "desc": "Chén thánh, gươm thần, đá hiền triết, hộp Pandora — cổ vật định hình số phận.",
+    "order": 8,
+    "sections": [
+      "Nguồn gốc & hình thức",
+      "Công dụng & điều kiện",
+      "Cái giá & lời nguyền"
+    ]
+  }
+}
