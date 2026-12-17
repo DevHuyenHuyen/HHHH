@@ -436,10 +436,12 @@
     "ma_ho_so": "№31QV3",
     "tags": [
       "ma_ca_rong",
+      "vampire",
+      "hut_mau",
       "bat_tu"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "nguoi-soi",
@@ -450,10 +452,12 @@
     "ma_ho_so": "№32QV4",
     "tags": [
       "nguoi_soi",
-      "nguyet"
+      "werewolf",
+      "lycan",
+      "nguyen_rua"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "xac-song",
@@ -1279,10 +1283,12 @@
     "ma_ho_so": "№64KN8",
     "tags": [
       "linh_hon",
-      "phep_thuat"
+      "soul",
+      "ban_nga",
+      "tieng_linh"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "nghiep",

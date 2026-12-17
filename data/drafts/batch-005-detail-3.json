@@ -1,0 +1,260 @@
+{
+  "id": "batch-005-detail-3",
+  "status": "ready",
+  "updated_at": "2026-12-17T20:07:33",
+  "completed_sections": {
+    "ma-ca-rong": 4,
+    "nguoi-soi": 4,
+    "linh-hon": 4
+  },
+  "items": [
+    {
+      "id": "ma-ca-rong",
+      "ten": "Ma Cà Rồng",
+      "ten_khac": [
+        "Vampire",
+        "Ma cà rồng Dracula",
+        "Nosferatu"
+      ],
+      "loai": "quai_vat",
+      "the_loai": [
+        "kinh_di",
+        "fantasy",
+        "sieu_nhien"
+      ],
+      "mo_ta": "Sinh vật bất tử hút máu hoặc sinh lực để tồn tại, thường mang vẻ quyến rũ nhưng nguy hiểm. Ma cà rồng xuất hiện trong dân gian và hư cấu với nhiều biến thể về nguồn gốc, điểm yếu và xã hội riêng.",
+      "pham_vi": "Chỉ mô-típ ma cà rồng như sinh thể hút máu/sinh lực và lây nhiễm hoặc tạo ra đồng loại trong dân gian và hư cấu. Không bao gồm các xác sống không hút máu, cũng không dùng tên một tác phẩm riêng để đại diện cho toàn bộ mô-típ.",
+      "dac_diem": [
+        "Hút máu hoặc sinh lực để duy trì sự sống",
+        "Tuổi thọ dài, thường được mô tả là bất tử hoặc bán bất tử",
+        "Sức mạnh, tốc độ, giác quan vượt người thường",
+        "Điểm yếu phổ biến: ánh sáng mặt trời, bạc, tỏi, vật thánh, lời mời vào nhà",
+        "Có thể lây nhiễm qua vết cắn, huyết dịch hoặc nghi lễ",
+        "Thường có khả năng thôi miên, biến hình hoặc điều khiển đêm tối"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Dracula (Bram Stoker)",
+          "chi_tiet": "Bá tước Dracula là mẫu ma cà rồng quý tộc, hút máu, thao túng nạn nhân và bị khắc chế bởi ánh sáng, vật thánh cùng các quy tắc dân gian."
+        },
+        {
+          "tac_pham": "Carmilla (Sheridan Le Fanu)",
+          "chi_tiet": "Carmilla là ma cà rồng nữ tiếp cận nạn nhân bằng sự thân mật, thể hiện sớm tính quyến rũ và nguy hiểm của mô-típ."
+        },
+        {
+          "tac_pham": "Interview with the Vampire (Anne Rice)",
+          "chi_tiet": "Louis và Lestat mang góc nhìn nội tâm về sự bất tử, cơn đói và xung đột đạo đức của ma cà rồng."
+        },
+        {
+          "tac_pham": "Vampire: The Masquerade (White Wolf)",
+          "chi_tiet": "Ma cà rồng được tổ chức thành các thị tộc với luật lệ, chính trị và quy ước che giấu khỏi xã hội người."
+        },
+        {
+          "tac_pham": "Castlevania",
+          "chi_tiet": "Dracula và các ma cà rồng là thế lực đối đầu gia tộc Belmont, nhấn mạnh hướng hành động gothic kinh dị."
+        }
+      ],
+      "bien_the": "Ma cà rồng dân gian thường là xác chết đội mồ gây bệnh tật; ma cà rồng gothic là quý tộc quyến rũ; biến thể hiện đại có thể là chủng tộc đô thị có luật lệ, hoặc sinh vật sinh học bị đột biến. Mức độ ác, lãng mạn và khả năng kiểm soát cơn đói khác nhau theo tác phẩm.",
+      "tags": [
+        "ma_ca_rong",
+        "vampire",
+        "hut_mau",
+        "bat_tu"
+      ],
+      "nguon": [
+        "Wikipedia (Vampire)",
+        "TV Tropes (Our Vampires Are Different)",
+        "Dracula (Bram Stoker)"
+      ],
+      "bai_viet": [
+        {
+          "tieu_de": "Tổng quan",
+          "noi_dung": "Ma cà rồng là mô-típ sinh vật sống nhờ máu hoặc sinh lực của người khác, đứng giữa ranh giới của cái chết và sự sống. Trong nhiều câu chuyện, ma cà rồng từng là người rồi bị biến đổi bởi vết cắn, lời nguyền, bệnh dịch hay nghi lễ, nhưng cũng có dị bản coi họ là một chủng loài riêng. Điểm khiến mô-típ này bền lâu là sự kết hợp giữa hai mặt đối lập: vẻ ngoài hấp dẫn, tự chủ và trí tuệ, đi cùng cơn đói nguy hiểm cùng khả năng biến người khác thành đồng loại.\n\nKhác với xác sống vô tri, ma cà rồng thường giữ ký ức, tính cách và khả năng giao tiếp xã hội. Vì vậy họ không chỉ là mối đe dọa vật lý mà còn là mối đe dọa về quan hệ: họ có thể xâm nhập vào gia đình, triều đình, đô thị hoặc cộng đồng kín. Từ dân gian châu Âu đến văn hóa đại chúng hiện đại, ma cà rồng luôn mang theo câu hỏi về sự bất tử, dục vọng, quyền lực và cái giá của việc kéo dài sự sống bằng tổn hại của người khác."
+        },
+        {
+          "tieu_de": "Hình thái & sinh thái",
+          "noi_dung": "Hình thái ma cà rồng thay đổi theo truyền thống. Trong dân gian Đông Âu, ma cà rồng có thể giống xác chết sưng phù, môi đỏ, móng dài và mang dấu hiệu của bệnh tật. Trong văn học gothic, hình ảnh này được thay bằng quý tộc tái nhợt, mắt sắc, áo choàng đen và khả năng hòa nhập tiệc tùng xã hội. Dù đẹp hay ghê, dấu hiệu chung là thân thể không sống theo nhịp sinh học bình thường và phụ thuộc vào máu tươi hoặc năng lượng sống.\n\nSinh thái của ma cà rồng thường gắn với đêm, mồ mả, lâu đài bỏ hoang hoặc những khu đô thị kín. Nhiều dị bản đặt ra quy tắc xâm nhập như phải được mời vào nhà, phải ngủ trong đất quê, hoặc tránh dòng nước chảy. Những giới hạn này tạo ra \"luật chơi\" cho truyện: ma cà rồng mạnh nhưng không tự do tuyệt đối. Khi lây nhiễm, họ tạo thành chuỗi săn mồi và nạn nhân mới, khiến mô-típ vừa mang tính cá nhân vừa mang tính dịch bệnh."
+        },
+        {
+          "tieu_de": "Sức mạnh & điểm yếu",
+          "noi_dung": "Sức mạnh thường thấy gồm sức mạnh thể chất, hồi phục nhanh, bất tử theo tuổi tác, điều khiển dơi hoặc bóng tối, biến hình thành sói/khói/dơi, và thôi miên. Một số tác phẩm cho phép ma cà rồng đọc tâm trí, bay, hoặc thao túng thời tiết. Mức độ mạnh không cố định: có bản gần quái vật đường phố, có bản là sinh vật siêu nhiên có thể điều khiển cả thành phố. Quyền lực xã hội cũng là một dạng sức mạnh, khi ma cà rồng dùng sự quyến rũ, tài sản và tuổi thọ dài để thao túng người sống.\n\nĐiểm yếu làm mô-típ cân bằng và dễ nhận diện. Các điểm yếu phổ biến là ánh sáng mặt trời, thánh giá hoặc vật thánh, tỏi, bạc, cọc gỗ, nước chảy, và quy tắc phải được mời vào nhà. Tuy nhiên không phải mọi dị bản dùng tất cả điểm yếu này; nhiều tác phẩm hiện đại bỏ bớt để tránh lặp lại hoặc để tăng cảm giác nguy hiểm. Cơn đói máu cũng là điểm yếu nội tại: ma cà rồng càng mạnh càng phải đối mặt nguy cơ mất kiểm soát và để lộ bản chất."
+        },
+        {
+          "tieu_de": "Biến thể & diễn giải",
+          "noi_dung": "Có ít nhất ba hướng diễn giải lớn. Hướng dân gian xem ma cà rồng là xác chết ô uế mang bệnh tật và nỗi sợ cộng đồng. Hướng gothic lãng mạn hóa ma cà rồng thành nhân vật quyến rũ, cô độc, có gu thẩm mỹ và lịch sử dài. Hướng hiện đại đô thị coi ma cà rồng như một xã hội ngầm với phe phái, luật che giấu, chính trị và kinh tế của riêng họ. Ngoài ra còn hướng khoa học giả tưởng giải thích ma cà rồng bằng virus, ký sinh hoặc đột biến.\n\nDù khác cơ chế, các biến thể đều giữ lõi là sự hút lấy sự sống để tiếp tục tồn tại. Khi tác phẩm nhấn mạnh cơn đói, ma cà rồng là kinh dị sinh tồn. Khi nhấn mạnh sự bất tử, họ trở thành câu chuyện về cô đơn và đạo đức. Khi nhấn mạnh việc lây nhiễm, ma cà rồng gần với mô-típ dịch bệnh. Sự linh hoạt này khiến mô-típ dễ đi qua nhiều thể loại mà không mất bản sắc."
+        }
+      ],
+      "lien_quan": [
+        "nguoi-soi",
+        "xac-song",
+        "bat-tu",
+        "linh-hon"
+      ]
+    },
+    {
+      "id": "nguoi-soi",
+      "ten": "Người Sói",
+      "ten_khac": [
+        "Werewolf",
+        "Lycanthrope",
+        "Người hóa sói"
+      ],
+      "loai": "quai_vat",
+      "the_loai": [
+        "kinh_di",
+        "fantasy",
+        "sieu_nhien"
+      ],
+      "mo_ta": "Người biến thành sói hoặc thú lai người dưới trăng tròn, lời nguyền hay nghi lễ. Mô-típ người sói gắn với bản năng hoang dã, mất kiểm soát và nỗi sợ lây nhiễm qua vết cắn.",
+      "pham_vi": "Chỉ mô-típ người biến đổi giữa hình người và sói/thú sói có yếu tố nguyền, lây nhiễm hoặc di truyền. Không bao gồm sói thường, thần sói không biến đổi từ người, hay người thú nói chung nếu không có nhân tố người-sói.",
+      "dac_diem": [
+        "Biến hình thành sói, người sói hoặc thú lai",
+        "Kích hoạt bởi trăng tròn, cơn giận, nguyền rủa hoặc ý chí",
+        "Sức mạnh, tốc độ và khứu giác tăng mạnh khi biến hình",
+        "Dễ mất kiểm soát, tấn công cả người thân",
+        "Có thể lây qua vết cắn hoặc dòng máu",
+        "Điểm yếu thường gặp: bạc, vũ khí thánh, thuốc giải nguyền"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "The Wolf Man (1941)",
+          "chi_tiet": "Larry Talbot bị nguyền sau vết cắn, biến hình theo trăng tròn và trở thành khuôn mẫu người sói điện ảnh."
+        },
+        {
+          "tac_pham": "Dân gian châu Âu",
+          "chi_tiet": "Truyền thuyết lycanthropy kể về người bị nguyền hoặc dùng phép để hóa sói, gắn với nỗi sợ thú dữ và phù thủy."
+        },
+        {
+          "tac_pham": "Underworld (2003)",
+          "chi_tiet": "Lycan là phe người sói có tổ chức, chiến tranh lâu dài với ma cà rồng."
+        },
+        {
+          "tac_pham": "Harry Potter (J.K. Rowling)",
+          "chi_tiet": "Remus Lupin là người sói bị kỳ thị xã hội, thể hiện góc nhìn bi kịch và bệnh tật xã hội."
+        },
+        {
+          "tac_pham": "The Witcher 3: Wild Hunt",
+          "chi_tiet": "Nhiều hợp đồng săn người sói cho thấy biến thể nguyền rủa, mất nhân tính và cách truy dấu theo mùi máu."
+        }
+      ],
+      "bien_the": "Có dị bản bị nguyền không tự chủ, dị bản di truyền kiểm soát được biến hình, và dị bản chiến binh tộc người sói. Một số tác phẩm xem lycanthropy như bệnh, số khác xem như sức mạnh hoặc bản sắc tộc loài.",
+      "tags": [
+        "nguoi_soi",
+        "werewolf",
+        "lycan",
+        "nguyen_rua"
+      ],
+      "nguon": [
+        "Wikipedia (Werewolf)",
+        "TV Tropes (Our Werewolves Are Different)",
+        "The Wolf Man (1941)"
+      ],
+      "bai_viet": [
+        {
+          "tieu_de": "Tổng quan",
+          "noi_dung": "Người sói là mô-típ về một con người mang bản chất thú bên trong, có thể bộc lộ thành hình dạng sói hoặc thú lai. Sự biến đổi này có thể đến từ lời nguyền, vết cắn, dòng máu, nghi lễ hoặc cơn giận không kiểm soát. Khác với quái vật chỉ mang hình thú từ đầu, người sói luôn tạo ra căng thẳng kép: nhân vật vừa là người quen thuộc, vừa có thể trở thành mối nguy khi điều kiện biến hình xuất hiện.\n\nMô-típ này phổ biến vì nó chạm vào nỗi sợ mất tự chủ. Khi biến hình, nhân vật thường đánh mất lý trí, tấn công người xung quanh và không nhớ rõ hành vi của mình. Do đó người sói vừa là sinh vật săn mồi vừa là nạn nhân của chính cơ thể. Từ truyện dân gian đến phim kinh dị hiện đại, người sói thường dùng để nói về bản năng, bạo lực, bệnh tật, sự kỳ thị và ranh giới mong manh giữa văn minh và hoang dã."
+        },
+        {
+          "tieu_de": "Hình thái & sinh thái",
+          "noi_dung": "Hình thái người sói có ba dạng quen thuộc: sói hoàn toàn, người-sói đứng bằng hai chân, hoặc người giữ một phần đặc điểm thú như răng nanh, mắt vàng, lông và móng vuốt. Quá trình biến hình thường được mô tả đau đớn, với xương gãy tái tạo, cơ bắp phình ra và giác quan tăng vọt. Mức độ giữ lại ý thức con người tùy tác phẩm: có bản hoàn toàn hoang dã, có bản vẫn nhận ra người thân nhưng khó kiềm chế.\n\nVề sinh thái, người sói thường sống ẩn trong cộng đồng người để tránh bị phát hiện. Khi trăng tròn hoặc kích hoạt nguyền, họ rời khu dân cư, vào rừng hoặc nơi hoang vắng để săn mồi. Một số thế giới xây dựng cả bầy đàn người sói với thứ bậc alpha, lãnh thổ và luật nội bộ. Nơi ở và dấu vết như chuồng bị phá, gia súc chết, mùi máu hay tiếng hú đêm là các chi tiết thường dùng để báo hiệu sự hiện diện của họ."
+        },
+        {
+          "tieu_de": "Sức mạnh & điểm yếu",
+          "noi_dung": "Khi biến hình, người sói thường có sức mạnh vượt người, tốc độ cao, khả năng chịu đòn và hồi phục nhanh. Khứu giác và thính giác cho phép họ truy dấu nạn nhân qua khoảng cách xa, kể cả trong đêm tối. Móng vuốt và hàm cắn có thể gây sát thương lớn, và trong nhiều dị bản vết cắn còn mang khả năng lây nguyền. Những khả năng này khiến người sói đặc biệt nguy hiểm trong môi trường tự nhiên hoặc không gian hẹp.\n\nĐiểm yếu phổ biến nhất là bạc, từ đạn bạc đến vũ khí bạc, đôi khi kết hợp với thảo dược hoặc nghi lễ trừ tà. Một số dị bản thêm điểm yếu với lửa, vật thánh, hoặc thuốc kiềm chế biến hình. Ngoài điểm yếu vật lý, mất kiểm soát là giới hạn cốt lõi: người sói có thể gây ra hậu quả mà bản thân khi trở lại hình người phải gánh chịu. Vì vậy nhiều câu chuyện đặt người sói vào bi kịch giữa sức mạnh hoang dã và mong muốn giữ nhân tính."
+        },
+        {
+          "tieu_de": "Biến thể & diễn giải",
+          "noi_dung": "Biến thể cổ điển xem người sói là nạn nhân của lời nguyền, thường gắn với trăng tròn và chu kỳ mất kiểm soát. Biến thể hiện đại hành động biến người sói thành chiến binh hoặc chủng tộc có văn hóa riêng, đôi khi có thể biến hình tự do. Cũng có hướng diễn giải lycanthropy như bệnh truyền nhiễm hoặc rối loạn di truyền, nhấn mạnh cách xã hội phản ứng với người mang nguy cơ.\n\nDù được viết theo hướng kinh dị hay anh hùng, mô-típ vẫn xoay quanh câu hỏi về kiểm soát nội tâm. Khi nhấn mạnh nguyền rủa, người sói là bi kịch cá nhân. Khi nhấn mạnh bầy đàn, nó trở thành câu chuyện về bản sắc nhóm và lãnh thổ. Khi đặt cạnh ma cà rồng, người sói thường đại diện cho bản năng, cơ thể và tự nhiên, đối lập với sự lạnh lùng, quy củ và nhai nhép của thế giới ma cà rồng."
+        }
+      ],
+      "lien_quan": [
+        "ma-ca-rong",
+        "mat-trang",
+        "loi-nguyen",
+        "bat-tu"
+      ]
+    },
+    {
+      "id": "linh-hon",
+      "ten": "Linh Hồn",
+      "ten_khac": [
+        "Soul",
+        "Tâm hồn",
+        "Hồn phách"
+      ],
+      "loai": "khai_niem",
+      "the_loai": [
+        "fantasy",
+        "kinh_di",
+        "huyen_huyen"
+      ],
+      "mo_ta": "Bản thể phi vật chất được xem là cốt lõi của sự sống, ý thức hoặc nhân cách. Trong hư cấu, linh hồn có thể rời thân xác, bị đánh cắp, giao dịch, phong ấn hoặc dùng làm nguồn sức mạnh.",
+      "pham_vi": "Chỉ linh hồn như bản thể/khái niệm siêu nhiên của sinh thể trong hư cấu và thần thoại. Không đồng nhất với ma hay bóng ma (dạng hiện diện sau chết có hành vi riêng), và không dùng cho nghĩa ẩn dụ thông thường như 'linh hồn của tác phẩm'.",
+      "dac_diem": [
+        "Được xem là lõi của nhân cách, ký ức hoặc sự sống",
+        "Có thể tách khỏi thân xác tạm thời hoặc vĩnh viễn",
+        "Có thể bị tổn thương, phong ấn, chia cắt hoặc nuốt chửng",
+        "Thường là mục tiêu của giao kèo, nghi lễ, hồi sinh hoặc nguyền rủa",
+        "Giá trị đạo đức cao: mất linh hồn đồng nghĩa mất bản ngã"
+      ],
+      "vi_du": [
+        {
+          "tac_pham": "Harry Potter (J.K. Rowling)",
+          "chi_tiet": "Trường sinh linh giá được tạo bằng cách xé linh hồn và giấu mảnh linh hồn trong vật chứa."
+        },
+        {
+          "tac_pham": "Doctor Faustus (Christopher Marlowe)",
+          "chi_tiet": "Faust giao kèo bán linh hồn để đổi lấy tri thức và quyền năng trong thời hạn định sẵn."
+        },
+        {
+          "tac_pham": "Spirited Away (Studio Ghibli)",
+          "chi_tiet": "Yubaba lấy tên và trói buộc linh hồn/con người, biến danh tính thành thứ có thể bị chiếm đoạt."
+        },
+        {
+          "tac_pham": "Dark Souls (FromSoftware)",
+          "chi_tiet": "Linh hồn vừa là tiền tệ vừa là năng lượng tăng trưởng, gắn trực tiếp với sức mạnh và sự tồn tại."
+        },
+        {
+          "tac_pham": "Bleach (Tite Kubo)",
+          "chi_tiet": "Linh hồn có cấu trúc riêng, có thể chiến đấu, bị ăn mòn hoặc bị tách khỏi thân xác."
+        }
+      ],
+      "bien_the": "Có truyền thống xem linh hồn là bất tử và thiêng liêng; có truyền thống chia hồn phách nhiều phần; trong game/fantasy hiện đại linh hồn có thể bị lượng hóa thành tài nguyên. Mức độ gắn với đạo đức, tôn giáo hay cơ chế sức mạnh thay đổi theo tác phẩm.",
+      "tags": [
+        "linh_hon",
+        "soul",
+        "ban_nga",
+        "tieng_linh"
+      ],
+      "nguon": [
+        "Wikipedia (Soul)",
+        "TV Tropes (Our Souls Are Different)",
+        "Doctor Faustus (Christopher Marlowe)"
+      ],
+      "bai_viet": [
+        {
+          "tieu_de": "Tổng quan",
+          "noi_dung": "Linh hồn là mô-típ dùng để chỉ phần cốt lõi không nhìn thấy của một sinh thể: nơi được cho là chứa nhân cách, ý chí, ký ức hoặc sự sống. Khi thân xác bị phá hủy, linh hồn thường được kể như thứ còn lại, đi sang thế giới khác, bị mắc kẹt, hoặc tan biến. Vì vậy khái niệm này giúp các câu chuyện nói về cái chết mà vẫn giữ được một chủ thể để tiếp tục kể.\n\nTrong hư cấu, linh hồn không chỉ là ý niệm tôn giáo. Nó còn là một \"vật thể\" có thể tương tác: bị nhìn thấy, bị tấn công, bị chia tách, bị cất vào vật chứa. Cách viết này biến linh hồn thành trung tâm của nhiều xung đột đạo đức. Nếu linh hồn có thể mua bán hay đánh cắp, thì bản ngã con người cũng trở thành thứ có thể bị chiếm hữu."
+        },
+        {
+          "tieu_de": "Định nghĩa & cơ chế",
+          "noi_dung": "Các tác phẩm định nghĩa linh hồn theo ba cách chính. Cách thứ nhất xem linh hồn là bản sắc tinh thần: mất linh hồn là mất chính mình. Cách thứ hai xem linh hồn là năng lượng sống: nó nuôi cơ thể, phép thuật hoặc sự bất tử. Cách thứ ba xem linh hồn là thực thể có cấu trúc, có thể gồm nhiều phần như hồn, phách, ấn ký hoặc mảnh ký ức. Mỗi cách kéo theo hệ quả khác nhau cho cái chết, hồi sinh và hình phạt.\n\nCơ chế phổ biến gồm tách hồn khỏi xác, du hồn, nhập xác, phong ấn, trao đổi và hấp thụ. Một số hệ thống đặt quy tắc rõ: linh hồn cần vật chứa, cần tên thật, cần nghi lễ hoặc cần sự đồng ý. Khi quy tắc càng rõ, linh hồn càng giống một dạng tài nguyên siêu nhiên. Khi quy tắc mơ hồ, linh hồn giữ được tính thiêng và bí ẩn. Ranh giới giữa linh hồn, tinh thần và xác sống cũng thay đổi: một cơ thể không linh hồn có thể là vỏ rỗng, zombie, hoặc người bị đánh mất cảm xúc."
+        },
+        {
+          "tieu_de": "Biểu hiện trong tác phẩm",
+          "noi_dung": "Trong thần thoại và tôn giáo, linh hồn thường gắn với phán xét sau chết, luân hồi hoặc cứu rỗi. Trong gothic và kinh dị, linh hồn bị mắc kẹt, bị ăn hoặc bị ràng buộc vào vật thể, tạo ra bóng ma, lời nguyền và giao kèo. Trong fantasy, linh hồn là mục tiêu của pháp sư hắc ám, quỷ, thần chết hoặc các nghi lễ hồi sinh. Những câu chuyện này dùng linh hồn để đặt ra giới hạn đạo đức cho sức mạnh.\n\nTrong hư cấu hiện đại và game, linh hồn thường được hiển thị như chỉ số hoặc vật phẩm. Nhân vật thu thập linh hồn để lên cấp, mở khóa kỹ năng hoặc đổi lấy sức mạnh. Cách thể hiện này làm mô-típ dễ hiểu và tạo tiến trình rõ ràng, nhưng vẫn giữ bóng dáng câu hỏi cũ: khi linh hồn của người khác trở thành tài nguyên, nhân vật đang trả giá bằng điều gì. Vì vậy linh hồn có thể vừa là cơ chế trò chơi, vừa là ẩn dụ về sự tha hóa."
+        },
+        {
+          "tieu_de": "Hệ quả & biến thể",
+          "noi_dung": "Hệ quả lớn nhất của mô-típ linh hồn là định nghĩa lại cái chết và danh tính. Nếu linh hồn còn tồn tại, cái chết chỉ là sự tách rời tạm thời. Nếu linh hồn có thể ghép lại, con người có thể hồi sinh nhưng có thể không còn nguyên vẹn. Nếu linh hồn bị chia mảnh, ký ức và nhân cách cũng bị phân tán. Những khả năng này tạo ra các câu chuyện về chuộc lỗi, ám ảnh, bất tử và đánh đổi.\n\nBiến thể phổ biến gồm linh hồn bất tử thiêng liêng, linh hồn như năng lượng ma thuật, và linh hồn như dữ liệu có thể lưu trữ. Cũng có các hệ thống chia linh hồn thành nhiều phần, khiến việc mất một phần không đồng nghĩa chết ngay nhưng làm biến dạng con người. Dù ở biến thể nào, linh hồn vẫn là nơi câu chuyện đặt câu hỏi: điều gì làm một sinh thể vẫn là chính họ."
+        }
+      ],
+      "lien_quan": [
+        "bat-tu",
+        "cai-chet",
+        "binh-chua-linh-hon",
+        "quai-vat-tam-linh"
+      ]
+    }
+  ]
+}
