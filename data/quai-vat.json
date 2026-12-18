@@ -97,38 +97,72 @@
       "mat_the",
       "kinh_di"
     ],
-    "mo_ta": "Sinh vật khổng lồ tàn phá đô thị, thường là hậu quả của phóng xạ, thí nghiệm hoặc thế lực ngoài hành tinh. Biểu tượng nỗi sợ công nghệ và hạt nhân.",
+    "pham_vi": "Chỉ sinh vật/quái thú có kích thước khổng lồ gây tàn phá cấp đô thị hoặc lớn hơn, thường là tâm điểm của thảm họa. Không bao gồm thú lớn thông thường, người khổng lồ có xã hội con người, hay quái vật nhỏ dù nguy hiểm.",
+    "mo_ta": "Quái thú khổng lồ là sinh vật có quy mô vượt xa hạ tầng con người, biến thành phố thành chiến trường. Sự xuất hiện của nó thường kéo theo khủng hoảng quân sự, di tản hàng loạt và câu hỏi về giới hạn của công nghệ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Quái thú khổng lồ (kaiju) là mô-típ lấy kích thước làm nguồn kinh dị và sử thi. Khi một sinh vật cao bằng tòa nhà bước qua cầu đường, mọi công cụ quen thuộc của con người bỗng trở nên nhỏ bé. Xe tăng, máy bay và tường thành vẫn có thể gây sát thương, nhưng cảm giác chung là con người đang đối phó với một thảm họa sống.\n\nKhác với quái vật phục kích, kaiju thường tạo khủng hoảng công khai. Nó xuất hiện giữa ban ngày, bị camera ghi lại, buộc chính phủ và dân thường phản ứng ngay lập tức. Vì vậy mô-típ này vừa là quái vật vừa là phim thảm họa, nơi quy mô phá hủy quan trọng như bản chất sinh vật."
+      },
+      {
+        "tieu_de": "Nguồn gốc & hình thái",
+        "noi_dung": "Nguồn gốc kaiju rất đa dạng. Có loại là sinh vật cổ đại ngủ dưới đáy biển, thức dậy vì phóng xạ hoặc biến động địa chất. Có loại là sản phẩm đột biến do vũ khí hạt nhân, thí nghiệm sinh học hoặc ô nhiễm. Có loại đến từ ngoài hành tinh, chiều không gian khác hoặc được thần thoại hóa như thần trừng phạt. Nguồn gốc thường phản ánh nỗi lo của thời đại tạo ra tác phẩm.\n\nHình thái kaiju có thể là thằn lằn, côn trùng, thú có vú, sinh vật biển hoặc dạng lai không rõ. Điểm chung là cơ thể phải đủ lớn để vượt qua logic sinh học bình thường. Nhiều tác phẩm giải thích bằng năng lượng hạt nhân, cấu trúc xương đặc biệt, hoặc trường sinh học riêng để người xem chấp nhận quy mô đó."
+      },
+      {
+        "tieu_de": "Sức mạnh & quy mô đe dọa",
+        "noi_dung": "Sức mạnh của kaiju không chỉ là cú đấm hay cú đạp. Nó tạo thiệt hại dây chuyền: đổ nhà, sóng xung kích, cháy nổ, sóng thần, bụi phóng xạ hoặc dịch sinh học. Chỉ cần di chuyển, kaiju cũng có thể phá hủy hạ tầng. Vì thế đối đầu kaiju là bài toán hậu cần và sơ tán, không chỉ là bắn càng nhiều đạn càng tốt.\n\nNhiều kaiju có năng lực đặc trưng như hơi thở nguyên tử, siêu âm, tái sinh, giáp siêu cứng hoặc gọi bầy đàn. Dù vậy, thứ đáng sợ nhất vẫn là độ bền. Khi vũ khí thông thường chỉ gây vết xước, con người phải tìm điểm yếu sinh học, vũ khí đặc biệt, hoặc một kaiju khác để đối đầu."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Kaiju có thể là phản diện thuần túy, lực lượng tự nhiên vô tri, hoặc sinh vật giữ cân bằng. Ở vai phản diện, nó buộc loài người đoàn kết hoặc bộc lộ bất lực. Ở vai trung lập, nó chỉ đi theo bản năng và con người chịu hậu quả vì đứng trên đường nó. Ở vai bảo vệ, kaiju trở thành biểu tượng đáng sợ nhưng cần thiết trước mối họa khác.\n\nMô-típ này cũng thường dùng để nói về trách nhiệm công nghệ. Godzilla gắn với nỗi sợ hạt nhân, các kaiju hiện đại gắn với sinh thái, khí hậu hoặc thí nghiệm vượt giới hạn. Vì vậy quái thú khổng lồ thường không chỉ là mục tiêu bị tiêu diệt, mà là câu hỏi: điều gì đã đánh thức nó?"
+      }
+    ],
     "dac_diem": [
-      "Kích thước khổng lồ",
-      "Sức tàn phá diện rộng",
-      "Khó tiêu diệt bằng vũ khí thường"
+      "Kích thước vượt xa sinh vật và hạ tầng thông thường",
+      "Gây tàn phá diện rộng chỉ bằng di chuyển và tấn công",
+      "Thường gắn với phóng xạ, đột biến, cổ đại hoặc ngoài hành tinh",
+      "Tạo khủng hoảng đô thị, quân sự và sơ tán",
+      "Khó bị hạ bằng vũ khí quy ước",
+      "Có thể là tai họa, sinh vật tự nhiên hoặc biểu tượng phán xét"
     ],
     "vi_du": [
       {
-        "tac_pham": "Godzilla",
-        "chi_tiet": "Quái thú khổng lồ thức tỉnh từ phóng xạ."
+        "tac_pham": "Godzilla (1954)",
+        "chi_tiet": "Godzilla là kaiju biểu tượng, gắn với nỗi sợ vũ khí hạt nhân và sức tàn phá không thể kiểm soát."
       },
       {
-        "tac_pham": "Pacific Rim",
-        "chi_tiet": "Kaiju xâm lược Trái Đất qua cổng không gian."
+        "tac_pham": "Pacific Rim (2013)",
+        "chi_tiet": "Kaiju từ chiều không gian khác xâm lược Trái Đất, buộc con người chế tạo Jaeger để chống lại ở quy mô tương đương."
       },
       {
-        "tac_pham": "Attack on Titan",
-        "chi_tiet": "Titan khổng lồ ăn thịt người."
+        "tac_pham": "Cloverfield (2008)",
+        "chi_tiet": "Quái vật khổng lồ tấn công thành phố được nhìn qua góc quay cá nhân, nhấn mạnh hỗn loạn và bất lực."
+      },
+      {
+        "tac_pham": "Attack on Titan (Hajime Isayama)",
+        "chi_tiet": "Titan khổng lồ vượt tường thành, tạo ra mối đe dọa quy mô thành phố và đẩy nhân loại vào trạng thái sinh tồn."
       }
     ],
-    "bien_the": "Từ quái thú vô tri đến sinh vật có trí tuệ hoặc thần bảo vệ.",
+    "bien_the": "Kaiju sinh học cổ đại, kaiju đột biến phóng xạ, kaiju ngoài hành tinh, kaiju thần thoại. Có dị bản đơn độc đối đầu quân đội, có dị bản hệ sinh thái nhiều quái thú đấu nhau.",
+    "lien_quan": [
+      "tan-the",
+      "dai-hong-thuy",
+      "sinh-vat-dot-bien",
+      "giant"
+    ],
     "tags": [
       "kaiju",
-      "khong_lo"
+      "quai_thu_khong_lo",
+      "monster",
+      "khoa_huyen",
+      "tham_hoa"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Kaiju)",
+      "TV Tropes (Kaiju)",
+      "Godzilla (1954)",
+      "Pacific Rim"
+    ]
   },
   {
     "id": "ma-ca-rong",
@@ -471,7 +505,8 @@
     "ten": "Xác Ướp",
     "ten_khac": [
       "Mummy",
-      "Undead Pharaoh"
+      "Undead Pharaoh",
+      "Xác Ướp Sống"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 35,
@@ -481,39 +516,72 @@
       "fantasy",
       "sieu_nhien"
     ],
-    "mo_ta": "Xác ướp bị nguyền rủa hồi sinh để bảo vệ lăng mộ, gắn với Ai Cập cổ và lời nguyền.",
+    "pham_vi": "Chỉ mô-típ xác chết được ướp/quấn băng và hồi sinh bởi nguyền rủa, nghi lễ hoặc ma thuật, thường gắn với lăng mộ. Không bao gồm xác chết khô tự nhiên không có yếu tố hồi sinh/đe dọa trong truyện.",
+    "mo_ta": "Xác ướp là người chết được bảo quản rồi hồi sinh, thường gắn với lăng mộ, lời nguyền và sự trừng phạt kẻ xâm phạm. Nó mang nỗi sợ về cái chết cổ đại không chịu nằm yên.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Xác ướp là mô-típ kinh dị gắn với Ai Cập cổ đại trong văn hóa đại chúng, dù ý niệm xác chết sống lại còn xuất hiện ở nơi khác. Hình ảnh quen thuộc là thân thể quấn băng, bước chậm ra khỏi quan tài, mang theo lời nguyền của pharaoh hoặc tư tế. Nó kết hợp hai nỗi sợ: xác chết và sự thiêng liêng bị xúc phạm.\n\nKhác với zombie đại dịch, xác ướp thường có lý do cá nhân hoặc nghi lễ. Nó trỗi dậy vì lăng mộ bị mở, vật báu bị lấy, nghi thức bị phá, hoặc một lời nguyền được kích hoạt. Vì vậy câu chuyện xác ướp thường bắt đầu từ sự xâm nhập và lòng tham, rồi chuyển sang truy đuổi và nguyền rủa."
+      },
+      {
+        "tieu_de": "Nguồn gốc & ngoại hình",
+        "noi_dung": "Ngoại hình xác ướp thường là cơ thể khô, da sạm, băng vải quấn quanh người, mắt trũng và chuyển động cứng. Một số phiên bản giữ dáng người gần như tượng, số khác có thể phục hồi dần thành hình người sống khi hấp thụ sinh lực. Bối cảnh đi kèm thường là hầm mộ, kim tự tháp, quan tài, chữ tượng hình và bẫy cổ.\n\nNguồn gốc hồi sinh có thể là nguyền rủa thần linh, bùa hộ xác bị đảo ngược, nghi lễ đen, hoặc ma thuật bảo vệ lăng mộ. Một số tác phẩm biến xác ướp thành pháp sư cổ đại tự chuẩn bị cho sự sống lại. Khi đó nó không chỉ là xác biết đi, mà là kẻ có ý chí, trí nhớ và mục tiêu."
+      },
+      {
+        "tieu_de": "Năng lực & mối nguy",
+        "noi_dung": "Năng lực của xác ướp dao động từ rất thể xác đến rất siêu nhiên. Bản thể xác đơn giản có sức mạnh, không biết đau và lan bệnh. Bản thể nguyền rủa có thể gây hạn hán, côn trùng, giấc mơ chết chóc, điều khiển cát bụi hoặc rút sinh lực để hồi phục cơ thể. Điểm đáng sợ là nó thường mang \"án phạt\" vượt khỏi cú đấm.\n\nMối nguy của xác ướp còn nằm ở tính tất toán. Nó truy đuổi những người đã mở lăng mộ, lấy báu vật hoặc phá phong ấn. Vì vậy cuộc chạy trốn không chỉ là né quái vật, mà là tìm cách trả lại vật, giải nguyền hoặc hoàn tất nghi lễ. Lửa, thánh vật, hoặc phá hủy vật liên kết thường là phương án kết thúc."
+      },
+      {
+        "tieu_de": "Biến thể trong truyện",
+        "noi_dung": "Có xác ướp chậm, im lặng như tượng chết biết đi; có xác ướp thông minh, nói được và dùng phép thuật. Có bản kinh dị nhấn mạnh sự mục nát và bệnh tật; có bản phiêu lưu hành động nhấn mạnh truy đuổi và cổ vật. Trong game, mummy còn là undead có khả năng gây nguyền hoặc sợ hãi.\n\nXác ướp cũng là mô-típ về quá khứ đòi lại vị trí. Việc khai quật mộ cổ, đưa báu vật ra khỏi nơi chôn cất, hoặc coi lịch sử như chiến lợi phẩm đều có thể kích hoạt câu chuyện. Nhờ vậy, xác ướp không chỉ là quái vật mặc băng, mà là biểu tượng của ranh giới giữa khám phá và xúc phạm."
+      }
+    ],
     "dac_diem": [
-      "Bất tử, khô héo",
-      "Lây bệnh hoặc nguyền rủa",
-      "Bảo vệ lăng mộ",
-      "Sợ lửa"
+      "Xác chết được ướp/quấn băng và hồi sinh",
+      "Gắn với lăng mộ, cổ vật và lời nguyền",
+      "Có thể chậm rãi nhưng bền bỉ, khó tiêu diệt",
+      "Mang nguyền rủa, bệnh tật hoặc ma thuật Ai Cập giả tưởng",
+      "Thường bị kích hoạt bởi hành vi xâm phạm mộ",
+      "Có biến thể từ xác đi lại đến pháp sư bất tử"
     ],
     "vi_du": [
       {
-        "tac_pham": "The Mummy",
-        "chi_tiet": "Xác ướp hồi sinh và gieo tai họa."
+        "tac_pham": "The Mummy (1932/1999)",
+        "chi_tiet": "Xác ướp Imhotep hồi sinh và truy đuổi những người đã phá lăng mộ, trở thành hình mẫu xác ướp trong điện ảnh."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Mummy là undead canh giữ lăng mộ."
+        "chi_tiet": "Mummy là undead canh lăng, gây nguyền và sợ hãi, thường bảo vệ vật thiêng hoặc khu mộ cổ."
       },
       {
-        "tac_pham": "Phim kinh dị Ai Cập",
-        "chi_tiet": "Lời nguyền pharaoh trừng phạt kẻ đào mộ."
+        "tac_pham": "DuckTales / truyện phiêu lưu Ai Cập",
+        "chi_tiet": "Các lăng mộ, bẫy và xác ướp sống lại là mô-típ phiêu lưu quen thuộc khi nhân vật tìm kho báu cổ."
+      },
+      {
+        "tac_pham": "Assassin's Creed Origins (The Curse of the Pharaohs)",
+        "chi_tiet": "Các pharaoh hồi sinh như mối đe dọa siêu nhiên, nối thần thoại lăng mộ với bối cảnh hành động."
       }
     ],
-    "bien_the": "Có thể là sinh vật chậm chạp hoặc pháp sư cổ đại đầy quyền năng.",
+    "bien_the": "Xác ướp canh mộ không trí tuệ; xác ướp pháp sư có phép thuật; xác ướp nguyền rủa lan bệnh. Có tác phẩm cho lửa là khắc tinh, có tác phẩm yêu cầu hoàn tất nghi lễ hoặc trả lại cổ vật.",
+    "lien_quan": [
+      "loi-nguyen",
+      "di-vat-nguyen-rua",
+      "bong-ma",
+      "xac-song"
+    ],
     "tags": [
       "xac_uop",
-      "ai_cap",
-      "nguyen_rua"
+      "mummy",
+      "nguyen_rua",
+      "lang_mo",
+      "undead"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Mummy)",
+      "TV Tropes (Mummy)",
+      "The Mummy (1999)",
+      "Dungeons & Dragons"
+    ]
   },
   {
     "id": "quy",
@@ -680,7 +748,8 @@
     "ten": "Chó Địa Ngục",
     "ten_khac": [
       "Hellhound",
-      "Cerberus"
+      "Cerberus",
+      "Hắc Khuyển"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 38,
@@ -690,37 +759,72 @@
       "kinh_di",
       "than_thoai"
     ],
-    "mo_ta": "Quái thú canh cổng âm phủ hoặc săn đuổi linh hồn, gắn với cái chết và lửa.",
+    "pham_vi": "Chỉ mô-típ chó/quái khuyển siêu nhiên gắn với địa ngục, âm phủ, cái chết hoặc săn linh hồn. Bao gồm các biến thể như Cerberus hay black dog trong phạm vi mô-típ; không bao gồm chó sói/quái thú bình thường không có yếu tố âm giới.",
+    "mo_ta": "Chó địa ngục là quái khuyển siêu nhiên canh cổng âm phủ hoặc săn đuổi linh hồn. Nó kết hợp bản năng săn mồi quen thuộc của loài chó với lửa, bóng tối và điềm báo cái chết.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Chó địa ngục là mô-típ biến một loài vật gần gũi với con người thành sứ giả của cái chết. Chó thường gắn với trung thành, canh giữ và đánh hơi; khi đưa vào thần thoại, những phẩm chất này trở nên rùng rợn: nó canh cổng âm phủ, đánh hơi linh hồn trốn chạy, hoặc xuất hiện như điềm báo ai đó sắp chết.\n\nHình tượng này xuất hiện ở nhiều truyền thống với sắc thái khác nhau. Có bản là canh giữ nghiêm ngặt nhưng trung lập, có bản là thợ săn hung bạo của địa ngục. Dù khác nhau, chó địa ngục luôn đứng ở ranh giới giữa thế giới sống và cõi chết."
+      },
+      {
+        "tieu_de": "Hình thái & khả năng",
+        "noi_dung": "Hình thái phổ biến là chó đen lớn bất thường, mắt đỏ hoặc rực lửa, răng sắc và hơi thở nóng. Một số dị bản có nhiều đầu, điển hình là Cerberus ba đầu của Hy Lạp. Dị bản fantasy hiện đại có thể thêm lông cháy, móng địa ngục, khả năng ẩn trong bóng tối hoặc lao qua lửa không bị thương.\n\nKhả năng đặc trưng là đánh hơi linh hồn, lần theo tội lỗi, truy đuổi con mồi vượt khoảng cách thường. Chúng cũng thường có sức mạnh thể chất, tốc độ và cú cắn gây bỏng hoặc nguyền. Khi đi theo bầy, hellhound trở thành lực lượng truy lùng đáng sợ vì vừa nhanh vừa khó đánh lạc hướng."
+      },
+      {
+        "tieu_de": "Vai trò trong thần thoại & kinh dị",
+        "noi_dung": "Ở vai trò canh giữ, chó địa ngục bảo vệ ranh giới: ngăn người sống vào cõi chết bừa bãi và ngăn người chết trốn ra. Cerberus là ví dụ nổi tiếng nhất của vai trò này. Ở vai trò thợ săn, hellhound được phái đi bắt linh hồn, kẻ phá giao ước hoặc người đã bị chỉ danh.\n\nTrong kinh dị dân gian, black dog thường xuất hiện trên đường vắng, nghĩa địa hoặc vùng hoang như điềm gở. Người gặp nó có thể chỉ cảm thấy sợ lạnh sống lưng, hoặc tin rằng cái chết sắp đến. Sự mơ hồ giữa \"thấy thật\" và \"điềm báo\" khiến mô-típ này rất hợp với truyện ma."
+      },
+      {
+        "tieu_de": "Biến thể & sử dụng trong truyện",
+        "noi_dung": "Cerberus là biến thể canh cổng nhiều đầu. Hellhound fantasy là chó lửa săn mồi. Black dog dân gian Anh là bóng đen điềm báo. Dù khác bối cảnh, chúng đều dùng hình ảnh chó để biểu đạt sự truy dấu không buông và ranh giới cái chết. Khi xây dựng truyện, cần chọn biến thể nào làm trung tâm để tránh trộn lẫn chức năng.\n\nTrong game và fantasy, chó địa ngục thường là quái vật canh giữ, thú nuôi của ác quỷ, hoặc boss phụ trong địa ngục. Nó cũng có thể được viết như sinh vật trung lập làm nhiệm vụ của trật tự âm phủ. Cách viết này tạo chiều sâu hơn cho mô-típ \"chó dữ của địa ngục\"."
+      }
+    ],
     "dac_diem": [
-      "Nhanh, khỏe, hung dữ",
-      "Đánh hơi linh hồn",
-      "Canh cổng âm phủ"
+      "Hình dạng chó/quái khuyển gắn với lửa hoặc bóng tối",
+      "Đánh hơi linh hồn, tội lỗi hoặc con mồi bị chỉ định",
+      "Canh cổng âm phủ hoặc truy săn người trốn chạy",
+      "Có thể mang điềm báo cái chết trong dân gian",
+      "Xuất hiện đơn độc hoặc thành bầy săn",
+      "Có biến thể từ trung lập canh giữ đến hung bạo tấn công"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Cerberus canh cổng âm phủ."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Cerberus canh cổng Hades, ngăn người chết rời âm phủ và thách thức các anh hùng muốn xâm nhập."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Hellhound phun lửa và săn mồi."
+        "chi_tiet": "Hellhound là quái vật lửa gắn với địa ngục, thường săn mồi theo đàn và phun lửa."
       },
       {
-        "tac_pham": "Văn hóa dân gian châu Âu",
-        "chi_tiet": "Chó đen báo hiệu cái chết."
+        "tac_pham": "Supernatural",
+        "chi_tiet": "Hellhound săn những người đã bán linh hồn theo giao kèo, xuất hiện như kẻ đòi nợ vô hình."
+      },
+      {
+        "tac_pham": "Dân gian Anh (Black Shuck)",
+        "chi_tiet": "Chó đen ma xuất hiện như điềm báo chết chóc, gắn với đường quê và nhà thờ."
       }
     ],
-    "bien_the": "Có thể là sinh vật canh gác trung thành hoặc thợ săn linh hồn.",
+    "bien_the": "Cerberus canh cổng nhiều đầu; hellhound lửa của địa ngục; black dog điềm báo dân gian. Một số dị bản trung thành với thần chết, số khác là thú săn linh hồn thuần túy.",
+    "lien_quan": [
+      "quy",
+      "dai-quy",
+      "cai-chet",
+      "linh-hon"
+    ],
     "tags": [
       "cho_dia_nguc",
-      "am_phu"
+      "hellhound",
+      "cerberus",
+      "am_phu",
+      "quai_vat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Hellhound)",
+      "Wikipedia (Cerberus)",
+      "TV Tropes (Hellhound)",
+      "Supernatural"
+    ]
   },
   {
     "id": "troll",
@@ -1304,8 +1408,9 @@
     "id": "golem",
     "ten": "Golem",
     "ten_khac": [
-      "Người Đá",
-      "Người Đất"
+      "Người Đất Sét",
+      "Sinh Vật Nhân Tạo",
+      "Hình Nhân Ma Pháp"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 50,
@@ -1314,44 +1419,80 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Người đá hoặc đất được tạo ra và điều khiển bằng phép thuật. Biểu tượng của công cụ mạnh mẽ nhưng thiếu ý chí.",
+    "pham_vi": "Chỉ sinh vật được tạo ra từ vật chất vô tri (đất, đá, kim loại, thịt ghép...) và được kích hoạt bằng phép thuật/nghi lễ. Không bao gồm robot máy móc thuần công nghệ hay người máy AI, dù có điểm tương đồng về vai trò.",
+    "mo_ta": "Golem là sinh thể nhân tạo được tạo từ vật chất và thổi sức sống bằng phép thuật. Nó thường phục vụ người tạo như người bảo vệ hoặc lao công, nhưng cũng có thể mất kiểm soát vì tuân lệnh quá máy móc.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Golem là mô-típ về tạo vật: con người muốn làm ra một sinh thể mạnh mẽ, bền bỉ, không biết mệt mỏi. Trong truyền thuyết Do Thái, golem bằng đất sét được tạo ra để bảo vệ cộng đồng. Từ đó, fantasy mở rộng golem thành nhiều loại hình nhân làm từ đá, sắt, băng, thịt hoặc sách phép.\n\nĐiểm cốt lõi của golem không phải là \"quái vật tự nhiên\", mà là sản phẩm của ý chí người khác. Nó đặt câu hỏi về quyền tạo ra sự sống, giới hạn mệnh lệnh và trách nhiệm của người chủ. Một golem ngoan ngoãn cho thấy quyền năng của người tạo; một golem nổi loạn cho thấy lỗi trong mệnh lệnh hoặc tham vọng."
+      },
+      {
+        "tieu_de": "Cấu tạo & cơ chế",
+        "noi_dung": "Golem thường được tạo từ vật liệu biểu tượng cho mục đích sử dụng. Đất sét gắn với truyền thống cổ; đá và sắt gắn với canh gác; thịt ghép gắn với cấm thuật. Cơ chế kích hoạt có thể là chữ khắc, shem, lõi phép, rune, mệnh lệnh bằng lời hoặc nghi lễ ràng buộc. Khi cơ chế bị phá, golem có thể ngừng hoạt động hoặc trở nên nguy hiểm.\n\nVì là vật được tạo ra, golem thường không cần ăn, ngủ, thở. Nó không đau theo nghĩa người, không sợ chết theo nghĩa sinh vật. Điều này làm nó trở thành người bảo vệ lý tưởng cho kho báu, đền thờ, phòng thí nghiệm. Nhưng cũng vì vậy, nó thiếu linh hoạt: nó làm đúng mệnh lệnh, kể cả khi mệnh lệnh thiếu ngữ cảnh."
+      },
+      {
+        "tieu_de": "Năng lực & giới hạn",
+        "noi_dung": "Năng lực của golem đến từ chất liệu. Golem đá rất cứng và mạnh, golem sắt chống đòn tốt, golem băng có thể đóng băng kẻ địch, golem thịt có thể chịu đựng kiểu khác. Chúng thường có sức mạnh thể chất lớn, không biết mệt và miễn nhiễm một số tác động sinh học như độc hay gây mê.\n\nGiới hạn quan trọng là trí tuệ và sự phụ thuộc vào mệnh lệnh. Nhiều golem không sáng tạo, dễ bị lừa bởi chữ nghĩa, hoặc tiếp tục làm nhiệm vụ dù hoàn cảnh đã đổi. Nếu người tạo chết, golem có thể đứng yên mãi, bảo vệ một nơi không còn ai cần, hoặc hiểu sai mệnh lệnh cuối cùng. Đây là kiểu kinh dị của sự máy móc, dù cơ chế là phép thuật."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Golem thường là người gác, lính thí nghiệm, công nhân hoặc vũ khí. Trong phiêu lưu, nó là thử thách vật lý: đòn đánh thường không hiệu quả, phải tìm lõi điều khiển hoặc rune tắt. Trong truyện triết lý, golem là tấm gương của người tạo: nó hiện ra mong muốn kiểm soát sự sống mà không chịu trách nhiệm về cảm xúc của sự sống đó.\n\nMột số tác phẩm cho golem phát triển ý thức. Khi đó ranh giới với nhân tạo chủng bắt đầu mờ, nhưng khác biệt vẫn nằm ở nguồn gốc vật chất và phép thuật. Golem hay nhất khi vừa đáng sợ vừa đáng thương: một sinh thể được tạo ra để phục vụ, nhưng không được hỏi nó muốn gì."
+      }
+    ],
     "dac_diem": [
-      "Sức mạnh thể chất",
-      "Không biết đau hoặc mệt",
-      "Phụ thuộc người tạo"
+      "Được tạo từ vật chất vô tri bằng phép thuật hoặc nghi lễ",
+      "Phục tùng mệnh lệnh, lời khắc hoặc người chủ",
+      "Không mệt, không đói, chịu đòn tốt",
+      "Năng lực phụ thuộc vào chất liệu cấu tạo",
+      "Có nguy cơ hiểu sai mệnh lệnh hoặc mất kiểm soát",
+      "Đặt câu hỏi về tạo tác và trách nhiệm của người tạo"
     ],
     "vi_du": [
       {
-        "tac_pham": "Truyền thuyết Do Thái",
-        "chi_tiet": "Golem bằng đất sét được thổi sự sống."
+        "tac_pham": "Truyền thuyết Golem of Prague",
+        "chi_tiet": "Rabbi Judah Loew tạo golem đất sét để bảo vệ cộng đồng, nhưng sinh vật phải bị dừng khi trở nên nguy hiểm."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Golem là sinh vật được tạo từ vật liệu."
+        "chi_tiet": "Golem là construct ma thuật với nhiều loại vật liệu, miễn nhiễm nhiều hiệu ứng và phục vụ theo lệnh tạo tác."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Golem canh gác đền thờ hoặc thành phố."
+        "tac_pham": "Fullmetal Alchemist",
+        "chi_tiet": "Các thí nghiệm tạo sinh thể nhân tạo và ràng buộc linh hồn phản ánh mặt tối của việc tạo sự sống bằng thuật giả kim."
+      },
+      {
+        "tac_pham": "Minecraft",
+        "chi_tiet": "Iron Golem bảo vệ làng khỏi quái vật, thể hiện vai trò golem như người canh giữ được tạo ra."
       }
     ],
-    "bien_the": "Có thể là người hầu trung thành hoặc cỗ máy nổi loạn.",
+    "bien_the": "Golem đất sét truyền thống; golem đá/sắt canh gác; flesh golem kiểu cấm thuật; golem nguyên tố. Một số tác phẩm cho golem học lệnh phức tạp, số khác giữ chúng hoàn toàn máy móc.",
+    "lien_quan": [
+      "construct",
+      "ma-thuat",
+      "bu-nhin",
+      "di-vat-nguyen-rua"
+    ],
     "tags": [
       "golem",
-      "tao_vat"
+      "construct",
+      "tao_tac",
+      "ma_thuat",
+      "quai_vat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Golem)",
+      "TV Tropes (Golem)",
+      "D&D Beyond (Golem)",
+      "Golem of Prague"
+    ]
   },
   {
     "id": "bu-nhin",
     "ten": "Bù Nhìn",
     "ten_khac": [
       "Scarecrow",
-      "Hình Nộm"
+      "Hình Nộm Sống",
+      "Rơm Ma"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 51,
@@ -1360,38 +1501,72 @@
       "kinh_di",
       "fantasy"
     ],
-    "mo_ta": "Hình nộm bị ám hoặc hồi sinh, canh giữ cánh đồng. Biểu tượng nỗi sợ nông thôn và thứ bị bỏ rơi.",
+    "pham_vi": "Chỉ hình nộm/bù nhìn được ma thuật, nguyền rủa, linh hồn hoặc thế lực khác làm cho sống lại và gây đe dọa. Không bao gồm bù nhìn nông nghiệp bình thường.",
+    "mo_ta": "Bù nhìn là hình nộm quen thuộc ở đồng ruộng nhưng trở nên rùng rợn khi cử động. Khi được ám hoặc hồi sinh, nó đại diện cho nỗi sợ từ vật vô tri đứng nhìn quá lâu.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bù nhìn vốn được tạo ra để dọa chim, đứng im lìm giữa cánh đồng và thời tiết. Chính sự quen thuộc đó làm nó đáng sợ khi xuất hiện trong kinh dị: thứ đáng lẽ vô hại bỗng quay đầu, bước xuống cọc, hoặc vẫn đứng yên nhưng ánh mắt rơm như đang theo dõi. Nỗi sợ đến từ việc ranh giới giữa vật dụng và sinh vật bị phá vỡ.\n\nTrong fantasy, bù nhìn có thể là construct rẻ tiền, lính canh của phù thủy, hoặc vật chứa linh hồn. Dù ở dạng kinh dị hay phiêu lưu, nó thường gắn với đồng quê, mùa vụ, lễ hội thu hoạch và những nơi tưởng như yên bình nhưng vắng người."
+      },
+      {
+        "tieu_de": "Hình thái & cơ chế sống",
+        "noi_dung": "Hình thái bù nhìn thường gồm khung gỗ, áo cũ, rơm rạ, bao tải làm mặt và chiếc mũ phai màu. Khi sống lại, nó giữ dáng người vụng nhưng chuyển động giật cục. Có bản dùng rơm và dây thừng như cơ bắp; có bản có móng vuốt, lưỡi hái, đinh hoặc côn trùng làm tổ bên trong.\n\nCơ chế hồi sinh rất đa dạng: bị ma thuật phù thủy điều khiển, bị linh hồn nhập vào, bị nguyền do vùng đất đổ máu, hoặc được tạo như một golem nông nghiệp. Vì cơ thể không phải sinh học bình thường, bù nhìn có thể không cần thở và không chảy máu. Điều này khiến nó khó bị đe dọa theo cách thông thường."
+      },
+      {
+        "tieu_de": "Hành vi & nguy hiểm",
+        "noi_dung": "Bù nhìn thường tấn công bằng bất ngờ. Ban ngày nó có thể hòa vào đồng ruộng như vật trang trí, đến đêm mới di chuyển. Một số dị bản đứng im canh kho lúa, đất thánh hoặc lối vào; dị bản khác truy đuổi người lạc đường. Vũ khí của nó có thể là lưỡi hái, dao găm, dây siết, hoặc chính móng tay gỗ sắc.\n\nĐiểm yếu thường là lửa, vì rơm và vải rất dễ cháy. Tuy nhiên, lửa cũng tạo rủi ro lan ra đồng ruộng và nhà kho. Một số bù nhìn còn có thể ghép lại sau khi bị xé, hoặc chỉ bị vô hiệu khi phá bùa điều khiển. Vì vậy cách đối phó thường là tìm nguồn nguyền, không chỉ đánh nát thân xác."
+      },
+      {
+        "tieu_de": "Biến thể & ý nghĩa",
+        "noi_dung": "Có bù nhìn kinh dị đơn độc trong cánh đồng, bù nhìn lễ hội bị ma ám, và bù nhìn quân đội số lượng lớn do phù thủy tạo ra. Trong game, scarecrow thường là quái cấp thấp nhưng có thể gây hiệu ứng sợ hãi. Trong phim, nó có thể mang khuôn mặt người hoặc biểu tượng báo thù của vùng quê bị lãng quên.\n\nBù nhìn sống lại là biểu tượng của thứ bị đặt ra để dọa người khác cuối cùng lại dọa chính người tạo. Nó cũng gắn với nỗi sợ nông thôn: cánh đồng rộng, đêm tối, gió lay áo rơm và cảm giác bị nhìn từ xa. Khi vật vô hồn bắt đầu đi, sự bình yên của miền quê lập tức trở thành bẫy."
+      }
+    ],
     "dac_diem": [
-      "Bất động rồi đột ngột tấn công",
-      "Gắn với đe dọa và quạ",
-      "Sợ lửa"
+      "Hình nộm rơm quen thuộc nhưng được hồi sinh/ám",
+      "Thường gắn với đồng ruộng, nông trại, mùa gặt",
+      "Tấn công bất ngờ, đứng im rồi chuyển động",
+      "Có thể là vật chứa linh hồn, nguyền hoặc construct",
+      "Yếu trước lửa nhưng có thể nguy hiểm khi số lượng đông",
+      "Khai thác nỗi sợ vật vô tri nhìn chằm chằm"
     ],
     "vi_du": [
       {
-        "tac_pham": "Doctor Who",
-        "chi_tiet": "Bù nhìn bị điều khiển tấn công trong đêm."
+        "tac_pham": "Batman: Scarecrow (DC Comics)",
+        "chi_tiet": "Dù là nhân vật người, hình ảnh Scarecrow khai thác nỗi sợ bù nhìn và khí độc gây ảo giác."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Scarecrow là sinh vật bị ám."
+        "chi_tiet": "Scarecrow là construct bị ám, dùng vẻ ngoài nông trại để đánh lừa rồi gây sợ hãi cho nạn nhân."
       },
       {
-        "tac_pham": "Phim kinh dị",
-        "chi_tiet": "Bù nhìn hồi sinh và săn người."
+        "tac_pham": "Scary Stories to Tell in the Dark (Alvin Schwartz)",
+        "chi_tiet": "Hình ảnh bù nhìn và đồ vật đồng quê được dùng để tạo nỗi sợ dân gian Mỹ."
+      },
+      {
+        "tac_pham": "Dark Souls III",
+        "chi_tiet": "Kẻ địch hình bù nhìn ở vùng nông thôn/sông đầm mang cảm giác quen thuộc nhưng nguy hiểm bất ngờ."
       }
     ],
-    "bien_the": "Có thể là sinh vật canh gác hoặc hiện thân của nỗi sợ.",
+    "bien_the": "Bù nhìn bị nguyền; bù nhìn construct của phù thủy; bù nhìn chứa linh hồn báo thù; đàn bù nhìn canh đồng. Một số bản có trí khôn thấp, số khác giữ ký ức của người chết.",
+    "lien_quan": [
+      "golem",
+      "construct",
+      "loi-nguyen",
+      "bong-ma"
+    ],
     "tags": [
       "bu_nhin",
-      "kinh_di"
+      "scarecrow",
+      "kinh_di",
+      "construct",
+      "nguyen_rua"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Scarecrow)",
+      "TV Tropes (Scary Scarecrows)",
+      "D&D Beyond (Scarecrow)",
+      "Scary Stories to Tell in the Dark"
+    ]
   },
   {
     "id": "eldritch",

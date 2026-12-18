@@ -428,10 +428,13 @@
     "ma_ho_so": "№30QV2",
     "tags": [
       "kaiju",
-      "khong_lo"
+      "quai_thu_khong_lo",
+      "monster",
+      "khoa_huyen",
+      "tham_hoa"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ma-ca-rong",
@@ -508,11 +511,13 @@
     "ma_ho_so": "№35QV7",
     "tags": [
       "xac_uop",
-      "ai_cap",
-      "nguyen_rua"
+      "mummy",
+      "nguyen_rua",
+      "lang_mo",
+      "undead"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "quy",
@@ -557,10 +562,13 @@
     "ma_ho_so": "№38QV10",
     "tags": [
       "cho_dia_nguc",
-      "am_phu"
+      "hellhound",
+      "cerberus",
+      "am_phu",
+      "quai_vat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "goblin",
@@ -1078,10 +1086,13 @@
     "ma_ho_so": "№50QV18",
     "tags": [
       "golem",
-      "tao_vat"
+      "construct",
+      "tao_tac",
+      "ma_thuat",
+      "quai_vat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "bu-nhin",
@@ -1092,10 +1103,13 @@
     "ma_ho_so": "№51QV19",
     "tags": [
       "bu_nhin",
-      "kinh_di"
+      "scarecrow",
+      "kinh_di",
+      "construct",
+      "nguyen_rua"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "eldritch",
