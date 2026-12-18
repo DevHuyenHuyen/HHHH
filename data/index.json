@@ -1120,10 +1120,13 @@
     "ma_ho_so": "№52QV20",
     "tags": [
       "eldritch",
-      "cosmic_horror"
+      "cosmic_horror",
+      "kinh_di_vu_tru",
+      "dien_loan",
+      "quai_vat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "sinh-vat-bong-toi",
@@ -1133,11 +1136,14 @@
     "so_trong_nhom": 21,
     "ma_ho_so": "№53QV21",
     "tags": [
-      "bong_toi",
-      "kinh_di"
+      "sinh_vat_bong_toi",
+      "shadow",
+      "kinh_di",
+      "anh_sang",
+      "quai_vat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "quai-vat-tam-linh",
@@ -1147,11 +1153,14 @@
     "so_trong_nhom": 22,
     "ma_ho_so": "№54QV22",
     "tags": [
-      "tam_linh",
-      "ao_giac"
+      "quai_vat_tam_linh",
+      "mind_flayer",
+      "ao_giac",
+      "dieu_khien",
+      "kinh_di"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "sinh-vat-dot-bien",
@@ -1162,11 +1171,13 @@
     "ma_ho_so": "№55QV23",
     "tags": [
       "dot_bien",
+      "mutant",
       "mat_the",
-      "sci_fi"
+      "sci_fi",
+      "kinh_di_sinh_hoc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ai-phan-loan",
@@ -1177,11 +1188,13 @@
     "ma_ho_so": "№56QV24",
     "tags": [
       "ai",
-      "sci_fi",
-      "phan_loan"
+      "phan_loan",
+      "khoa_huyen",
+      "mat_the",
+      "cong_nghe"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ky-sinh-trung",
