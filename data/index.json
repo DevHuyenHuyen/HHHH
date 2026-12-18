@@ -2209,10 +2209,13 @@
     "ma_ho_so": "№122NL9",
     "tags": [
       "tang_hinh",
-      "an_than"
+      "invisibility",
+      "an_than",
+      "do_tham",
+      "nang_luc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ngung-dong-thoi-gian",
@@ -2265,11 +2268,13 @@
     "ma_ho_so": "№157NL13",
     "tags": [
       "sieu_suc_manh",
+      "super_strength",
       "the_chat",
-      "sieu_anh_hung"
+      "can_chien",
+      "nang_luc"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "sieu-toc-do",
@@ -2280,11 +2285,13 @@
     "ma_ho_so": "№158NL14",
     "tags": [
       "sieu_toc_do",
+      "super_speed",
+      "speedster",
       "phan_xa",
-      "speedster"
+      "nang_luc"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "bay",
@@ -2295,11 +2302,13 @@
     "ma_ho_so": "№159NL15",
     "tags": [
       "bay",
-      "phi_hanh",
-      "khong_trung"
+      "flight",
+      "khong_trung",
+      "di_chuyen",
+      "nang_luc"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "niem-luc",
@@ -2326,10 +2335,12 @@
     "tags": [
       "telepathy",
       "doc_suy_nghi",
-      "tam_tri"
+      "tam_tri",
+      "nang_luc",
+      "sieu_nhien"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "tao-khien",

@@ -8059,7 +8059,8 @@
     "ten": "Tàng Hình",
     "ten_khac": [
       "Invisibility",
-      "Ẩn Thân"
+      "Ẩn Thân",
+      "Vô Hình"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 122,
@@ -8069,37 +8070,72 @@
       "khoa_huyen",
       "kinh_di"
     ],
-    "mo_ta": "Năng lực trở nên vô hình hoặc không bị phát hiện, thường dùng để do thám, trốn tránh hoặc ám sát.",
+    "pham_vi": "Chỉ năng lực làm bản thân, vật thể hoặc dấu hiệu hiện diện khó bị nhìn thấy bằng mắt thường. Không bao gồm ẩn danh xã hội hay ngụy trang bình thường; nếu dùng công nghệ/bùa, trọng tâm vẫn là hiệu ứng vô hình.",
+    "mo_ta": "Tàng hình là năng lực biến chủ thể khỏi bị nhìn thấy, tạo lợi thế cho do thám, trốn chạy và phục kích. Nó không làm mọi thứ biến mất, nên dấu vết và giới hạn cảm quan là phần quan trọng của mô-típ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tàng hình là năng lực của sự vắng mặt giả tạo. Người đứng trước mắt bạn có thể vẫn ở đó, nhưng mắt không còn nhận ra. Điều này tạo ra một kiểu căng thẳng rất riêng: nguy hiểm không đến từ thứ nhìn thấy, mà từ thứ có thể đang đứng rất gần. Trong fantasy, khoa học viễn tưởng và kinh dị, tàng hình vì thế vừa hữu ích vừa đáng sợ.\n\nSức mạnh của tàng hình không nằm ở sát thương trực tiếp mà ở thông tin và vị trí. Người tàng hình chọn lúc nào được thấy, lúc nào ra tay, lúc nào rút lui. Nhưng nếu tác phẩm không đặt giới hạn, năng lực này sẽ phá hỏng mọi cuộc truy đuổi. Vì vậy các câu chuyện hay dành nhiều thời gian cho cách phát hiện và chống tàng hình."
+      },
+      {
+        "tieu_de": "Cơ chế & mức độ",
+        "noi_dung": "Cơ chế có thể là bẻ cong ánh sáng, thay đổi màu da như tắc kè, dùng bùa chú, áo choàng ma thuật hoặc trường công nghệ. Mức độ vô hình cũng khác nhau: chỉ trong suốt quang học, chỉ mờ đi trong bóng tối, hay biến mất hoàn toàn trước mắt thường. Có dạng chỉ che cơ thể, không che quần áo và vật cầm theo, tạo ra những tình huống rất cụ thể.\n\nMột câu hỏi quan trọng là người tàng hình có nhìn được không. Nếu mắt cần nhận ánh sáng để thấy, thì việc bẻ cong hoàn toàn ánh sáng có thể khiến chính họ mù tạm thời. Các tác phẩm khoa học thường khai thác nghịch lý này, còn fantasy có thể bỏ qua bằng phép thuật. Chọn cơ chế nào sẽ quyết định độ \"cứng\" của thế giới."
+      },
+      {
+        "tieu_de": "Giới hạn & cách bị phát hiện",
+        "noi_dung": "Tàng hình hiếm khi hoàn hảo. Dấu chân trên bụi, hơi nước khi thở, tiếng bước chân, mùi cơ thể, bóng đổ, sóng nhiệt hoặc rung động đều có thể tố cáo. Mưa, sơn, bột, khói hay bùn cũng khiến hình thể lộ ra. Những điểm yếu này tạo cơ hội phản công công bằng cho nhân vật khác.\n\nNgoài ra, tàng hình có thể tiêu hao năng lượng, chỉ duy trì trong thời gian ngắn, hoặc bị mất khi tấn công. Một số hệ thống có phép phát hiện, cảm biến nhiệt, sonar hay sinh vật đánh hơi. Sự tồn tại của đối kháng giúp tàng hình giữ vai trò chiến thuật, không trở thành lá chắn tuyệt đối."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Tàng hình phù hợp với do thám, xâm nhập, ám sát, trốn khỏi truy lùng hoặc quan sát sự thật mà người khác không muốn lộ. Trong kinh dị, nó biến không gian quen thuộc thành nơi bất an vì kẻ địch có thể ở bất cứ đâu. Trong phiêu lưu, nó là công cụ giải đố và lẻn vào khu cấm.\n\nMô-típ này cũng đặt câu hỏi đạo đức. Nhìn mà không bị nhìn thấy đồng nghĩa với quyền lực bất cân xứng: nghe lén, theo dõi, xâm phạm riêng tư. Nhiều tác phẩm dùng tàng hình để thử nhân vật: họ dùng khả năng này để cứu người hay để trốn tránh trách nhiệm. Vì vậy năng lực vô hình thường phơi bày phần rất thấy được của tính cách."
+      }
+    ],
     "dac_diem": [
-      "Không bị nhìn thấy",
-      "Có thể che giấu âm thanh hoặc dấu vết",
-      "Thường có giới hạn thời gian"
+      "Làm chủ thể khó bị nhìn thấy bằng mắt thường",
+      "Mạnh ở do thám, lẻn vào và phục kích",
+      "Có thể vẫn để lại âm thanh, mùi, nhiệt hoặc dấu chân",
+      "Thường bị giới hạn bởi thời gian, năng lượng hoặc điều kiện",
+      "Dễ bị phản chế bằng cảm biến, phép phát hiện hoặc môi trường",
+      "Tạo câu hỏi đạo đức về quan sát và xâm phạm riêng tư"
     ],
     "vi_du": [
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Áo choàng tàng hình che giấu người mặc."
+        "tac_pham": "The Invisible Man (H.G. Wells)",
+        "chi_tiet": "Nhân vật tự làm mình vô hình bằng khoa học, nhưng sự cô lập và mất kiểm soát đạo đức trở thành bi kịch chính."
       },
       {
-        "tac_pham": "The Invisible Man",
-        "chi_tiet": "Nhà khoa học tự làm mình vô hình."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Áo choàng tàng hình cho phép ẩn thân nhưng không loại bỏ mọi rủi ro như tiếng động hay bị cảm biến/phép thuật phát hiện."
       },
       {
-        "tac_pham": "Predator",
-        "chi_tiet": "Sinh vật ngoài hành tinh dùng tàng hình để săn mồi."
+        "tac_pham": "Predator (1987)",
+        "chi_tiet": "Thiết bị ngụy trang quang học giúp Predator săn mồi trong rừng, nhưng vẫn có thể bị lộ qua chuyển động và môi trường."
+      },
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Chiếc Nhẫn khiến người đeo vô hình với mắt thường nhưng kéo họ vào thế giới nguy hiểm khác và để lộ trước kẻ thù mạnh."
       }
     ],
-    "bien_the": "Có thể bị phát hiện bằng nhiệt, âm thanh hoặc phép thuật.",
+    "bien_the": "Vô hình hoàn toàn; ngụy trang quang học kiểu tắc kè; ẩn trong bóng tối; vô hình một phần. Có biến thể chỉ ẩn cơ thể, có biến thể ẩn cả vật chạm vào.",
+    "lien_quan": [
+      "doc-suy-nghi",
+      "sieu-toc-do",
+      "bien-hinh",
+      "cam-nhan-nguy-hiem"
+    ],
     "tags": [
       "tang_hinh",
-      "an_than"
+      "invisibility",
+      "an_than",
+      "do_tham",
+      "nang_luc"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Invisibility)",
+      "TV Tropes (Invisibility)",
+      "The Invisible Man",
+      "Harry Potter"
+    ]
   },
   {
     "id": "ngung-dong-thoi-gian",
@@ -8247,9 +8283,9 @@
     "id": "sieu-suc-manh",
     "ten": "Siêu Sức Mạnh",
     "ten_khac": [
-      "Super strength",
-      "Sức mạnh siêu nhiên",
-      "Quái lực"
+      "Super Strength",
+      "Sức Mạnh Siêu Nhiên",
+      "Quái Lực"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 157,
@@ -8258,53 +8294,80 @@
       "fantasy",
       "khoa_huyen"
     ],
-    "mo_ta": "Năng lực cho phép cơ thể tạo ra lực vượt xa giới hạn sinh học thông thường. Siêu sức mạnh thường đi kèm các câu hỏi về kiểm soát, sức bền vật liệu xung quanh và giới hạn của cơ thể người sở hữu.",
+    "pham_vi": "Chỉ năng lực tăng sức mạnh thể chất của bản thân hoặc cơ thể. Không bao gồm nâng vật bằng niệm lực, điều khiển kim loại, máy móc ngoài thân hay phép thuật tác động từ xa.",
+    "mo_ta": "Siêu sức mạnh là năng lực tạo ra lực cơ thể vượt xa giới hạn sinh học bình thường. Nó cho phép nâng vật nặng, đánh vỡ công trình hoặc áp đảo cận chiến, nhưng luôn kéo theo vấn đề kiểm soát và hậu quả vật lý.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Siêu sức mạnh là một trong những năng lực trực quan nhất trong giả tưởng. Người sở hữu có thể nâng xe, bẻ khóa thép, nhảy xa nhờ lực bắp hoặc tung cú đấm làm đổi hướng trận chiến. Sức hấp dẫn của nó nằm ở sự rõ ràng: khán giả thấy ngay nhân vật mạnh hơn người thường ở điểm nào.\n\nNhưng sức mạnh thô không tự động tạo nhân vật thú vị. Điều làm mô-típ này sống là giới hạn đi kèm: nhân vật có kiểm soát được lực không, cơ thể có chịu nổi phản lực không, và thế giới xung quanh có bị phá hủy chỉ vì một cái nắm tay quá mạnh. Siêu sức mạnh vì vậy thường là câu chuyện về sức mạnh và trách nhiệm, không chỉ là cơ bắp."
+      },
+      {
+        "tieu_de": "Cơ chế & biểu hiện",
+        "noi_dung": "Cơ chế có thể là đột biến sinh học, năng lượng ngoài hành tinh, ma thuật cường hóa cơ thể, khí lực tu luyện, hay thuốc tăng cường. Một số nhân vật mạnh ổn định mọi lúc; số khác chỉ bộc phát khi tức giận, khi biến hình hoặc khi kích hoạt năng lượng. Kiểu bộc phát tạo kịch tính, trong khi kiểu ổn định phù hợp với anh hùng có kinh nghiệm kiểm soát.\n\nBiểu hiện không chỉ là đấm mạnh. Siêu sức mạnh có thể hiện ở khả năng giữ một cây cầu sập, bật khỏi mặt đất, chịu vật nặng đè lên người, hoặc giằng co với quái vật khổng lồ. Các tác phẩm hay dùng chi tiết môi trường — nứt nền, móp kim loại, đất văng lên — để đo sức mạnh mà không cần con số."
+      },
+      {
+        "tieu_de": "Giới hạn & hệ quả phụ",
+        "noi_dung": "Một thiết lập hợp lý thường phải trả lời câu hỏi: tại sao xương nhân vật không gãy khi đấm xuyên tường? Vì vậy siêu sức mạnh hay đi kèm sức bền, da cứng, khả năng hồi phục hoặc trường năng lượng bảo vệ. Nếu không có các yếu tố này, sức mạnh trở thành con dao hai lưỡi: càng ra đòn mạnh, càng tự hại cơ thể.\n\nHệ quả phụ cũng quan trọng không kém. Người quá mạnh có thể làm hỏng đồ vật chỉ vì chưa quen lực tay, gây thương vong ngoài ý muốn trong khu đông người, hoặc bị truy lùng như vũ khí sống. Môi trường chiến đấu cũng thay đổi: cửa, xe, cột thép, mảnh tường đều có thể trở thành vật cản hoặc công cụ."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Siêu sức mạnh thường được dùng cho tuyến nhân vật tiền tuyến: bảo vệ, phá vòng vây, đối đầu quái vật lớn. Trong đội hình, nó bổ sung cho nhân vật tốc độ, trí tuệ hoặc tầm xa. Khi kết hợp với điểm yếu rõ ràng, năng lực này tạo những trận đánh dễ hiểu nhưng vẫn căng.\n\nMô-típ cũng có thể đi theo hướng bi kịch hoặc hài. Nhân vật quá mạnh có thể không tìm được đối thủ, không thể sống nhẹ nhàng với người thường, hoặc luôn phải kiềm chế. Ngược lại, tác phẩm hài có thể dùng siêu sức mạnh để phá vỡ vật dụng đời thường. Dù theo hướng nào, sức mạnh thể chất vẫn cần cái giá xã hội hoặc cá nhân để có trọng lượng."
+      }
+    ],
     "dac_diem": [
-      "Nâng, ném hoặc phá vỡ vật thể rất nặng",
-      "Cú đánh gây sát thương vượt vũ khí thường",
-      "Thường cần sức bền hoặc da cứng đi kèm để không tự bị thương",
-      "Có thể bộc phát khi căng thẳng hoặc kích hoạt có chủ đích",
-      "Dễ gây thiệt hại phụ nếu thiếu kiểm soát"
+      "Tạo lực cơ thể vượt xa giới hạn người thường",
+      "Hữu ích trong cận chiến, phá chướng ngại và cứu hộ",
+      "Thường cần sức bền tương ứng để tránh tự thương",
+      "Có thể gây thiệt hại phụ khi thiếu kiểm soát",
+      "Dễ nhận biết qua tác động lên môi trường",
+      "Có biến thể ổn định, bộc phát hoặc có điều kiện"
     ],
     "vi_du": [
       {
         "tac_pham": "Superman (DC Comics)",
-        "chi_tiet": "Superman có sức mạnh thể chất cực lớn dưới Mặt Trời vàng, trở thành chuẩn mực của siêu sức mạnh."
+        "chi_tiet": "Superman dùng sức mạnh vượt trội để nâng vật khổng lồ, chống thảm họa và đối đầu kẻ thù cấp hành tinh."
       },
       {
         "tac_pham": "Hulk (Marvel Comics)",
-        "chi_tiet": "Sức mạnh của Hulk tăng theo cơn giận, nhấn mạnh khía cạnh mất kiểm soát."
+        "chi_tiet": "Sức mạnh của Hulk tăng theo cơn giận, nhấn mạnh rủi ro mất kiểm soát của năng lực thể chất cực hạn."
       },
       {
         "tac_pham": "One-Punch Man (ONE)",
-        "chi_tiet": "Saitama sở hữu sức mạnh áp đảo tuyệt đối, dùng để châm biếm quy ước sức mạnh trong truyện siêu anh hùng."
+        "chi_tiet": "Saitama có sức mạnh áp đảo tuyệt đối, khiến câu chuyện phải tìm xung đột ở ý nghĩa và sự nhàm chán thay vì thắng thua."
       },
       {
         "tac_pham": "My Hero Academia (Kohei Horikoshi)",
-        "chi_tiet": "All Might dùng One For All để tạo sức mạnh bùng nổ nhưng cơ thể chịu tổn thất tích lũy."
+        "chi_tiet": "One For All cho sức mạnh bùng nổ nhưng làm tổn thương cơ thể nếu người dùng không thích nghi."
       }
     ],
-    "bien_the": "Có dạng sức mạnh tĩnh luôn bật, dạng bộc phát theo cảm xúc, hoặc dạng tăng cường có thời hạn. Một số thiết lập yêu cầu cơ thể phải có độ bền tương ứng, nếu không xương và khớp sẽ tự gãy.",
+    "bien_the": "Sức mạnh tĩnh luôn hoạt động; sức mạnh bộc phát theo cảm xúc; sức mạnh có điều kiện theo mặt trời, phép thuật hoặc thời gian giới hạn. Một số thiết lập phân biệt sức mạnh cơ bắp thuần với sức mạnh do tăng trọng lực/năng lượng nội tại.",
+    "lien_quan": [
+      "bat-tu",
+      "bay",
+      "sieu-toc-do",
+      "bien-hinh"
+    ],
     "tags": [
       "sieu_suc_manh",
+      "super_strength",
       "the_chat",
-      "sieu_anh_hung"
+      "can_chien",
+      "nang_luc"
     ],
     "nguon": [
       "Wikipedia (Superhuman strength)",
-      "TV Tropes (Super-Strength)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ năng lực tăng sức mạnh thể chất của bản thân hoặc cơ thể. Không bao gồm nâng vật bằng niệm lực, máy móc ngoài thân hay phép thuật tác động từ xa."
+      "TV Tropes (Super-Strength)",
+      "Superman (DC Comics)",
+      "My Hero Academia"
+    ]
   },
   {
     "id": "sieu-toc-do",
     "ten": "Siêu Tốc Độ",
     "ten_khac": [
-      "Super speed",
+      "Super Speed",
       "Speedster",
-      "Thần tốc"
+      "Thần Tốc"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 158,
@@ -8313,53 +8376,80 @@
       "fantasy",
       "khoa_huyen"
     ],
-    "mo_ta": "Năng lực di chuyển và phản ứng nhanh vượt xa giới hạn sinh học, khiến thời gian xung quanh dường như chậm lại. Siêu tốc độ thường kéo theo vấn đề ma sát, nhiệt, nhận thức và va chạm.",
+    "pham_vi": "Chỉ năng lực di chuyển và/hoặc phản xạ nhanh vượt giới hạn sinh học của bản thân. Không bao gồm dịch chuyển tức thời, dừng thời gian, hay làm chậm thế giới nếu bản thân không thực sự di chuyển nhanh.",
+    "mo_ta": "Siêu tốc độ là năng lực di chuyển và phản ứng ở mức khiến người thường gần như đứng yên. Nó mở ra lợi thế áp đảo trong di chuyển và chiến đấu, nhưng đi kèm rủi ro vật lý và nhận thức.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Siêu tốc độ biến khoảng cách thành chi tiết nhỏ. Nhân vật có thể tới nơi trước khi tiếng còi vang xong, cứu người khỏi tai nạn, hoặc tung hàng chục đòn trong khoảnh khắc đối thủ vừa chớp mắt. Trong kể chuyện, năng lực này tạo cảm giác thế giới có hai nhịp: nhịp thường và nhịp của speedster.\n\nKhông giống siêu sức mạnh chỉ tăng lực, siêu tốc độ thay đổi cách nhân vật nhìn thời gian. Một giây có thể đủ để quan sát, quyết định và hành động. Vì vậy mô-típ này thường gắn với trách nhiệm cứu người, sự cô đơn vì sống quá nhanh, hoặc tai nạn do tác động vật lý vượt ngoài dự tính."
+      },
+      {
+        "tieu_de": "Cơ chế & biểu hiện",
+        "noi_dung": "Cơ chế có thể đến từ sinh học đột biến, ma thuật, công nghệ, hoặc một nguồn lực riêng như Speed Force. Một số nhân vật chỉ chạy nhanh; số khác có phản xạ, tốc độ suy nghĩ, khả năng rung phân tử hoặc tạo luồng gió theo chuyển động. Mức độ rộng của năng lực cần được xác định rõ để tránh mâu thuẫn.\n\nBiểu hiện phổ biến gồm tia chớp, vệt sáng, gió giật, mặt đất nứt nhẹ và âm thanh trễ sau cú chạy. Trong chiến đấu, speedster có thể né đạn, tước vũ khí, di chuyển dân thường khỏi vùng nguy hiểm hoặc đánh vào điểm yếu trước khi đối thủ kịp phản ứng. Cảm giác \"mạnh\" của tốc độ đến từ việc đối thủ không kịp vào nhịp."
+      },
+      {
+        "tieu_de": "Giới hạn & rủi ro vật lý",
+        "noi_dung": "Siêu tốc độ đặt ra các câu hỏi vật lý rất rõ: ma sát có đốt cháy cơ thể không, không khí có gây sóng xung kích không, mắt và não có xử lý được thông tin không. Nhiều tác phẩm giải quyết bằng trang phục chống ma sát, trường lực bảo vệ hoặc thể chất đặc biệt. Dù giải thích thế nào, giới hạn giúp năng lực không trở thành lời giải cho mọi tình huống.\n\nRủi ro còn nằm ở hậu quả va chạm. Một cú chạm ở tốc độ cực cao có thể gây chết người ngay cả khi không cố ý. Ngoài ra, nhân vật có thể bị kiệt sức vì tiêu hao calo lớn, bị mất phương hướng, hoặc không thể dừng kịp trong không gian hẹp. Tốc độ càng cao, cái giá của sai sót càng lớn."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Trong đội nhóm, speedster thường đảm nhiệm trinh sát, cứu hộ, vận chuyển và kiểm soát nhịp trận. Họ mở đầu trận đánh bằng lợi thế vị trí, nhưng có thể gặp bất lợi trước đối thủ có dự đoán, bẫy không gian hoặc phòng thủ diện rộng. Điều này tạo đối trọng tự nhiên mà không cần tước bỏ năng lực.\n\nỞ cấp độ cá nhân, siêu tốc độ còn là ẩn dụ về sự vội vã. Nhân vật có thể làm được mọi thứ nhanh nhưng khó sống chậm với người khác. Một số tác phẩm khai thác cô đơn của việc luôn chờ thế giới đuổi kịp; số khác khai thác cám dỗ sửa sai quá khứ khi tốc độ chạm tới du hành thời gian. Dù vậy, ranh giới với thao túng thời gian cần được giữ rõ."
+      }
+    ],
     "dac_diem": [
-      "Di chuyển quãng đường lớn trong thời gian rất ngắn",
-      "Phản xạ và xử lý tình huống nhanh hơn đối thủ",
-      "Có thể tạo dư chấn gió hoặc ma sát nhiệt",
-      "Thường cần thể lực, giác quan và não bộ tương thích",
-      "Dễ gây hậu quả vật lý nếu môi trường không chịu được tốc độ"
+      "Di chuyển và phản xạ vượt xa người thường",
+      "Thay đổi nhịp chiến đấu, cứu hộ và trinh sát",
+      "Có thể tạo dư chấn gió, ma sát và va chạm nguy hiểm",
+      "Cần giác quan, não bộ và thể lực tương thích",
+      "Dễ bị giới hạn bởi không gian hẹp, bẫy hoặc dự đoán",
+      "Khác dịch chuyển tức thời và thao túng thời gian"
     ],
     "vi_du": [
       {
         "tac_pham": "The Flash (DC Comics)",
-        "chi_tiet": "Barry Allen dùng Speed Force để đạt tốc độ cực cao, tạo ra các câu chuyện liên quan thời gian và đa vũ trụ."
+        "chi_tiet": "Barry Allen khai thác Speed Force để chạy cực nhanh, cứu người và tạo các câu chuyện liên quan dòng thời gian."
       },
       {
         "tac_pham": "X-Men (Marvel Comics)",
-        "chi_tiet": "Quicksilver thể hiện siêu tốc độ ở cấp chiến đấu cận cảnh với phản xạ và nhịp nhìn khác người thường."
+        "chi_tiet": "Quicksilver thể hiện siêu tốc độ ở cấp phản xạ chiến đấu, khiến môi trường xung quanh như chậm lại."
       },
       {
         "tac_pham": "Sonic the Hedgehog (SEGA)",
-        "chi_tiet": "Sonic biến tốc độ thành đặc tính cốt lõi của nhân vật và thiết kế hành động."
+        "chi_tiet": "Tốc độ là đặc tính trung tâm của Sonic, định hình cả lối di chuyển lẫn thiết kế thử thách."
       },
       {
-        "tac_pham": "The Boys (Amazon series/comics)",
-        "chi_tiet": "A-Train cho thấy mặt tối của siêu tốc độ khi va chạm ở tốc độ cao gây hậu quả chết người."
+        "tac_pham": "The Boys (Garth Ennis / Amazon series)",
+        "chi_tiet": "A-Train cho thấy hậu quả chết người khi siêu tốc độ bị dùng thiếu kiểm soát trong không gian dân thường."
       }
     ],
-    "bien_the": "Có dạng chạy nhanh thuần túy, dạng tăng tốc nhận thức, hoặc dạng dịch chuyển cận tốc độ ánh sáng. Một số thiết lập thêm nguồn lực riêng như Speed Force để giải thích việc vượt giới hạn vật lý.",
+    "bien_the": "Chạy nhanh thuần túy; tăng tốc phản xạ/nhận thức; tăng tốc có nguồn lực đặc biệt. Một số nhân vật chỉ đạt tốc độ siêu âm trong thời gian ngắn, số khác tiến tới mức gây hiệu ứng thời gian nhưng ranh giới cần được mô tả rõ.",
+    "lien_quan": [
+      "bay",
+      "sieu-suc-manh",
+      "tang-hinh",
+      "cam-nhan-nguy-hiem"
+    ],
     "tags": [
       "sieu_toc_do",
+      "super_speed",
+      "speedster",
       "phan_xa",
-      "speedster"
+      "nang_luc"
     ],
     "nguon": [
       "Wikipedia (Speedster)",
-      "TV Tropes (Super-Speed)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ tốc độ và phản xạ của bản thân. Không bao gồm dịch chuyển tức thời, dừng thời gian hay làm chậm thời gian của thế giới nếu bản thân không thực sự di chuyển nhanh."
+      "TV Tropes (Super-Speed)",
+      "The Flash (DC Comics)",
+      "The Boys"
+    ]
   },
   {
     "id": "bay",
     "ten": "Bay",
     "ten_khac": [
       "Flight",
-      "Phi hành",
-      "Bay lượn"
+      "Phi Hành",
+      "Bay Lượn"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 159,
@@ -8368,45 +8458,72 @@
       "fantasy",
       "khoa_huyen"
     ],
-    "mo_ta": "Năng lực giúp chủ thể rời khỏi mặt đất và di chuyển tự do trong không trung. Cơ chế có thể đến từ cánh, phép thuật, phản trọng lực, đẩy năng lượng hoặc đặc tính sinh học.",
+    "pham_vi": "Bao gồm khả năng bay tự thân của nhân vật hoặc chủng tộc nhờ sinh học, năng lượng, phép thuật hay phản trọng lực nội tại. Không bao gồm máy bay, jetpack, broomstick hay phương tiện bên ngoài, trừ khi phương tiện là bộ phận gắn cố hữu với cơ thể.",
+    "mo_ta": "Bay là năng lực rời mặt đất và di chuyển tự do trong không trung. Nó đổi hoàn toàn hình học của chiến đấu và khám phá, nhưng luôn đòi hỏi cơ chế chống trọng lực và giới hạn rõ ràng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bay là năng lực mở khóa chiều thứ ba của không gian. Nhân vật có thể vượt tường, né địa hình, quan sát từ trên cao và tấn công từ góc mà đối thủ dưới đất khó phòng. Chỉ riêng khả năng này cũng thay đổi luật chơi của truyện: truy đuổi không còn là đường thẳng, và nơi ẩn nấp không còn chỉ nằm sau cánh cửa.\n\nDù phổ biến, bay không nên là năng lực \"miễn phí\". Một câu chuyện thuyết phục cần cho biết nhân vật bay bằng gì, bay bao lâu, và điều gì khiến họ không thể cứ bay lên là thoát mọi vấn đề. Khi có giới hạn, bay trở thành công cụ chiến thuật thay vì nút thoát hiểm tự động."
+      },
+      {
+        "tieu_de": "Cơ chế & kiểu bay",
+        "noi_dung": "Có nhiều cơ chế bay. Cánh sinh học dựa vào lực đập, khí động học và sức bền cơ thể. Bay bằng phép thuật hoặc khí có thể bỏ qua cấu trúc cánh nhưng tiêu hao năng lượng. Bay bằng phản trọng lực hay năng lượng đẩy mang sắc khoa học viễn tưởng. Mỗi cơ chế gợi ra điểm yếu khác nhau: cánh có thể bị thương, phép có thể bị gián đoạn, năng lượng có thể cạn.\n\nKiểu bay cũng khác nhau. Có nhân vật chỉ lượn và trượt gió, có người lơ lửng tĩnh tại, có người lao vút như tên lửa. Lơ lửng phù hợp cho pháp sư hoặc người thao túng năng lượng; bay bằng cánh tạo cảm giác vật lý rõ; bay tốc độ cao phù hợp siêu anh hùng. Cách bay nên phù hợp với thân thể và nguồn sức mạnh của nhân vật."
+      },
+      {
+        "tieu_de": "Giới hạn & rủi ro",
+        "noi_dung": "Bay phải trả giá bằng thể lực, mana, nhiên liệu hoặc sự tập trung. Thời tiết xấu, gió mạnh, không gian hẹp và tầm nhìn kém đều có thể làm lợi thế trên không biến mất. Ngoài ra, càng bay cao càng đối mặt với lạnh, thiếu oxy, áp suất và nguy cơ bị phát hiện từ xa. Những giới hạn này giữ cho địa hình và bối cảnh vẫn có ý nghĩa.\n\nRủi ro lớn nhất của bay là bị đánh rơi. Khi đối thủ có vũ khí tầm xa, lưới, phong ấn hoặc năng lực khống chế không khí, người bay trở thành mục tiêu rõ ràng. Việc rơi từ độ cao lớn cũng buộc tác phẩm phải quyết định nhân vật có sức bền tương ứng hay không. Bay vì thế luôn nên đi cùng câu hỏi về an toàn khi mất kiểm soát."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Trong khám phá, bay cho phép nhân vật tiếp cận đỉnh núi, thành lơ lửng, di tích hoặc chiến trường từ góc nhìn toàn cảnh. Trong chiến đấu, nó tạo lợi thế cơ động, tấn công bổ nhào và rút lui nhanh. Trong cứu hộ, bay rút ngắn thời gian đến nạn nhân. Đây là năng lực đa dụng nhưng dễ bị lạm dụng nếu không có đối trọng.\n\nBay cũng mang ý nghĩa biểu tượng. Nó có thể biểu thị tự do, vượt khỏi ràng buộc, hoặc địa vị vượt trội so với người dưới đất. Nhiều tác phẩm dùng cảnh bay đầu tiên như dấu mốc trưởng thành của nhân vật. Ngược lại, việc mất khả năng bay có thể là cú ngã rất mạnh cả về thể chất lẫn cảm xúc."
+      }
+    ],
     "dac_diem": [
-      "Di chuyển ba chiều, vượt địa hình và chướng ngại",
-      "Có thể đi kèm lơ lửng, lao nhanh hoặc bay tĩnh",
-      "Cần cơ chế chống trọng lực rõ ràng hoặc được ngầm định",
-      "Bị giới hạn bởi sức bền, độ cao, thời tiết hoặc năng lượng",
-      "Thay đổi mạnh cách chiến đấu và do thám"
+      "Di chuyển ba chiều trong không trung",
+      "Mở lợi thế quan sát, cơ động và né địa hình",
+      "Cần cơ chế rõ: cánh, năng lượng, phép hoặc phản trọng lực",
+      "Bị giới hạn bởi thể lực, thời tiết, độ cao và không gian",
+      "Có rủi ro cao khi bị đánh rơi hoặc mất kiểm soát",
+      "Thay đổi cách thiết kế chiến đấu và truy đuổi"
     ],
     "vi_du": [
       {
         "tac_pham": "Superman (DC Comics)",
-        "chi_tiet": "Superman bay bằng năng lực sinh học ngoài Trái Đất, trở thành hình ảnh bay kinh điển của siêu anh hùng."
-      },
-      {
-        "tac_pham": "Avatar: The Last Airbender",
-        "chi_tiet": "Các airbender dùng khí khống để nhảy xa và bay lượn; Zaheer đạt khả năng bay tự do sau giác ngộ."
+        "chi_tiet": "Khả năng bay tự do giúp Superman trở thành biểu tượng siêu anh hùng cứu nạn và chiến đấu trên không."
       },
       {
         "tac_pham": "Dragon Ball (Akira Toriyama)",
-        "chi_tiet": "Nhân vật dùng khí để bay và lơ lửng, biến không chiến thành quy chuẩn."
+        "chi_tiet": "Nhân vật dùng khí để bay và lơ lửng, khiến không chiến trở thành phần bình thường của hệ thống chiến đấu."
+      },
+      {
+        "tac_pham": "Avatar: The Last Airbender",
+        "chi_tiet": "Khí khống cho phép nhảy lượn và lơ lửng; Zaheer đạt bước bay tự do như một đột phá triết lý và năng lực."
       },
       {
         "tac_pham": "Peter Pan (J.M. Barrie)",
-        "chi_tiet": "Bay gắn với phép thuật và trí tưởng tượng, là hình ảnh fantasy sớm trong văn hóa đại chúng."
+        "chi_tiet": "Bay gắn với niềm tin và phép thuật, tạo nên hình ảnh tự do khỏi trọng lực trong fantasy cổ điển."
       }
     ],
-    "bien_the": "Bay bằng cánh nhấn mạnh sinh học và sức bền; bay bằng năng lượng/phép thuật nhấn mạnh điều khiển và tiêu hao. Một số nhân vật chỉ lơ lửng hoặc trượt gió chứ không bay tự do hoàn toàn.",
+    "bien_the": "Bay bằng cánh sinh học; bay bằng khí/năng lượng; bay phản trọng lực; lơ lửng tĩnh. Một số nhân vật chỉ có thể lượn ngắn hoặc bay khi có điều kiện môi trường.",
+    "lien_quan": [
+      "sieu-suc-manh",
+      "sieu-toc-do",
+      "tao-khien",
+      "xuyen-vat-chat"
+    ],
     "tags": [
       "bay",
-      "phi_hanh",
-      "khong_trung"
+      "flight",
+      "khong_trung",
+      "di_chuyen",
+      "nang_luc"
     ],
     "nguon": [
       "Wikipedia (Flight)",
-      "TV Tropes (Flight)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Bao gồm khả năng bay tự thân của nhân vật hoặc chủng tộc. Không bao gồm đi máy bay, jetpack, broomstick hay phương tiện bên ngoài trừ khi là một phần cơ thể/thuộc tính cố hữu."
+      "TV Tropes (Flight)",
+      "Dragon Ball",
+      "Avatar: The Last Airbender"
+    ]
   },
   {
     "id": "niem-luc",
@@ -8469,8 +8586,8 @@
     "ten": "Đọc Suy Nghĩ",
     "ten_khac": [
       "Telepathy",
-      "Đọc tâm trí",
-      "Mind reading"
+      "Đọc Tâm Trí",
+      "Mind Reading"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 161,
@@ -8480,45 +8597,72 @@
       "khoa_huyen",
       "kinh_di"
     ],
-    "mo_ta": "Năng lực tiếp cận suy nghĩ, cảm xúc hoặc ý định của người khác mà không cần giao tiếp thông thường. Đọc suy nghĩ khác với điều khiển tâm trí vì nó chủ yếu thu nhận thông tin, không ra lệnh hành vi.",
+    "pham_vi": "Chủ yếu là thu nhận/đọc thông tin tinh thần như suy nghĩ, cảm xúc hoặc ý định. Không bao gồm điều khiển hành vi, cấy ký ức giả hay thao túng cảm xúc nếu thiếu yếu tố đọc/tiếp nhận suy nghĩ.",
+    "mo_ta": "Đọc suy nghĩ là năng lực tiếp cận nội tâm người khác mà không cần lời nói. Nó mạnh ở điều tra và giao tiếp, nhưng tạo ra xung đột đạo đức vì chạm trực tiếp vào quyền riêng tư.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Đọc suy nghĩ cho phép nhân vật nghe được điều chưa được nói ra. Trong đàm phán, đó là lợi thế biết đối phương sợ gì. Trong điều tra, đó là manh mối về lời nói dối. Trong chiến đấu, đó là khả năng đoán ý định trước khi đòn đánh xảy ra. Năng lực này vì thế thường mạnh hơn vẻ ngoài của nó, dù không bắn ra tia năng lượng nào.\n\nNhưng đọc suy nghĩ không phải lúc nào cũng là món quà. Biết quá nhiều có thể làm nhân vật mất niềm tin vào người khác, hoặc bị ngập trong nỗi sợ và bí mật của cả đám đông. Mô-típ này thường hay vì nó không chỉ hỏi \"ai nói dối\", mà còn hỏi \"biết sự thật đó thì phải sống với nó thế nào\"."
+      },
+      {
+        "tieu_de": "Cơ chế & phạm vi",
+        "noi_dung": "Có loại đọc suy nghĩ bề mặt: nghe câu chữ đang lóe lên trong đầu. Có loại đọc cảm xúc: cảm nhận sợ hãi, thù ghét, yêu mến mà chưa thành lời. Có loại đào sâu hơn tới ký ức hoặc hình ảnh tinh thần, nhưng mức này cần ranh giới rõ để không lẫn với đọc ký ức. Phạm vi cũng có thể là chạm vào mới đọc được, nhìn mắt, hoặc nghe trong bán kính nhất định.\n\nĐộ chính xác là vấn đề quan trọng. Suy nghĩ không phải lúc nào cũng là sự thật; người ta có thể tự dối mình, tưởng tượng hoặc hoảng loạn. Một telepath đọc được ý nghĩ không đồng nghĩa đọc được thực tế khách quan. Chi tiết này giúp năng lực vẫn hữu ích nhưng không biến thành máy phát hiện sự thật hoàn hảo."
+      },
+      {
+        "tieu_de": "Giới hạn & phản chế",
+        "noi_dung": "Giới hạn phổ biến là quá tải thông tin. Ở nơi đông người, hàng trăm dòng suy nghĩ chồng lên nhau có thể gây đau đầu, mất tập trung hoặc sụp đổ tinh thần. Ngoài ra có thể có nhân vật có lá chắn tâm trí, người có suy nghĩ hỗn loạn khó đọc, hoặc thiết bị/cấm thuật chặn telepathy. Những giới hạn này giữ cho các nhân vật khác vẫn có không gian hành động.\n\nPhản chế không chỉ đến từ công nghệ. Một người biết mình bị đọc có thể nghĩ sai lệch có chủ đích, tạo lớp suy nghĩ giả, hoặc dùng cảm xúc mạnh để nhiễu. Trong chiến đấu, telepath giỏi phải phân biệt ý định thật và đòn feint tinh thần. Vì vậy đọc suy nghĩ là năng lực cần kỹ năng diễn giải, không chỉ là bật công tắc."
+      },
+      {
+        "tieu_de": "Vai trò & ranh giới đạo đức",
+        "noi_dung": "Trong truyện, đọc suy nghĩ rất hợp cho nhân vật đàm phán, thẩm vấn, lãnh đạo hoặc cô độc. Nó tạo cảnh kịch tính khi nhân vật biết bí mật nguy hiểm nhưng không thể giải thích nguồn tin. Nó cũng tạo bi kịch khi nhân vật nghe được điều họ lẽ ra không nên biết: sự phản bội, nỗi sợ, hoặc tình cảm không dám nói.\n\nRanh giới đạo đức là trung tâm của mô-típ. Đọc suy nghĩ có thể cứu mạng người, nhưng cũng là xâm phạm sâu nhất vào nội tâm. Nhiều thế giới đặt luật cấm telepath tự ý xâm nhập, hoặc buộc họ xin phép. Nhờ vậy, năng lực này không chỉ phục vụ cốt truyện mà còn đặt câu hỏi về đồng thuận và ranh giới của quyền riêng tư."
+      }
+    ],
     "dac_diem": [
-      "Nghe hoặc cảm nhận suy nghĩ bề mặt hoặc sâu",
-      "Có thể cần ánh mắt, khoảng cách gần hoặc liên kết tinh thần",
-      "Dễ bị quá tải bởi tiếng ồn tinh thần trong đám đông",
-      "Ranh giới mong manh với quyền riêng tư và đạo đức",
-      "Có thể bị chặn bởi lá chắn tinh thần hoặc thiết bị"
+      "Tiếp cận suy nghĩ, cảm xúc hoặc ý định của người khác",
+      "Mạnh trong điều tra, đàm phán và dự đoán hành động",
+      "Có thể bị quá tải bởi nhiều nguồn suy nghĩ cùng lúc",
+      "Không đồng nghĩa với đọc được sự thật khách quan",
+      "Bị chặn bởi lá chắn tinh thần, thiết bị hoặc nhiễu ý nghĩ",
+      "Gây xung đột đạo đức về quyền riêng tư"
     ],
     "vi_du": [
       {
         "tac_pham": "X-Men (Marvel Comics)",
-        "chi_tiet": "Professor X là telepath có thể đọc và liên lạc bằng tâm trí, đồng thời đối mặt giới hạn đạo đức của năng lực này."
-      },
-      {
-        "tac_pham": "Dune (Frank Herbert)",
-        "chi_tiet": "Bene Gesserit luyện khả năng đọc ý định và sự thật qua quan sát và huấn luyện tinh thần, gần ranh giới telepathy."
+        "chi_tiet": "Professor X là telepath có thể đọc và liên lạc tinh thần, nhưng luôn đối mặt với giới hạn đạo đức khi dùng năng lực."
       },
       {
         "tac_pham": "Twilight (Stephenie Meyer)",
-        "chi_tiet": "Edward Cullen nghe được suy nghĩ của hầu hết người xung quanh, trừ Bella, tạo xung đột cá nhân."
+        "chi_tiet": "Edward Cullen nghe được suy nghĩ của hầu hết người xung quanh, tạo lợi thế thông tin nhưng cũng gây mệt mỏi và cô lập."
       },
       {
-        "tac_pham": "The Legend of Korra",
-        "chi_tiet": "Amon và Tarrlok dùng bloodbending để can thiệp tinh thần theo cách khác, làm rõ sự khác biệt với telepathy thuần đọc suy nghĩ."
+        "tac_pham": "Dune (Frank Herbert)",
+        "chi_tiet": "Các kỹ năng của Bene Gesserit cho thấy ranh giới giữa đọc ý định, quan sát và huấn luyện tinh thần trong mô-típ gần telepathy."
+      },
+      {
+        "tac_pham": "Babylon 5",
+        "chi_tiet": "Telepath được tổ chức thành nhóm xã hội riêng với luật giám sát, nhấn mạnh hệ quả chính trị của đọc suy nghĩ."
       }
     ],
-    "bien_the": "Có dạng chỉ đọc cảm xúc, dạng đọc suy nghĩ bề mặt, và dạng đào sâu ký ức. Một số thiết lập gọi chung là telepathy nhưng gồm cả truyền tin tinh thần hai chiều.",
+    "bien_the": "Đọc cảm xúc bề mặt; nghe suy nghĩ thành lời; truyền tin hai chiều; dò ý định chiến đấu. Ranh giới với đọc ký ức và điều khiển tâm trí cần được ghi rõ trong từng tác phẩm.",
+    "lien_quan": [
+      "dieu-khien-tam-tri",
+      "doc-ky-uc",
+      "cam-nhan-nguy-hiem",
+      "tang-hinh"
+    ],
     "tags": [
       "telepathy",
       "doc_suy_nghi",
-      "tam_tri"
+      "tam_tri",
+      "nang_luc",
+      "sieu_nhien"
     ],
     "nguon": [
       "Wikipedia (Telepathy)",
-      "TV Tropes (Telepathy)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chủ yếu là thu nhận/đọc thông tin tinh thần. Không bao gồm điều khiển hành vi, cấy ký ức giả hay thao túng cảm xúc nếu thiếu yếu tố đọc/tiếp nhận suy nghĩ."
+      "TV Tropes (Telepathy)",
+      "X-Men (Marvel Comics)",
+      "Twilight"
+    ]
   },
   {
     "id": "tao-khien",
