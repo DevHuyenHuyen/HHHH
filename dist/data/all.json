@@ -2072,8 +2072,9 @@
     "id": "goblin",
     "ten": "Goblin",
     "ten_khac": [
-      "Yêu Tinh Nhỏ",
-      "Hobgoblin"
+      "Yêu Tinh Xanh",
+      "Gobbo",
+      "Hobgoblin (gần gũi)"
     ],
     "loai": "chung_toc",
     "so_toan_cuc": 39,
@@ -2081,44 +2082,79 @@
     "the_loai": [
       "fantasy"
     ],
-    "mo_ta": "Sinh vật nhỏ, tinh quái và tham lam, thường sống bầy đàn trong hang và chế tạo vũ khí thô.",
+    "pham_vi": "Hồ sơ này nói về goblin như mô-típ sinh vật/chủng tộc nhỏ bé, tinh ranh, thường sống bầy đàn trong fantasy và dân gian Âu. Không bao gồm fairy/tiên nhỏ hay các loài chỉ giống ở kích thước.",
+    "mo_ta": "Goblin là sinh vật nhỏ, nhanh và tinh quái trong dân gian và fantasy. Chúng thường sống thành bầy, dùng bẫy hoặc số đông để bù sức mạnh, và xuất hiện như mối phiền phức lẫn mối nguy hiểm.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Goblin là mô-típ sinh vật nhỏ bé nhưng khó chịu, xuất hiện từ truyện dân gian châu Âu đến fantasy hiện đại. Chúng thường không được mô tả bằng vẻ đẹp hay sự cao quý, mà bằng sự lanh lẹn, tham lam, đông đúc và khả năng gây rối. Trong game và tiểu thuyết phiêu lưu, goblin thường là nhóm kẻ thù đầu tiên mà nhân vật gặp, nhưng số lượng và sự xảo quyệt có thể khiến chúng nguy hiểm hơn vẻ ngoài.\n\nDù hay bị xem là quái vật cấp thấp, goblin có giá trị mô-típ rõ ràng. Chúng đại diện cho mối nguy từ đám đông, từ bẫy và từ những nơi tối tăm gần khu dân cư. Ở một số tác phẩm, goblin còn được xây dựng thành xã hội có kinh tế, nghề thủ công và vai trò riêng, thay vì chỉ là lũ cướp vô danh."
+      },
+      {
+        "tieu_de": "Hình thái & tập tính",
+        "noi_dung": "Goblin thường nhỏ hơn người, thân gầy hoặc lùn, tai nhọn, mắt sắc và cử động nhanh. Màu da phổ biến là xanh, xám hoặc nâu tùy tác phẩm. Chúng không mạnh bằng orc hay người khổng lồ, nên chiến thuật của goblin thường dựa vào phục kích, bẫy, số lượng và địa hình quen thuộc.\n\nTập tính goblin thường được mô tả là cơ hội. Chúng thu nhặt đồ bỏ, trộm vặt, đánh cắp kim loại, và biến phế liệu thành vũ khí thô. Khi sống trong hang, tàn tích hoặc rừng tối, goblin tận dụng lối nhỏ, hố bẫy và đường thoát hiểm. Điều này khiến việc đối phó với goblin không chỉ là đánh mạnh hơn, mà còn là đọc được môi trường."
+      },
+      {
+        "tieu_de": "Văn hóa & xã hội",
+        "noi_dung": "Xã hội goblin thường là bầy, bộ lạc hoặc ổ nhóm. Tùy thế giới, chúng có thể do kẻ to khỏe nhất, kẻ mưu mẹo nhất hoặc một thủ lĩnh được tôn sùng đứng đầu. Sự lãnh đạo thường bất ổn, nên các nhóm goblin dễ chia rẽ, phản bội hoặc sát nhập vào lực lượng mạnh hơn như orc, rồng hay lãnh chúa hắc ám.\n\nKhông phải mọi goblin đều giống nhau. Một số tác phẩm cho goblin khả năng chế tạo máy móc thô sơ, thuốc nổ, bẫy cơ khí hoặc hệ thống đường hầm phức tạp. Một số khác lại mô tả goblin như dân buôn lén lút hoặc lao động bị ép làm việc dưới trật tự lớn hơn. Những biến thể này quyết định goblin là hài hước, nguy hiểm, hay đáng thương."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Trong kể chuyện, goblin thường dùng để thiết lập mức nguy hiểm ban đầu. Một ổ goblin có thể cho thấy nhân vật biết hợp tác, dò bẫy và đánh giá địa hình ra sao. Khi được nâng cấp, goblin cũng có thể trở thành mối đe dọa chiến lược: một bộ tộc goblin đông đảo biết dùng vũ khí, bắt giữ con tin và kiểm soát đường mỏ vẫn đủ gây khủng hoảng cho cả thị trấn.\n\nGoblin cũng hữu ích trong việc thể hiện sự đa dạng đạo đức của thế giới fantasy. Một tác phẩm có thể có goblin cướp bóc, nhưng cũng có thể có goblin thương nhân, thợ máy hoặc người sống sót ở đáy xã hội. Cách chọn vai trò này sẽ quyết định goblin là quái vật tiện dụng hay một chủng tộc có vị trí trong thế giới."
+      }
+    ],
     "dac_diem": [
-      "Đông đảo, yếu lẻ nhưng nguy hiểm theo bầy",
-      "Tham lam, tinh quái",
-      "Chế tạo bẫy"
+      "Thân hình nhỏ, nhanh, thường sống thành bầy",
+      "Ưa phục kích, trộm cắp và dùng bẫy",
+      "Vũ khí thô nhưng nguy hiểm khi đông người",
+      "Hay cư trú ở hang, rừng tối hoặc khu đổ nát",
+      "Cấu trúc xã hội thường lỏng lẻo, dễ tranh quyền",
+      "Có thể được viết như quái vật, dân tộc hoặc lao động hạ tầng"
     ],
     "vi_du": [
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Goblin là quái vật cấp thấp phổ biến."
+        "chi_tiet": "Goblin là sinh vật quen thuộc của các hang động và khu tàn tích, nổi bật với bẫy, phục kích và chiến thuật bầy đàn."
       },
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Goblin quản lý ngân hàng Gringotts."
+        "tac_pham": "The Hobbit (J.R.R. Tolkien)",
+        "chi_tiet": "Nhóm goblin ở Misty Mountains bắt đoàn người lùn và Bilbo, cho thấy nguy hiểm từ số đông và địa hình dưới núi."
+      },
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Goblin của Gringotts là những nhân vật thông minh, thủ công giỏi và có vai trò kinh tế rõ ràng trong xã hội phù thủy."
       },
       {
         "tac_pham": "Warhammer",
-        "chi_tiet": "Goblin sống thành bộ lạc hiếu chiến."
+        "chi_tiet": "Goblins xuất hiện như lực lượng hỗn loạn trong quân đội greenskin, dùng mưu mẹo, số lượng và vũ khí rẻ để gây áp lực."
       }
     ],
-    "bien_the": "Từ sinh vật hài hước đến mối đe dọa bầy đàn.",
+    "bien_the": "Goblin dân gian thiên về yêu tinh gây rối gia đình. Goblin fantasy thường là kẻ địch hang động. Một số tác phẩm tách hobgoblin, bugbear hay goblin kỹ nghệ thành các nhánh riêng. Cũng có dị bản goblin thân thiện hoặc trung lập trong đô thị giả tưởng.",
+    "lien_quan": [
+      "orc",
+      "yeu-tinh",
+      "dwarf",
+      "troll"
+    ],
     "tags": [
       "goblin",
-      "sinh_vat"
+      "bo_lac",
+      "bay_dan",
+      "fantasy",
+      "chung_toc"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Goblin)",
+      "D&D Beyond (Goblin)",
+      "The Hobbit",
+      "Warhammer Wiki (Goblins)"
+    ]
   },
   {
     "id": "orc",
     "ten": "Orc",
     "ten_khac": [
       "Ork",
-      "Chiến Binh Xanh"
+      "Orsimer"
     ],
     "loai": "chung_toc",
     "so_toan_cuc": 40,
@@ -2126,37 +2162,72 @@
     "the_loai": [
       "fantasy"
     ],
-    "mo_ta": "Chủng tộc chiến binh hung hãn, sức mạnh thể chất vượt trội, thường xung đột với loài người và elf.",
+    "pham_vi": "Hồ sơ này nói về orc như chủng tộc/quân xã hội lặp lại trong fantasy. Không bao gồm quái vật không có văn hóa xã hội chỉ được gọi là orc ngẫu nhiên, và không đồng nhất với goblin hay ogre.",
+    "mo_ta": "Orc là chủng tộc chiến binh nổi bật trong fantasy, thường có thể chất mạnh, văn hóa bộ lạc và truyền thống hiếu chiến. Tùy tác phẩm, orc có thể là quân thù tàn bạo hoặc một dân tộc có danh dự riêng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Orc là chủng tộc fantasy gắn với chiến tranh, sức mạnh cơ bắp và các xã hội dựa trên bầy đàn hoặc thị tộc. Trong nhiều tác phẩm kinh điển, orc xuất hiện như lực lượng quân sự nguy hiểm, số lượng đông và sẵn sàng tấn công các vùng biên. Tuy nhiên, hình tượng này không cố định: từ cuối thế kỷ 20, nhiều tác phẩm bắt đầu viết orc như một dân tộc có lịch sử, ngôn ngữ, tôn giáo và quy tắc danh dự.\n\nSự thay đổi đó khiến orc trở thành một mô-típ linh hoạt. Ở một đầu, orc là mối đe dọa chiến tranh. Ở đầu kia, orc là xã hội bị định kiến, phải vật lộn với môi trường khắc nghiệt và cách các chủng tộc khác nhìn nhận họ. Điểm chung của hầu hết dị bản là sức sống mạnh và vai trò trung tâm của bạo lực hoặc chiến đấu trong văn hóa."
+      },
+      {
+        "tieu_de": "Sinh học & hình thái",
+        "noi_dung": "Orc thường được miêu tả cao lớn hoặc vạm vỡ hơn người thường, với hàm khỏe, răng nanh, da xanh/xám/nâu và khả năng chịu đau tốt. Hình thể này gắn họ với vai trò chiến binh cận chiến. Nhiều thế giới còn cho orc hồi phục nhanh, sinh trưởng nhanh hoặc thích nghi tốt với khí hậu khắc nghiệt.\n\nDù mang vẻ ngoài hung dữ, các tác phẩm hiện đại thường nhấn mạnh rằng ngoại hình không đồng nghĩa với bản chất đạo đức. Orc có thể có luật lệ nội bộ, tình cảm gia đình, tín ngưỡng tổ tiên và chuẩn mực về can đảm. Việc mô tả cơ thể orc vì thế cần gắn với bối cảnh xã hội của từng thế giới, tránh biến mọi cá thể thành một khuôn mẫu duy nhất."
+      },
+      {
+        "tieu_de": "Văn hóa & xã hội",
+        "noi_dung": "Cấu trúc xã hội phổ biến của orc là thị tộc, bộ lạc hoặc warband. Quyền lãnh đạo thường đến từ sức mạnh, chiến công, tuổi tác hoặc sự được tổ tiên/tinh thần công nhận. Trong các xã hội này, chiến đấu không chỉ để cướp bóc mà còn là cách phân định địa vị, bảo vệ lãnh thổ và giữ uy tín.\n\nVăn hóa vật chất của orc thường thiên về thực dụng: vũ khí nặng, áo da, cọc gỗ, chiến trống, đồ săn và biểu tượng chiến tranh. Nhưng nhiều tác phẩm cũng bổ sung những lớp khác như sử thi truyền miệng, pháp sư shaman, nghi lễ săn, hoặc luật bồi thường để tránh thị tộc tự hủy diệt. Những chi tiết này giúp orc trở thành một xã hội có thể hiểu được, không chỉ là đám đông phản diện."
+      },
+      {
+        "tieu_de": "Quan hệ với các loài khác",
+        "noi_dung": "Orc thường xung đột với con người, elf hoặc người lùn vì tranh đất, tài nguyên và khác biệt văn hóa. Trong vai trò phản diện, họ được dùng như quân đội xâm lược hoặc mối nguy ở biên giới. Trong vai trò trung lập hoặc chính diện, orc có thể là đồng minh khó tính nhưng đáng tin, coi trọng lời thề và trả ơn bằng hành động cụ thể.\n\nXu hướng fantasy hiện đại ngày càng tránh mô tả orc như \"ác bẩm sinh\". Thay vào đó, xung đột được đặt trong lịch sử: bị đẩy khỏi đất sống, bị thao túng bởi lãnh chúa hắc ám, hoặc bị hiểu nhầm vì tập tục khác biệt. Cách tiếp cận này giữ được sức mạnh biểu tượng của orc nhưng cho nhân vật orc chiều sâu cá nhân và chính trị."
+      }
+    ],
     "dac_diem": [
-      "Sức mạnh thể chất",
-      "Hiếu chiến",
-      "Tổ chức bộ lạc"
+      "Thể chất mạnh, chịu đau tốt, vẻ ngoài hung dữ",
+      "Sống theo thị tộc, bộ lạc hoặc warband",
+      "Coi trọng sức mạnh, chiến công và danh dự chiến binh",
+      "Thường dùng vũ khí nặng và chiến thuật áp lực trực diện",
+      "Có thể là phản diện quân sự hoặc dân tộc có văn hóa riêng",
+      "Quan hệ với loài khác thường căng thẳng vì chiến tranh và định kiến"
     ],
     "vi_du": [
       {
-        "tac_pham": "Tolkien",
-        "chi_tiet": "Orc là đội quân của bóng tối."
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Orc là lực lượng quân sự của Mordor và Isengard, đại diện cho chiến tranh và sự tàn phá trong Trung Địa."
       },
       {
         "tac_pham": "Warcraft",
-        "chi_tiet": "Orc là chủng tộc chiến binh có danh dự."
+        "chi_tiet": "Orc được xây dựng như một dân tộc có lịch sử, thị tộc, shaman và vấn đề danh dự, không chỉ là phe man rợ."
       },
       {
-        "tac_pham": "Warhammer",
-        "chi_tiet": "Ork sống vì chiến tranh và náo loạn."
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Orc và các biến thể liên quan xuất hiện như chủng loài/nhóm văn hóa có tín ngưỡng, xung đột lãnh thổ và vai trò đa dạng."
+      },
+      {
+        "tac_pham": "The Elder Scrolls",
+        "chi_tiet": "Orsimer (Orc) có thành phố pháo đài, nghề rèn và cấu trúc xã hội riêng, đồng thời là một chủng tộc chơi được."
       }
     ],
-    "bien_the": "Từ quái vật thuần ác đến chủng tộc có văn hóa và danh dự.",
+    "bien_the": "Dị bản cổ điển xem orc là quân đội của thế lực hắc ám. Dị bản hiện đại xem orc là dân tộc chiến binh có danh dự, luật thị tộc và nội đấu chính trị. Một số thế giới tách thêm orge, hobgoblin hay ork khoa huyễn thành các mô-típ riêng.",
+    "lien_quan": [
+      "goblin",
+      "elf",
+      "dwarf",
+      "giant"
+    ],
     "tags": [
       "orc",
-      "chien_binh"
+      "chien_binh",
+      "bo_lac",
+      "fantasy",
+      "chung_toc"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Orc)",
+      "Tolkien Gateway (Orcs)",
+      "Warcraft lore",
+      "D&D Beyond (Orc)"
+    ]
   },
   {
     "id": "troll",
@@ -2395,7 +2466,8 @@
     "ten_khac": [
       "Dwarf",
       "Dwarves",
-      "Người lùn núi"
+      "Người Lùn Núi",
+      "Dvergr"
     ],
     "loai": "chung_toc",
     "so_toan_cuc": 152,
@@ -2404,47 +2476,76 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Chủng tộc thấp người, chắc khỏe, nổi tiếng với nghề rèn, khai mỏ và đời sống dưới núi. Người lùn thường mang hình ảnh bền bỉ, thực dụng, nặng danh dự và gắn với đá, kim loại.",
+    "pham_vi": "Chỉ chủng tộc người lùn trong fantasy và thần thoại Bắc Âu. Không bao gồm người mắc chứng lùn trong đời thực hay các sinh vật nhỏ bé khác như gnome hay halfling.",
+    "mo_ta": "Chủng tộc thấp người, chắc khỏe, gắn với núi đá, hầm mỏ và nghề rèn. Người lùn thường đại diện cho sức bền, thủ công tinh xảo, danh dự gia tộc và truyền thống được giữ qua nhiều thế hệ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Người lùn là chủng tộc quen thuộc của fantasy, thường được miêu tả thấp hơn con người nhưng vạm vỡ, bền bỉ và cực kỳ giỏi chế tác. Họ gắn với núi, đá, kim loại và những đại sảnh đào sâu trong lòng đất. Trong nhiều thế giới, người lùn không chỉ là thợ mỏ hay thợ rèn, mà còn là người giữ ký lục, gia phổ và những lời thề có giá trị pháp lý lẫn đạo đức.\n\nHình tượng này có nguồn gốc từ thần thoại Bắc Âu, nơi dvergar là những thợ thủ công siêu phàm tạo ra bảo vật cho thần linh. Fantasy hiện đại giữ lại cốt lõi đó nhưng mở rộng thành các xã hội hoàn chỉnh: có vương quốc, thị tộc, quân đội, ngôn ngữ và lịch sử xung đột riêng. Vì vậy người lùn thường xuất hiện như một nền văn minh cổ, cứng rắn và khó lay chuyển."
+      },
+      {
+        "tieu_de": "Sinh học & hình thái",
+        "noi_dung": "Người lùn thường có chiều cao thấp, thân rộng, xương chắc và sức chịu đựng cao. Râu dày là đặc điểm hình ảnh phổ biến, đặc biệt ở các tác phẩm fantasy kinh điển, dù không phải mọi thế giới đều áp dụng cho mọi giới. Cảm giác thị giác của người lùn thường gắn với môi trường tối, hầm mỏ và không gian dưới núi.\n\nSức mạnh của người lùn ít khi được mô tả như sự nhanh nhẹn thanh thoát. Thay vào đó, họ nổi bật ở sức bền, khả năng chịu tải, sự ổn định trong chiến đấu và tính kiên nhẫn với lao động dài hạn. Những đặc điểm này khiến họ phù hợp với vai trò thợ rèn, thợ đá, chiến binh phòng thủ và người xây pháo đài."
+      },
+      {
+        "tieu_de": "Văn hóa & xã hội",
+        "noi_dung": "Xã hội người lùn thường tổ chức theo thị tộc, gia tộc hoặc nhà giữ đèo. Danh dự cá nhân gắn với danh dự dòng họ, nên lời thề, món nợ và mối thù có thể được ghi nhớ qua nhiều thế hệ. Trong một số thế giới, sổ nợ thù là một phần nghiêm túc của pháp luật và bản sắc văn hóa, không chỉ là cảm xúc cá nhân.\n\nKhông gian sống của người lùn phản ánh tư duy của họ: thành phố đá, cổng lớn, hầm sâu, xưởng rèn và kho chứa được thiết kế để tồn tại lâu. Thủ công là lĩnh vực trung tâm. Vũ khí, áo giáp, cơ quan máy, đồ trang sức và công trình đá không chỉ có giá trị sử dụng mà còn là bằng chứng về tay nghề và uy tín của người làm ra chúng."
+      },
+      {
+        "tieu_de": "Quan hệ với các chủng tộc khác",
+        "noi_dung": "Người lùn thường được đặt cạnh elf và con người để tạo tương phản. Với elf, họ khác nhau ở nhịp sống và thẩm mỹ: elf gắn với rừng và sự trường tồn, còn người lùn gắn với đá và công trình bền vững. Với con người, người lùn vừa là đồng minh thương mại vừa là đối tác quân sự đáng tin, nhưng cũng dễ xung đột vì tính cố chấp và tiêu chuẩn danh dự nghiêm ngặt.\n\nTrong các thế giới có orc, goblin hoặc quái vật dưới núi, người lùn thường là tuyến phòng thủ của các thành phố ngầm. Điều này củng cố hình ảnh người lùn như chiến binh kỷ luật, quen đánh trong hành lang hẹp, dùng khiên nặng, búa và rìu. Tuy vậy, các tác phẩm hiện đại cũng cho thấy người lùn ngoài chiến tranh: thương nhân, nhà khảo cổ, kỹ sư hoặc chính trị gia."
+      }
+    ],
     "dac_diem": [
       "Thân hình thấp, vạm vỡ, sức bền cao",
-      "Sống trong núi, hầm mỏ hoặc pháo đài đá",
-      "Giỏi rèn, chế tác và xây dựng",
-      "Văn hóa coi trọng gia tộc, lời thề và truyền thống",
-      "Thường dùng rìu, búa chiến và áo giáp nặng"
+      "Gắn với núi, hầm mỏ và thành phố đá",
+      "Giỏi rèn, khắc đá và chế tác cơ khí",
+      "Coi trọng gia tộc, lời thề và danh dự",
+      "Ưa dùng búa, rìu, khiên và áo giáp nặng",
+      "Có truyền thống ghi chép nợ thù và lịch sử thị tộc"
     ],
     "vi_du": [
       {
         "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
-        "chi_tiet": "Người lùn Erebor như Gimli nổi bật với nghề rèn, lòng trung thành và các đại sảnh dưới núi."
+        "chi_tiet": "Gimli và vương quốc Khazad-dûm thể hiện hình ảnh người lùn gắn với hầm mỏ, nghề rèn và ký ức về các đại sảnh đá."
       },
       {
-        "tac_pham": "Norse mythology",
-        "chi_tiet": "Dvergar là thợ rèn tài ba, tạo ra những bảo vật như Mjolnir và Gungnir cho các thần."
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Các dvergr là thợ rèn bậc thầy, tạo ra Mjölnir, Gungnir và nhiều bảo vật cho các vị thần."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Dwarf là chủng tộc chơi được, có các nhánh hill dwarf và mountain dwarf gắn với sức bền và nghề thủ công."
+        "chi_tiet": "Dwarf là chủng tộc chơi được với văn hóa thị tộc, khả năng chiến đấu bền bỉ và các nhánh như hill dwarf hay mountain dwarf."
       },
       {
         "tac_pham": "Warhammer Fantasy",
-        "chi_tiet": "Dwarfs là đế chế núi đá với văn hóa nợ thù, ký lục và kỹ nghệ công trình kiên cố."
+        "chi_tiet": "Dwarfs có xã hội pháo đài, truyền thống ghi sổ oán thù và kỹ nghệ quân sự dựa trên thép, đá và thuốc súng."
+      },
+      {
+        "tac_pham": "The Elder Scrolls",
+        "chi_tiet": "Dwemer là một nhánh người lùn biến mất bí ẩn, nổi bật với công nghệ cơ khí và thành phố ngầm phức tạp."
       }
     ],
-    "bien_the": "Dwarf núi thiên về chiến binh và pháo đài; dwarf đồi gắn với thủ công và cộng đồng. Một số tác phẩm có duergar (dwarf xám) sống sâu dưới lòng đất, tính khí khắc nghiệt hơn.",
+    "bien_the": "Mountain dwarf thường gắn với pháo đài và chiến tranh; hill dwarf gắn với thủ công và cộng đồng. Một số bối cảnh có duergar hoặc dwarf xám sống sâu dưới đất với văn hóa khắc nghiệt hơn. Các tác phẩm khoa huyễn đôi khi biến người lùn thành chủng tộc kỹ sư công nghiệp.",
+    "lien_quan": [
+      "elf",
+      "giant",
+      "orc",
+      "halfling"
+    ],
     "tags": [
       "dwarf",
       "nguoi_lun",
+      "ham_mo",
       "ren",
-      "ham_mo"
+      "chung_toc"
     ],
     "nguon": [
       "Wikipedia (Dwarf)",
       "Tolkien Gateway (Dwarves)",
-      "D&D Beyond (Dwarf)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ chủng tộc người lùn fantasy/thần thoại Bắc Âu. Không bao gồm người mắc chứng lùn trong đời thực hay các sinh vật nhỏ bé khác như gnome/halfling."
+      "D&D Beyond (Dwarf)",
+      "Prose Edda"
+    ]
   },
   {
     "id": "fae",
@@ -2452,7 +2553,8 @@
     "ten_khac": [
       "Fair Folk",
       "Tiên",
-      "Good Neighbors"
+      "Good Neighbors",
+      "Aos Sí"
     ],
     "loai": "chung_toc",
     "so_toan_cuc": 153,
@@ -2462,54 +2564,79 @@
       "than_thoai",
       "kinh_di"
     ],
-    "mo_ta": "Những thực thể siêu nhiên trong truyền thống Celtic và fantasy, vừa quyến rũ vừa nguy hiểm. Fae thường bị ràng bởi luật lệ kỳ lạ, giao kèo bằng lời và ranh giới mong manh với thế giới người.",
+    "pham_vi": "Chỉ các fae/tiên theo mô-típ dân gian Celtic và fantasy có giao kèo, luật lệ, lãnh địa và sự nguy hiểm khó lường. Không bao gồm các nàng tiên nhỏ bé thuần hoạt hình trẻ em nếu không mang đặc tính này.",
+    "mo_ta": "Fae là những thực thể siêu nhiên đẹp đẽ nhưng khó đoán, gắn với lãnh địa khác, luật giao kèo và ranh giới mong manh với thế giới người. Chúng có thể ban phước, lừa gạt hoặc bắt người lạc bước.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Fae là mô-típ sinh thể siêu nhiên bắt nguồn mạnh từ dân gian Celtic, sau đó trở thành một nhóm chủng tộc/loài phổ biến trong fantasy. Điểm hấp dẫn của fae không nằm ở việc họ tốt hay xấu, mà ở việc họ vận hành theo một logic khác con người. Một lời hứa, một cái tên, một bữa ăn hay một bước chân vào khu rừng sai lúc đều có thể tạo ra hậu quả lâu dài.\n\nKhác với hình ảnh tiên nhỏ nhẹ nhàng trong văn hóa đại chúng hiện đại, fae truyền thống thường đẹp, xa lạ và nguy hiểm. Họ có thể quyến rũ, hào phóng, nhưng cũng có thể tàn nhẫn theo cách rất bình thản. Vì vậy fae thường đại diện cho phần không thể thuần hóa của thế giới tự nhiên và siêu nhiên."
+      },
+      {
+        "tieu_de": "Sinh học & hình thái",
+        "noi_dung": "Hình thái fae rất đa dạng. Có dị bản giống người với vẻ đẹp quá mức hoàn hảo, có dị bản có sừng, cánh, mắt kỳ dị hoặc dấu hiệu thực vật. Điểm chung là vẻ ngoài của họ thường gây cảm giác lệch khỏi chuẩn người, như thể đẹp nhưng không an toàn. Tuổi thật của fae cũng khó đoán, vì họ có thể sống rất lâu hoặc không già theo cách con người hiểu.\n\nNhiều câu chuyện không coi fae là sinh vật sinh học theo nghĩa thông thường. Họ có thể gắn với mùa, rừng, giấc mơ, gò đất, hoặc một lãnh địa khác gọi là Otherworld. Khi bị thương, fae có thể phản ứng với sắt lạnh, tro, muối, tro Rowan hoặc những quy tắc biểu tượng thay vì chỉ vũ lực đơn thuần. Điều này khiến việc đối đầu với fae giống đàm phán với một hệ luật hơn là săn một con thú."
+      },
+      {
+        "tieu_de": "Văn hóa & xã hội",
+        "noi_dung": "Xã hội fae thường được mô tả qua triều đình, thị tộc hoặc lãnh chúa. Các khái niệm như Seelie và Unseelie xuất hiện trong nhiều tác phẩm, dù cách dùng cụ thể có khác nhau. Dù ở phe nào, fae thường bị ràng bởi quy tắc: không nói dối trực tiếp nhưng nói méo, không phá giao kèo đã lập, phải trả món nợ, hoặc phải tôn trọng quyền tiếp đãi.\n\nGiao kèo là trung tâm của văn hóa fae. Họ trao đổi tên thật, thời gian, dịch vụ, đứa trẻ, ký ức hoặc lối đi an toàn qua vùng đất của mình. Con người thường thua vì dùng ngôn ngữ đời thường, còn fae dùng ngôn ngữ như ràng buộc pháp lý. Vì vậy, câu chuyện về fae thường là câu chuyện về chữ nghĩa, ranh giới và cái giá của sự bất cẩn."
+      },
+      {
+        "tieu_de": "Quan hệ với các loài khác",
+        "noi_dung": "Fae nhìn con người bằng sự tò mò, coi thường, thích thú hoặc đói khát cảm xúc. Họ có thể bắt người lạc vào vũ hội, đánh tráo trẻ con, ban phước mùa màng, hoặc biến một lời mời thành giam cầm. Quan hệ này hiếm khi cân bằng, vì fae sống lâu hơn và hiểu luật của mình hơn người ngoài.\n\nTrong fantasy, fae cũng có thể liên minh hoặc đối đầu với elf, phù thủy, thần linh và các sinh vật rừng. Khi đặt cạnh elf, fae thường hoang dã và khó đoán hơn; khi đặt cạnh quỷ, fae ít gắn với địa ngục mà gắn với tự nhiên, triều đình và phép tắc cổ. Ranh giới mong manh giữa đẹp và nguy hiểm chính là thứ làm fae khác biệt."
+      }
+    ],
     "dac_diem": [
-      "Ngoại hình đẹp hoặc dị thường, khó đoán tuổi thật",
-      "Sống ở Otherworld, khu rừng, gò đất hoặc vùng biên giới",
-      "Bị ràng bởi luật lệ, giao kèo và cái tên thật",
-      "Dị ứng với sắt lạnh, muối hoặc tro trong nhiều dị bản",
-      "Có thể ban phước, đánh tráo trẻ con hoặc bắt người lạc vào lãnh địa"
+      "Đẹp, dị thường và khó đoán theo logic con người",
+      "Gắn với Otherworld, rừng, gò đất và ranh giới tự nhiên",
+      "Bị ràng bởi giao kèo, lời hứa, tên thật và luật tiếp đãi",
+      "Có thể ban phước, đánh lừa hoặc bắt giữ người xâm phạm",
+      "Thường nhạy cảm với sắt lạnh, tro hoặc quy tắc biểu tượng",
+      "Xã hội hay được mô tả theo triều đình hoặc lãnh địa"
     ],
     "vi_du": [
       {
         "tac_pham": "A Midsummer Night's Dream (William Shakespeare)",
-        "chi_tiet": "Oberon, Titania và Puck thể hiện thế giới tiên vừa huyền ảo vừa hay can thiệp vào đời người."
+        "chi_tiet": "Oberon, Titania và Puck cho thấy thế giới tiên vừa lộng lẫy vừa can thiệp tùy tiện vào tình cảm và số phận con người."
       },
       {
         "tac_pham": "The Dresden Files (Jim Butcher)",
-        "chi_tiet": "Các triều đình Fae vận hành bằng giao kèo, nghĩa vụ và trò chơi quyền lực nguy hiểm."
+        "chi_tiet": "Các triều đình Summer và Winter vận hành bằng giao kèo và ân oán chính trị, nơi một lời hứa cũng là ràng buộc nguy hiểm."
       },
       {
         "tac_pham": "Jonathan Strange & Mr Norrell (Susanna Clarke)",
-        "chi_tiet": "The Gentleman with Thistle-Down Hair là fae đẹp đẽ nhưng tàn nhẫn, xem con người như món đồ chơi."
+        "chi_tiet": "The Gentleman with the Thistle-Down Hair là fae đẹp đẽ nhưng tàn nhẫn, xem người thường như quân cờ trong trò tiêu khiển."
       },
       {
-        "tac_pham": "Irish folklore",
-        "chi_tiet": "Aos Sí được xem là cư dân của các gò đất và thế giới khác, cần được gọi bằng tên tránh né để khỏi xúc phạm."
+        "tac_pham": "Truyền thống dân gian Ireland",
+        "chi_tiet": "Aos Sí được gắn với gò đất và thế giới khác, thường được gọi bằng tên tránh né để tránh xúc phạm các cư dân siêu nhiên."
       }
     ],
-    "bien_the": "Seelie court thường được mô tả là sáng và lễ độ hơn, còn Unseelie court tối tăm và hung hãn. Nhiều tác phẩm hiện đại gom các pixie, sidhe, redcap vào cùng nhóm fae nhưng giữ điểm chung là luật lệ và giao kèo.",
+    "bien_the": "Seelie court thường được mô tả lễ độ nhưng vẫn nguy hiểm; Unseelie court công khai tàn nhẫn hơn. Một số tác phẩm chia fae thành sidhe, pixie, redcap, kelpie. Dị bản hiện đại có thể đô thị hóa fae nhưng vẫn giữ luật giao kèo và ranh giới lãnh địa.",
+    "lien_quan": [
+      "elf",
+      "yeu-tinh",
+      "linh-hon",
+      "goblin"
+    ],
     "tags": [
       "fae",
-      "tien",
-      "celtic",
-      "giao_keo"
+      "fair_folk",
+      "giao_keo",
+      "than_thoai",
+      "chung_toc"
     ],
     "nguon": [
       "Wikipedia (Fairy)",
       "Wikipedia (Aos Sí)",
-      "Encyclopaedia Britannica (Fairy)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ các fae/tiên theo mô-típ dân gian Celtic và fantasy có giao kèo, luật lệ, lãnh địa. Không bao gồm các nàng tiên nhỏ bé thuần hoạt hình trẻ em nếu không mang đặc tính này."
+      "The Dresden Files",
+      "Jonathan Strange & Mr Norrell"
+    ]
   },
   {
     "id": "giant",
     "ten": "Người Khổng Lồ",
     "ten_khac": [
       "Giant",
-      "Cự nhân",
+      "Cự Nhân",
       "Jötunn"
     ],
     "loai": "chung_toc",
@@ -2519,47 +2646,72 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Chủng tộc có kích thước vượt xa con người, thường gắn với núi, bão, băng hoặc sức mạnh nguyên sơ. Người khổng lồ có thể là quái vật phá hoại, thần cổ, hoặc một xã hội có văn hóa riêng.",
+    "pham_vi": "Bao gồm cự nhân như chủng tộc hoặc nhóm xã hội trong thần thoại và fantasy. Không bao gồm người bị phóng to tạm thời bởi phép thuật, công nghệ hay đột biến cá biệt không tạo thành mô-típ chủng loài.",
+    "mo_ta": "Người khổng lồ là chủng tộc có kích thước vượt xa con người, gắn với sức mạnh vật lý và cảnh quan hùng vĩ. Họ có thể là cư dân núi, chiến binh cổ xưa, hoặc lực lượng tự nhiên được nhân cách hóa.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Người khổng lồ là mô-típ vừa đơn giản vừa mạnh về hình ảnh: chỉ cần kích thước cũng đủ tạo cảm giác nguy hiểm và huyền thoại. Trong dân gian và thần thoại, cự nhân thường sống ở nơi con người khó tiếp cận như đỉnh núi, hang sâu, đảo xa hoặc vùng băng. Sự xuất hiện của họ thường đánh dấu ranh giới giữa thế giới thường và thế giới khổng lồ, cổ xưa hơn.\n\nTuy nhiên, không phải mọi người khổng lồ đều là quái vật ngốc nghếch. Fantasy hiện đại và thần thoại Bắc Âu cho thấy cự nhân có thể có xã hội, luật lệ, tôn giáo, nghề rèn và lịch sử chính trị. Vì vậy mô-típ này có thể đi từ truyện cổ tích đơn giản đến sử thi về các chủng tộc nguyên sơ."
+      },
+      {
+        "tieu_de": "Sinh học & hình thái",
+        "noi_dung": "Đặc điểm nổi bật nhất của người khổng lồ là kích thước và sức mạnh. Tỷ lệ cơ thể có thể chỉ lớn hơn người vài lần, hoặc lớn đến mức một bước chân cũng thay đổi địa hình. Vũ khí, quần áo, kiến trúc và thức ăn của họ đều phải theo tỷ lệ tương ứng, tạo nên cảm giác thế giới tách biệt khỏi con người.\n\nKích thước lớn mang cả lợi thế lẫn giới hạn. Người khổng lồ có thể ném đá, bẻ cây, phá cổng thành và chịu lực rất tốt. Nhưng họ cũng dễ trở thành mục tiêu, khó ẩn mình, tiêu tốn nhiều tài nguyên và gặp bất lợi trong không gian hẹp. Các tác phẩm hay dùng những giới hạn này để tránh biến cự nhân thành mối đe dọa không thể xử lý."
+      },
+      {
+        "tieu_de": "Văn hóa & xã hội",
+        "noi_dung": "Trong các truyện cổ tích, người khổng lồ thường sống cô lập, canh giữ kho báu hoặc lãnh địa. Trong fantasy thế giới hóa, họ có thể có vương quốc riêng với phân tầng xã hội. Ví dụ quen thuộc là hệ thống giant nhiều loại, mỗi loại gắn với một môi trường như đồi, băng, lửa, mây hay bão. Điều này biến người khổng lồ thành một hệ sinh thái văn hóa, không chỉ là một sinh vật lớn.\n\nVăn hóa cự nhân thường đề cao sức mạnh, truyền thống gia tộc, các cuộc thi vật và trí nhớ lâu dài. Một số tác phẩm cho họ nghề rèn khổng lồ, khả năng xây công trình đá hoặc liên hệ với nguyên tố tự nhiên. Nhờ vậy, người khổng lồ có thể đóng vai người bảo vệ lãnh thổ, đồng minh cổ xưa, hoặc đối thủ có danh dự."
+      },
+      {
+        "tieu_de": "Quan hệ với các loài khác",
+        "noi_dung": "Người khổng lồ thường đứng ở mép xung đột với con người và thần linh. Với con người, họ có thể là mối nguy của mùa màng, đàn gia súc và thành trì; cũng có thể là chủng tộc bị săn đuổi khỏi đất sống. Với thần linh, nhất là trong thần thoại Bắc Âu, cự nhân không chỉ là kẻ thù mà còn là lực lượng nguyên sơ cần thiết để thế giới vận hành.\n\nTrong truyện hiện đại, người khổng lồ cũng có thể là nạn nhân của định kiến. Cơ thể quá lớn khiến họ bị xem là quái vật trước khi được hiểu như một cộng đồng. Khi được viết theo hướng này, mô-típ cự nhân mở ra câu hỏi về lãnh thổ, quyền tồn tại và cách xã hội phản ứng với những sinh thể vượt khỏi chuẩn mực của mình."
+      }
+    ],
     "dac_diem": [
-      "Kích thước và sức mạnh thể chất áp đảo",
-      "Sống ở núi cao, hang động, vùng băng hoặc đảo xa",
-      "Tuổi thọ dài trong nhiều truyền thống",
-      "Vũ khí và công cụ có tỷ lệ khổng lồ",
-      "Thường đối đầu với thần linh hoặc người anh hùng"
+      "Kích thước và sức mạnh vượt xa con người",
+      "Sống ở núi, băng, hang động hoặc vùng biên thế giới",
+      "Vũ khí, công trình và sinh hoạt theo tỷ lệ khổng lồ",
+      "Có thể đơn độc hoặc có xã hội phân tầng",
+      "Thường gắn với thiên nhiên nguyên sơ và truyền thuyết cổ",
+      "Vừa có thể là mối nguy, đồng minh hoặc lực lượng trung lập"
     ],
     "vi_du": [
       {
-        "tac_pham": "Norse mythology",
-        "chi_tiet": "Jötnar là các cự nhân đại diện cho lực lượng tự nhiên nguyên sơ, vừa đối nghịch vừa liên hệ với các thần Aesir."
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Jötnar là các cự nhân gắn với băng, lửa và hỗn mang, vừa đối đầu với thần Aesir vừa có quan hệ huyết thống và liên minh với họ."
       },
       {
         "tac_pham": "Jack and the Beanstalk (truyện dân gian Anh)",
-        "chi_tiet": "Người khổng lồ trên mây sở hữu kho báu và là mối nguy vật lý rõ rệt với nhân vật chính."
+        "chi_tiet": "Người khổng lồ trên mây là chủ nhân của lâu đài và kho báu, tạo hình ảnh cự nhân nguy hiểm trong truyện cổ tích."
       },
       {
         "tac_pham": "Attack on Titan (Hajime Isayama)",
-        "chi_tiet": "Titan là những người khổng lồ đe dọa nhân loại, đặt câu hỏi về nguồn gốc và bản chất của chủng tộc này."
+        "chi_tiet": "Titan đặt ra nỗi sợ quy mô cơ thể và đồng thời mở rộng câu hỏi về nguồn gốc, chiến tranh và bản chất của chủng tộc khổng lồ."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Giants có trật tự xã hội phân tầng như hill, frost, fire, cloud và storm giant."
+        "chi_tiet": "Giants có hệ thống phân loại hill, frost, fire, stone, cloud và storm, mỗi loại có văn hóa và địa bàn riêng."
       }
     ],
-    "bien_the": "Có dị bản cự nhân thông minh có vương quốc, và dị bản khổng lồ hoang dã gần với quái vật. Trong thần thoại Bắc Âu, giant không chỉ là to lớn mà còn là lực lượng của hỗn mang và thiên nhiên.",
+    "bien_the": "Cự nhân cổ tích thường đơn giản và hung bạo. Cự nhân thần thoại có thể là thần hoặc lực lượng tự nhiên. Cự nhân fantasy có thể có vương quốc, tôn giáo và phân loại theo nguyên tố. Một số tác phẩm hiện đại biến người khổng lồ thành chủng tộc bị cô lập hoặc bị quân sự hóa.",
+    "lien_quan": [
+      "dwarf",
+      "orc",
+      "troll",
+      "basilisk"
+    ],
     "tags": [
       "giant",
       "cu_nhan",
-      "khong_lo",
-      "than_thoai"
+      "than_thoai",
+      "fantasy",
+      "chung_toc"
     ],
     "nguon": [
       "Wikipedia (Giant)",
       "Wikipedia (Jötunn)",
-      "D&D Beyond (Giant)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Bao gồm cự nhân như một chủng tộc/xã hội trong thần thoại và fantasy. Không bao gồm người phóng đại kích thước do phép thuật tạm thời hay biến dị cá nhân đơn lẻ."
+      "D&D Beyond (Giants)",
+      "Poetic Edda"
+    ]
   },
   {
     "id": "android",

@@ -567,10 +567,13 @@
     "ma_ho_so": "№39CT1",
     "tags": [
       "goblin",
-      "sinh_vat"
+      "bo_lac",
+      "bay_dan",
+      "fantasy",
+      "chung_toc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "orc",
@@ -581,10 +584,13 @@
     "ma_ho_so": "№40CT2",
     "tags": [
       "orc",
-      "chien_binh"
+      "chien_binh",
+      "bo_lac",
+      "fantasy",
+      "chung_toc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "troll",
@@ -657,11 +663,12 @@
     "tags": [
       "dwarf",
       "nguoi_lun",
+      "ham_mo",
       "ren",
-      "ham_mo"
+      "chung_toc"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "fae",
@@ -672,12 +679,13 @@
     "ma_ho_so": "№153CT7",
     "tags": [
       "fae",
-      "tien",
-      "celtic",
-      "giao_keo"
+      "fair_folk",
+      "giao_keo",
+      "than_thoai",
+      "chung_toc"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "giant",
@@ -689,11 +697,12 @@
     "tags": [
       "giant",
       "cu_nhan",
-      "khong_lo",
-      "than_thoai"
+      "than_thoai",
+      "fantasy",
+      "chung_toc"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "android",
