@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hồi Chiêu · Tàng Thư Vạn Giới</title>
-  <meta name="description" content="Khoảng thời gian phải chờ sau khi dùng một kỹ năng trước khi có thể dùng lại. Hồi chiêu là cơ chế cân bằng sức mạnh, buộc người dùng tính toán nhịp chiến đấu và tài nguyên.">
+  <meta name="description" content="Hồi chiêu là khoảng chờ bắt buộc giữa các lần dùng kỹ năng. Cơ chế này ngăn lạm dụng chiêu mạnh, tạo nhịp cho chiến đấu và buộc người dùng phải tính toán thời điểm ra đòn.">
   <meta name="theme-color" content="#141210">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tàng Thư Vạn Giới">
   <meta property="og:title" content="Hồi Chiêu · Tàng Thư Vạn Giới">
-  <meta property="og:description" content="Khoảng thời gian phải chờ sau khi dùng một kỹ năng trước khi có thể dùng lại. Hồi chiêu là cơ chế cân bằng sức mạnh, buộc người dùng tính toán nhịp chiến đấu và tài nguyên.">
+  <meta property="og:description" content="Hồi chiêu là khoảng chờ bắt buộc giữa các lần dùng kỹ năng. Cơ chế này ngăn lạm dụng chiêu mạnh, tạo nhịp cho chiến đấu và buộc người dùng phải tính toán thời điểm ra đòn.">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <script>document.documentElement.classList.add("js");</script>
@@ -60,7 +60,7 @@
       </div>
     </div>
 
-    <p class="detail-aliases"><b>Còn gọi là:</b> Cooldown · Thời gian hồi · CD</p>
+    <p class="detail-aliases"><b>Còn gọi là:</b> Cooldown · Thời Gian Hồi · CD</p>
     <div class="detail-actions">
       <button class="copy-btn" type="button" data-copy>Sao chép liên kết</button>
       <a href="../thu-vien.html?loai=he_thong">← Cùng nhóm hệ thống</a>
@@ -77,33 +77,33 @@
     </div>
 
     <div class="prose">
-      <section class="article-section"><h2>Tổng quan</h2><p class="scope-lead"><b>Phạm vi:</b> Chỉ cơ chế hồi chiêu của kỹ năng/hệ thống. Không bao gồm mệt mỏi sinh học thông thường nếu không được mô hình hóa như cơ chế dùng lại kỹ năng.</p><p>Khoảng thời gian phải chờ sau khi dùng một kỹ năng trước khi có thể dùng lại. Hồi chiêu là cơ chế cân bằng sức mạnh, buộc người dùng tính toán nhịp chiến đấu và tài nguyên.</p></section>
+      <section class="article-section"><h2>Tổng quan</h2><p class="scope-lead"><b>Phạm vi:</b> Chỉ cơ chế hồi chiêu của kỹ năng/hệ thống: sau khi dùng phải chờ hoặc đáp ứng điều kiện mới dùng lại. Không bao gồm mệt mỏi sinh học thông thường nếu không được mô hình hóa như cơ chế dùng lại kỹ năng.</p><p>Hồi chiêu là luật nhỏ nhưng quyết định cảm giác chiến đấu. Một kỹ năng mạnh sẽ không còn mạnh theo cùng cách nếu chỉ dùng được mỗi 30 giây một lần. Khoảng chờ đó buộc nhân vật phải nghĩ: dùng ngay để kết thúc trận, hay giữ lại để phòng bất ngờ? Vì vậy cooldown không làm kỹ năng yếu đi, mà làm quyết định dùng kỹ năng có trọng lượng.</p><p>Trong game và LitRPG, hồi chiêu là cơ chế cân bằng rất rõ. Trong truyện thuần fantasy, nó có thể xuất hiện dưới dạng thời gian tụ khí, giới hạn linh lực, hoặc ràng buộc hệ thống. Dù gọi tên khác nhau, chức năng cốt lõi vẫn là giới hạn tần suất dùng một năng lực.</p></section>
 
       <h2>Đặc điểm nhận diện</h2>
-      <ul class="trait-list"><li>Ngăn lặp kỹ năng mạnh liên tục</li><li>Có thể giảm bằng chỉ số, trang bị hoặc kỹ năng phụ</li><li>Tạo nhịp tấn công-thủ-phục hồi trong chiến đấu</li><li>Có thể tính theo giây, lượt hoặc điều kiện sự kiện</li><li>Kỹ năng càng mạnh thường hồi chiêu càng dài</li></ul>
+      <ul class="trait-list"><li>Giới hạn tần suất dùng kỹ năng sau mỗi lần kích hoạt</li><li>Tạo nhịp tấn công, phòng thủ và chờ đợi trong chiến đấu</li><li>Có thể giảm bằng chỉ số, trang bị hoặc điều kiện đặc biệt</li><li>Tạo cửa sổ yếu để đối thủ phản công</li><li>Có thể tính theo thời gian, lượt hoặc điều kiện làm mới</li><li>Giúp cân bằng kỹ năng mạnh mà không cần loại bỏ chúng</li></ul>
 
-      
+      <section class="article-section"><h2>Cách vận hành</h2><p>Hồi chiêu có thể tính theo giây, lượt, lần nghỉ, hoặc theo điều kiện như phải đánh trúng mục tiêu mới làm mới. Một số kỹ năng hồi riêng, một số dùng chung nhóm. Có hệ cho giảm hồi chiêu bằng chỉ số, trang bị, thiên phú hoặc buff. Những biến thể này tạo chiều sâu xây dựng nhân vật và chiến thuật đội hình.</p><p>Hồi chiêu cũng tương tác với chi phí tài nguyên. Một kỹ năng có thể vừa tốn mana vừa có cooldown, hoặc chỉ có một trong hai. Khi chỉ tốn mana, người giàu tài nguyên có thể spam; khi chỉ có cooldown, nhịp dùng bị cố định. Khi có cả hai, kỹ năng trở thành quyết định đắt giá hơn và thường dành cho chiêu mạnh.</p></section><section class="article-section"><h2>Ảnh hưởng tới chiến đấu</h2><p>Cooldown tạo ra cửa sổ yếu. Sau khi nhân vật tung chiêu né mạnh, đối thủ biết có vài giây để tấn công. Sau khi ultimate được dùng, đội bên kia có thể đổi trạng thái phòng thủ sang áp sát. Nhờ vậy trận chiến có nhịp lên xuống, không phải ai có chiêu mạnh hơn thì bấm liên tục đến hết.</p><p>Ở cấp đội nhóm, hồi chiêu định hình phối hợp. Một người mở giao tranh, người khác giữ kỹ năng khống chế để chặn thoát, người thứ ba để kỹ năng cứu mạng cho lúc nguy cấp. Quản lý cooldown tốt là một dạng trí tuệ chiến đấu. Sai một lần dùng sớm có thể làm cả đội mất cơ hội thắng.</p></section><section class="article-section"><h2>Vai trò trong thiết kế hệ thống</h2><p>Hồi chiêu giúp tác giả kiểm soát sức mạnh mà không cần cấm hẳn kỹ năng. Thay vì nói &quot;cấm dùng chiêu này&quot;, hệ thống nói &quot;dùng được, nhưng phải chờ&quot;. Điều này giữ được sự hào nhoáng của chiêu mạnh nhưng không phá cân bằng. Nó cũng tạo không gian cho nhân vật yếu hơn phản công khi kẻ mạnh vừa dùng hết bài.</p><p>Khi viết trong tiểu thuyết, cooldown nên được thể hiện nhất quán. Nếu một chiêu từng cần hồi lâu rồi đột nhiên dùng liên tục không lý do, người đọc sẽ thấy hệ thống sụp. Ngược lại, khi nhân vật tìm cách giảm hồi chiêu hợp lệ, đó là tiến bộ đáng ăn mừng vì nó mở ra nhịp chiến đấu mới.</p></section>
 
       <h2>Dị bản</h2>
-      <p class="variant-note">Hồi chiêu cứng theo thời gian, hồi chiêu theo lượt, hoặc hồi chiêu theo điều kiện (phải đánh trúng, phải hồi mana). Một số tác phẩm dùng &#x27;thời gian tụ khí&#x27; thay cho cooldown.</p>
+      <p class="variant-note">Hồi chiêu theo giây; theo lượt; theo số lần đánh trúng; theo lần nghỉ. Một số hệ dùng tên khác như thời gian tụ khí, nhưng vẫn là cơ chế hạn chế dùng lại kỹ năng.</p>
 
       <h2>Ví dụ trong tác phẩm</h2>
       <div class="examples">
 <div class="example">
   <span class="ex-idx" aria-hidden="true">1</span>
-  <div class="ex-body"><b>League of Legends (Riot Games)</b><span>Mỗi kỹ năng có cooldown riêng, ảnh hưởng trực tiếp đến giao tranh và build đồ.</span></div>
+  <div class="ex-body"><b>League of Legends (Riot Games)</b><span>Cooldown của kỹ năng và chiêu cuối quyết định nhịp giao tranh, ép người chơi tính thời điểm vào trận.</span></div>
 </div>
 <div class="example">
   <span class="ex-idx" aria-hidden="true">2</span>
-  <div class="ex-body"><b>Overwatch (Blizzard)</b><span>Kỹ năng di chuyển và phòng thủ có hồi chiêu, định hình nhịp đội hình.</span></div>
+  <div class="ex-body"><b>Overwatch (Blizzard)</b><span>Kỹ năng di chuyển và cứu hộ có thời gian hồi, tạo cửa sổ tấn công khi đối thủ vừa dùng mất.</span></div>
 </div>
 <div class="example">
   <span class="ex-idx" aria-hidden="true">3</span>
-  <div class="ex-body"><b>Solo Leveling (Chugong, yếu tố hệ thống)</b><span>Kỹ năng hệ thống có giới hạn sử dụng/điều kiện hồi, dù đôi khi thể hiện mềm hơn game.</span></div>
+  <div class="ex-body"><b>Dota 2 (Valve)</b><span>Cooldown kết hợp với mana để cân bằng các kỹ năng mạnh, khiến quản lý tài nguyên là kỹ năng cốt lõi.</span></div>
 </div>
 <div class="example">
   <span class="ex-idx" aria-hidden="true">4</span>
-  <div class="ex-body"><b>Dota 2 (Valve)</b><span>Cooldown và mana là hai trục cân bằng chính của kỹ năng anh hùng.</span></div>
+  <div class="ex-body"><b>Solo Leveling (Chugong)</b><span>Một số kỹ năng của hệ thống có giới hạn sử dụng/điều kiện hồi, giữ cho sức mạnh tăng trưởng vẫn có nhịp kiểm soát.</span></div>
 </div></div>
     </div>
 
@@ -118,24 +118,6 @@
         <a class="link" href="../thu-vien.html?loai=he_thong">Xem thêm →</a>
       </div>
       <div class="grid">
-<a class="card" href="../muc/ma-thuat.html"
-   data-id="ma-thuat" data-type="he_thong"
-   data-genres="fantasy huyen_huyen"
-   data-name="Ma Thuật" data-order="133"
-   data-type-order="6"
-   data-code="107he1"
-   data-examples="4"
-   data-search="ma thuat magic phep thuat phap thuat thaumaturgy ho so nay noi ve ma thuat nhu mot he thong quy tac sieu nhien cho phep tac dong len the gioi. khong dong nhat voi mot nang luc don le cu the, cung khong bao gom cong nghe thuan khoa hoc du hieu qua trong giong phep. ma thuat la he thong quy tac cho phep nhan vat tac dong len thuc tai bang nang luong, tri thuc, nghi le hoac y chi. gia tri cua ma thuat nam o gioi han va cai gia, khong chi o hieu ung. he thong 107 107he1 he1 no107he1 №107he1 fantasy huyen huyen ma thuat magic phep thuat he thong fantasy harry potter (j.k. rowling) phep thuat van hanh qua dua phep, than chu, mon hoc va luat phep thuat, tao thanh mot he thong co the hoc va bi gioi han. fullmetal alchemist gia kim thuat dung quy tac trao doi tuong duong, khien moi phep bien doi deu phai tra gia tuong xung. dungeons &amp; dragons ma thuat duoc chia truong phai, cap do, o phep va dieu kien thi trien, nhan manh tinh he thong va tai nguyen. mistborn (brandon sanderson) allomancy cho nhan vat &quot;dot&quot; kim loai de tao nang luc cu the, voi quy tac ro va gioi han vat lieu. ma thuat la mot trong nhung nen tang pho bien nhat cua fantasy va huyen huyen. no cung cap cho the gioi mot lop quy luat thu hai: ngoai vat ly thong thuong, con co nhung co che cho phep chua lanh, trieu hoi, bien doi vat chat, nhin thay tuong lai hoac be cong tu nhien. nhung ma thuat khong chi la &quot;lam duoc dieu khong the&quot;; no dang tin khi di kem quy tac. trong cac tac pham tot, ma thuat tao ra lua chon va hau qua. nhan vat phai biet minh co the lam gi, khong the lam gi, va phai tra gia ra sao. nho vay ma thuat tro thanh he thong van hanh cua the gioi, khong chi la cong cu giai quyet tinh huong tien loi. moi the gioi co the giai thich ma thuat bang mot co che khac nhau. co noi ma thuat dua tren mana hoac linh luc, co noi dua vao ngon ngu co, ky hieu, nghi le, khe uoc, hoac su hieu biet ve chan danh cua su vat. mot so he thong yeu cau tai nang bam sinh, so khac cho phep hoc tap nhu mot mon khoa hoc. diem quan trong la moi lien he giua dau vao va ket qua. nguoi dung co the phai niem chu, ve tran, dung xuc tac, tra bang the luc, hoac hy sinh thoi gian chuan bi. khi quy tac ro, nguoi doc co the hieu vi sao mot phep thanh cong, that bai hoac gay hau qua ngoai y muon. su ro rang nay giup ma thuat tao cang thang thay vi xoa cang thang. nhieu he thong ma thuat dung tai nguyen gioi han nhu mana, tinh than luc, linh hon, vat lieu hoac sinh menh. tai nguyen nay buoc nguoi dung phai can nhac: dung phep manh ngay bay gio hay giu suc cho nguy hiem sau. ben canh tai nguyen, con co tien trinh hoc tap: hoc tro, phap su, dai phap su; hoac tu luyen tu tang thap len tang cao tuy truyen thong. tien trinh ma thuat cung gan voi tri thuc. mot nhan vat khong chi &quot;manh hon&quot; ma con hieu sau hon ve quy luat the gioi. ho biet ket hop nguyen to, rut ngan nghi le, giam cai gia hoac tranh phan tac dung. vi vay ma thuat thuong di lien voi truong hoc, thu vien, su phu, cam thu va cac truyen thong bi mat. gioi han la thu lam ma thuat co y nghia. phep thuat co the bi chan boi khoang cach, thoi gian niem, vat lieu, trang thai tinh than, quy tac tuong duong trao doi, hoac luat cam cua the gioi. neu khong co gioi han, moi van de deu co the bi giai quyet bang mot cau than chu, va xung dot se mat suc nang. cai gia co the nho nhu met moi, hoac lon nhu mat tri nho, rut ngan tuoi tho, tha hoa linh hon, pha huy moi truong xung quanh. mot so tac pham con dat cai gia xa hoi: nguoi dung ma thuat bi so hai, bi quan che hoac bi rang buoc boi giao uoc. nhung thu phai tra nay khien ma thuat vua hap dan vua nguy hiem."
-   style="--accent:#7fb894">
-  <div class="card-top">
-    <span class="type-badge" style="--accent:#7fb894">Hệ thống</span>
-  </div>
-  <h3 class="card-title">Ma Thuật</h3>
-  <div class="alias-line">Magic · Phép Thuật · Pháp Thuật</div>
-  <p>Ma thuật là hệ thống quy tắc cho phép nhân vật tác động lên thực tại bằng năng lượng, tri thức, nghi lễ hoặc ý chí. Giá trị của ma thuật nằm ở giới hạn và cái giá, không chỉ ở hiệu ứng.</p>
-  <div class="card-genres"><span class="mini-badge">Fantasy</span><span class="mini-badge">Huyền huyễn</span></div>
-  <div class="card-foot"><span class="card-serial" title="Số hiệu lưu trữ"><span class="serial-mark">№</span><span class="serial-value">107HE1</span></span><span class="arrow" aria-hidden="true">→</span></div>
-</a>
 <a class="card" href="../muc/bang-trang-thai.html"
    data-id="bang-trang-thai" data-type="he_thong"
    data-genres="litrpg huyen_huyen"
@@ -143,16 +125,34 @@
    data-type-order="6"
    data-code="162he15"
    data-examples="4"
-   data-search="bang trang thai status screen bang chi so character sheet la giao dien/bieu dien du lieu cua he thong. khong dong nhat voi toan bo he thong tien trinh; bang trang thai chi la lop hien thi va theo doi. giao dien hien thi chi so, cap do, ky nang va trang thai cua nhan vat nhu trong tro choi. bang trang thai giup luong hoa suc manh va bien tien trinh truong thanh thanh du lieu co the doc duoc. he thong 162 162he15 he15 no162he15 №162he15 litrpg huyen huyen bang trang thai litrpg he thong chi so solo leveling (chugong) sung jin-woo nhin thay cua so he thong hien thi nhiem vu, chi so va thong bao len cap. that time i got reincarnated as a slime (fuse) rimuru su dung great sage va cac giao dien ky nang de quan sat trang thai ban than va kha nang. the legendary moonlight sculptor (nam heesung) nhan vat theo doi cap do, nghe va chi so trong the gioi game thuc te ao. dungeons &amp; dragons character sheet la dang tien than ngoai truyen, chuan hoa thuoc tinh va ky nang cua nhan vat."
+   data-search="bang trang thai status screen bang chi so character sheet la giao dien/bieu dien du lieu cua nhan vat hoac he thong. khong dong nhat voi toan bo he thong tien trinh; bang trang thai chi la lop hien thi va theo doi. bang trang thai la giao dien luong hoa nhan vat thanh chi so, ky nang va trang thai co the doc duoc. no bien truong thanh mo ho thanh tien trinh nhin thay, dong thoi tao cam giac &quot;game hoa&quot; cho the gioi truyen. he thong 162 162he15 he15 no162he15 №162he15 litrpg huyen huyen bang trang thai status screen litrpg he thong chi so solo leveling (chugong) cua so he thong hien thi nhiem vu, phan thuong va chi so, tro thanh dau hieu nhan dien cua toan bo cau chuyen. that time i got reincarnated as a slime (fuse) cac ky nang va trang thai cua rimuru duoc the hien qua giao dien nang luc, giup nguoi doc theo doi su tien hoa. the gamer (sung sang-young) the gioi duoc nhin qua giao dien game voi chi so, ky nang va thong bao tang truong lien tuc. dungeons &amp; dragons character sheet la dang tien than bang trang thai, chuan hoa thuoc tinh va nang luc nhan vat de choi va ke chuyen. bang trang thai la tam guong bang so cua nhan vat. thay vi noi &quot;toi manh hon truoc&quot;, nhan vat nhin thay cap do tang, suc manh tang, ky nang moi mo khoa. thiet bi ke chuyen nay rat pho bien trong litrpg va webnovel vi no cho nguoi doc theo doi tien trinh ngay lap tuc, gan giong nhu xem bang nhan vat trong game. diem hay cua bang trang thai khong chi la con so. no la cach the gioi noi chuyen voi nhan vat. mot cua so xanh hien len co the bao thuong, canh bao nguy hiem, hay thong bao mot thu gi do trong nguoi da thay doi. vi vay bang trang thai vua la giao dien, vua la ngon ngu cua he thong. mot bang trang thai thuong co ten, cap, nghe, hp/mp, thuoc tinh co ban, ky nang, danh hieu va trang thai bat thuong. tuy tac pham, no co the rat gon hoac chi tiet den muc co ca khang nguyen to, may man, do doi, tuoi tho. muc chi tiet phan anh tong truyen: chi tiet nhieu tao cam giac he thong cung, chi tiet it giu lai su bi an. thong tin tren bang cung mang tinh dien giai. hai nhan vat cung cap chua chac manh nhu nhau vi ky nang, trang bi hoac pham chat an. nhieu tac pham dung chi so an hoac dau hoi de tranh bien moi thu thanh phep tinh don gian. khi bang trang thai co lo hong, nguoi doc van phai suy doan. bang trang thai co the chi nguoi so huu nhin thay, co the duoc tham dinh gia xem, hoac bi cong khai boi nghi le. quyen truy cap la diem quan trong: neu ai cung xem duoc bang cua nhau, xa hoi se phan tang rat nhanh theo chi so. neu chi ban than thay, bang trang thai tro thanh bi mat chien luoc. co che cap nhat cung tao khac biet. co bang cap nhat theo thoi gian thuc, co bang chi doi sau khi nghi ngoi, len cap hoac hoan thanh nhiem vu. co he thong cho phep cong diem tu do, co he thong tu phan bo. moi lua chon tao mot kieu nhan vat khac nhau: nguoi choi toi uu hoa, nguoi tu luyen cam ngo, hoac nguoi song sot bi so phan day di. bang trang thai giup nhip truyen nhanh va ro. nguoi doc biet nhan vat vua manh len o dau, thieu gi, va can danh doi gi cho lan tang tiep theo. no cung tao khoai cam tien trien khi thay chi so tang sau no luc. trong truyen dai ky, day la cong cu giu dong luc rat hieu qua. mat trai la nguy co qua phu thuoc con so. neu moi xung dot chi duoc giai bang chi so cao hon, cau chuyen de phang. vi vay cac tac pham hay dung bang trang thai nhu diem tua, roi dat ra tinh huong con so khong noi het: thong tin gia, ky nang bi khac che, hoac ke dich khong the do bang cung he. khi do bang trang thai van huu ich nhung khong phai toan bo cau tra loi."
    style="--accent:#7fb894">
   <div class="card-top">
     <span class="type-badge" style="--accent:#7fb894">Hệ thống</span>
   </div>
   <h3 class="card-title">Bảng Trạng Thái</h3>
-  <div class="alias-line">Status screen · Bảng chỉ số · Character sheet</div>
-  <p>Giao diện hiển thị chỉ số, cấp độ, kỹ năng và trạng thái của nhân vật như trong trò chơi. Bảng trạng thái giúp lượng hóa sức mạnh và biến tiến trình trưởng thành thành dữ liệu có thể đọc được.</p>
+  <div class="alias-line">Status Screen · Bảng Chỉ Số · Character Sheet</div>
+  <p>Bảng trạng thái là giao diện lượng hóa nhân vật thành chỉ số, kỹ năng và trạng thái có thể đọc được. Nó biến trưởng thành mơ hồ thành tiến trình nhìn thấy, đồng thời tạo cảm giác &quot;game hóa&quot; cho thế giới truyện.</p>
   <div class="card-genres"><span class="mini-badge">LitRPG</span><span class="mini-badge">Huyền huyễn</span></div>
   <div class="card-foot"><span class="card-serial" title="Số hiệu lưu trữ"><span class="serial-mark">№</span><span class="serial-value">162HE15</span></span><span class="arrow" aria-hidden="true">→</span></div>
+</a>
+<a class="card" href="../muc/ky-nang.html"
+   data-id="ky-nang" data-type="he_thong"
+   data-genres="litrpg mat_the fantasy"
+   data-name="Kỹ Năng" data-order="136"
+   data-type-order="6"
+   data-code="110he4"
+   data-examples="3"
+   data-search="ky nang skill nang luc nang luc cu the duoc hoc hoac nhan, thuong co cap do va hieu ung rieng. la don vi co ban cua he thong suc manh. he thong 110 110he4 he4 no110he4 №110he4 litrpg mat the fantasy ky nang litrpg litrpg ky nang hien thi trong bang trang thai. nhieu web novel ky nang doc nhat quyet dinh suc manh nhan vat. game nhap vai ky nang mo khoa theo cap do."
+   style="--accent:#7fb894">
+  <div class="card-top">
+    <span class="type-badge" style="--accent:#7fb894">Hệ thống</span>
+  </div>
+  <h3 class="card-title">Kỹ Năng</h3>
+  <div class="alias-line">Skill · Năng Lực</div>
+  <p>Năng lực cụ thể được học hoặc nhận, thường có cấp độ và hiệu ứng riêng. Là đơn vị cơ bản của hệ thống sức mạnh.</p>
+  <div class="card-genres"><span class="mini-badge">LitRPG</span><span class="mini-badge">Mạt thế</span><span class="mini-badge">Fantasy</span></div>
+  <div class="card-foot"><span class="card-serial" title="Số hiệu lưu trữ"><span class="serial-mark">№</span><span class="serial-value">110HE4</span></span><span class="arrow" aria-hidden="true">→</span></div>
 </a>
 <a class="card" href="../muc/nhiem-vu.html"
    data-id="nhiem-vu" data-type="he_thong"
@@ -161,14 +161,14 @@
    data-type-order="6"
    data-code="186he16"
    data-examples="4"
-   data-search="nhiem vu quest mission nhiem vu he thong chi nhiem vu nhu co che trong he thong/game hoac cau truc truyen duoc hien thi ro. khong bao gom muc tieu doi thuong mo ho khong co dieu kien/phan thuong ro. co che giao muc tieu cho nhan vat kem dieu kien hoan thanh, phan thuong va doi khi hinh phat. nhiem vu tao nhip tien trien ro rang, bien xung dot thanh cac muc tieu co the do dem. he thong 186 186he16 he16 no186he16 №186he16 litrpg fantasy huyen huyen nhiem vu quest he thong muc tieu solo leveling (chugong) he thong giao nhiem vu hang ngay va nhiem vu khan cap voi thuong/phat ro rang. the witcher 3 (cd projekt) hop dong san quai va nhiem vu phu tao cau truc kham pha the gioi. sword art online (reki kawahara) quest trong the gioi game quyet dinh tai nguyen va tien do song con cua nguoi choi. dungeons &amp; dragons quest hook la cong cu ke chuyen co ban de giao muc tieu cho nhom phieu luu."
+   data-search="nhiem vu quest mission nhiem vu he thong chi nhiem vu co muc tieu, dieu kien hoac phan thuong duoc xac dinh ro, dac biet trong he thong/game hoa hoac cau truc truyen nhiem vu. khong bao gom muc tieu doi thuong mo ho khong co dieu kien hoan thanh. nhiem vu la co che bien muc tieu thanh mot goi hanh dong co dieu kien va phan thuong. no tao nhip cho hanh trinh, dinh huong nhan vat va lam ro cai gia cua thanh cong hoac that bai. he thong 186 186he16 he16 no186he16 №186he16 litrpg fantasy huyen huyen nhiem vu quest mission he thong litrpg solo leveling (chugong) nhiem vu hang ngay va nhiem vu khan cap cua he thong ep sung jin-woo hanh dong, kem thuong va phat ro rang. the witcher 3 (cd projekt) cac hop dong va nhiem vu phu dan nguoi choi qua nhieu vung, dong thoi boc lo xung dot xa hoi cua the gioi. sword art online (reki kawahara) nhiem vu trong game lien quan truc tiep toi tai nguyen va kha nang song sot cua nguoi choi bi mac ket. dungeons &amp; dragons quest hook la cong cu co ban de mo phien phieu luu, dat muc tieu cho nhom nhan vat. nhiem vu la cach truyen noi voi nhan vat: &quot;hay lam viec nay, va the gioi se phan hoi&quot;. mot nhiem vu co the don gian nhu giao thu, hoac lon nhu tieu diet ma vuong. diem quan trong la no co muc tieu ro, dieu kien hoan thanh va ly do de nhan vat chap nhan. nho vay, nhip truyen co huong di ma khong bi lan man. trong he thong litrpg, nhiem vu con duoc hien thi nhu giao dien: ten nhiem vu, mo ta, thuong, phat, thoi han. dieu nay bien xung dot thanh hop dong. nhan vat khong chi hanh dong vi cam hung, ma con vi phan thuong, ap luc thoi gian hoac nguy co bi phat. cau truc co ban cua nhiem vu gom muc tieu, dieu kien, phan thuong va trang thai. tu do nay ra nhieu loai: nhiem vu chinh day cot truyen, nhiem vu phu mo rong the gioi, nhiem vu hang ngay tao nhip deu, nhiem vu an mo khi dap ung dieu kien bi mat, va nhiem vu khan cap tao ap luc tuc thi. moi loai phuc vu mot chuc nang ke chuyen khac nhau. phan thuong co the la tien, kinh nghiem, vat pham, danh tieng hoac thong tin. hinh phat co the la mat tai nguyen, bi thuong, giam uy tin hoac that bai day chuyen. khi thuong/phat ro, nguoi doc hieu ngay muc do rui ro. khi thuong/phat mo ho, nhiem vu co the tao cam giac bat an va to mo. nhiem vu he thong thuong tu dong kich hoat khi nhan vat vao khu vuc, gap su kien hoac dat dieu kien. he thong co the danh gia muc hoan thanh theo hang, cho thuong them neu lam vuot yeu cau, hoac trung phat neu bo nhiem vu bat buoc. co che nay tao cam giac the gioi luon quan sat va phan ung. tuy nhien, nhiem vu cung co the xung dot voi y chi nhan vat. mot nhiem vu ep phai giet, phan boi hoac hy sinh nguoi vo toi se tao cau hoi dao duc. day la diem manh cua mo-tip: nhiem vu khong chi la checklist, ma con la bai kiem tra gia tri. nguoi choi/nhan vat co the chon toi uu phan thuong hoac giu gioi han cua minh. nhiem vu giup xay dung the gioi bang hanh dong. thay vi ke lon dan toc nao song o dau, truyen co the giao nhiem vu dua nhan vat den khu mo, khu o quai hay cung dien. qua nhiem vu, nguoi doc hoc luat the gioi, quan he phe phai va gia tri cua tai nguyen. day la cach ke chuyen tiet kiem nhung hieu qua. rui ro cua nhiem vu la bien cau chuyen thanh danh sach viec can lam. de tranh dieu do, nhiem vu tot phai co he qua that: thay doi quan he, mo bi mat, lam mat thu gi do. khi hoan thanh hay that bai deu de lai dau vet, nhiem vu khong con la cong cu may moc ma tro thanh nhip song cua the gioi."
    style="--accent:#7fb894">
   <div class="card-top">
     <span class="type-badge" style="--accent:#7fb894">Hệ thống</span>
   </div>
   <h3 class="card-title">Nhiệm Vụ</h3>
-  <div class="alias-line">Quest · Mission · Nhiệm vụ hệ thống</div>
-  <p>Cơ chế giao mục tiêu cho nhân vật kèm điều kiện hoàn thành, phần thưởng và đôi khi hình phạt. Nhiệm vụ tạo nhịp tiến triển rõ ràng, biến xung đột thành các mục tiêu có thể đo đếm.</p>
+  <div class="alias-line">Quest · Mission · Nhiệm Vụ Hệ Thống</div>
+  <p>Nhiệm vụ là cơ chế biến mục tiêu thành một gói hành động có điều kiện và phần thưởng. Nó tạo nhịp cho hành trình, định hướng nhân vật và làm rõ cái giá của thành công hoặc thất bại.</p>
   <div class="card-genres"><span class="mini-badge">LitRPG</span><span class="mini-badge">Fantasy</span><span class="mini-badge">Huyền huyễn</span></div>
   <div class="card-foot"><span class="card-serial" title="Số hiệu lưu trữ"><span class="serial-mark">№</span><span class="serial-value">186HE16</span></span><span class="arrow" aria-hidden="true">→</span></div>
 </a></div>
@@ -190,14 +190,14 @@
     <div class="info-group">
       <h2 class="info-group-title">Thống kê</h2>
       <div class="info-stats">
-        <span><b>1</b> mục nội dung</span>
-        <span><b>5</b> đặc điểm</span>
+        <span><b>4</b> mục nội dung</span>
+        <span><b>6</b> đặc điểm</span>
         <span><b>4</b> ví dụ tác phẩm</span>
       </div>
     </div>
     <details>
       <summary>Nguồn tham khảo</summary>
-      <div class="src-list"><span>TV Tropes (Cooldown)</span><span>League of Legends Wiki (Cooldown)</span></div>
+      <div class="src-list"><span>TV Tropes (Cooldown)</span><span>League of Legends Wiki (Cooldown)</span><span>Dota 2 Wiki (Cooldown)</span><span>Overwatch</span></div>
       
       <p class="src" style="padding-top:8px">Nguồn được ẩn mặc định và chỉ dùng để đối chiếu nội dung.</p>
     </details>

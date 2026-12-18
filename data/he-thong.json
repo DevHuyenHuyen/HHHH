@@ -700,9 +700,9 @@
     "id": "bang-trang-thai",
     "ten": "Bảng Trạng Thái",
     "ten_khac": [
-      "Status screen",
-      "Bảng chỉ số",
-      "Character sheet"
+      "Status Screen",
+      "Bảng Chỉ Số",
+      "Character Sheet"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 162,
@@ -711,46 +711,72 @@
       "litrpg",
       "huyen_huyen"
     ],
-    "mo_ta": "Giao diện hiển thị chỉ số, cấp độ, kỹ năng và trạng thái của nhân vật như trong trò chơi. Bảng trạng thái giúp lượng hóa sức mạnh và biến tiến trình trưởng thành thành dữ liệu có thể đọc được.",
+    "pham_vi": "Là giao diện/biểu diễn dữ liệu của nhân vật hoặc hệ thống. Không đồng nhất với toàn bộ hệ thống tiến trình; bảng trạng thái chỉ là lớp hiển thị và theo dõi.",
+    "mo_ta": "Bảng trạng thái là giao diện lượng hóa nhân vật thành chỉ số, kỹ năng và trạng thái có thể đọc được. Nó biến trưởng thành mơ hồ thành tiến trình nhìn thấy, đồng thời tạo cảm giác \"game hóa\" cho thế giới truyện.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bảng trạng thái là tấm gương bằng số của nhân vật. Thay vì nói \"tôi mạnh hơn trước\", nhân vật nhìn thấy cấp độ tăng, sức mạnh tăng, kỹ năng mới mở khóa. Thiết bị kể chuyện này rất phổ biến trong LitRPG và webnovel vì nó cho người đọc theo dõi tiến trình ngay lập tức, gần giống như xem bảng nhân vật trong game.\n\nĐiểm hay của bảng trạng thái không chỉ là con số. Nó là cách thế giới nói chuyện với nhân vật. Một cửa sổ xanh hiện lên có thể báo thưởng, cảnh báo nguy hiểm, hay thông báo một thứ gì đó trong người đã thay đổi. Vì vậy bảng trạng thái vừa là giao diện, vừa là ngôn ngữ của hệ thống."
+      },
+      {
+        "tieu_de": "Cấu trúc & thông tin",
+        "noi_dung": "Một bảng trạng thái thường có tên, cấp, nghề, HP/MP, thuộc tính cơ bản, kỹ năng, danh hiệu và trạng thái bất thường. Tùy tác phẩm, nó có thể rất gọn hoặc chi tiết đến mức có cả kháng nguyên tố, may mắn, độ đói, tuổi thọ. Mức chi tiết phản ánh tông truyện: chi tiết nhiều tạo cảm giác hệ thống cứng, chi tiết ít giữ lại sự bí ẩn.\n\nThông tin trên bảng cũng mang tính diễn giải. Hai nhân vật cùng cấp chưa chắc mạnh như nhau vì kỹ năng, trang bị hoặc phẩm chất ẩn. Nhiều tác phẩm dùng chỉ số ẩn hoặc dấu hỏi để tránh biến mọi thứ thành phép tính đơn giản. Khi bảng trạng thái có lỗ hổng, người đọc vẫn phải suy đoán."
+      },
+      {
+        "tieu_de": "Cơ chế & quyền truy cập",
+        "noi_dung": "Bảng trạng thái có thể chỉ người sở hữu nhìn thấy, có thể được thẩm định giả xem, hoặc bị công khai bởi nghi lễ. Quyền truy cập là điểm quan trọng: nếu ai cũng xem được bảng của nhau, xã hội sẽ phân tầng rất nhanh theo chỉ số. Nếu chỉ bản thân thấy, bảng trạng thái trở thành bí mật chiến lược.\n\nCơ chế cập nhật cũng tạo khác biệt. Có bảng cập nhật theo thời gian thực, có bảng chỉ đổi sau khi nghỉ ngơi, lên cấp hoặc hoàn thành nhiệm vụ. Có hệ thống cho phép cộng điểm tự do, có hệ thống tự phân bổ. Mỗi lựa chọn tạo một kiểu nhân vật khác nhau: người chơi tối ưu hóa, người tu luyện cảm ngộ, hoặc người sống sót bị số phận đẩy đi."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Bảng trạng thái giúp nhịp truyện nhanh và rõ. Người đọc biết nhân vật vừa mạnh lên ở đâu, thiếu gì, và cần đánh đổi gì cho lần tăng tiếp theo. Nó cũng tạo khoái cảm tiến triển khi thấy chỉ số tăng sau nỗ lực. Trong truyện dài kỳ, đây là công cụ giữ động lực rất hiệu quả.\n\nMặt trái là nguy cơ quá phụ thuộc con số. Nếu mọi xung đột chỉ được giải bằng chỉ số cao hơn, câu chuyện dễ phẳng. Vì vậy các tác phẩm hay dùng bảng trạng thái như điểm tựa, rồi đặt ra tình huống con số không nói hết: thông tin giả, kỹ năng bị khắc chế, hoặc kẻ địch không thể đo bằng cùng hệ. Khi đó bảng trạng thái vẫn hữu ích nhưng không phải toàn bộ câu trả lời."
+      }
+    ],
     "dac_diem": [
-      "Hiển thị HP, MP, cấp độ, thuộc tính hoặc kỹ năng",
-      "Cập nhật theo thời gian thực hoặc sau sự kiện",
-      "Có thể chỉ người sở hữu thấy hoặc được hệ thống công khai",
-      "Tạo cảm giác tiến trình rõ ràng bằng con số",
-      "Thường đi kèm nhiệm vụ, điểm kinh nghiệm và vật phẩm"
+      "Hiển thị chỉ số, kỹ năng, cấp độ, trạng thái của nhân vật",
+      "Lượng hóa tiến trình trưởng thành và sức mạnh",
+      "Có thể riêng tư, công khai hoặc bị thẩm định",
+      "Cập nhật theo thời gian thực hoặc theo mốc sự kiện",
+      "Tạo vòng phản hồi rõ cho người đọc và nhân vật",
+      "Dễ gây lệ thuộc con số nếu thiếu giới hạn kể chuyện"
     ],
     "vi_du": [
       {
         "tac_pham": "Solo Leveling (Chugong)",
-        "chi_tiet": "Sung Jin-Woo nhìn thấy cửa sổ hệ thống hiển thị nhiệm vụ, chỉ số và thông báo lên cấp."
+        "chi_tiet": "Cửa sổ hệ thống hiển thị nhiệm vụ, phần thưởng và chỉ số, trở thành dấu hiệu nhận diện của toàn bộ câu chuyện."
       },
       {
         "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
-        "chi_tiet": "Rimuru sử dụng Great Sage và các giao diện kỹ năng để quan sát trạng thái bản thân và khả năng."
+        "chi_tiet": "Các kỹ năng và trạng thái của Rimuru được thể hiện qua giao diện năng lực, giúp người đọc theo dõi sự tiến hóa."
       },
       {
-        "tac_pham": "The Legendary Moonlight Sculptor (Nam Heesung)",
-        "chi_tiet": "Nhân vật theo dõi cấp độ, nghề và chỉ số trong thế giới game thực tế ảo."
+        "tac_pham": "The Gamer (Sung Sang-Young)",
+        "chi_tiet": "Thế giới được nhìn qua giao diện game với chỉ số, kỹ năng và thông báo tăng trưởng liên tục."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Character sheet là dạng tiền thân ngoài truyện, chuẩn hóa thuộc tính và kỹ năng của nhân vật."
+        "chi_tiet": "Character sheet là dạng tiền thân bảng trạng thái, chuẩn hóa thuộc tính và năng lực nhân vật để chơi và kể chuyện."
       }
     ],
-    "bien_the": "Có dạng cửa sổ nổi chỉ mình nhân vật thấy, dạng sách ma pháp, hoặc dạng giao diện thần thánh. Mức độ chi tiết có thể từ vài chỉ số cơ bản đến hàng trăm thông số phụ.",
+    "bien_the": "Cửa sổ hệ thống nổi; sách trạng thái; bia đá thần thánh; giao diện HUD. Có bản chỉ hiện chỉ số cơ bản, có bản hiện cả kỹ năng ẩn, huyết thống và lời nguyền.",
+    "lien_quan": [
+      "nhiem-vu",
+      "diem-kinh-nghiem",
+      "cua-hang-he-thong",
+      "ky-nang"
+    ],
     "tags": [
       "bang_trang_thai",
+      "status_screen",
       "litrpg",
       "he_thong",
       "chi_so"
     ],
     "nguon": [
       "TV Tropes (Status Line)",
-      "TV Tropes (LitRPG)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Là giao diện/biểu diễn dữ liệu của hệ thống. Không đồng nhất với toàn bộ hệ thống tiến trình; bảng trạng thái chỉ là lớp hiển thị và theo dõi."
+      "TV Tropes (LitRPG)",
+      "Solo Leveling",
+      "Dungeons & Dragons"
+    ]
   },
   {
     "id": "nhiem-vu",
@@ -758,7 +784,7 @@
     "ten_khac": [
       "Quest",
       "Mission",
-      "Nhiệm vụ hệ thống"
+      "Nhiệm Vụ Hệ Thống"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 186,
@@ -768,54 +794,80 @@
       "fantasy",
       "huyen_huyen"
     ],
-    "mo_ta": "Cơ chế giao mục tiêu cho nhân vật kèm điều kiện hoàn thành, phần thưởng và đôi khi hình phạt. Nhiệm vụ tạo nhịp tiến triển rõ ràng, biến xung đột thành các mục tiêu có thể đo đếm.",
+    "pham_vi": "Chỉ nhiệm vụ có mục tiêu, điều kiện hoặc phần thưởng được xác định rõ, đặc biệt trong hệ thống/game hóa hoặc cấu trúc truyện nhiệm vụ. Không bao gồm mục tiêu đời thường mơ hồ không có điều kiện hoàn thành.",
+    "mo_ta": "Nhiệm vụ là cơ chế biến mục tiêu thành một gói hành động có điều kiện và phần thưởng. Nó tạo nhịp cho hành trình, định hướng nhân vật và làm rõ cái giá của thành công hoặc thất bại.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nhiệm vụ là cách truyện nói với nhân vật: \"hãy làm việc này, và thế giới sẽ phản hồi\". Một nhiệm vụ có thể đơn giản như giao thư, hoặc lớn như tiêu diệt ma vương. Điểm quan trọng là nó có mục tiêu rõ, điều kiện hoàn thành và lý do để nhân vật chấp nhận. Nhờ vậy, nhịp truyện có hướng đi mà không bị lan man.\n\nTrong hệ thống LitRPG, nhiệm vụ còn được hiển thị như giao diện: tên nhiệm vụ, mô tả, thưởng, phạt, thời hạn. Điều này biến xung đột thành hợp đồng. Nhân vật không chỉ hành động vì cảm hứng, mà còn vì phần thưởng, áp lực thời gian hoặc nguy cơ bị phạt."
+      },
+      {
+        "tieu_de": "Cấu trúc & phân loại",
+        "noi_dung": "Cấu trúc cơ bản của nhiệm vụ gồm mục tiêu, điều kiện, phần thưởng và trạng thái. Từ đó nảy ra nhiều loại: nhiệm vụ chính đẩy cốt truyện, nhiệm vụ phụ mở rộng thế giới, nhiệm vụ hằng ngày tạo nhịp đều, nhiệm vụ ẩn mở khi đáp ứng điều kiện bí mật, và nhiệm vụ khẩn cấp tạo áp lực tức thì. Mỗi loại phục vụ một chức năng kể chuyện khác nhau.\n\nPhần thưởng có thể là tiền, kinh nghiệm, vật phẩm, danh tiếng hoặc thông tin. Hình phạt có thể là mất tài nguyên, bị thương, giảm uy tín hoặc thất bại dây chuyền. Khi thưởng/phạt rõ, người đọc hiểu ngay mức độ rủi ro. Khi thưởng/phạt mơ hồ, nhiệm vụ có thể tạo cảm giác bất an và tò mò."
+      },
+      {
+        "tieu_de": "Cơ chế trong hệ thống",
+        "noi_dung": "Nhiệm vụ hệ thống thường tự động kích hoạt khi nhân vật vào khu vực, gặp sự kiện hoặc đạt điều kiện. Hệ thống có thể đánh giá mức hoàn thành theo hạng, cho thưởng thêm nếu làm vượt yêu cầu, hoặc trừng phạt nếu bỏ nhiệm vụ bắt buộc. Cơ chế này tạo cảm giác thế giới luôn quan sát và phản ứng.\n\nTuy nhiên, nhiệm vụ cũng có thể xung đột với ý chí nhân vật. Một nhiệm vụ ép phải giết, phản bội hoặc hy sinh người vô tội sẽ tạo câu hỏi đạo đức. Đây là điểm mạnh của mô-típ: nhiệm vụ không chỉ là checklist, mà còn là bài kiểm tra giá trị. Người chơi/nhân vật có thể chọn tối ưu phần thưởng hoặc giữ giới hạn của mình."
+      },
+      {
+        "tieu_de": "Vai trò kể chuyện",
+        "noi_dung": "Nhiệm vụ giúp xây dựng thế giới bằng hành động. Thay vì kể lỏn dân tộc nào sống ở đâu, truyện có thể giao nhiệm vụ đưa nhân vật đến khu mỏ, khu ổ quái hay cung điện. Qua nhiệm vụ, người đọc học luật thế giới, quan hệ phe phái và giá trị của tài nguyên. Đây là cách kể chuyện tiết kiệm nhưng hiệu quả.\n\nRủi ro của nhiệm vụ là biến câu chuyện thành danh sách việc cần làm. Để tránh điều đó, nhiệm vụ tốt phải có hệ quả thật: thay đổi quan hệ, mở bí mật, làm mất thứ gì đó. Khi hoàn thành hay thất bại đều để lại dấu vết, nhiệm vụ không còn là công cụ máy móc mà trở thành nhịp sống của thế giới."
+      }
+    ],
     "dac_diem": [
-      "Có mục tiêu, điều kiện, thời hạn hoặc phần thưởng",
-      "Có thể đến từ hệ thống, hội, thần linh hoặc tổ chức",
-      "Thưởng thường là kinh nghiệm, vật phẩm, tiền, kỹ năng",
-      "Thất bại có thể bị phạt hoặc mất cơ hội",
-      "Tạo động lực và cấu trúc cho hành trình nhân vật"
+      "Có mục tiêu, điều kiện, phần thưởng hoặc hình phạt rõ",
+      "Định hướng hành động và nhịp tiến triển của nhân vật",
+      "Có nhiều dạng: chính, phụ, hằng ngày, ẩn, khẩn cấp",
+      "Có thể do hệ thống, tổ chức hoặc NPC giao",
+      "Tạo lựa chọn giữa lợi ích, rủi ro và đạo đức",
+      "Dễ lệch sang checklist nếu thiếu hệ quả thật"
     ],
     "vi_du": [
       {
         "tac_pham": "Solo Leveling (Chugong)",
-        "chi_tiet": "Hệ thống giao nhiệm vụ hằng ngày và nhiệm vụ khẩn cấp với thưởng/phạt rõ ràng."
+        "chi_tiet": "Nhiệm vụ hằng ngày và nhiệm vụ khẩn cấp của hệ thống ép Sung Jin-Woo hành động, kèm thưởng và phạt rõ ràng."
       },
       {
         "tac_pham": "The Witcher 3 (CD Projekt)",
-        "chi_tiet": "Hợp đồng săn quái và nhiệm vụ phụ tạo cấu trúc khám phá thế giới."
+        "chi_tiet": "Các hợp đồng và nhiệm vụ phụ dẫn người chơi qua nhiều vùng, đồng thời bộc lộ xung đột xã hội của thế giới."
       },
       {
         "tac_pham": "Sword Art Online (Reki Kawahara)",
-        "chi_tiet": "Quest trong thế giới game quyết định tài nguyên và tiến độ sống còn của người chơi."
+        "chi_tiet": "Nhiệm vụ trong game liên quan trực tiếp tới tài nguyên và khả năng sống sót của người chơi bị mắc kẹt."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Quest hook là công cụ kể chuyện cơ bản để giao mục tiêu cho nhóm phiêu lưu."
+        "chi_tiet": "Quest hook là công cụ cơ bản để mở phiên phiêu lưu, đặt mục tiêu cho nhóm nhân vật."
       }
     ],
-    "bien_the": "Nhiệm vụ chính, nhiệm vụ phụ, nhiệm vụ hằng ngày, nhiệm vụ ẩn. Một số hệ thống ép buộc bằng hình phạt, số khác chỉ thưởng để khuyến khích.",
+    "bien_the": "Nhiệm vụ bắt buộc có hình phạt; nhiệm vụ tự chọn có thưởng; chuỗi nhiệm vụ mở dần cốt truyện; nhiệm vụ ẩn chỉ lộ khi thỏa điều kiện. Một số hệ thống cho phép thương lượng phần thưởng, số khác tuyệt đối cứng.",
+    "lien_quan": [
+      "bang-trang-thai",
+      "diem-kinh-nghiem",
+      "cua-hang-he-thong",
+      "ky-nang"
+    ],
     "tags": [
       "nhiem_vu",
       "quest",
+      "mission",
       "he_thong",
-      "muc_tieu"
+      "litrpg"
     ],
     "nguon": [
       "TV Tropes (Quest)",
-      "TV Tropes (Sidequest)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ nhiệm vụ như cơ chế trong hệ thống/game hoặc cấu trúc truyện được hiển thị rõ. Không bao gồm mục tiêu đời thường mơ hồ không có điều kiện/phần thưởng rõ."
+      "TV Tropes (Sidequest)",
+      "Solo Leveling",
+      "The Witcher 3"
+    ]
   },
   {
     "id": "cua-hang-he-thong",
     "ten": "Cửa Hàng Hệ Thống",
     "ten_khac": [
-      "System shop",
-      "Shop hệ thống",
-      "Cửa hàng điểm"
+      "System Shop",
+      "Shop Hệ Thống",
+      "Cửa Hàng Điểm"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 195,
@@ -825,46 +877,72 @@
       "huyen_huyen",
       "fantasy"
     ],
-    "mo_ta": "Cơ chế cho phép nhân vật đổi điểm, tiền tệ hoặc tài nguyên lấy vật phẩm, kỹ năng, máu dòng hay đặc quyền. Cửa hàng hệ thống lượng hóa giá trị và tạo cảm giác trao đổi công bằng trong thế giới game hóa.",
+    "pham_vi": "Chỉ cửa hàng thuộc cơ chế hệ thống/game hóa, nơi đổi tài nguyên lấy vật phẩm/kỹ năng theo quy tắc hệ thống. Không bao gồm cửa hàng thương nhân thông thường trong thế giới fantasy nếu không có cơ chế hệ thống.",
+    "mo_ta": "Cửa hàng hệ thống là nơi sức mạnh được định giá và trao đổi theo quy tắc rõ ràng. Nó cho nhân vật cách chuyển điểm, tiền hoặc chiến công thành công cụ cụ thể, đồng thời tạo các quyết định kinh tế trong hành trình.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cửa hàng hệ thống biến phần thưởng thành lựa chọn. Sau khi kiếm được điểm hoặc tiền hệ thống, nhân vật không chỉ mạnh lên tự động mà phải quyết định mua gì: bình máu, vũ khí, kỹ năng, vé may mắn hay vật liệu hiếm. Cơ chế này tạo cảm giác kiểm soát tiến trình, giống quản lý tài nguyên trong game.\n\nĐiểm hấp dẫn của shop hệ thống là sự rõ ràng. Mọi thứ có giá, có mô tả, có giới hạn. Người đọc có thể hiểu vì sao nhân vật chọn món này thay vì món kia. Nhưng cũng chính sự rõ ràng đó làm nổi bật tính chiến lược: mua sai ở thời điểm nguy hiểm có thể phải trả giá bằng mạng sống."
+      },
+      {
+        "tieu_de": "Hàng hóa & tiền tệ",
+        "noi_dung": "Hàng hóa trong shop có thể là vật phẩm tiêu hao, trang bị, kỹ năng, nâng cấp, gói ngẫu nhiên hoặc quyền mở tính năng. Tiền tệ có thể là vàng, điểm nhiệm vụ, xu hệ thống, điểm danh vọng hay tinh thạch. Khi nhiều loại tiền cùng tồn tại, shop trở thành hệ kinh tế nhỏ với ưu tiên khác nhau.\n\nMột số shop bán mọi thứ theo cấp độ nhân vật. Một số khác chỉ mở hàng hiếm khi hoàn thành điều kiện, làm mới theo ngày, hoặc xuất hiện ngẫu nhiên. Cách thiết kế này quyết định cảm giác của truyện: shop ổn định tạo chiến lược dài hạn, shop ngẫu nhiên tạo bất ngờ và cám dỗ đánh bạc."
+      },
+      {
+        "tieu_de": "Giới hạn & cân bằng",
+        "noi_dung": "Nếu shop bán mọi thứ quá sớm, căng thẳng sẽ biến mất. Vì vậy hệ thống thường đặt giới hạn: khóa cấp, khóa danh tiếng, số lượng hữu hạn, giá tăng dần, hoặc chỉ chấp nhận tiền tệ đặc biệt. Những giới hạn này buộc nhân vật phải chọn đúng lúc và đúng nhu cầu. Đồng thời chúng giữ cho việc khám phá thế giới vẫn còn giá trị.\n\nCân bằng còn nằm ở chi phí cơ hội. Mua kỹ năng tấn công mạnh có thể khiến nhân vật thiếu thuốc hồi phục. Mua vật phẩm cứu nguy hôm nay có thể làm chậm kế hoạch nâng cấp dài hạn. Shop hệ thống vì thế không chỉ là phần thưởng, mà là nơi bộc lộ cách nhân vật đánh giá rủi ro."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Shop hệ thống giúp chuyển nỗ lực thành phần thưởng cụ thể. Người đọc thấy nhân vật đánh quái, nhận điểm, rồi mua món đồ đã nhắm từ lâu — đó là vòng phản hồi rất dễ gây nghiện. Shop cũng là nơi để tác giả giới thiệu sức mạnh mới mà không cần nhồi nhét ngẫu nhiên, vì món đồ đã nằm trong danh mục có quy tắc.\n\nNgoài ra, shop có thể phản ánh bản chất hệ thống. Một shop hào phóng cho thấy hệ thống hỗ trợ; một shop đắt đỏ hoặc đầy bẫy gợi ý hệ thống bóc lột. Khi vật phẩm có mô tả mơ hồ hoặc giá phải trả không chỉ là tiền, cửa hàng hệ thống còn trở thành nguồn bí ẩn và xung đột."
+      }
+    ],
     "dac_diem": [
-      "Danh mục vật phẩm/kỹ năng có giá rõ ràng",
-      "Tiền tệ có thể là điểm, vàng, xu hệ thống, điểm cống hiến",
-      "Có thể giới hạn theo cấp độ, quyền hạn hoặc lượt làm mới",
-      "Tạo lựa chọn chiến lược giữa tiết kiệm và tiêu dùng",
-      "Thường đi kèm vật phẩm khóa, giảm giá, gói ngẫu nhiên"
+      "Đổi tài nguyên lấy vật phẩm, kỹ năng hoặc đặc quyền",
+      "Giá cả và danh mục làm lộ quy luật của hệ thống",
+      "Có thể bị khóa theo cấp, lượt làm mới hoặc điều kiện",
+      "Tạo lựa chọn chiến lược và chi phí cơ hội",
+      "Tăng cảm giác tiến trình và kiểm soát tài nguyên",
+      "Khác cửa hàng thương nhân thường vì gắn trực tiếp với hệ thống"
     ],
     "vi_du": [
       {
         "tac_pham": "Solo Leveling (Chugong)",
-        "chi_tiet": "Cửa hàng hệ thống cho Sung Jin-Woo mua vật phẩm, vũ khí và tiện ích bằng vàng/điểm."
+        "chi_tiet": "Sung Jin-Woo dùng cửa hàng hệ thống để mua vật phẩm và tiện ích, củng cố vòng lặp nhiệm vụ-thưởng-nâng cấp."
       },
       {
         "tac_pham": "The Gamer (Sung Sang-Young)",
-        "chi_tiet": "Giao diện kiểu game cho phép mua kỹ năng/vật phẩm, củng cố cảm giác hệ thống."
+        "chi_tiet": "Khả năng mua kỹ năng và vật phẩm qua giao diện hệ thống nhấn mạnh tính game hóa của thế giới."
       },
       {
         "tac_pham": "Omniscient Reader's Viewpoint (Sing Shong)",
-        "chi_tiet": "Dokkaebi Bag hoạt động như cửa hàng trao đổi xu cho vật phẩm và hỗ trợ kịch bản."
+        "chi_tiet": "Dokkaebi Bag cho phép trao đổi xu lấy vật phẩm và hỗ trợ, hoạt động như shop hệ thống trong kịch bản sinh tồn."
       },
       {
-        "tac_pham": "KonoSuba (Natsume Akatsuki, yếu tố game)",
-        "chi_tiet": "Các hệ thống nghề/khả năng kiểu RPG cho thấy cơ chế trao đổi tài nguyên lấy sức mạnh."
+        "tac_pham": "SSS-Class Suicide Hunter (Shin Noah)",
+        "chi_tiet": "Các giao diện và trao đổi tài nguyên kiểu hệ thống hỗ trợ nhân vật chuẩn bị cho vòng lặp thử sai chết-chóc."
       }
     ],
-    "bien_the": "Có shop cố định, shop làm mới theo ngày, shop bí mật hoặc shop đấu giá. Một số thế giới cho phép bán lại vật phẩm, số khác chỉ mua một chiều.",
+    "bien_the": "Shop cố định; shop làm mới theo ngày; shop ẩn; shop gói ngẫu nhiên; shop đổi bằng điểm danh vọng hoặc vật liệu hiếm. Có hệ cho bán lại, có hệ chỉ mua một chiều.",
+    "lien_quan": [
+      "vat-pham-he-thong",
+      "diem-kinh-nghiem",
+      "nhiem-vu",
+      "bang-trang-thai"
+    ],
     "tags": [
-      "shop",
       "cua_hang",
+      "system_shop",
+      "litrpg",
       "he_thong",
-      "litrpg"
+      "trao_doi"
     ],
     "nguon": [
+      "TV Tropes (An Economy Is You)",
       "TV Tropes (Global Currency)",
-      "TV Tropes (An Economy Is You)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ cửa hàng thuộc cơ chế hệ thống/game hóa. Không bao gồm cửa hàng thương nhân thông thường trong thế giới fantasy nếu không có cơ chế hệ thống."
+      "Solo Leveling",
+      "Omniscient Reader's Viewpoint"
+    ]
   },
   {
     "id": "diem-kinh-nghiem",
@@ -872,7 +950,7 @@
     "ten_khac": [
       "EXP",
       "XP",
-      "Experience points"
+      "Experience Points"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 196,
@@ -882,53 +960,79 @@
       "fantasy",
       "huyen_huyen"
     ],
-    "mo_ta": "Đơn vị số hóa sự tích lũy từ chiến đấu, nhiệm vụ hoặc rèn luyện, dùng để lên cấp hoặc mở khóa năng lực. Điểm kinh nghiệm biến quá trình trưởng thành thành thước đo có thể thấy.",
+    "pham_vi": "Chỉ cơ chế điểm kinh nghiệm/tăng trưởng được lượng hóa rõ ràng. Không bao gồm kinh nghiệm sống theo nghĩa ẩn dụ thông thường.",
+    "mo_ta": "Điểm kinh nghiệm là đơn vị số hóa sự tích lũy từ chiến đấu, nhiệm vụ hoặc rèn luyện. Khi đủ ngưỡng, nó mở ra lên cấp hoặc kỹ năng mới, tạo cảm giác tiến bộ rõ rệt.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Điểm kinh nghiệm biến sự nỗ lực thành con số tích lũy. Nhân vật đánh quái, hoàn thành nhiệm vụ, luyện tập hoặc khám phá rồi nhận EXP. Khi đạt ngưỡng, họ lên cấp. Cơ chế này đơn giản nhưng cực kỳ hiệu quả vì nó cho người đọc thấy rõ: hành động hôm nay sẽ tạo khác biệt ở trận sau.\n\nTrong LitRPG, EXP là nhịp tim của tiến trình. Nó giải thích vì sao nhân vật cần tiếp tục chiến đấu, chọn mục tiêu nào, và chấp nhận rủi ro ra sao. Dù là cơ chế game, khi đặt vào truyện nó vẫn phải gắn với thế giới: tại sao hệ thống thưởng kinh nghiệm, và nó đo lường điều gì?"
+      },
+      {
+        "tieu_de": "Nguồn nhận & cách tính",
+        "noi_dung": "Nguồn EXP phổ biến là tiêu diệt kẻ địch, hoàn thành nhiệm vụ, chế tạo, khám phá vùng mới hoặc sống sót qua thử thách. Một số hệ thống thưởng theo độ khó, theo đóng góp nhóm, hoặc theo mức chênh lệch cấp. Cách tính này tạo ra chiến lược: farm quái yếu cho an toàn, hay đánh mục tiêu mạnh để tăng nhanh nhưng rủi ro cao.\n\nĐường cong kinh nghiệm cũng quan trọng. Cấp đầu lên nhanh để tạo động lực, cấp sau cần nhiều EXP hơn để giữ độ khó. Nếu lên cấp quá nhanh, sức mạnh mất trọng lượng; quá chậm, nhịp truyện ì. Vì vậy EXP không chỉ là con số thưởng, mà là công cụ điều tiết tốc độ trưởng thành."
+      },
+      {
+        "tieu_de": "Lên cấp & hệ quả",
+        "noi_dung": "Khi tích đủ EXP, nhân vật thường nhận lên cấp: tăng chỉ số, nhận điểm kỹ năng, mở khóa nghề hoặc hồi phục trạng thái. Khoảnh khắc lên cấp là phần thưởng tinh thần mạnh trong truyện dài kỳ. Nó đánh dấu ranh giới giữa \"chưa đủ\" và \"đủ\" để đối đầu thử thách tiếp theo.\n\nNhưng EXP cũng có thể tạo lệch pha. Nếu nhân vật chỉ cần farm là mạnh, các giá trị khác như kinh nghiệm chiến đấu thật, đạo đức hay quan hệ xã hội có thể bị lu mờ. Một số tác phẩm giải quyết bằng cách thêm điều kiện: cần ngộ, cần nghi lễ đột phá, hoặc cần vượt thử thách tâm lý. Nhờ đó EXP là điều kiện cần, không phải lúc nào cũng đủ."
+      },
+      {
+        "tieu_de": "Biến thể & giới hạn",
+        "noi_dung": "Có hệ EXP hiển thị rõ từng điểm, có hệ chỉ hiện thanh phần trăm, có hệ hoàn toàn ẩn. Một số thế giới cho chia EXP theo nhóm, thưởng EXP theo nhiệm vụ, hoặc phạt mất EXP khi chết. Cũng có biến thể EXP gắn với kỹ năng riêng: dùng kiếm nhiều thì kiếm kỹ năng tăng, thay vì tăng cấp toàn thân.\n\nGiới hạn của EXP nằm ở việc nó có thể làm thế giới quá cơ học. Để tránh cảm giác \"cỗ máy\", tác phẩm tốt thường gắn EXP với lựa chọn kể chuyện: nhân vật phải chọn farm ở đâu, mạo hiểm bao nhiêu, và dùng sức mạnh mới vào việc gì. Khi EXP dẫn tới quyết định, nó trở thành cơ chế kể chuyện chứ không chỉ là bảng điểm."
+      }
+    ],
     "dac_diem": [
-      "Nhận từ đánh quái, hoàn thành nhiệm vụ, luyện tập hoặc khám phá",
-      "Tích đủ sẽ lên cấp hoặc mở khóa kỹ năng/chỉ số",
-      "Có thể có cấp bậc, ngưỡng hoặc đường cong tăng dần",
-      "Đôi khi có thể chia sẻ, bị cướp hoặc bị khóa",
-      "Tạo vòng lặp phần thưởng rõ ràng cho nhân vật"
+      "Lượng hóa sự tích lũy thành điểm có thể theo dõi",
+      "Tạo vòng lặp hành động-phần thưởng-lên cấp",
+      "Nhận từ chiến đấu, nhiệm vụ, luyện tập hoặc khám phá",
+      "Có ngưỡng và đường cong tăng trưởng",
+      "Có thể hiển thị rõ, bán ẩn hoặc ẩn hoàn toàn",
+      "Cần giới hạn để không biến trưởng thành thành máy móc"
     ],
     "vi_du": [
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "XP là cơ chế kinh điển để nhân vật tăng cấp sau phiêu lưu và chiến đấu."
+        "chi_tiet": "XP là cơ chế kinh điển để nhân vật tăng cấp sau phiêu lưu, đặt nền cho nhiều hệ thống RPG sau này."
       },
       {
         "tac_pham": "Solo Leveling (Chugong)",
-        "chi_tiet": "Hệ thống thông báo tăng EXP và lên cấp sau khi vượt nhiệm vụ/hầm ngục."
-      },
-      {
-        "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
-        "chi_tiet": "Cơ chế tiến hóa và kỹ năng chịu ảnh hưởng bởi tích lũy sức mạnh và 'điểm' tăng trưởng."
+        "chi_tiet": "Thông báo nhận EXP và lên cấp đánh dấu sự tăng trưởng nhanh của Sung Jin-Woo sau mỗi nhiệm vụ."
       },
       {
         "tac_pham": "Sword Art Online (Reki Kawahara)",
-        "chi_tiet": "Người chơi farm EXP để tăng level, sống sót trong thế giới game."
+        "chi_tiet": "Nhân vật phải farm EXP để tăng cấp và sống sót trong thế giới game tử thần."
+      },
+      {
+        "tac_pham": "Final Fantasy (Square Enix)",
+        "chi_tiet": "Hệ EXP theo trận chiến tạo vòng lặp luyện cấp quen thuộc của JRPG."
       }
     ],
-    "bien_the": "Có hệ XP số thuần túy, hệ điểm ẩn, hoặc hệ kinh nghiệm theo ngộ đạo/tu vi. Một số tác phẩm bỏ EXP và dùng đột phá cảnh giới, số khác kết hợp cả hai.",
+    "bien_the": "EXP số trực tiếp; thanh kinh nghiệm phần trăm; EXP theo kỹ năng; EXP ẩn chỉ thể hiện qua đột phá. Một số thế giới cho cướp/chia EXP, số khác khóa EXP theo điều kiện cốt truyện.",
+    "lien_quan": [
+      "bang-trang-thai",
+      "nhiem-vu",
+      "cua-hang-he-thong",
+      "ky-nang"
+    ],
     "tags": [
       "exp",
       "kinh_nghiem",
       "level_up",
+      "he_thong",
       "litrpg"
     ],
     "nguon": [
       "TV Tropes (Experience Points)",
-      "D&D Beyond (Beyond 1st Level)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ cơ chế điểm kinh nghiệm/tăng trưởng được lượng hóa rõ. Không bao gồm kinh nghiệm sống theo nghĩa ẩn dụ thông thường."
+      "D&D Beyond (Beyond 1st Level)",
+      "Solo Leveling",
+      "Final Fantasy"
+    ]
   },
   {
     "id": "hoi-chieu",
     "ten": "Hồi Chiêu",
     "ten_khac": [
       "Cooldown",
-      "Thời gian hồi",
+      "Thời Gian Hồi",
       "CD"
     ],
     "loai": "he_thong",
@@ -939,45 +1043,71 @@
       "fantasy",
       "huyen_huyen"
     ],
-    "mo_ta": "Khoảng thời gian phải chờ sau khi dùng một kỹ năng trước khi có thể dùng lại. Hồi chiêu là cơ chế cân bằng sức mạnh, buộc người dùng tính toán nhịp chiến đấu và tài nguyên.",
+    "pham_vi": "Chỉ cơ chế hồi chiêu của kỹ năng/hệ thống: sau khi dùng phải chờ hoặc đáp ứng điều kiện mới dùng lại. Không bao gồm mệt mỏi sinh học thông thường nếu không được mô hình hóa như cơ chế dùng lại kỹ năng.",
+    "mo_ta": "Hồi chiêu là khoảng chờ bắt buộc giữa các lần dùng kỹ năng. Cơ chế này ngăn lạm dụng chiêu mạnh, tạo nhịp cho chiến đấu và buộc người dùng phải tính toán thời điểm ra đòn.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hồi chiêu là luật nhỏ nhưng quyết định cảm giác chiến đấu. Một kỹ năng mạnh sẽ không còn mạnh theo cùng cách nếu chỉ dùng được mỗi 30 giây một lần. Khoảng chờ đó buộc nhân vật phải nghĩ: dùng ngay để kết thúc trận, hay giữ lại để phòng bất ngờ? Vì vậy cooldown không làm kỹ năng yếu đi, mà làm quyết định dùng kỹ năng có trọng lượng.\n\nTrong game và LitRPG, hồi chiêu là cơ chế cân bằng rất rõ. Trong truyện thuần fantasy, nó có thể xuất hiện dưới dạng thời gian tụ khí, giới hạn linh lực, hoặc ràng buộc hệ thống. Dù gọi tên khác nhau, chức năng cốt lõi vẫn là giới hạn tần suất dùng một năng lực."
+      },
+      {
+        "tieu_de": "Cách vận hành",
+        "noi_dung": "Hồi chiêu có thể tính theo giây, lượt, lần nghỉ, hoặc theo điều kiện như phải đánh trúng mục tiêu mới làm mới. Một số kỹ năng hồi riêng, một số dùng chung nhóm. Có hệ cho giảm hồi chiêu bằng chỉ số, trang bị, thiên phú hoặc buff. Những biến thể này tạo chiều sâu xây dựng nhân vật và chiến thuật đội hình.\n\nHồi chiêu cũng tương tác với chi phí tài nguyên. Một kỹ năng có thể vừa tốn mana vừa có cooldown, hoặc chỉ có một trong hai. Khi chỉ tốn mana, người giàu tài nguyên có thể spam; khi chỉ có cooldown, nhịp dùng bị cố định. Khi có cả hai, kỹ năng trở thành quyết định đắt giá hơn và thường dành cho chiêu mạnh."
+      },
+      {
+        "tieu_de": "Ảnh hưởng tới chiến đấu",
+        "noi_dung": "Cooldown tạo ra cửa sổ yếu. Sau khi nhân vật tung chiêu né mạnh, đối thủ biết có vài giây để tấn công. Sau khi ultimate được dùng, đội bên kia có thể đổi trạng thái phòng thủ sang áp sát. Nhờ vậy trận chiến có nhịp lên xuống, không phải ai có chiêu mạnh hơn thì bấm liên tục đến hết.\n\nỞ cấp đội nhóm, hồi chiêu định hình phối hợp. Một người mở giao tranh, người khác giữ kỹ năng khống chế để chặn thoát, người thứ ba để kỹ năng cứu mạng cho lúc nguy cấp. Quản lý cooldown tốt là một dạng trí tuệ chiến đấu. Sai một lần dùng sớm có thể làm cả đội mất cơ hội thắng."
+      },
+      {
+        "tieu_de": "Vai trò trong thiết kế hệ thống",
+        "noi_dung": "Hồi chiêu giúp tác giả kiểm soát sức mạnh mà không cần cấm hẳn kỹ năng. Thay vì nói \"cấm dùng chiêu này\", hệ thống nói \"dùng được, nhưng phải chờ\". Điều này giữ được sự hào nhoáng của chiêu mạnh nhưng không phá cân bằng. Nó cũng tạo không gian cho nhân vật yếu hơn phản công khi kẻ mạnh vừa dùng hết bài.\n\nKhi viết trong tiểu thuyết, cooldown nên được thể hiện nhất quán. Nếu một chiêu từng cần hồi lâu rồi đột nhiên dùng liên tục không lý do, người đọc sẽ thấy hệ thống sụp. Ngược lại, khi nhân vật tìm cách giảm hồi chiêu hợp lệ, đó là tiến bộ đáng ăn mừng vì nó mở ra nhịp chiến đấu mới."
+      }
+    ],
     "dac_diem": [
-      "Ngăn lặp kỹ năng mạnh liên tục",
-      "Có thể giảm bằng chỉ số, trang bị hoặc kỹ năng phụ",
-      "Tạo nhịp tấn công-thủ-phục hồi trong chiến đấu",
-      "Có thể tính theo giây, lượt hoặc điều kiện sự kiện",
-      "Kỹ năng càng mạnh thường hồi chiêu càng dài"
+      "Giới hạn tần suất dùng kỹ năng sau mỗi lần kích hoạt",
+      "Tạo nhịp tấn công, phòng thủ và chờ đợi trong chiến đấu",
+      "Có thể giảm bằng chỉ số, trang bị hoặc điều kiện đặc biệt",
+      "Tạo cửa sổ yếu để đối thủ phản công",
+      "Có thể tính theo thời gian, lượt hoặc điều kiện làm mới",
+      "Giúp cân bằng kỹ năng mạnh mà không cần loại bỏ chúng"
     ],
     "vi_du": [
       {
         "tac_pham": "League of Legends (Riot Games)",
-        "chi_tiet": "Mỗi kỹ năng có cooldown riêng, ảnh hưởng trực tiếp đến giao tranh và build đồ."
+        "chi_tiet": "Cooldown của kỹ năng và chiêu cuối quyết định nhịp giao tranh, ép người chơi tính thời điểm vào trận."
       },
       {
         "tac_pham": "Overwatch (Blizzard)",
-        "chi_tiet": "Kỹ năng di chuyển và phòng thủ có hồi chiêu, định hình nhịp đội hình."
-      },
-      {
-        "tac_pham": "Solo Leveling (Chugong, yếu tố hệ thống)",
-        "chi_tiet": "Kỹ năng hệ thống có giới hạn sử dụng/điều kiện hồi, dù đôi khi thể hiện mềm hơn game."
+        "chi_tiet": "Kỹ năng di chuyển và cứu hộ có thời gian hồi, tạo cửa sổ tấn công khi đối thủ vừa dùng mất."
       },
       {
         "tac_pham": "Dota 2 (Valve)",
-        "chi_tiet": "Cooldown và mana là hai trục cân bằng chính của kỹ năng anh hùng."
+        "chi_tiet": "Cooldown kết hợp với mana để cân bằng các kỹ năng mạnh, khiến quản lý tài nguyên là kỹ năng cốt lõi."
+      },
+      {
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Một số kỹ năng của hệ thống có giới hạn sử dụng/điều kiện hồi, giữ cho sức mạnh tăng trưởng vẫn có nhịp kiểm soát."
       }
     ],
-    "bien_the": "Hồi chiêu cứng theo thời gian, hồi chiêu theo lượt, hoặc hồi chiêu theo điều kiện (phải đánh trúng, phải hồi mana). Một số tác phẩm dùng 'thời gian tụ khí' thay cho cooldown.",
+    "bien_the": "Hồi chiêu theo giây; theo lượt; theo số lần đánh trúng; theo lần nghỉ. Một số hệ dùng tên khác như thời gian tụ khí, nhưng vẫn là cơ chế hạn chế dùng lại kỹ năng.",
+    "lien_quan": [
+      "bang-trang-thai",
+      "ky-nang",
+      "nhiem-vu",
+      "diem-kinh-nghiem"
+    ],
     "tags": [
       "hoi_chieu",
       "cooldown",
+      "he_thong",
       "can_bang",
-      "he_thong"
+      "ky_nang"
     ],
     "nguon": [
       "TV Tropes (Cooldown)",
-      "League of Legends Wiki (Cooldown)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ cơ chế hồi chiêu của kỹ năng/hệ thống. Không bao gồm mệt mỏi sinh học thông thường nếu không được mô hình hóa như cơ chế dùng lại kỹ năng."
+      "League of Legends Wiki (Cooldown)",
+      "Dota 2 Wiki (Cooldown)",
+      "Overwatch"
+    ]
   }
 ]

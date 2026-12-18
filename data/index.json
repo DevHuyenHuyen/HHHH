@@ -2609,12 +2609,13 @@
     "ma_ho_so": "№162HE15",
     "tags": [
       "bang_trang_thai",
+      "status_screen",
       "litrpg",
       "he_thong",
       "chi_so"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "nhiem-vu",
@@ -2626,11 +2627,12 @@
     "tags": [
       "nhiem_vu",
       "quest",
+      "mission",
       "he_thong",
-      "muc_tieu"
+      "litrpg"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "cua-hang-he-thong",
@@ -2640,13 +2642,14 @@
     "so_trong_nhom": 17,
     "ma_ho_so": "№195HE17",
     "tags": [
-      "shop",
       "cua_hang",
+      "system_shop",
+      "litrpg",
       "he_thong",
-      "litrpg"
+      "trao_doi"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "diem-kinh-nghiem",
@@ -2659,10 +2662,11 @@
       "exp",
       "kinh_nghiem",
       "level_up",
+      "he_thong",
       "litrpg"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "hoi-chieu",
@@ -2674,11 +2678,12 @@
     "tags": [
       "hoi_chieu",
       "cooldown",
+      "he_thong",
       "can_bang",
-      "he_thong"
+      "ky_nang"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "chen-thanh",
