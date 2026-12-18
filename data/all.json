@@ -6291,7 +6291,8 @@
     "ten": "Dịch Bệnh Toàn Cầu",
     "ten_khac": [
       "Pandemic",
-      "Đại Dịch"
+      "Đại Dịch",
+      "Plague Outbreak"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 94,
@@ -6301,37 +6302,72 @@
       "khoa_huyen",
       "kinh_di"
     ],
-    "mo_ta": "Dịch bệnh lan rộng toàn cầu, gây sụp đổ xã hội và có thể biến người thành quái vật. Bối cảnh quen thuộc của mạt thế.",
+    "pham_vi": "Chỉ hiện tượng dịch bệnh lây lan ở quy mô đa quốc gia hoặc toàn cầu, gây đứt gãy hệ thống xã hội. Không bao gồm các đợt bùng phát cục bộ nhỏ không làm thay đổi trật tự rộng.",
+    "mo_ta": "Dịch bệnh toàn cầu là hiện tượng mầm bệnh lây lan vượt biên giới, làm quá tải y tế và kéo theo khủng hoảng xã hội. Trong giả tưởng, đại dịch còn có thể biến đổi sinh học hoặc mở đầu kỷ nguyên mạt thế.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Dịch bệnh toàn cầu là mô-típ về một mối nguy vô hình nhưng lan nhanh: virus, vi khuẩn, nấm ký sinh hoặc tác nhân siêu nhiên vượt khỏi khả năng kiểm soát của một cộng đồng. Điều làm nó khác bệnh dịch thông thường là quy mô và hiệu ứng dây chuyền. Khi nhiều quốc gia cùng bị ảnh hưởng, hệ thống vận chuyển, y tế, lương thực và thông tin bị đứt gãy gần như cùng lúc.\n\nTrong kể chuyện, đại dịch thường không chỉ là bối cảnh y khoa. Nó là phép thử cho niềm tin xã hội: người dân có còn tin chính quyền, bác sĩ có đủ nguồn lực, gia đình có giữ được liên kết khi nguồn lực khan hiếm. Vì vậy mô-típ này vừa tạo căng thẳng sinh tồn vừa đặt câu hỏi về cách một xã hội vận hành khi bị đẩy tới giới hạn."
+      },
+      {
+        "tieu_de": "Nguồn lây & diễn biến",
+        "noi_dung": "Nguồn lây trong giả tưởng có thể rất đời thường hoặc rất kỳ dị. Có tác phẩm dùng virus cúm, virus lây qua giọt bắn, nấm ký sinh, hoặc vũ khí sinh học rò rỉ; có tác phẩm dùng lời nguyền, ký sinh thể ngoài hành tinh hay nước nguồn bị ô nhiễm. Cách chọn nguồn lây quyết định tông truyện: khoa học viễn tưởng thiên về điều tra và ngăn chặn, còn kinh dị thiên về hoảng loạn và biến đổi cơ thể.\n\nDiễn biến thường đi qua các giai đoạn quen thuộc: ca bệnh đầu tiên bị xem nhẹ, số ca tăng đột biến, biện pháp phong tỏa xuất hiện, rồi xã hội bước vào khủng hoảng kéo dài. Các tác phẩm tập trung vào khoảng trống giữa thông báo chính thức và thực tế hỗn loạn, nơi tin đồn, thiếu vật tư và sợ hãi lây nhanh không kém mầm bệnh."
+      },
+      {
+        "tieu_de": "Tác động xã hội",
+        "noi_dung": "Tác động lớn nhất của đại dịch là phá vỡ cảm giác bình thường. Mặt nạ, khu cách ly, giấy phép đi lại, chốt kiểm dịch và tin tức ca nhiễm trở thành chi tiết đời sống. Những nghề từng yên ổn bỗng thành tuyến đầu, trong khi các cộng đồng nhỏ phải tự phân chia lương thực, thuốc men và rủi ro. Trật tự cũ không biến mất ngay lập tức, nhưng nó mòn dần theo từng quyết định thiếu thông tin.\n\nĐại dịch cũng tạo ra xung đột đạo đức. Ai được cứu trước khi máy thở không đủ? Có nên hy sinh quyền tự do để giảm lây nhiễm? Khi người bệnh bị kỳ thị, câu chuyện chuyển từ chống mầm bệnh sang chống nỗi sợ của chính con người. Đây là lý do mô-típ đại dịch thường để lại hậu quả lâu hơn cả khi đã có thuốc chữa."
+      },
+      {
+        "tieu_de": "Biến thể trong giả tưởng",
+        "noi_dung": "Ở nhánh hiện thực, đại dịch là khủng hoảng y tế và chính trị. Ở nhánh kinh dị và mạt thế, mầm bệnh có thể làm người chết sống lại, biến đổi thành quái vật, hoặc đánh thức khả năng siêu nhiên. Biến thể này đẩy câu chuyện sang sinh tồn hành động, nhưng vẫn giữ gốc là sự lây lan và mất kiểm soát.\n\nMột biến thể khác là đại dịch thông tin hoặc ký sinh nhận thức, nơi thứ lây lan không chỉ qua cơ thể mà qua hành vi. Dù hình thức nào, điểm cốt lõi vẫn là tốc độ vượt quá năng lực phản ứng. Khi hệ thống chậm hơn mầm bệnh một bước, đại dịch trở thành sự kiện thay đổi lịch sử thế giới hư cấu."
+      }
+    ],
     "dac_diem": [
-      "Lây lan nhanh",
-      "Sụp đổ y tế và xã hội",
-      "Có thể biến đổi người bệnh"
+      "Lây lan vượt biên giới, quy mô lớn",
+      "Làm quá tải y tế và chuỗi cung ứng",
+      "Gây hoảng loạn, cách ly và đứt gãy xã hội",
+      "Có thể có nguồn tự nhiên, sinh học hoặc siêu nhiên",
+      "Tạo xung đột đạo đức về cứu chữa và kiểm soát",
+      "Thường là điểm mở đầu cho bối cảnh mạt thế"
     ],
     "vi_du": [
       {
         "tac_pham": "The Last of Us",
-        "chi_tiet": "Nấm ký sinh lây lan và biến người thành quái vật."
+        "chi_tiet": "Nấm Cordyceps biến đổi lây qua người và bào tử, phá hủy nền văn minh và tạo ra xã hội hậu đại dịch."
+      },
+      {
+        "tac_pham": "Contagion (2011)",
+        "chi_tiet": "Bộ phim theo dõi đại dịch từ góc nhìn y tế, truyền thông và hành vi xã hội khi virus mới lan toàn cầu."
+      },
+      {
+        "tac_pham": "World War Z (Max Brooks)",
+        "chi_tiet": "Đại dịch xác sống được kể như một cuộc khủng hoảng toàn cầu với phản ứng khác nhau giữa các quốc gia."
       },
       {
         "tac_pham": "Resident Evil",
-        "chi_tiet": "Virus sinh học gây đại dịch xác sống."
-      },
-      {
-        "tac_pham": "Contagion",
-        "chi_tiet": "Đại dịch lây lan và gây hoảng loạn toàn cầu."
+        "chi_tiet": "Vũ khí sinh học và virus rò rỉ gây bùng phát quy mô lớn, biến khu vực dân cư thành vùng thảm họa."
       }
     ],
-    "bien_the": "Có thể là tự nhiên hoặc vũ khí sinh học cố ý.",
+    "bien_the": "Đại dịch hiện thực thiên về y tế và phong tỏa; đại dịch mạt thế biến người thành xác sống/quái vật; đại dịch siêu nhiên có nguồn từ lời nguyền hoặc ký sinh ngoài tự nhiên. Cũng có biến thể cố ý phát tán như vũ khí sinh học.",
+    "lien_quan": [
+      "nguoi-chet-troi-day",
+      "xac-song",
+      "tan-the",
+      "ky-sinh-trung"
+    ],
     "tags": [
       "dich_benh",
-      "mat_the"
+      "pandemic",
+      "mat_the",
+      "lay_nhiem",
+      "sinh_ton"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Pandemic)",
+      "World Health Organization (pandemic)",
+      "Contagion (2011)",
+      "The Last of Us"
+    ]
   },
   {
     "id": "thien-thach",
@@ -6524,7 +6560,8 @@
     "ten": "Người Chết Trỗi Dậy",
     "ten_khac": [
       "Rise of the Dead",
-      "Đại Dịch Xác Sống"
+      "Đại Dịch Xác Sống",
+      "Undead Outbreak"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 99,
@@ -6533,37 +6570,72 @@
       "mat_the",
       "kinh_di"
     ],
-    "mo_ta": "Sự kiện người chết hồi sinh hàng loạt và tấn công người sống, mở đầu bối cảnh sinh tồn.",
+    "pham_vi": "Chỉ hiện tượng người chết hồi sinh hàng loạt và trở thành mối đe dọa cho người sống. Không bao gồm trường hợp hồi sinh cá biệt có kiểm soát, cũng không dùng cho xác sống không có nguồn gốc từ người chết trỗi dậy hàng loạt nếu không cùng cơ chế.",
+    "mo_ta": "Người chết trỗi dậy là hiện tượng xác chết hồi sinh hàng loạt, tấn công người sống và làm sụp đổ trật tự xã hội. Đây là mầm mống quen thuộc của bối cảnh xác sống và sinh tồn mạt thế.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Người chết trỗi dậy là biến cố đảo ngược một trong những ranh giới cơ bản nhất: cái chết không còn là kết thúc. Khi người chết đứng dậy và tấn công người sống, xã hội mất ngay lập tức cảm giác an toàn quen thuộc. Nghĩa địa, bệnh viện, nhà xác và những nơi từng gắn với tang lễ trở thành điểm bùng phát nguy hiểm.\n\nMô-típ này thường mở màn cho truyện mạt thế xác sống. Khác với quái vật từ xa xâm nhập, xác sống đến từ chính cộng đồng: người thân, hàng xóm, đồng đội. Vì vậy nỗi sợ không chỉ là bị ăn thịt, mà còn là phải đối mặt với hình ảnh quen thuộc đã bị tước mất nhân tính."
+      },
+      {
+        "tieu_de": "Nguyên nhân & cơ chế",
+        "noi_dung": "Nguyên nhân có thể là virus, nấm ký sinh, hóa chất, nghi lễ, lời nguyền hoặc hiện tượng siêu nhiên chưa giải thích. Dù nguồn gốc nào, cơ chế thường có hai mắt xích: người chết hồi sinh và người sống bị lây khi bị cắn, cào hoặc tiếp xúc. Sự lặp lại của hai mắt xích này tạo ra cấp số nhân, khiến vài ca ban đầu trở thành sụp đổ toàn khu vực.\n\nMức độ ý thức của xác sống thay đổi theo tác phẩm. Có loại chỉ còn bản năng đói khát, di chuyển chậm nhưng bền. Có loại nhanh, hung hãn, biết nghe hoặc phản ứng theo bầy. Một số dị bản giữ lại mảnh ký ức của người chết, tạo bi kịch cá nhân. Quy tắc cơ chế càng rõ, thế giới sinh tồn càng có tính căng thẳng và chiến lược."
+      },
+      {
+        "tieu_de": "Hậu quả & sinh tồn",
+        "noi_dung": "Khi người chết trỗi dậy hàng loạt, hệ thống đô thị trở thành bẫy. Đường sá tắc nghẽn, bệnh viện quá tải, thông tin sai lệch và lực lượng ứng phó bị chia nhỏ. Người sống buộc phải chuyển sang ưu tiên cơ bản: nước, thức ăn, nơi trú ẩn, vũ khí và nhóm đáng tin. Quyền lực nhà nước có thể sụp hoặc co về các vùng an toàn.\n\nSinh tồn trong bối cảnh này không chỉ là chiến đấu. Xác sống tạo áp lực liên tục, còn con người tạo ra xung đột thứ hai: tranh chấp vật tư, phản bội, sợ bị lây. Vì vậy nhiều tác phẩm dùng xác sống như chất xúc tác để lộ ra tính cách thật. Kẻ thù nguy hiểm nhất đôi khi không phải xác chết, mà là nỗi hoảng loạn của người còn sống."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Có dị bản khoa học xem người chết trỗi dậy như bệnh truyền nhiễm. Có dị bản siêu nhiên xem đây là nguyền rủa, phán xét hoặc rạn nứt giữa cõi sống và cõi chết. Một số tác phẩm tách xác sống nhanh và chậm để tạo hai kiểu nguy hiểm khác nhau: áp lực bầy đàn tức thời và sự bào mòn chậm rãi.\n\nRanh giới cần giữ là \"hàng loạt\" và \"mất trật tự xã hội\". Một thây ma được điều khiển bởi pháp sư là mô-típ xác sống riêng; người chết trỗi dậy như hiện tượng là khi hiện tượng đó vượt khỏi tầm kiểm soát và trở thành khủng hoảng cộng đồng. Chính quy mô mới biến nó thành tận thế."
+      }
+    ],
     "dac_diem": [
-      "Người chết hồi sinh hàng loạt",
-      "Lây nhiễm nhanh",
-      "Sụp đổ trật tự xã hội"
+      "Người chết hồi sinh hàng loạt và tấn công người sống",
+      "Thường có cơ chế lây nhiễm hoặc lan truyền nhanh",
+      "Phá vỡ ranh giới sống-chết và trật tự xã hội",
+      "Tạo bối cảnh sinh tồn thiếu tài nguyên",
+      "Nỗi nguy đến từ cả xác sống lẫn hoảng loạn con người",
+      "Có thể có nguồn khoa học, siêu nhiên hoặc hỗn hợp"
     ],
     "vi_du": [
       {
         "tac_pham": "The Walking Dead",
-        "chi_tiet": "Đại dịch biến người chết thành xác sống."
+        "chi_tiet": "Người chết biến thành walker sau khi chết, tạo ra thế giới nơi cộng đồng sống phải tự dựng luật mới."
       },
       {
-        "tac_pham": "World War Z",
-        "chi_tiet": "Xác sống lan rộng toàn cầu."
+        "tac_pham": "Night of the Living Dead (1968)",
+        "chi_tiet": "Tác phẩm đặt nền cho hình ảnh người chết trỗi dậy bao vây người sống trong không gian bị cô lập."
       },
       {
-        "tac_pham": "Nhiều phim kinh dị",
-        "chi_tiet": "Nghĩa địa bị nguyền rủa khiến người chết trỗi dậy."
+        "tac_pham": "Train to Busan (2016)",
+        "chi_tiet": "Đại dịch xác sống bùng phát nhanh trên quy mô xã hội, đẩy các nhân vật vào lựa chọn sinh tồn tức thời."
+      },
+      {
+        "tac_pham": "World War Z (Max Brooks)",
+        "chi_tiet": "Sự kiện xác sống được mô tả như khủng hoảng toàn cầu với hậu quả quân sự, chính trị và dân sự."
       }
     ],
-    "bien_the": "Có thể do virus, phép thuật hoặc lời nguyền.",
+    "bien_the": "Có dị bản zombie chậm bền bỉ, zombie nhanh bùng nổ, xác sống do nấm/virus, hoặc người chết trỗi dậy do phép thuật. Một số tác phẩm cho phép chữa trị, số khác coi tình trạng là không thể đảo ngược.",
+    "lien_quan": [
+      "xac-song",
+      "dich-benh-toan-cau",
+      "tan-the",
+      "linh-hon"
+    ],
     "tags": [
-      "xac_song",
-      "mat_the"
+      "nguoi_chet_troi_day",
+      "zombie",
+      "undead",
+      "mat_the",
+      "dai_dich"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Zombie Apocalypse)",
+      "Night of the Living Dead (1968)",
+      "The Walking Dead",
+      "World War Z"
+    ]
   },
   {
     "id": "ngay-phan-xet",
@@ -6897,9 +6969,9 @@
     "id": "ham-nguc-xuat-hien",
     "ten": "Hầm Ngục Xuất Hiện",
     "ten_khac": [
-      "Dungeon break/gate",
-      "Dungeon xuất hiện",
-      "Cổng hầm ngục"
+      "Dungeon Break/Gate",
+      "Cổng Hầm Ngục",
+      "Dungeon Emergence"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 179,
@@ -6909,46 +6981,72 @@
       "kinh_di",
       "khoa_huyen"
     ],
-    "mo_ta": "Hiện tượng các hầm ngục, cổng hoặc không gian quái vật đột ngột xuất hiện trong thế giới bình thường. Sự kiện này thường kéo theo quái vật, tài nguyên mới và sự tái tổ chức xã hội quanh nghề thám hiểm.",
+    "pham_vi": "Chỉ hiện tượng hầm ngục/cổng quái vật xuất hiện hoặc tồn tại như cơ chế thế giới, có quy luật xâm nhập, thưởng-phạt hoặc nguy cơ bùng nổ. Không bao gồm hang động tự nhiên bình thường không có quái vật/tài nguyên siêu nhiên.",
+    "mo_ta": "Hầm ngục xuất hiện là hiện tượng các cổng hoặc không gian quái vật đột ngột nở ra trong thế giới bình thường. Nó tạo ra nguy cơ xâm lược, nhưng cũng sinh ra tài nguyên, nghề nghiệp và luật lệ mới.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hầm ngục xuất hiện là mô-típ biến thế giới quen thuộc thành bản đồ có vùng nguy hiểm chủ động. Một cổng sáng, vết nứt không gian hay tòa tháp đột ngột xuất hiện giữa phố, trên núi hoặc trong trường học, bên trong là quái vật, bẫy và tài nguyên. Từ thời điểm đó, xã hội phải học cách sống chung với những \"điểm rơi\" nguy hiểm không báo trước.\n\nKhác với hầm ngục fantasy nằm yên ở biên giới thế giới, mô-típ này thường gắn với hiện đại đô thị. Hầm ngục có thể xuất hiện cạnh ga tàu, khu dân cư hay trung tâm thương mại. Sự va chạm giữa đời sống thường nhật và cơ chế game/phiêu lưu tạo nên sức hút đặc trưng của thể loại gate/dungeon."
+      },
+      {
+        "tieu_de": "Cơ chế & quy luật",
+        "noi_dung": "Một hầm ngục thường có quy luật riêng: cấp độ nguy hiểm, thời gian tồn tại, boss, phần thưởng và điều kiện đóng cổng. Nhiều tác phẩm quy định rằng nếu không dọn kịp, quái vật sẽ tràn ra ngoài trong sự kiện gọi là dungeon break. Quy tắc này biến hầm ngục thành vấn đề quản trị rủi ro, không chỉ là nơi săn quái.\n\nBên trong hầm ngục có thể là mê cung đá, rừng nhân tạo, thành phố bỏ hoang hoặc sinh thái hoàn chỉnh. Một số nơi vận hành như hệ thống game với rương thưởng và ma thạch; một số khác lại giống cơ thể sống có ý chí. Dù khác nhau, điểm chung là hầm ngục tạo ra phần thưởng đủ hấp dẫn để con người bước vào, dù biết nguy hiểm."
+      },
+      {
+        "tieu_de": "Tác động lên xã hội",
+        "noi_dung": "Sự xuất hiện của hầm ngục kéo theo nghề mới: thợ săn, đội đột kích, người hỗ trợ, môi giới vật liệu và thợ rèn trang bị từ quái vật. Nhà nước phải lập luật cấp phép, bảo hiểm, khu phong tỏa và quy trình ứng phó. Kinh tế thay đổi khi tinh thể mana, dược liệu hoặc vật liệu quái vật trở thành hàng hóa chiến lược.\n\nMặt khác, hầm ngục cũng tạo bất bình đẳng. Người có năng lực phù hợp có thể giàu nhanh và có địa vị, trong khi dân thường sống gần cổng phải chịu nguy cơ sơ tán hoặc thiệt hại. Vì vậy mô-típ này không chỉ nói về chiến đấu, mà còn về chính trị, thị trường và cách xã hội phân bổ rủi ro."
+      },
+      {
+        "tieu_de": "Biến thể trong truyện",
+        "noi_dung": "Biến thể gate hiện đại cho cổng xuất hiện khắp thành phố và cần đội chuyên trách xử lý. Biến thể dungeon cố định giống thế giới fantasy truyền thống, nơi mê cung là địa danh tự nhiên của thế giới. Biến thể dungeon nhân tạo xuất hiện khi một nhân vật xây hoặc điều khiển hầm ngục như căn cứ, nhà tù hoặc công cụ kinh tế.\n\nNhững biến thể này thay đổi cảm giác của câu chuyện. Gate nhấn mạnh khẩn cấp và phản ứng xã hội; dungeon cố định nhấn mạnh khám phá; dungeon nhân tạo nhấn mạnh quản lý và chiến lược. Dù kiểu nào, hầm ngục xuất hiện vẫn là lời mời gọi nguy hiểm: đi vào để lấy sức mạnh, hoặc bị sức mạnh đó tràn ra."
+      }
+    ],
     "dac_diem": [
-      "Cổng/hầm ngục xuất hiện đột ngột ở khu dân cư hoặc tự nhiên",
-      "Bên trong có quái vật, bẫy, boss hoặc tài nguyên",
-      "Nếu không xử lý có thể xảy ra bùng nổ (break) ra ngoài",
-      "Thúc đẩy hình thành nghề săn/thám hiểm",
-      "Thay đổi luật kinh tế, chính trị và quân sự của thế giới"
+      "Cổng hoặc không gian nguy hiểm xuất hiện trong thế giới thường",
+      "Có quái vật, bẫy, tài nguyên và quy luật riêng",
+      "Tồn tại nguy cơ bùng nổ nếu không được xử lý",
+      "Thúc đẩy nghề săn/thám hiểm và kinh tế tài nguyên mới",
+      "Làm thay đổi luật pháp, quân sự và đô thị",
+      "Có thể mang tính game hóa hoặc sinh thái"
     ],
     "vi_du": [
       {
         "tac_pham": "Solo Leveling (Chugong)",
-        "chi_tiet": "Gate mở ra khắp thế giới, dẫn tới dungeon và các đợt dungeon break nếu không được dọn."
-      },
-      {
-        "tac_pham": "Solo Leveling (anime/manhwa) và webnovel gate genre",
-        "chi_tiet": "Mô-típ gate dungeon trở thành nền cho xã hội hunter hiện đại."
+        "chi_tiet": "Các gate mở ra khắp nơi dẫn tới dungeon; nếu không được dọn sẽ xảy ra dungeon break và quái vật tràn vào thành phố."
       },
       {
         "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
-        "chi_tiet": "Dungeon do Rimuru quản lý cho thấy phiên bản hầm ngục được kiểm soát như hạ tầng."
+        "chi_tiet": "Dungeon được xây dựng và quản lý như hạ tầng, cho thấy biến thể hầm ngục có thể kiểm soát được."
       },
       {
         "tac_pham": "Delicious in Dungeon (Ryoko Kui)",
-        "chi_tiet": "Dungeon tồn tại như hệ sinh thái cố định, tập trung vào khám phá và sinh tồn."
+        "chi_tiet": "Dungeon vận hành như một hệ sinh thái lớn, nơi việc khám phá gắn với sinh tồn và hiểu quy luật của nó."
+      },
+      {
+        "tac_pham": "Sword Art Online: Aincrad (Reki Kawahara)",
+        "chi_tiet": "Cấu trúc tháp tầng với boss và luật leo tầng ảnh hưởng mạnh đến cách hình dung dungeon game hóa."
       }
     ],
-    "bien_the": "Dungeon tự nhiên cố định (fantasy cổ), dungeon gate hiện đại đột ngột xuất hiện (urban fantasy), hoặc dungeon do ai đó tạo ra. Mức độ game hóa (màn, boss, loot) khác nhau.",
+    "bien_the": "Gate hiện đại xuất hiện ngẫu nhiên; dungeon cổ điển nằm cố định trong thế giới; dungeon nhân tạo do nhân vật hoặc thế lực tạo ra. Có biến thể thiên game hóa, có biến thể thiên sinh thái hoặc kinh dị.",
+    "lien_quan": [
+      "thuc-tinh-toan-cau",
+      "khe-nut-khong-gian",
+      "isekai",
+      "nhiem-vu"
+    ],
     "tags": [
-      "dungeon",
       "ham_nguc",
+      "dungeon",
       "gate",
-      "sung_doi"
+      "sung_doi",
+      "fantasy_hien_dai"
     ],
     "nguon": [
       "TV Tropes (Dungeon Crawling)",
-      "TV Tropes (Hunters Guild)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ hiện tượng hầm ngục/cổng quái vật xuất hiện hoặc tồn tại như cơ chế thế giới. Không bao gồm hang động tự nhiên bình thường không có quy luật quái vật/tài nguyên siêu nhiên."
+      "TV Tropes (Hunters Guild)",
+      "Solo Leveling",
+      "Delicious in Dungeon"
+    ]
   },
   {
     "id": "isekai",
@@ -7011,9 +7109,9 @@
     "id": "thuc-tinh-toan-cau",
     "ten": "Thức Tỉnh Toàn Cầu",
     "ten_khac": [
-      "Global awakening",
-      "Đại thức tỉnh",
-      "Awakening event"
+      "Global Awakening",
+      "Đại Thức Tỉnh",
+      "Awakening Event"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 191,
@@ -7023,54 +7121,80 @@
       "khoa_huyen",
       "kinh_di"
     ],
-    "mo_ta": "Biến cố khiến một phần lớn hoặc toàn bộ nhân loại đồng loạt thức tỉnh năng lực, hệ thống hoặc sức mạnh siêu nhiên. Hiện tượng này thường làm đảo lộn trật tự xã hội và tạo ra tầng lớp mới.",
+    "pham_vi": "Chỉ biến cố thức tỉnh năng lực/hệ thống xảy ra trên quy mô xã hội hoặc toàn cầu, đủ lớn để thay đổi cấu trúc xã hội. Không bao gồm một cá nhân đơn lẻ bỗng có năng lực mà không tạo thành hiện tượng xã hội.",
+    "mo_ta": "Thức tỉnh toàn cầu là biến cố khiến nhiều người cùng nhận năng lực, hệ thống hoặc sức mạnh siêu nhiên. Nó tạo ra tầng lớp mới, kéo theo luật lệ mới và thường làm xã hội cũ mất cân bằng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thức tỉnh toàn cầu là khoảnh khắc thế giới quen thuộc bị chia thành \"trước\" và \"sau\". Trong một ngày, một đêm hoặc một giai đoạn ngắn, nhiều người bình thường bắt đầu có năng lực, nhìn thấy bảng trạng thái, nhận nghề nghiệp hoặc kết nối với hệ thống siêu nhiên. Điều quan trọng không phải chỉ là cá nhân mạnh lên, mà là cả xã hội phải thích nghi với việc sức mạnh không còn hiếm.\n\nMô-típ này phổ biến trong fantasy hiện đại và webnovel vì nó cho phép đưa yếu tố game và siêu năng vào đời sống đương đại. Trường học, công ty, quân đội và chính phủ vẫn tồn tại, nhưng phải vận hành lại khi một phần dân số có thể phun lửa, chữa lành hoặc vào hầm ngục chiến đấu."
+      },
+      {
+        "tieu_de": "Cơ chế & phân tầng",
+        "noi_dung": "Cơ chế thức tỉnh có thể đến từ mana tràn vào Trái Đất, cổng không gian, thí nghiệm, ý chí của thế giới hoặc sự kiện bí ẩn. Sau thức tỉnh, nhân vật thường được phân loại theo hạng, vai trò, thuộc tính hoặc cấp độ. Hệ thống phân hạng giúp xã hội quản lý, nhưng cũng tạo ra thứ bậc mới: hạng S được ưu ái, hạng thấp bị xem là gánh nặng hoặc bị ép làm việc nguy hiểm.\n\nMột số thế giới cho mọi người thức tỉnh, số khác chỉ một tỷ lệ nhỏ. Dù thế nào, sự chênh lệch năng lực cũng nhanh chóng biến thành chênh lệch kinh tế và chính trị. Người thức tỉnh có thể trở thành anh hùng, tài sản quốc gia, tội phạm, hoặc công cụ chiến tranh. Vì vậy \"thức tỉnh\" vừa là cơ hội vừa là nhãn xã hội."
+      },
+      {
+        "tieu_de": "Tác động lên xã hội",
+        "noi_dung": "Khi năng lực xuất hiện hàng loạt, luật cũ không đủ. Cần có đăng ký người thức tỉnh, quy định sử dụng năng lực nơi công cộng, đội ứng phó thảm họa, và hình phạt cho tội phạm siêu nhiên. Trường học có thể mở lớp huấn luyện, bệnh viện phải xử lý chấn thương do quái vật, còn bảo hiểm phải định nghĩa lại rủi ro nghề nghiệp.\n\nSự kiện này cũng làm nảy sinh văn hóa mới. Mọi người bàn về hạng, kỹ năng, bang hội và dungeon như nói về nghề nghiệp. Đồng thời xuất hiện tâm lý bất an ở nhóm không thức tỉnh: họ có thể bị bỏ lại phía sau, hoặc trở thành đối tượng cần bảo vệ. Xung đột giữa người thường và người thức tỉnh là nguồn kịch tính bền của mô-típ."
+      },
+      {
+        "tieu_de": "Biến thể & vai trò truyện",
+        "noi_dung": "Có biến thể thức tỉnh một lần duy nhất, tạo ra thế hệ siêu năng đầu tiên. Có biến thể thức tỉnh theo đợt, khiến xã hội luôn trong trạng thái chờ đợi và bất ổn. Cũng có biến thể thức tỉnh đi kèm hầm ngục hoặc quái vật, buộc người có năng lực phải chiến đấu để biện minh cho sự tồn tại của họ.\n\nTrong kể chuyện, thức tỉnh toàn cầu thường là chất xúc tác. Nó đưa nhân vật bình thường vào hệ quy tắc mới, nhưng vẫn giữ bối cảnh đủ gần đời để người đọc thấy hệ quả xã hội. Điểm hay của mô-típ không nằm ở danh sách kỹ năng, mà ở câu hỏi: khi sức mạnh phân phối lại đột ngột, xã hội sẽ công bằng hơn hay tàn nhẫn hơn?"
+      }
+    ],
     "dac_diem": [
-      "Xảy ra trên quy mô xã hội hoặc toàn cầu",
-      "Nhiều người cùng nhận năng lực/hệ thống trong thời gian ngắn",
-      "Tạo phân tầng mới: người thức tỉnh, hạng năng lực, nghề nghiệp",
-      "Kéo theo luật pháp, kinh tế và tội phạm kiểu mới",
-      "Thường đi kèm quái vật, dungeon hoặc khủng hoảng"
+      "Xảy ra ở quy mô lớn, làm thay đổi cấu trúc xã hội",
+      "Nhiều người nhận năng lực, nghề hoặc hệ thống gần cùng lúc",
+      "Sinh ra hệ phân hạng, đăng ký và quản lý mới",
+      "Tạo bất bình đẳng giữa người thức tỉnh và người thường",
+      "Thường đi kèm dungeon, quái vật hoặc khủng hoảng",
+      "Là điểm mở đầu phổ biến của fantasy hiện đại"
     ],
     "vi_du": [
       {
         "tac_pham": "Solo Leveling (Chugong)",
-        "chi_tiet": "Thế giới thay đổi khi gate và hunter xuất hiện, tạo xã hội mới xoay quanh người thức tỉnh."
+        "chi_tiet": "Sự xuất hiện của hunter sau các gate biến người thức tỉnh thành lực lượng chiến đấu và tầng lớp xã hội mới."
       },
       {
         "tac_pham": "My Hero Academia (Kohei Horikoshi)",
-        "chi_tiet": "Sự xuất hiện quirk ở quy mô toàn nhân loại biến siêu năng lực thành chuẩn mực xã hội."
-      },
-      {
-        "tac_pham": "The Awakening (webnovel/manhwa genre)",
-        "chi_tiet": "Nhiều truyện hệ thống hiện đại dùng sự kiện 'awakening day' để mở đầu."
+        "chi_tiet": "Quirk xuất hiện trên quy mô nhân loại, khiến siêu năng lực trở thành chuẩn mực xã hội và nghề anh hùng được thể chế hóa."
       },
       {
         "tac_pham": "Heroes (NBC)",
-        "chi_tiet": "Nhiều người bình thường trên khắp thế giới thức tỉnh năng lực khác nhau."
+        "chi_tiet": "Nhiều người bình thường trên khắp thế giới thức tỉnh năng lực khác nhau, tạo ra phản ứng xã hội đa dạng."
+      },
+      {
+        "tac_pham": "The Beginning After The End (TurtleMe)",
+        "chi_tiet": "Năng lực và thức tỉnh được gắn với hệ thống tiến triển, phản ánh rõ mô-típ phân tầng sức mạnh trong xã hội."
       }
     ],
-    "bien_the": "Thức tỉnh đột ngột một ngày, thức tỉnh theo đợt, hoặc thức tỉnh khi chạm ngưỡng tuổi/khủng hoảng. Có thế giới tôn vinh người thức tỉnh, có thế giới kiểm soát họ như tài nguyên nguy hiểm.",
+    "bien_the": "Thức tỉnh đột ngột toàn dân, thức tỉnh theo tỷ lệ nhỏ, hoặc thức tỉnh theo đợt. Có thế giới tôn vinh người thức tỉnh, có thế giới kiểm soát họ như tài nguyên quân sự hoặc mối nguy.",
+    "lien_quan": [
+      "ham-nguc-xuat-hien",
+      "thuc-tinh",
+      "bang-trang-thai",
+      "tu-luyen"
+    ],
     "tags": [
       "thuc_tinh",
       "awakening",
       "toan_cau",
-      "sieu_nang_luc"
+      "sieu_nang_luc",
+      "he_thong"
     ],
     "nguon": [
       "TV Tropes (Mass Super-Empowering Event)",
-      "TV Tropes (Differently Powered Individual)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ biến cố thức tỉnh quy mô lớn làm đổi cấu trúc xã hội. Không bao gồm một cá nhân đơn lẻ bỗng có năng lực mà không tạo thành hiện tượng xã hội."
+      "TV Tropes (Differently Powered Individual)",
+      "Solo Leveling",
+      "My Hero Academia"
+    ]
   },
   {
     "id": "thien-kiep",
     "ten": "Thiên Kiếp",
     "ten_khac": [
       "Tribulation",
-      "Lôi kiếp",
-      "Thiên phạt tu luyện"
+      "Lôi Kiếp",
+      "Thiên Phạt Tu Luyện"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 192,
@@ -7079,46 +7203,72 @@
       "huyen_huyen",
       "fantasy"
     ],
-    "mo_ta": "Thử thách do trời/đạo luật giáng xuống người tu luyện khi đột phá cảnh giới. Thiên kiếp vừa là cơ chế kiểm tra vừa là cửa ải sinh tử, thường đi kèm sấm sét, tâm ma hoặc thiên hỏa.",
+    "pham_vi": "Chỉ thiên kiếp như cơ chế/hiện tượng trong tu luyện hư cấu, gắn với đột phá cảnh giới hoặc vượt giới hạn do thiên đạo/luật thế giới đặt ra. Không bao gồm thiên tai tự nhiên thông thường không gắn với tu luyện.",
+    "mo_ta": "Thiên kiếp là thử thách do trời đất hoặc luật đạo giáng xuống khi tu sĩ đột phá. Nó kiểm tra căn cơ, đạo tâm và sức chịu đựng; vượt qua thì tiến bước, thất bại thì trọng thương hoặc chết.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thiên kiếp là một mô-típ đặc trưng của tu tiên và huyền huyễn. Khi nhân vật tu luyện đến ngưỡng nhất định, việc tiến lên không chỉ là tích lũy năng lượng mà còn phải vượt qua một phép thử từ \"trời\". Sấm sét, hỏa diễm, cuồng phong hoặc ảo cảnh tâm ma giáng xuống như một hình phạt lẫn bài kiểm tra cho kẻ dám vượt khỏi trật tự tự nhiên.\n\nMô-típ này làm cho đột phá trở nên kịch tính. Cảnh giới mới không đến bằng con số an toàn, mà bằng một lần đặt tính mạng lên ranh giới. Vì thế thiên kiếp thường là một trong những cảnh cao trào của truyện tu luyện: mọi chuẩn bị trước đó đều được đem ra đo đếm trong vài khoảnh khắc."
+      },
+      {
+        "tieu_de": "Cơ chế & các dạng kiếp",
+        "noi_dung": "Dạng phổ biến nhất là lôi kiếp, khi từng đạo sấm đánh xuống thân thể và pháp bảo của tu sĩ. Ngoài ra còn có hỏa kiếp, phong kiếp, hàn kiếp, tâm ma kiếp hoặc hỗn hợp nhiều loại. Mỗi loại kiểm tra một thứ khác nhau: thân thể, linh lực, ý chí, pháp khí, hoặc sự ổn định của đạo tâm. Càng đột phá lớn, số lượng và uy lực kiếp càng tăng.\n\nThiên kiếp cũng phản ánh quan niệm \"nghịch thiên\". Tu sĩ càng đi xa khỏi phàm nhân, càng bị thiên đạo chú ý và phản kích. Một số tác phẩm đặt ra quy luật rất rõ: tu vi càng cao thì kiếp càng nặng; né kiếp hoặc dùng thủ đoạn bẩn có thể bị kiếp bổ sung. Điều này giữ cho sức mạnh có cảm giác bị giám sát bởi luật thế giới."
+      },
+      {
+        "tieu_de": "Chuẩn bị & ứng phó",
+        "noi_dung": "Nhân vật thường chuẩn bị cho thiên kiếp bằng đan dược hồi phục, trận pháp hộ thân, pháp bảo chống sét, linh mạch hoặc địa điểm độ kiếp an toàn. Đồng môn có thể hộ pháp để ngăn kẻ địch thừa lúc yếu nhất tấn công. Vì thời điểm độ kiếp dễ bị lộ, nó cũng là thời điểm chính trị và quân sự nguy hiểm.\n\nỨng phó thiên kiếp không chỉ là chịu đòn. Tu sĩ có thể dẫn sấm vào thân để tôi luyện, dùng kiếp lôi luyện bảo vật, hoặc mượn kiếp để rèn đạo cơ. Cách vượt kiếp thể hiện con đường tu của nhân vật:稳健, liều lĩnh, mượn ngoại lực hay tin vào bản thân. Thành công thường đi kèm biến đổi rõ rệt về khí tức, cảnh giới và địa vị."
+      },
+      {
+        "tieu_de": "Kết quả & ý nghĩa truyện",
+        "noi_dung": "Kết quả của thiên kiếp thường có ba nhánh: vượt qua và đột phá, sống sót nhưng bị thương/tàn phế, hoặc bị tro bụi dưới kiếp. Một số tác phẩm thêm nhánh hiếm là \"độ kiếp hoàn mỹ\" hoặc \"dẫn kiếp\" vượt mức bình thường. Những khác biệt này tạo thang đo giá trị cho thiên tư và sự chuẩn bị của nhân vật.\n\nỞ tầng biểu tượng, thiên kiếp biến việc tu luyện thành cuộc đàm phán với trật tự vũ trụ. Nhân vật muốn mạnh hơn, nhưng thế giới hỏi lại: ngươi có chịu được sức nặng của cấp bậc đó không? Nhờ vậy, thiên kiếp không chỉ là hiệu ứng sấm sét đẹp mắt, mà là cơ chế kể chuyện gắn sức mạnh với thử thách và trách nhiệm."
+      }
+    ],
     "dac_diem": [
-      "Xuất hiện khi nhân vật đột phá hoặc vượt giới hạn tu luyện",
-      "Thường có sấm kiếp, hỏa kiếp, phong kiếp hoặc tâm ma",
-      "Vượt qua thì tiến cảnh giới, thất bại có thể chết hoặc tàn phế",
-      "Có thể bị can thiệp bằng trận pháp, bảo vật, đồng môn",
-      "Củng cố quan niệm 'nghịch thiên' trong tu luyện"
+      "Xuất hiện khi đột phá cảnh giới hoặc vượt ngưỡng tu luyện",
+      "Thường có lôi kiếp, hỏa kiếp, phong kiếp hoặc tâm ma",
+      "Vượt qua thì thăng cấp, thất bại có thể chết hoặc tàn phế",
+      "Đòi hỏi chuẩn bị về đan dược, trận pháp và hộ pháp",
+      "Củng cố mô-típ nghịch thiên và luật của thiên đạo",
+      "Là cảnh thử thách mang tính bước ngoặt"
     ],
     "vi_du": [
       {
         "tac_pham": "A Will Eternal (Er Gen)",
-        "chi_tiet": "Các đợt kiếp khi đột phá là thử thách nguy hiểm gắn với con đường tu tiên."
+        "chi_tiet": "Các lần độ kiếp khi đột phá là thử thách nguy hiểm, thường đi kèm hỗn loạn và cách nhân vật ứng phó rất cá nhân."
       },
       {
         "tac_pham": "I Shall Seal the Heavens (Er Gen)",
-        "chi_tiet": "Lôi kiếp và thiên phạt xuất hiện khi tu sĩ chạm ngưỡng vượt giới hạn."
+        "chi_tiet": "Thiên phạt và lôi kiếp xuất hiện khi tu sĩ chạm tới ngưỡng vượt giới hạn, nhấn mạnh sức ép của thiên đạo."
       },
       {
-        "tac_pham": "The Untamed / tu tiên genre (Mo Xiang Tong Xiu, mạch thể loại)",
-        "chi_tiet": "Mô-típ thiên kiếp phổ biến trong truyện tu tiên như một luật của thiên đạo."
+        "tac_pham": "The Untamed / mạch tu tiên (Mo Xiang Tong Xiu)",
+        "chi_tiet": "Mô-típ thiên kiếp hiện diện như quy luật quen thuộc của thế giới tu tiên, gắn với ranh giới sinh tử khi đột phá."
       },
       {
         "tac_pham": "Journey to the West (Ngô Thừa Ân)",
-        "chi_tiet": "Tu hành gặp kiếp nạn và thiên phạt là mô-típ sớm của truyền thống huyền ảo Đông Á."
+        "chi_tiet": "Hình tượng kiếp nạn và thử thách trên đường tu hành là nền sớm cho mô-típ kiếp trong huyền ảo Đông Á."
       }
     ],
-    "bien_the": "Lôi kiếp, tâm ma kiếp, phong hỏa kiếp, hoặc kiếp tình. Một số tác phẩm cho phép độ kiếp tập thể, số khác coi đây là thử thách riêng của từng người.",
+    "bien_the": "Lôi kiếp thử thân thể; tâm ma kiếp thử đạo tâm; hỏa/phong kiếp thử sức chịu đựng và pháp lực. Một số tác phẩm có kiếp đơn lẻ, có tác phẩm có liên hoàn kiếp hoặc kiếp do nhân quả riêng kích hoạt.",
+    "lien_quan": [
+      "tu-luyen",
+      "thuc-tinh",
+      "dai-hong-thuy",
+      "linh-hon"
+    ],
     "tags": [
       "thien_kiep",
       "tribulation",
       "tu_luyen",
-      "dot_pha"
+      "dot_pha",
+      "huyen_huyen"
     ],
     "nguon": [
+      "TV Tropes (Heavenly Tribulation)",
       "TV Tropes (Bolt of Divine Retribution)",
-      "TV Tropes (Heavenly Tribulation)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ thiên kiếp như cơ chế/hiện tượng trong tu luyện hư cấu. Không bao gồm thiên tai tự nhiên thông thường không gắn với đột phá cảnh giới."
+      "A Will Eternal",
+      "Journey to the West"
+    ]
   },
   {
     "id": "ma-thuat",

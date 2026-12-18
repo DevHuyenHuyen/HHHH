@@ -1737,10 +1737,13 @@
     "ma_ho_so": "№94HT10",
     "tags": [
       "dich_benh",
-      "mat_the"
+      "pandemic",
+      "mat_the",
+      "lay_nhiem",
+      "sinh_ton"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "thien-thach",
@@ -1807,11 +1810,14 @@
     "so_trong_nhom": 15,
     "ma_ho_so": "№99HT15",
     "tags": [
-      "xac_song",
-      "mat_the"
+      "nguoi_chet_troi_day",
+      "zombie",
+      "undead",
+      "mat_the",
+      "dai_dich"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ngay-phan-xet",
@@ -1919,13 +1925,14 @@
     "so_trong_nhom": 23,
     "ma_ho_so": "№179HT23",
     "tags": [
-      "dungeon",
       "ham_nguc",
+      "dungeon",
       "gate",
-      "sung_doi"
+      "sung_doi",
+      "fantasy_hien_dai"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "isekai",
@@ -1954,10 +1961,11 @@
       "thuc_tinh",
       "awakening",
       "toan_cau",
-      "sieu_nang_luc"
+      "sieu_nang_luc",
+      "he_thong"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "thien-kiep",
@@ -1970,10 +1978,11 @@
       "thien_kiep",
       "tribulation",
       "tu_luyen",
-      "dot_pha"
+      "dot_pha",
+      "huyen_huyen"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "ma-thuat",
