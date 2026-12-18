@@ -605,10 +605,13 @@
     "ma_ho_so": "№41QV11",
     "tags": [
       "troll",
-      "khong_lo"
+      "quai_vat",
+      "tai_sinh",
+      "than_thoai",
+      "fantasy"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "yeu-tinh",
@@ -973,10 +976,13 @@
     "ma_ho_so": "№44QV12",
     "tags": [
       "ky_lan",
+      "unicorn",
+      "qilin",
+      "linh_thu",
       "thuan_khiet"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "phuong-hoang",
@@ -1004,10 +1010,13 @@
     "ma_ho_so": "№46QV14",
     "tags": [
       "griffin",
-      "canh_giu"
+      "gryphon",
+      "sinh_vat_lai",
+      "bay",
+      "than_thoai"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "hydra",
@@ -1018,10 +1027,13 @@
     "ma_ho_so": "№47QV15",
     "tags": [
       "hydra",
-      "tai_sinh"
+      "ran_nhieu_dau",
+      "tai_sinh",
+      "than_thoai",
+      "quai_vat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "basilisk",
@@ -1032,11 +1044,13 @@
     "ma_ho_so": "№48QV16",
     "tags": [
       "basilisk",
-      "gorgon",
-      "hoa_da"
+      "xa_vuong",
+      "hoa_da",
+      "doc",
+      "quai_vat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "slime",

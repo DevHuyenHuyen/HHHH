@@ -2299,8 +2299,9 @@
     "id": "troll",
     "ten": "Troll",
     "ten_khac": [
-      "Quái Khổng Lồ",
-      "Bridge Troll"
+      "Quái Khổng Lồ Núi",
+      "Bridge Troll",
+      "Quỷ Núi"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 41,
@@ -2309,37 +2310,72 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Quái vật khổng lồ, chậm chạp nhưng hồi phục mạnh, gắn với cầu, hang núi và câu đố.",
+    "pham_vi": "Chỉ mô-típ troll trong dân gian Bắc Âu và fantasy: quái vật lớn, hung bạo hoặc lù đù, gắn với núi/cầu/hang và điểm yếu trước ánh sáng hoặc lửa. Không bao gồm người khổng lồ (giant) có văn minh riêng hay hành vi troll trên internet.",
+    "mo_ta": "Troll là quái vật lớn xác, sức mạnh thô bạo, thường sống ở núi, rừng sâu hoặc dưới cầu. Trong fantasy, troll nổi bật với khả năng hồi phục nhanh nhưng thường có điểm yếu trước lửa hoặc ánh sáng mặt trời.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Troll là sinh vật quen thuộc của dân gian Scandinavia và fantasy hiện đại. Ở truyện cổ, troll có thể là kẻ khổng lồ độc ác sống trong núi, cũng có thể là quái vật canh cầu đòi tiền qua đường. Dù hình dạng thay đổi, troll thường đại diện cho nguy hiểm thô ráp nằm ở rìa khu dân cư: nơi hoang dã, tối tăm và ít luật lệ con người chạm tới.\n\nTrong fantasy trò chơi và tiểu thuyết, troll được chuẩn hóa thành quái vật cận chiến mạnh, lì và đáng sợ vì khó giết hẳn. Hình ảnh này giữ được tinh thần dân gian — thứ gì đó to lớn, xấu xí, khó nói lý — nhưng thêm cơ chế rõ ràng để tạo thử thách chiến đấu."
+      },
+      {
+        "tieu_de": "Hình thái & tập tính",
+        "noi_dung": "Troll thường được mô tả to lớn hơn người, da sần sùi như đá hoặc vỏ cây, tay dài, mùi hôi và trí khôn hạn chế. Một số dị bản có nhiều đầu, mắt nhỏ kém nhìn ban ngày, hoặc cơ thể biến dạng. Nơi ở quen thuộc là hang núi, gầm cầu, đầm lầy và rừng rậm, những chỗ cách ly khỏi làng mạc.\n\nTập tính của troll thiên về lãnh thổ và bản năng. Chúng có thể ăn thịt người, bắt gia súc, chặn đường đòi cống nạp hoặc tấn công kẻ xâm nhập. Trong các truyện cổ tích, troll đôi khi bị đánh bại bằng mưu mẹo hơn là sức mạnh, nhấn mạnh sự tương phản giữa cơ thể khổng lồ và đầu óc đơn giản."
+      },
+      {
+        "tieu_de": "Năng lực & điểm yếu",
+        "noi_dung": "Năng lực nổi bật nhất của troll trong fantasy hiện đại là hồi phục. Vết cắt có thể khép lại, chi bị đứt có thể mọc lại, khiến việc chỉ gây sát thương thông thường không đủ. Một số thiết lập còn cho troll càng bị thương càng hung hãn. Sức mạnh cơ bắp lớn giúp troll dùng gậy, đá hoặc tay không để phá giáp và tường.\n\nĐiểm yếu kinh điển là lửa và axit, dùng để ngăn mô tái sinh. Dị bản Bắc Âu còn có troll hóa đá khi gặp ánh sáng mặt trời, tạo giới hạn tự nhiên theo thời gian ngày đêm. Những điểm yếu này làm troll trở thành quái vật đáng sợ nhưng có cách giải, phù hợp với truyện phiêu lưu và game."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Troll thường đóng vai quái vật chướng ngại: canh cầu, canh hang, canh đường núi hoặc phục vụ kẻ mạnh hơn. Trong vai trò này, nó kiểm tra khả năng chiến thuật của nhân vật, đặc biệt là việc dùng lửa và kiểm soát không gian. Gặp troll không chỉ là đánh mạnh hơn, mà là biết kết liễu đúng cách.\n\nỞ các dị bản hiện đại, troll cũng có thể được nhân hóa như một chủng tộc có văn hóa thô sơ, tôn giáo hoặc xã hội bộ lạc. Khi đó ranh giới với giant và orc cần được giữ rõ: troll nổi bật ở khả năng tái sinh và hình ảnh quái vật hang núi, không phải ở đế chế hay nghề rèn quy mô lớn."
+      }
+    ],
     "dac_diem": [
-      "Hồi phục và thể chất mạnh",
-      "Sợ lửa hoặc ánh sáng (dị bản)",
-      "Canh cầu hoặc hang"
+      "Thân hình lớn, sức mạnh cơ bắp và độ lì cao",
+      "Thường sống ở hang, núi, rừng sâu hoặc dưới cầu",
+      "Nổi bật với khả năng hồi phục/tái sinh nhanh",
+      "Điểm yếu phổ biến là lửa, axit hoặc ánh sáng mặt trời",
+      "Hành vi hung hãn, lãnh thổ rõ ràng, trí khôn thường hạn chế",
+      "Có thể là quái vật đơn lẻ hoặc bộ lạc quái vật"
     ],
     "vi_du": [
       {
-        "tac_pham": "Tolkien",
-        "chi_tiet": "Troll canh đường và hóa đá dưới nắng."
+        "tac_pham": "Truyện dân gian Bắc Âu",
+        "chi_tiet": "Troll xuất hiện như sinh vật núi hoặc quái vật dưới cầu, thường bị người thường qua mặt bằng mưu trí."
+      },
+      {
+        "tac_pham": "The Hobbit (J.R.R. Tolkien)",
+        "chi_tiet": "Ba con troll bắt đoàn người lùn và Bilbo, rồi hóa đá khi bị kéo dài thời gian đến lúc mặt trời mọc."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Troll tái sinh trừ khi bị đốt."
+        "chi_tiet": "Troll có khả năng tái sinh mạnh, buộc người chơi dùng lửa hoặc axit để ngăn nó đứng dậy."
       },
       {
-        "tac_pham": "Truyện cổ Bắc Âu",
-        "chi_tiet": "Troll canh cầu và đố kẻ qua đường."
+        "tac_pham": "The Witcher 3: Wild Hunt",
+        "chi_tiet": "Troll được mô tả đa dạng hơn, có cá thể ngốc nghếch nhưng cũng có cá thể biết nói chuyện và giữ lời hứa."
       }
     ],
-    "bien_the": "Có thể là quái thú ngu ngốc hoặc sinh vật cổ đại khôn ngoan.",
+    "bien_the": "Troll dân gian Bắc Âu có thể là sinh vật núi gần với cự nhân. Troll fantasy hiện đại thường là quái vật tái sinh. Bridge troll là biến thể truyện cổ tích canh đường và đòi thử thách.",
+    "lien_quan": [
+      "giant",
+      "goblin",
+      "orc",
+      "basilisk"
+    ],
     "tags": [
       "troll",
-      "khong_lo"
+      "quai_vat",
+      "tai_sinh",
+      "than_thoai",
+      "fantasy"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Troll)",
+      "D&D Beyond (Troll)",
+      "The Hobbit",
+      "Norse folklore"
+    ]
   },
   {
     "id": "yeu-tinh",
@@ -3689,7 +3725,9 @@
     "ten": "Kỳ Lân",
     "ten_khac": [
       "Unicorn",
-      "Qilin"
+      "Qilin",
+      "Kirin",
+      "Nhất Giác Thú"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 44,
@@ -3698,37 +3736,72 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Sinh vật thuần khiết, sừng có năng lực chữa lành và thanh tẩy. Thường chỉ xuất hiện trước người trong sạch.",
+    "pham_vi": "Hồ sơ này gộp hai nhánh mô-típ thường bị gọi chung là kỳ lân: Unicorn phương Tây và Kỳ Lân/Qilin Đông Á. Chúng khác hình dạng và ý nghĩa, nhưng cùng là linh thú biểu tượng cho sự hiếm có và điềm lành/thuần khiết; phần dị bản nêu rõ khác biệt.",
+    "mo_ta": "Kỳ lân là linh thú hiếm có mang ý nghĩa thuần khiết, chữa lành hoặc điềm lành. Ở phương Tây nó thường là ngựa một sừng; ở Đông Á nó là linh thú nhân đức báo hiệu thái bình hoặc bậc hiền.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Kỳ lân là mô-típ linh thú có vị trí đặc biệt ở cả Đông và Tây, nhưng không phải cùng một sinh vật. Ở phương Tây, unicorn thường là ngựa trắng một sừng, gắn với sự thuần khiết, chữa lành và vẻ đẹp khó chạm tới. Ở Đông Á, Kỳ Lân/Qilin là linh thú tổng hợp nhiều đặc điểm, gắn với nhân đức, điềm lành và sự xuất hiện của bậc thánh hiền.\n\nĐiểm chung khiến hai nhánh hay được gọi gần nhau là sự hiếm có và giá trị biểu tượng. Kỳ lân không xuất hiện như thú săn bình thường. Nó xuất hiện như dấu hiệu: thế giới đang ở trạng thái đặc biệt, hoặc một con người đặc biệt đang đứng trước nó."
+      },
+      {
+        "tieu_de": "Hình thái & biểu tượng",
+        "noi_dung": "Unicorn phương Tây thường có thân ngựa, lông trắng, mắt hiền và một sừng xoắn trên trán. Sừng được xem là có khả năng giải độc, chữa bệnh và thanh tẩy. Hình ảnh này gắn với rừng sâu, suối sạch và những câu chuyện thử thách sự thuần khiết của con người.\n\nKỳ Lân Đông Á lại thường có đầu rồng hoặc hươu, thân phủ vảy, móng giống ngựa/bò, đuôi như sư tử và có thể mang sừng hoặc gạc. Nó không phải thú chiến đấu hung bạo mà là linh vật điềm lành, tránh giẫm lên cỏ côn trùng, tượng trưng cho lòng nhân và thời thái bình. Vì vậy hai nhánh giống nhau ở tính linh thiêng nhưng khác rõ ở hình tượng và triết lý."
+      },
+      {
+        "tieu_de": "Năng lực & vai trò trong truyện",
+        "noi_dung": "Trong truyện phương Tây, unicorn thường có máu hoặc sừng chữa bệnh, giải độc, kháng lời nguyền và làm vật phẩm cực hiếm. Chính sự quý hiếm này cũng đặt nó vào nguy hiểm: con người săn unicorn để lấy sừng, tạo ra mâu thuẫn giữa lòng tham và sự thuần khiết. Unicorn vì thế thường vừa là sinh vật được bảo vệ vừa là mục tiêu bị săn.\n\nTrong truyện Đông Á, kỳ lân ít khi là mục tiêu săn bắt thông thường. Nó xuất hiện để báo hiệu điềm tốt, khai sinh hiền nhân, hoặc xác nhận một thời đại công chính. Khi xuất hiện trong fantasy hiện đại, kỳ lân có thể được giao năng lực lửa, sét, chữa lành hoặc phán xét thiện ác, nhưng vai trò cốt lõi vẫn là dấu hiệu của giá trị đạo đức."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Điều dễ nhầm là gộp mọi sinh vật một sừng thành một loài. Truyền thống phương Tây còn có các ghi chép về thú một sừng giống tê, dê hoặc linh dương; truyền thống Đông Á có các biến thể Kirin, Qilin với hình thái khác nhau theo vùng. Khi dùng trong truyện, nên chọn rõ nhánh nào làm trung tâm để tránh trộn biểu tượng.\n\nFantasy hiện đại đôi khi pha hai nhánh: một linh thú đẹp như unicorn nhưng mang ý nghĩa phán xét thiện ác như qilin. Cách pha trộn này có thể dùng được nếu tác phẩm tự đặt luật rõ. Trong hồ sơ này, điểm cần nhớ là \"kỳ lân\" là tên chung dễ gây chồng nghĩa, nên phải nhìn vào bối cảnh văn hóa của tác phẩm."
+      }
+    ],
     "dac_diem": [
-      "Sừng chữa bệnh và giải độc",
-      "Thuần khiết, khó tiếp cận",
-      "Phép thuật ánh sáng"
+      "Linh thú hiếm, mang tính biểu tượng mạnh",
+      "Nhánh Unicorn gắn với thuần khiết, chữa lành, giải độc",
+      "Nhánh Qilin gắn với nhân đức, điềm lành và thái bình",
+      "Thường khó tiếp cận, không xuất hiện ngẫu nhiên",
+      "Có thể bị săn vì sừng/máu hoặc được tôn kính như điềm trời",
+      "Hình thái khác nhau rõ giữa Đông Á và phương Tây"
     ],
     "vi_du": [
       {
-        "tac_pham": "Dân gian châu Âu",
-        "chi_tiet": "Unicorn chỉ đến gần trinh nữ trong sạch."
+        "tac_pham": "Truyền thống châu Âu",
+        "chi_tiet": "Unicorn được mô tả như ngựa một sừng hiếm có, thường gắn với sự thuần khiết và sức mạnh chữa lành của sừng."
       },
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Máu kỳ lân kéo dài sự sống nhưng bị nguyền rủa."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Máu kỳ lân có thể kéo dài sự sống nhưng mang lời nguyền cho kẻ giết sinh vật thuần khiết để cứu mình."
       },
       {
-        "tac_pham": "Văn hóa Á Đông",
-        "chi_tiet": "Kỳ lân là điềm lành và biểu tượng công lý."
+        "tac_pham": "Truyền thống Trung Hoa",
+        "chi_tiet": "Kỳ Lân/Qilin là linh thú điềm lành, gắn với sự xuất hiện của người hiền hoặc thời kỳ thái bình."
+      },
+      {
+        "tac_pham": "The Last Unicorn (Peter S. Beagle)",
+        "chi_tiet": "Unicorn được khắc họa như sinh vật đẹp, hiếm và mang nỗi buồn của sự biến mất khỏi thế giới."
       }
     ],
-    "bien_the": "Unicorn phương Tây và kỳ lân phương Đông khác nhau về hình dạng và ý nghĩa.",
+    "bien_the": "Unicorn phương Tây là ngựa một sừng thuần khiết. Qilin/Kirin Đông Á là linh thú hỗn hợp, gắn nhân đức và điềm lành. Fantasy hiện đại có thể cho kỳ lân chiến đấu, chữa lành hoặc làm thú linh hiếm.",
+    "lien_quan": [
+      "phuong-hoang",
+      "rong",
+      "giac-mo",
+      "yeu-tinh"
+    ],
     "tags": [
       "ky_lan",
+      "unicorn",
+      "qilin",
+      "linh_thu",
       "thuan_khiet"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Unicorn)",
+      "Wikipedia (Qilin)",
+      "Harry Potter",
+      "The Last Unicorn"
+    ]
   },
   {
     "id": "phuong-hoang",
@@ -3819,6 +3892,7 @@
     "ten": "Griffin",
     "ten_khac": [
       "Griffon",
+      "Gryphon",
       "Sư Tử Đầu Đại Bàng"
     ],
     "loai": "quai_vat",
@@ -3828,44 +3902,80 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Sinh vật nửa đại bàng nửa sư tử, canh giữ kho báu và thần khí. Biểu tượng của sức mạnh và lòng trung thành.",
+    "pham_vi": "Chỉ mô-típ sinh vật lai đại bàng-sư tử trong thần thoại và fantasy. Không bao gồm các chim thần khác như phượng hoàng hay thunderbird nếu không có cấu trúc lai chim săn mồi và sư tử đặc trưng.",
+    "mo_ta": "Griffin là sinh vật lai giữa đại bàng và sư tử, kết hợp sức mạnh mặt đất với khả năng bay. Nó thường canh giữ kho báu, là thú cưỡi cao quý hoặc biểu tượng của uy quyền.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Griffin là một trong những sinh vật lai cổ điển nhất của thần thoại Á-Âu. Phần trước giống đại bàng với mỏ, móng vuốt và cánh; phần sau giống sư tử với thân mạnh và bốn chân. Sự kết hợp này gom hai biểu tượng quyền lực: vua của bầu trời và vua của mặt đất.\n\nTrong fantasy, griffin thường xuất hiện như sinh vật quý, khó thuần nhưng trung thành khi đã gắn bó. Nó vừa đủ hoang dã để tạo cảm giác nguy hiểm, vừa đủ cao quý để trở thành thú cưỡi của hiệp sĩ, đội canh hoặc anh hùng. Vì vậy griffin nằm giữa quái vật và linh thú."
+      },
+      {
+        "tieu_de": "Hình thái & khả năng",
+        "noi_dung": "Hình thái chuẩn của griffin gồm đầu chim săn mồi, mắt sắc, cánh rộng, chân trước có vuốt, thân sau cơ bắp của sư tử và đuôi dài. Mỏ và vuốt cho phép nó ngoạm, xé và tấn công từ trên không. Thân sư tử cho lực bật, chạy ngắn và vật lộn trên mặt đất.\n\nKhả năng nổi bật là chiến đấu ba chiều. Griffin có thể do thám từ trên cao, bổ nhào xuống, tha mục tiêu hoặc chiến đấu trên mặt đất như thú săn mồi lớn. Trong nhiều thế giới, griffin còn có sức bền tốt để bay đường dài khi chở người, dù thường cần thời gian huấn luyện và yên cương đặc biệt."
+      },
+      {
+        "tieu_de": "Vai trò trong truyền thống & truyện",
+        "noi_dung": "Trong truyền thống cổ, griffin thường gắn với việc canh giữ vàng, kho báu hoặc vùng đất thiêng. Hình ảnh này làm nó trở thành người gác cổng tự nhiên: không phải ác quỷ, nhưng sẽ tấn công kẻ xâm phạm. Ở thời trung cổ, griffin cũng xuất hiện trong huy hiệu như biểu tượng của dũng khí, cảnh giác và quyền uy.\n\nTrong fantasy hiện đại, griffin hay là thú cưỡi của kỵ binh trên không. So với rồng, griffin thường nhỏ hơn, dễ kiểm soát hơn và ít mang tính tận thế hơn. Điều này khiến nó phù hợp cho quân đội, hiệp hội hoặc nhân vật anh hùng cần phương tiện bay nhưng vẫn muốn giữ cảm giác sinh vật sống."
+      },
+      {
+        "tieu_de": "Tương tác với con người",
+        "noi_dung": "Mối quan hệ giữa con người và griffin thường dựa trên sự tôn trọng. Griffin có thể được mô tả là kiêu hãnh, không chịu khuất phục bởi bạo lực đơn thuần. Người cưỡi phải chứng minh giá trị, nuôi dưỡng từ nhỏ hoặc lập liên kết đặc biệt. Khi đã tin tưởng, griffin trở thành đồng minh trung thành và nguy hiểm cho kẻ thù.\n\nTrong các bối cảnh tối hơn, griffin vẫn là thú săn mồi. Chúng có thể tấn công ngựa, gia súc hoặc người lạc vào lãnh thổ. Sự lưỡng tính này giúp griffin linh hoạt: vừa là biểu tượng cao quý, vừa là mối nguy tự nhiên của vùng núi và bầu trời."
+      }
+    ],
     "dac_diem": [
-      "Bay và chiến đấu",
-      "Canh giữ kho báu",
-      "Trung thành"
+      "Lai đại bàng và sư tử, kết hợp không trung và mặt đất",
+      "Có cánh, mỏ sắc, vuốt và sức mạnh cơ thể lớn",
+      "Thường canh giữ kho báu hoặc lãnh thổ",
+      "Có thể là thú cưỡi cao quý hoặc quái thú hoang dã",
+      "Biểu tượng cho uy quyền, dũng khí và sự cảnh giác",
+      "Khác rồng ở quy mô và vai trò sinh thái trong truyện"
     ],
     "vi_du": [
       {
-        "tac_pham": "Dân gian châu Âu",
-        "chi_tiet": "Griffin canh giữ vàng và kho báu."
+        "tac_pham": "Thần thoại Hy Lạp và Cận Đông",
+        "chi_tiet": "Griffin xuất hiện trong nghệ thuật và truyền thuyết như sinh vật canh giữ vàng và kho báu ở vùng xa."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Griffin là sinh vật bay có thể thuần hóa."
+        "chi_tiet": "Griffin là quái vật/thú cưỡi bay, có thể bị thuần hóa và dùng làm tọa kỵ không quân."
       },
       {
         "tac_pham": "Warcraft",
-        "chi_tiet": "Griffin là thú cưỡi của liên minh."
+        "chi_tiet": "Griffon là thú cưỡi của Alliance, gắn với hình ảnh kỵ sĩ và trinh sát trên không."
+      },
+      {
+        "tac_pham": "Heroes of Might and Magic",
+        "chi_tiet": "Griffin là đơn vị quen thuộc, biểu tượng cho sức mạnh cơ động và khả năng phản công."
       }
     ],
-    "bien_the": "Có thể là sinh vật hoang dã hoặc thú cưỡi trung thành.",
+    "bien_the": "Có dị bản griffin hoang dã săn mồi, dị bản griffin hoàng gia được huấn luyện làm thú cưỡi, hoặc dị bản hippogriff/bán lai khác. Một số thế giới đổi màu lông, kích thước và mức thông minh.",
+    "lien_quan": [
+      "phuong-hoang",
+      "ky-lan",
+      "rong",
+      "harpy"
+    ],
     "tags": [
       "griffin",
-      "canh_giu"
+      "gryphon",
+      "sinh_vat_lai",
+      "bay",
+      "than_thoai"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Griffin)",
+      "D&D Beyond (Griffon)",
+      "Warcraft lore",
+      "Medieval heraldry"
+    ]
   },
   {
     "id": "hydra",
     "ten": "Hydra",
     "ten_khac": [
       "Rắn Nhiều Đầu",
-      "Lernaean Hydra"
+      "Lernaean Hydra",
+      "Huydra"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 47,
@@ -3874,45 +3984,80 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Rắn hoặc quái vật nhiều đầu, chặt một đầu mọc ra hai. Tượng trưng cho cái ác lan rộng và khó diệt.",
+    "pham_vi": "Chỉ mô-típ quái vật nhiều đầu có khả năng tái sinh đầu/chồi đầu mới, bắt nguồn từ Hydra ở Lerna và các biến thể fantasy cùng cơ chế. Không dùng cho rắn nhiều đầu thông thường không có cơ chế tái sinh đặc trưng.",
+    "mo_ta": "Hydra là quái vật nhiều đầu, nổi tiếng với khả năng mọc lại đầu khi bị chặt. Nó tượng trưng cho mối đe dọa càng đánh càng nảy thêm, đòi hỏi cách giải quyết đúng chứ không chỉ dùng sức mạnh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hydra là quái vật thần thoại Hy Lạp, nổi bật nhất qua câu chuyện Hercules phải hạ Hydra ở Lerna. Điểm khiến nó trở thành mô-típ lâu dài không chỉ là hình dạng nhiều đầu, mà là cơ chế \"cắt một mọc hai\". Đối đầu Hydra bằng bạo lực đơn giản sẽ làm vấn đề tệ hơn.\n\nTrong fantasy, hydra trở thành mẫu quái vật cho các cuộc thử thách cần chiến thuật. Nó buộc người chơi/nhân vật phải quan sát cơ chế, phối hợp và dùng công cụ phù hợp. Vì vậy hydra thường xuất hiện như bài kiểm tra trí và sự bình tĩnh, không chỉ là bài kiểm tra sức mạnh."
+      },
+      {
+        "tieu_de": "Hình thái & khả năng",
+        "noi_dung": "Hydra thường được mô tả như rắn hoặc rồng thấp mình, có nhiều đầu cổ dài có thể tấn công cùng lúc từ nhiều hướng. Số đầu thay đổi theo dị bản: vài đầu, chín đầu hoặc nhiều hơn. Một số phiên bản có hơi thở độc, máu độc hoặc khả năng sống ở đầm lầy, hang sâu.\n\nKhả năng đặc trưng là tái sinh đầu. Khi một đầu bị chặt, chỗ cổ có thể mọc lại hai đầu hoặc một đầu mới khỏe hơn. Ở các trò chơi, cơ chế này được đơn giản hóa thành luật rõ ràng để người chơi hiểu. Ở thần thoại, nó tạo cảm giác quái vật vượt khỏi lối đánh thông thường của anh hùng."
+      },
+      {
+        "tieu_de": "Điểm yếu & cách khắc chế",
+        "noi_dung": "Cách khắc chế kinh điển là ngăn đầu mọc lại trước khi chặt đầu tiếp theo. Hercules dùng lửa để đốt vết thương sau mỗi nhát chém. Mô-típ này tạo ra một mẫu giải đố chiến đấu: phải có bước \"khóa\" sau sát thương. Trong fantasy, bước khóa có thể là lửa, axit, ánh sáng thánh, đóng băng hoặc phá hủy lõi.\n\nHydra cũng có thể bị khắc chế bằng cách tấn công thân chính, cắt đứt nguồn tái sinh, hoặc dùng địa hình để hạn chế số đầu tấn công cùng lúc. Điểm quan trọng là không xử lý từng đầu như mục tiêu riêng rẽ. Hydra dạy rằng một vấn đề có cơ chế tự nhân đôi cần giải ở gốc, không phải ở phần ngọn."
+      },
+      {
+        "tieu_de": "Biến thể & biểu tượng",
+        "noi_dung": "Có dị bản hydra thủy sinh sống ở đầm lầy, dị bản rồng-hydra có hơi thở nguyên tố, và dị bản cơ học/sinh học trong game. Một số thế giới cho mỗi đầu có tính cách hoặc nguyên tố khác nhau. Dù biến thể nào, cấu trúc nhiều đầu + tái sinh vẫn là lõi nhận diện.\n\nVề biểu tượng, hydra đại diện cho vấn đề lan rộng: diệt một mối nguy lại tạo ra hai mối nguy khác. Vì vậy tên \"hydra\" còn được dùng ẩn dụ cho tổ chức, thói xấu hoặc hệ thống khó dập. Trong kể chuyện, hình ảnh này rất mạnh vì nó biến một trận đánh thành bài học về cách xử lý hậu quả."
+      }
+    ],
     "dac_diem": [
-      "Nhiều đầu, tái sinh",
-      "Nọc độc",
-      "Chỉ diệt khi chặn tái sinh"
+      "Có nhiều đầu có thể tấn công đồng thời",
+      "Đầu bị chặt có thể mọc lại hoặc nhân đôi",
+      "Thường gắn với nọc độc, đầm lầy hoặc hang hiểm",
+      "Cần cách khắc chế đúng để ngăn tái sinh",
+      "Tạo thử thách chiến thuật hơn là chém trực diện",
+      "Mang tính biểu tượng cho mối nguy tự nhân lên"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Hydra bị Hercules giết bằng cách đốt gốc cổ."
-      },
-      {
-        "tac_pham": "God of War",
-        "chi_tiet": "Hydra nhiều đầu là boss canh biển."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Hercules hạ Hydra Lernaean bằng cách đốt gốc cổ sau khi chặt đầu, ngăn các đầu mới mọc ra."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Hydra mọc lại đầu khi bị chặt."
+        "chi_tiet": "Hydra có nhiều đầu và phản ứng tấn công, thường cần lửa hoặc sát thương phù hợp để kiểm soát khả năng mọc đầu."
+      },
+      {
+        "tac_pham": "God of War (2005)",
+        "chi_tiet": "Hydra nhiều đầu là quái vật biển khổng lồ mở đầu trò chơi, nhấn mạnh quy mô và cảm giác áp đảo."
+      },
+      {
+        "tac_pham": "Hercules (Disney, 1997)",
+        "chi_tiet": "Cảnh Hydra mọc thêm đầu sau mỗi nhát chém phổ biến hóa rõ ràng cơ chế đặc trưng của mô-típ này."
       }
     ],
-    "bien_the": "Có thể là quái thú hoặc ẩn dụ cho tổ chức/tư tưởng khó diệt.",
+    "bien_the": "Hydra cổ điển nhiều đầu rắn; pyrohydra/cryohydra mang nguyên tố; hydra game có số đầu gắn với HP. Một số dị bản cho đầu cuối cùng là đầu bất tử hoặc có lõi riêng.",
+    "lien_quan": [
+      "rong",
+      "basilisk",
+      "troll",
+      "luan-hoi"
+    ],
     "tags": [
       "hydra",
-      "tai_sinh"
+      "ran_nhieu_dau",
+      "tai_sinh",
+      "than_thoai",
+      "quai_vat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Lernaean Hydra)",
+      "TV Tropes (Hydra Problem)",
+      "D&D Beyond (Hydra)",
+      "The Twelve Labors of Hercules"
+    ]
   },
   {
     "id": "basilisk",
     "ten": "Basilisk",
     "ten_khac": [
-      "Gorgon",
-      "Medusa",
-      "Xà Vương"
+      "Xà Vương",
+      "Rắn Hóa Đá",
+      "Cockatrice (gần gũi)"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 48,
@@ -3921,38 +4066,72 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Quái vật có ánh nhìn hóa đá hoặc hơi thở chết chóc, đại diện cho sức mạnh hủy diệt bằng ánh mắt.",
+    "pham_vi": "Hồ sơ này tập trung vào basilisk/cockatrice: quái vật dạng rắn/gà-rắn có ánh nhìn, hơi thở hoặc nọc độc chết chóc/hóa đá. Không bao gồm Medusa hay Gorgon là nhân vật/quái nữ riêng; chỉ nhắc khi cần phân biệt tên gọi bị trộn trong văn hóa đại chúng.",
+    "mo_ta": "Basilisk là quái vật bò sát huyền thoại có sức sát thương bằng ánh mắt, hơi thở hoặc nọc độc. Trong fantasy, nó thường là mối nguy chí mạng vì chỉ một ánh nhìn hoặc cú cắn cũng có thể kết liễu.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Basilisk là quái vật mang nỗi sợ rất nguyên thủy: bị giết chỉ vì nhìn thấy. Trong truyền thống châu Âu, basilisk được gọi là \"vua rắn\", sinh vật nhỏ nhưng cực độc, ánh mắt hoặc hơi thở có thể làm chết người. Cảm giác nguy hiểm đến từ sự bất cân xứng — không cần bị nuốt chửng, chỉ cần chạm ánh nhìn cũng đủ.\n\nFantasy hiện đại thường phóng đại basilisk thành quái vật lớn trong hầm ngục, giữ lại đặc tính chết chóc đặc trưng. Dù biến thể là rắn khổng lồ hay thú bò sát nhiều chân, basilisk vẫn là loại kẻ địch buộc người chơi phải kiểm soát ánh mắt, khoảng cách và môi trường."
+      },
+      {
+        "tieu_de": "Hình thái & nguồn gốc",
+        "noi_dung": "Hình thái basilisk thay đổi theo truyền thống. Có bản mô tả là rắn nhỏ có mào như vương miện. Có bản là sinh vật lai gà-rắn (cockatrice), nở từ trứng gà bị cóc hoặc rắn ấp trong truyền thuyết dân gian. Trong game fantasy, basilisk thường thành bò sát lớn, nặng, có vảy đá và hàm đầy nọc.\n\nSự rối tên với Gorgon/Medusa xuất phát từ việc cả hai đều gắn với \"ánh nhìn hóa đá\". Nhưng Medusa là quái nữ trong thần thoại Hy Lạp có câu chuyện và thân phận riêng, còn basilisk là quái vật dạng thú/rắn. Khi nhắc đến hóa đá trong hầm ngục fantasy, đa phần là cơ chế basilisk; khi nhắc đến nhân vật bị nguyền với tóc rắn, đó là Medusa."
+      },
+      {
+        "tieu_de": "Năng lực & điểm yếu",
+        "noi_dung": "Năng lực phổ biến gồm ánh nhìn gây chết hoặc hóa đá, nọc độc cực mạnh, hơi thở độc, và cơ thể bọc vảy cứng. Cơ chế ánh nhìn tạo lối chơi đặc biệt: nhân vật phải dùng gương, bịt mắt, nhìn qua phản chiếu hoặc chiến đấu bằng cảm nhận. Chỉ riêng cơ chế này cũng làm basilisk khác với quái vật cắn xé thông thường.\n\nĐiểm yếu phụ thuộc dị bản. Truyền thống kể rằng tiếng gà gáy hoặc mùi chồn có thể giết basilisk. Fantasy hiện đại thường dùng điểm yếu thực dụng hơn như né ánh mắt, tấn công từ xa, dùng kháng hóa đá hoặc phá mắt. Dù vậy, basilisk vẫn luôn là mối đe dọa \"một sai lầm là hết\"."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Basilisk thường được đặt ở hầm sâu, di tích, cống ngầm hoặc khu rừng bị ô nhiễm độc. Sự hiện diện của nó biến không gian thành bẫy nhận thức: nhìn để chiến đấu lại chính là nguy hiểm. Điều này tạo căng thẳng rất khác với quái vật dựa vào sức mạnh thuần túy.\n\nTrong vai trò biểu tượng, basilisk là nỗi sợ về thứ độc hại không thể đối diện trực tiếp. Nó cũng là ví dụ điển hình của quái vật có luật riêng. Muốn sống sót, nhân vật phải hiểu luật đó và thay đổi cách chiến đấu. Vì vậy basilisk thường được nhớ lâu không vì kích thước, mà vì cơ chế buộc người ta phải cúi mắt."
+      }
+    ],
     "dac_diem": [
-      "Hóa đá hoặc giết bằng ánh mắt",
-      "Nọc độc",
-      "Sợ gương (dị bản)"
+      "Ánh nhìn, hơi thở hoặc nọc độc cực nguy hiểm",
+      "Thường mang hình dạng rắn, bò sát hoặc lai gà-rắn",
+      "Buộc đối thủ tránh nhìn trực tiếp hoặc dùng phản chiếu",
+      "Gắn với độc, hóa đá và cái chết đột ngột",
+      "Có thể bị nhầm với Medusa nhưng là mô-típ khác",
+      "Phù hợp làm quái vật hầm ngục có cơ chế đặc biệt"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Medusa hóa đá người nhìn vào mắt."
+        "tac_pham": "Bestiary châu Âu trung cổ",
+        "chi_tiet": "Basilisk được mô tả là vua của loài rắn, có ánh nhìn và hơi thở chết chóc."
       },
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Basilisk giết bằng ánh mắt và nọc độc."
+        "tac_pham": "Harry Potter và Phòng chứa Bí mật (J.K. Rowling)",
+        "chi_tiet": "Basilisk khổng lồ trong Chamber of Secrets giết bằng ánh nhìn trực diện và làm hóa đá khi nhìn gián tiếp."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Basilisk hóa đá con mồi."
+        "chi_tiet": "Basilisk là quái vật có khả năng hóa đá mục tiêu, tạo áp lực chiến thuật mạnh trong khám phá hầm ngục."
+      },
+      {
+        "tac_pham": "Dark Souls",
+        "chi_tiet": "Basilisk gây nguy cơ nguyền rủa/chết trạng thái, tiếp nối truyền thống quái vật nhỏ nhưng cực kỳ nguy hiểm."
       }
     ],
-    "bien_the": "Basilisk (rắn) và Gorgon (nữ quái) đôi khi bị trộn lẫn.",
+    "bien_the": "Basilisk rắn vương độc tố; cockatrice lai gà-rắn; basilisk fantasy hóa đá. Một số tác phẩm gộp cơ chế với Gorgon, nhưng nguồn gốc mô-típ khác nhau.",
+    "lien_quan": [
+      "hydra",
+      "rong",
+      "golem",
+      "troll"
+    ],
     "tags": [
       "basilisk",
-      "gorgon",
-      "hoa_da"
+      "xa_vuong",
+      "hoa_da",
+      "doc",
+      "quai_vat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Basilisk)",
+      "TV Tropes (Basilisk and Cockatrice)",
+      "D&D Beyond (Basilisk)",
+      "Harry Potter and the Chamber of Secrets"
+    ]
   },
   {
     "id": "slime",
