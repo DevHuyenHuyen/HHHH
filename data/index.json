@@ -251,10 +251,13 @@
     "ma_ho_so": "№18TL18",
     "tags": [
       "ngoai_than",
-      "cosmic_horror"
+      "outer_god",
+      "cosmic_horror",
+      "vu_tru",
+      "than_linh"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 3
   },
   {
     "id": "than-gia",
@@ -279,10 +282,13 @@
     "ma_ho_so": "№20TL20",
     "tags": [
       "ban_than",
-      "anh_hung"
+      "demigod",
+      "anh_hung",
+      "huyet_thong",
+      "than_thoai"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 3
   },
   {
     "id": "bao-ho",
@@ -512,13 +518,14 @@
     "so_trong_nhom": 8,
     "ma_ho_so": "№36QV8",
     "tags": [
-      "demon",
       "quy",
-      "ac",
-      "giao_keo"
+      "demon",
+      "ac_quy",
+      "giao_keo",
+      "sieu_nhien"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 3
   },
   {
     "id": "dai-quy",
@@ -529,10 +536,13 @@
     "ma_ho_so": "№37QV9",
     "tags": [
       "dai_quy",
-      "dia_nguc"
+      "archdemon",
+      "dia_nguc",
+      "quan_doan",
+      "giao_keo"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 3
   },
   {
     "id": "cho-dia-nguc",
@@ -963,10 +973,13 @@
     "ma_ho_so": "№45QV13",
     "tags": [
       "phuong_hoang",
-      "tai_sinh"
+      "phoenix",
+      "tai_sinh",
+      "lua",
+      "linh_thu"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 3
   },
   {
     "id": "griffin",

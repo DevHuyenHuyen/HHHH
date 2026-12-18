@@ -832,8 +832,8 @@
     "ten": "Ngoại Thần",
     "ten_khac": [
       "Outer God",
-      "Azathoth",
-      "Yog-Sothoth"
+      "Ngoại Thần Cổ",
+      "Cosmic Deity"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 18,
@@ -843,38 +843,68 @@
       "fantasy",
       "khoa_huyen"
     ],
-    "mo_ta": "Thực thể đến từ ngoài vũ trụ và quy luật hiện thực, không thể hiểu và không thể chống. Đỉnh cao của cosmic horror.",
+    "pham_vi": "Hồ sơ này nói về các thực thể thần tính vượt ngoài vũ trụ và quy luật có thể hiểu được, theo mô-típ cosmic horror. Không đồng nhất với thần linh trong thần hệ nhân hình hay quái vật chỉ có sức mạnh lớn.",
+    "mo_ta": "Thực thể thần tính đến từ ngoài vũ trụ và ngoài nhận thức con người. Quyền năng của chúng vượt quá mọi thước đo, còn sự hiện diện của chúng có thể phá vỡ lý trí, vật lý và ý nghĩa thông thường.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ngoại thần là đỉnh của mô-típ cosmic horror: không phải kẻ ác có thể thương lượng, cũng không phải vị thần bảo hộ có thể cầu nguyện theo logic con người. Chúng tồn tại ở tầng thực tại khác, nơi thời gian, không gian và nhân quả không vận hành như thế giới quen thuộc.\n\nĐiểm cốt lõi của ngoại thần là sự bất xứng. Con người không thua vì yếu hơn một chút, mà vì cuộc đối đầu không nằm trên cùng một hệ quy chiếu. Trong nhiều tác phẩm, chỉ cần nhìn thấy, nghe tên hoặc hiểu một phần chân tướng của ngoại thần cũng đủ gây mất trí."
+      },
+      {
+        "tieu_de": "Quyền năng & cách hiện diện",
+        "noi_dung": "Ngoại thần hiếm khi xuất hiện như một nhân vật có mục tiêu rõ ràng. Chúng có thể được mô tả như khối ý thức, thực thể hình học, tiếng động ngoài tần số, hoặc một hiện tượng bao trùm cả hành tinh. Quyền năng của chúng thường không được liệt kê như bảng kỹ năng, mà thể hiện qua hệ quả: luật vật lý biến dạng, giấc mơ bị xâm nhập, thành phố sụp đổ, hoặc toàn bộ loài người bị xem như cát bụi.\n\nSự hiện diện của ngoại thần thường gián tiếp. Thay vì tự hành động, chúng để lại dấu vết qua giáo phái, cổ vật, vùng không gian bị ô nhiễm, hoặc những sinh vật hạ cấp làm trung gian. Cách kể này giữ được cảm giác quá lớn để nhìn thẳng, đồng thời tạo không gian cho nhân vật điều tra."
+      },
+      {
+        "tieu_de": "Quan hệ với con người",
+        "noi_dung": "Trong truyện có ngoại thần, con người thường không \"thắng\" theo nghĩa tiêu diệt. Mục tiêu thực tế hơn là trì hoãn nghi lễ, đóng cánh cổng, phong ấn dấu vết, hoặc giữ cho chân tướng không lan rộng. Tri thức là con dao hai lưỡi: càng biết nhiều, càng có cơ hội sống sót, nhưng cũng càng dễ bị kéo vào sự điên loạn.\n\nMô-típ này tạo ra một kiểu kinh dị khác với quái vật thông thường. Nỗi sợ không đến từ cú cắn hay vết cào, mà đến từ việc nhận ra thế giới không được xây cho con người. Ngoại thần vì thế thường đại diện cho giới hạn của hiểu biết và sự mong manh của ý nghĩa."
+      }
+    ],
     "dac_diem": [
-      "Ngoài không gian và thời gian",
-      "Không thể hiểu hoặc chống lại",
-      "Chỉ hiện diện đã đủ hủy diệt"
+      "Tồn tại ngoài quy luật không gian-thời gian quen thuộc",
+      "Không thể hiểu trọn bằng logic con người",
+      "Sự hiện diện gây ô nhiễm thực tại hoặc lý trí",
+      "Ít có động cơ nhân loại như thù hận hay tham vọng",
+      "Thường xuất hiện gián tiếp qua dấu vết, giáo phái hoặc vật thể",
+      "Gần như không thể bị tiêu diệt theo nghĩa thông thường"
     ],
     "vi_du": [
       {
-        "tac_pham": "Lovecraft",
-        "chi_tiet": "Azathoth và Yog-Sothoth là các Outer God."
+        "tac_pham": "Cthulhu Mythos (H. P. Lovecraft)",
+        "chi_tiet": "Azathoth và Yog-Sothoth là các thực thể vượt ngoài trật tự nhân loại, nơi con người chỉ là sinh vật nhỏ bé trước vũ trụ vô cảm."
       },
       {
         "tac_pham": "SCP Foundation",
-        "chi_tiet": "Nhiều thực thể ngoài vũ trụ không thể mô tả."
+        "chi_tiet": "Nhiều dị thường cấp cao được mô tả như thực thể ngoài hiện thực, vượt khả năng ngăn chặn hoặc hiểu biết đầy đủ."
       },
       {
         "tac_pham": "Bloodborne",
-        "chi_tiet": "Các Great Ones đến từ cõi cao hơn."
+        "chi_tiet": "Các Great One đại diện cho tầng tồn tại cao hơn, tác động lên thế giới và ý thức con người bằng sự hiện diện khó lý giải."
+      },
+      {
+        "tac_pham": "The Magnus Archives",
+        "chi_tiet": "Các Thực Thể Kinh Hoàng vận hành như những lực lượng vũ trụ nuôi bằng nỗi sợ, vượt khỏi khuôn khổ thiện ác thông thường."
       }
     ],
-    "bien_the": "Có thể vô tri như thiên nhiên hoặc ác ý một cách khó hiểu.",
+    "bien_the": "Có dị bản coi ngoại thần hoàn toàn vô tri, giống thiên tai vũ trụ; có dị bản cho chúng có ý chí nhưng không thể dịch sang ngôn ngữ con người. Một số tác phẩm biến mô-típ này thành thần mạnh có thể đánh bại, làm giảm tính cosmic horror.",
+    "lien_quan": [
+      "eldritch",
+      "tan-the",
+      "huy-diet",
+      "giac-mo"
+    ],
     "tags": [
       "ngoai_than",
-      "cosmic_horror"
+      "outer_god",
+      "cosmic_horror",
+      "vu_tru",
+      "than_linh"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Cthulhu Mythos deities)",
+      "TV Tropes (Eldritch Abomination)",
+      "The Call of Cthulhu",
+      "Bloodborne"
+    ]
   },
   {
     "id": "than-gia",
@@ -930,7 +960,7 @@
     "ten_khac": [
       "Demigod",
       "Á Thần",
-      "Hercules"
+      "Half-god"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 20,
@@ -939,37 +969,68 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Con của thần và người, mang sức mạnh vượt trội nhưng vẫn chịu giới hạn và định mệnh con người.",
+    "pham_vi": "Hồ sơ này nói về những nhân vật mang dòng máu hoặc bản chất nửa thần nửa phàm, đứng giữa thế giới người và thần linh. Không bao gồm thần hoàn toàn hay người phàm chỉ được ban sức mạnh tạm thời.",
+    "mo_ta": "Bán thần là tồn tại lai giữa thần và người, mang sức mạnh vượt trội nhưng vẫn chịu giới hạn của thân phận phàm trần. Họ thường đóng vai anh hùng, cầu nối hoặc bi kịch giữa hai thế giới.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bán thần là mô-típ phổ biến trong thần thoại và fantasy anh hùng. Họ sinh ra từ ranh giới giữa hai cõi: một bên là quyền năng, tuổi thọ hoặc định mệnh của thần linh; bên còn lại là nỗi đau, cái chết và lựa chọn của con người. Chính sự lai ghép này tạo ra sức hút của mô-típ.\n\nKhác với thần linh hoàn chỉnh, bán thần thường phải chứng minh vị trí của mình. Họ có thể mạnh hơn người thường nhưng chưa chắc được thần giới chấp nhận. Vì vậy nhiều câu chuyện về bán thần xoay quanh huyết thống, thử thách và câu hỏi họ thuộc về đâu."
+      },
+      {
+        "tieu_de": "Nguồn gốc & sức mạnh",
+        "noi_dung": "Nguồn gốc phổ biến nhất là con của một vị thần và một người phàm. Một số tác phẩm mở rộng sang người được thần linh truyền huyết, mang mảnh thần cách, hoặc được sinh ra từ nghi lễ pha trộn sức mạnh thần. Dù cơ chế khác nhau, điểm chung là nhân vật sở hữu năng lực vượt ngưỡng người thường nhưng không đạt tới mức toàn năng.\n\nSức mạnh của bán thần thường phản ánh lĩnh vực của cha mẹ thần: sức mạnh thể chất, điều khiển sấm sét, ảnh hưởng lên biển, hoặc khả năng chữa lành. Tuy nhiên họ cũng có giới hạn rõ ràng: cơ thể có thể bị thương, cảm xúc dễ bị tổn thương, và định mệnh thường gắn với mất mát. Giới hạn này giúp bán thần phù hợp với vai trò nhân vật trung tâm hơn là một vị thần xa vời."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Bán thần thường là anh hùng của hành trình thử thách. Họ đi vào những nơi người thường không đến được, đối đầu quái vật hoặc giải quyết mâu thuẫn giữa thần và người. Vì đứng giữa hai thế giới, họ cũng là nhân vật thích hợp để đặt câu hỏi về công lý của thần linh, giá trị của phàm nhân và ý nghĩa của danh dự.\n\nTrong fantasy hiện đại, bán thần có thể được viết như học viên, chiến binh, hoặc người mang lời nguyền huyết thống. Huyết thống thần thánh vừa là đặc quyền vừa là gánh nặng: nó mang lại sức mạnh, nhưng cũng kéo nhân vật vào xung đột, định kiến và kỳ vọng mà họ không chọn."
+      }
+    ],
     "dac_diem": [
-      "Sức mạnh lai",
-      "Yếu điểm phàm trần",
-      "Thường là anh hùng hoặc cầu nối giữa hai cõi"
+      "Mang huyết thống hoặc bản chất lai thần-người",
+      "Sức mạnh vượt người thường nhưng có giới hạn",
+      "Thường gắn với lời tiên tri hoặc thử thách anh hùng",
+      "Bị kéo giữa thế giới thần linh và thế giới phàm",
+      "Có thể được tôn kính, sợ hãi hoặc ruồng bỏ",
+      "Dễ trở thành nhân vật trung tâm của hành trình trưởng thành"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Hercules là con của Zeus và một người phàm."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Heracles là con của Zeus và Alcmene, nổi tiếng với sức mạnh phi thường và chuỗi kỳ công anh hùng."
       },
       {
-        "tac_pham": "Percy Jackson",
-        "chi_tiet": "Các á thần là con của thần Hy Lạp."
+        "tac_pham": "Percy Jackson & the Olympians",
+        "chi_tiet": "Các á thần là con của thần Olympus và người phàm, phải chiến đấu với quái vật và định mệnh gắn với thế giới thần."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Nhân vật chính mang dòng máu thần."
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Nhiều anh hùng mang dòng dõi thần hoặc được thần bảo trợ, đứng giữa trật tự thần linh và số phận con người."
+      },
+      {
+        "tac_pham": "Fate (series)",
+        "chi_tiet": "Nhiều Anh Linh có nguồn gốc bán thần, kết hợp danh tiếng huyền thoại với phẩm chất con người."
       }
     ],
-    "bien_the": "Có thể được tôn thờ như thần hoặc bị ruồng bỏ vì là nửa phàm.",
+    "bien_the": "Có dị bản bán thần gần như thần hoàn toàn, chỉ thiếu sự bất tử; có dị bản họ mạnh hơn người thường rất ít nhưng mang vận mệnh đặc biệt. Một số tác phẩm hiện đại biến bán thần thành một nhóm xã hội riêng với luật lệ và trường huấn luyện.",
+    "lien_quan": [
+      "ngoai-than",
+      "dinh-menh",
+      "nhan-quyen-nang",
+      "linh-hon"
+    ],
     "tags": [
       "ban_than",
-      "anh_hung"
+      "demigod",
+      "anh_hung",
+      "huyet_thong",
+      "than_thoai"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Demigod)",
+      "Percy Jackson & the Olympians",
+      "Greek mythology",
+      "Fate/stay night"
+    ]
   },
   {
     "id": "bao-ho",
@@ -1805,8 +1866,9 @@
     "ten": "Quỷ (Demon)",
     "ten_khac": [
       "Demon",
-      "Fiend",
-      "Ác Quỷ"
+      "Ác Quỷ",
+      "Tà Ma",
+      "Fiend"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 36,
@@ -1816,48 +1878,77 @@
       "kinh_di",
       "sieu_nhien"
     ],
-    "mo_ta": "Thực thể siêu nhiên đến từ cõi khác, thường gắn với cám dỗ, giao kèo và sức mạnh đối kháng thần thánh.",
+    "pham_vi": "Hồ sơ này nói về demon/quỷ như thực thể siêu nhiên có ý chí, thường gắn với cám dỗ, phá hoại, giao kèo hoặc đối kháng thần thánh. Không bao gồm hồn ma người chết, cũng không bao gồm yêu quái dân gian Việt Nam nói chung.",
+    "mo_ta": "Quỷ là thực thể siêu nhiên có ý chí, thường gắn với cám dỗ, bạo lực, tha hóa hoặc giao kèo nguy hiểm. Trong nhiều tác phẩm, quỷ đại diện cho nguy cơ đến từ dục vọng, tội lỗi hoặc thế lực đối nghịch thiêng liêng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Quỷ là mô-típ trải rộng từ tôn giáo, dân gian đến fantasy và kinh dị hiện đại. Điểm chung của quỷ không nằm ở hình dáng cụ thể mà ở chức năng: chúng là thế lực xâm nhập, làm lệch chuẩn đạo đức, đe dọa linh hồn hoặc phá vỡ trật tự con người. Vì vậy quỷ có thể hiện ra như bóng tối, ác thú, sinh vật có sừng, hay một giọng nói đầy sức thuyết phục.\n\nỞ nhiều truyện, quỷ không chỉ tấn công thể xác. Sức nguy hiểm lớn hơn là khả năng khiến nạn nhân tự mở cửa: bằng lời hứa, bằng cơn giận, bằng tuyệt vọng hoặc bằng một giao kèo tưởng như có lợi. Mô-típ này làm quỷ trở thành phản diện của lựa chọn cá nhân, không chỉ là quái vật cần bị đánh."
+      },
+      {
+        "tieu_de": "Hình thái & năng lực",
+        "noi_dung": "Hình thái quỷ rất đa dạng. Truyền thống phương Tây thường mô tả quỷ có sừng, cánh, móng vuốt, da đỏ hoặc đen, gắn với lửa và sulfur. Kinh dị hiện đại lại chuộng hình ảnh vô hình, nhập xác, hoặc biến dạng cơ thể người. Sự khác nhau này phản ánh mục tiêu của tác phẩm: quỷ càng cụ thể thì càng phù hợp chiến đấu, quỷ càng mơ hồ thì càng phù hợp kinh dị tâm lý.\n\nNăng lực thường gặp gồm cám dỗ, nhập hồn, thao túng cảm xúc, tạo ảo giác, gây bệnh, hoặc ban sức mạnh đổi lấy cái giá. Nhiều hệ thống cũng đặt điểm yếu rõ ràng như ký hiệu thánh, tên thật, nghi lễ trục xuất, muối, bạc hoặc lời thề bị ràng buộc. Điểm yếu giúp quỷ trở thành đối tượng có thể đối đầu, dù rất nguy hiểm."
+      },
+      {
+        "tieu_de": "Giao kèo & vị trí trong thế giới",
+        "noi_dung": "Một đặc điểm nổi bật của quỷ là giao kèo. Quỷ thường đưa ra thứ nhân vật muốn — quyền lực, kiến thức, tình yêu, sự sống — rồi đổi lấy linh hồn, ký ức, tự do hoặc một nghĩa vụ tương lai. Cấu trúc này tạo kịch tính vì nguy hiểm đến từ sự đồng thuận ban đầu. Nhân vật không chỉ bị hại, mà còn phải chịu trách nhiệm với điều mình đã chọn.\n\nTrong thế giới quan nhiều tầng, quỷ có thể là cư dân của địa ngục, vực thẳm, hoặc chiều không gian khác. Chúng có thể hoạt động đơn lẻ hoặc nằm trong quân đoàn có cấp bậc. Khi xuất hiện cùng thiên thần, thần linh hay thánh tích, quỷ thường đại diện cho mặt đối nghịch trong trật tự siêu nhiên."
+      }
+    ],
     "dac_diem": [
-      "Sức mạnh siêu nhiên",
-      "Cám dỗ và giao kèo",
-      "Sợ vật thánh (tùy)",
-      "Có thể bị trục xuất"
+      "Có ý chí và khả năng tác động lên con người",
+      "Thường gắn với cám dỗ, tha hóa hoặc giao kèo",
+      "Có thể hiện hữu vật lý, vô hình hoặc nhập xác",
+      "Sức mạnh thường đi kèm luật lệ hoặc điều kiện",
+      "Hay đối nghịch với biểu tượng thiêng liêng",
+      "Có thể bị trục xuất, phong ấn hoặc ràng buộc bởi tên thật"
     ],
     "vi_du": [
       {
-        "tac_pham": "Truyện dân gian",
-        "chi_tiet": "Quỷ cám dỗ và đổi lấy linh hồn."
+        "tac_pham": "Truyền thống Abrahamic",
+        "chi_tiet": "Các demon/quỷ là thực thể sa ngã hoặc thế lực cám dỗ, đối nghịch với trật tự thần thánh."
       },
       {
         "tac_pham": "Doom",
-        "chi_tiet": "Quỷ từ địa ngục xâm lược Trái Đất."
+        "chi_tiet": "Quỷ là lực lượng xâm lược từ Địa ngục, hiện thân cho bạo lực và hủy diệt quy mô lớn."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Demon là sinh vật hỗn mang từ Abyss."
+        "chi_tiet": "Demon là sinh vật hỗn mang từ Abyss, thường tàn phá theo bản năng và đe dọa các cõi."
+      },
+      {
+        "tac_pham": "Supernatural",
+        "chi_tiet": "Quỷ giao kèo với con người để đổi lấy linh hồn, đồng thời có thể chiếm xác và bị trục xuất bằng nghi lễ."
       }
     ],
-    "bien_the": "Phân biệt quỷ hỗn mang (demon) và quỷ trật tự (devil) trong nhiều hệ thống.",
+    "bien_the": "Có dị bản quỷ là ác ý thuần túy; có dị bản quỷ là sinh vật trung lập bị gọi tên bằng ngôn ngữ đạo đức của con người. Một số hệ thống phân biệt demon (hỗn mang) và devil (trật tự), nhưng cách dùng phổ thông thường gộp chung.",
+    "lien_quan": [
+      "dai-quy",
+      "ta-than",
+      "ngoai-than",
+      "loi-nguyen"
+    ],
     "tags": [
-      "demon",
       "quy",
-      "ac",
-      "giao_keo"
+      "demon",
+      "ac_quy",
+      "giao_keo",
+      "sieu_nhien"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Hồ sơ này nói về demon — thực thể siêu nhiên từ cõi khác, thường gắn với cám dỗ và giao kèo. Không bao gồm hồn ma (ghost) hay quỷ trong văn hóa dân gian Việt Nam."
+      "Wikipedia (Demon)",
+      "TV Tropes (Our Demons Are Different)",
+      "Dungeons & Dragons",
+      "Supernatural"
+    ]
   },
   {
     "id": "dai-quy",
     "ten": "Đại Quỷ",
     "ten_khac": [
       "Archdemon",
-      "Devil",
-      "Lucifer"
+      "Chúa Quỷ",
+      "Devil Lord",
+      "Ma Vương Quỷ"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 37,
@@ -1867,38 +1958,68 @@
       "kinh_di",
       "sieu_nhien"
     ],
-    "mo_ta": "Quỷ cấp cao, thống lĩnh quân đoàn địa ngục và cám dỗ linh hồn. Thường là đối thủ của thần linh.",
+    "pham_vi": "Hồ sơ này nói về quỷ cấp cao có vị thế thống lĩnh, danh hiệu hoặc quyền cai trị trong địa ngục/quân đoàn. Không dùng cho mọi quỷ mạnh; trọng tâm là cấp bậc và quyền lực chỉ huy.",
+    "mo_ta": "Đại quỷ là quỷ cấp cao đứng đầu quân đoàn, tầng địa ngục hoặc một thế lực tha hóa lớn. Chúng thường có tên riêng, quyền lực biểu tượng và khả năng điều phối cả những quỷ cấp thấp hơn.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nếu quỷ thường là mối nguy trực tiếp, đại quỷ là cấu trúc đứng sau mối nguy đó. Đại quỷ không chỉ mạnh hơn, mà còn có địa vị: chúng cai trị, lập giao ước, chỉ huy quân đoàn và định hình luật chơi của địa ngục hoặc chiều không gian đen tối. Trong nhiều tác phẩm, đại quỷ là mục tiêu cuối của một chiến dịch trục quỷ.\n\nSự khác biệt quan trọng giữa quỷ và đại quỷ nằm ở quy mô ảnh hưởng. Một con quỷ có thể phá hủy một gia đình hay một thị trấn; một đại quỷ có thể làm cả vương quốc sụp đổ bằng chiến tranh, dịch bệnh, giáo phái hoặc chuỗi giao kèo. Đại quỷ vì thế thường mang tính chính trị và thần học hơn quỷ thông thường."
+      },
+      {
+        "tieu_de": "Quyền lực & quân đoàn",
+        "noi_dung": "Đại quỷ thường sở hữu quyền năng cá nhân lớn như điều khiển lửa địa ngục, thao túng linh hồn, xuyên qua các cõi, hoặc biến lời nói thành khế ước ràng buộc. Nhưng thứ làm chúng nguy hiểm là quyền lực tổ chức: chúng có tước hiệu, thuộc hạ, lãnh địa và cơ chế ban thưởng. Quỷ cấp thấp có thể được thăng cấp, triệu hồi hoặc hiến tế để phục vụ mục tiêu của đại quỷ.\n\nNhiều thế giới giả tưởng xây dựng địa ngục như một triều đình hoặc quân đội. Trong cấu trúc đó, mỗi đại quỷ có lĩnh vực riêng như chiến tranh, dối trá, phẫn nộ hay tuyệt vọng. Sự phân công này giúp mô-típ đại quỷ dễ dùng trong trò chơi và tiểu thuyết dài tập, vì mỗi đại quỷ có thể tạo ra một kiểu mối đe dọa khác nhau."
+      },
+      {
+        "tieu_de": "Giao kèo, phong ấn & thất bại",
+        "noi_dung": "Đại quỷ hiếm khi tự do đi lại ở thế giới người ngay từ đầu. Chúng thường bị phong ấn, bị giới hạn bởi cánh cổng, hoặc chỉ có thể tác động thông qua giao kèo và triệu hồi. Điều này tạo ra cơ chế leo thang: nhân vật có thể thắng những thuộc hạ trước, rồi dần nhận ra mọi dấu vết đều dẫn tới một tên lớn hơn.\n\nViệc đánh bại đại quỷ thường không chỉ là đánh một trận. Nhân vật phải phá nghi lễ, tìm tên thật, đóng cổng, cắt đứt nguồn hiến tế hoặc vô hiệu khế ước. Nếu chỉ tiêu diệt hình thể tạm thời, đại quỷ có thể trở lại. Cách xây dựng này giữ được cảm giác quyền lực vượt cấp mà không phá hỏng luật của thế giới."
+      }
+    ],
     "dac_diem": [
-      "Quyền năng lớn",
-      "Thống lĩnh quỷ",
-      "Giao kèo linh hồn",
-      "Thường có tên và cấp bậc"
+      "Có cấp bậc, tên riêng hoặc lãnh địa rõ ràng",
+      "Thống lĩnh quỷ cấp thấp, giáo phái hoặc quân đoàn",
+      "Ảnh hưởng vượt khỏi một cuộc tấn công đơn lẻ",
+      "Thường gắn với giao kèo linh hồn và nghi lễ triệu hồi",
+      "Khó bị tiêu diệt hoàn toàn, thường chỉ bị phong ấn hoặc trục xuất",
+      "Đại diện cho một lĩnh vực tha hóa hoặc tội lỗi cụ thể"
     ],
     "vi_du": [
       {
         "tac_pham": "Truyền thống Abrahamic",
-        "chi_tiet": "Lucifer và các đại quỷ cai quản địa ngục."
+        "chi_tiet": "Các tên như Lucifer hay Beelzebub được xem là thủ lĩnh hoặc đại quỷ, có vị thế vượt trên các quỷ nhỏ."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Các Archdevil cai trị chín tầng địa ngục."
+        "chi_tiet": "Archdevil và Demon Lord cai trị các tầng địa ngục hoặc vực sâu, có giáo phái, thuộc hạ và mục tiêu riêng."
       },
       {
         "tac_pham": "Diablo",
-        "chi_tiet": "Các Prime Evil là chúa tể địa ngục."
+        "chi_tiet": "Prime Evil là các chúa quỷ đại diện cho tội lỗi lớn, đứng sau các cuộc xâm lược và tha hóa thế giới Sanctuary."
+      },
+      {
+        "tac_pham": "Shin Megami Tensei",
+        "chi_tiet": "Các Demon Lord xuất hiện như thế lực cấp cao với địa vị rõ trong trật tự quỷ, không chỉ là quái vật ngẫu nhiên."
       }
     ],
-    "bien_the": "Có thể là kẻ thù tối cao hoặc nhân vật phản anh hùng đáng thương.",
+    "bien_the": "Có tác phẩm dùng \"devil\" cho quỷ có trật tự và \"demon\" cho quỷ hỗn mang; đại quỷ có thể thuộc một trong hai phe. Một số truyện gọi đại quỷ là ma vương, nhưng cần phân biệt với ma vương nhân loại hoặc chúa tể bóng tối không thuộc hệ quỷ.",
+    "lien_quan": [
+      "quy",
+      "ta-than",
+      "loi-nguyen",
+      "cua-hang-he-thong"
+    ],
     "tags": [
       "dai_quy",
-      "dia_nguc"
+      "archdemon",
+      "dia_nguc",
+      "quan_doan",
+      "giao_keo"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Demon)",
+      "Wikipedia (Archdemon)",
+      "Dungeons & Dragons",
+      "Diablo"
+    ]
   },
   {
     "id": "cho-dia-nguc",
@@ -3367,7 +3488,10 @@
     "ten": "Phượng Hoàng",
     "ten_khac": [
       "Phoenix",
-      "Fenghuang"
+      "Phượng",
+      "Phụng Hoàng",
+      "Fenghuang",
+      "Hỏa Điểu"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 45,
@@ -3376,37 +3500,72 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Chim lửa bất tử, chết trong lửa rồi tái sinh từ tro. Biểu tượng của tái sinh và hy vọng.",
+    "pham_vi": "Hồ sơ này nói về mô-típ chim thần gắn với lửa, tái sinh hoặc điềm lành, chủ yếu theo hai nhánh thường gặp là Phoenix phương Tây và Phượng Hoàng Đông Á; các khác biệt được nêu rõ ở phần dị bản.",
+    "mo_ta": "Chim thần biểu tượng cho sự tái sinh, bất tử hoặc điềm lành. Ở phương Tây, phượng hoàng chết trong lửa rồi sống lại từ tro; ở Đông Á, phượng hoàng gắn với đức hạnh và vương quyền.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Phượng hoàng là mô-típ chim thần xuất hiện ở nhiều truyền thống, nhưng mang hai hình ảnh phổ biến nhất. Trong truyền thống phương Tây, Phoenix là chim lửa gắn với cái chết và tái sinh theo chu kỳ. Trong truyền thống Đông Á, Phượng Hoàng (Fenghuang) là linh điểu tượng trưng cho điềm lành, hòa hợp và phẩm hạnh.\n\nĐiểm chung của hai nhánh là vị thế vượt khỏi loài chim thường: phượng hoàng không chỉ là sinh vật, mà còn là dấu hiệu của một trật tự lớn hơn. Vì vậy trong tác phẩm giả tưởng, phượng hoàng thường xuất hiện ở những thời điểm chuyển giao như cái chết của một thời đại, sự trở lại của anh hùng, hoặc lễ đăng quang của một quyền lực xứng đáng."
+      },
+      {
+        "tieu_de": "Hình thái & biểu tượng",
+        "noi_dung": "Phoenix phương Tây thường được mô tả có bộ lông đỏ, vàng hoặc cam như lửa, đôi khi phát sáng và để lại tro nóng khi chết. Hình ảnh này nhấn mạnh vòng đời khép kín: cháy rụi, tro tàn, rồi nở ra sự sống mới. Trong một số dị bản, máu hoặc nước mắt của phượng hoàng có khả năng chữa lành.\n\nPhượng Hoàng Đông Á lại là chim linh có vẻ đẹp trang nghiêm, thường kết hợp đặc điểm của nhiều loài chim và gắn với ngũ sắc, ngũ đức. Nó ít được kể như sinh vật săn mồi mà như một dấu hiệu của thời thái bình, xuất hiện khi vua chúa có đức hoặc trời đất hòa thuận. Trong tác phẩm hiện đại, hai hình ảnh này đôi khi bị trộn lại thành một loài chim lửa vừa đẹp vừa bất tử."
+      },
+      {
+        "tieu_de": "Năng lực & vai trò trong truyện",
+        "noi_dung": "Năng lực phổ biến nhất là tái sinh: phượng hoàng vượt qua cái chết bằng cách tái tạo cơ thể từ tro, lửa hoặc năng lượng sống. Các tác phẩm cũng thường gán thêm điều khiển lửa, chữa lành, thanh tẩy hoặc bay qua khoảng cách lớn. Sự bất tử của phượng hoàng hiếm khi đồng nghĩa với bất khả xâm phạm; nó vẫn có thể bị đánh bại, phong ấn hoặc chịu đau đớn khi chu kỳ tái sinh xảy ra.\n\nVề vai trò kể chuyện, phượng hoàng thường đại diện cho hy vọng sau mất mát, sự trung thành, hoặc quyền lực mang tính chính danh. Khi gắn với nhân vật, nó có thể là linh thú, người bảo hộ, hoặc bằng chứng cho phẩm chất của chủ nhân. Khi gắn với thế giới, sự xuất hiện hoặc biến mất của phượng hoàng thường báo hiệu biến động lớn."
+      }
+    ],
     "dac_diem": [
-      "Tái sinh từ tro",
-      "Điều khiển lửa",
-      "Bất tử theo chu kỳ"
+      "Gắn với lửa, ánh sáng hoặc tro tàn",
+      "Tái sinh theo chu kỳ sau khi chết",
+      "Mang ý nghĩa biểu tượng mạnh hơn sinh vật thường",
+      "Có thể chữa lành, thanh tẩy hoặc bảo hộ",
+      "Khó bị tiêu diệt vĩnh viễn",
+      "Thường xuất hiện ở thời điểm chuyển giao lớn"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Phượng hoàng chết và tái sinh từ tro."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Phoenix sống rất lâu, tự thiêu rồi tái sinh từ tro, trở thành biểu tượng kinh điển của sự hồi sinh."
       },
       {
         "tac_pham": "Harry Potter",
-        "chi_tiet": "Fawkes là phượng hoàng của Dumbledore."
+        "chi_tiet": "Fawkes là phượng hoàng trung thành của Dumbledore, có nước mắt chữa lành và khả năng tái sinh trong lửa."
       },
       {
-        "tac_pham": "Văn hóa Á Đông",
-        "chi_tiet": "Phượng hoàng là biểu tượng của hoàng hậu và điềm lành."
+        "tac_pham": "X-Men",
+        "chi_tiet": "Phoenix Force là thực thể biểu trưng cho hủy diệt và tái tạo, mượn hình ảnh phượng hoàng để nói về sức mạnh vượt kiểm soát."
+      },
+      {
+        "tac_pham": "Sơn Hải Kinh",
+        "chi_tiet": "Phượng hoàng xuất hiện như linh điểu điềm lành, gắn với đức hạnh và sự hòa hợp của trời đất."
+      },
+      {
+        "tac_pham": "Final Fantasy",
+        "chi_tiet": "Phoenix thường là triệu hồi thú gắn với lửa và hồi sinh, hỗ trợ đội hình khi trận đấu nguy cấp."
       }
     ],
-    "bien_the": "Phượng hoàng phương Tây gắn với lửa, phương Đông gắn với đức hạnh và vương quyền.",
+    "bien_the": "Phoenix phương Tây nhấn mạnh lửa, cái chết và tái sinh cá nhân. Phượng Hoàng Đông Á nhấn mạnh điềm lành, phẩm hạnh và trật tự chính trị. Fantasy hiện đại thường trộn hai nhánh thành chim lửa bất tử có cả năng lực chữa lành.",
+    "lien_quan": [
+      "rong",
+      "elemental",
+      "bat-tu",
+      "lua"
+    ],
     "tags": [
       "phuong_hoang",
-      "tai_sinh"
+      "phoenix",
+      "tai_sinh",
+      "lua",
+      "linh_thu"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Phoenix)",
+      "Wikipedia (Fenghuang)",
+      "Harry Potter",
+      "Shan Hai Jing"
+    ]
   },
   {
     "id": "griffin",

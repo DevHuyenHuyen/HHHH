@@ -832,8 +832,8 @@
     "ten": "Ngoại Thần",
     "ten_khac": [
       "Outer God",
-      "Azathoth",
-      "Yog-Sothoth"
+      "Ngoại Thần Cổ",
+      "Cosmic Deity"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 18,
@@ -843,38 +843,68 @@
       "fantasy",
       "khoa_huyen"
     ],
-    "mo_ta": "Thực thể đến từ ngoài vũ trụ và quy luật hiện thực, không thể hiểu và không thể chống. Đỉnh cao của cosmic horror.",
+    "pham_vi": "Hồ sơ này nói về các thực thể thần tính vượt ngoài vũ trụ và quy luật có thể hiểu được, theo mô-típ cosmic horror. Không đồng nhất với thần linh trong thần hệ nhân hình hay quái vật chỉ có sức mạnh lớn.",
+    "mo_ta": "Thực thể thần tính đến từ ngoài vũ trụ và ngoài nhận thức con người. Quyền năng của chúng vượt quá mọi thước đo, còn sự hiện diện của chúng có thể phá vỡ lý trí, vật lý và ý nghĩa thông thường.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ngoại thần là đỉnh của mô-típ cosmic horror: không phải kẻ ác có thể thương lượng, cũng không phải vị thần bảo hộ có thể cầu nguyện theo logic con người. Chúng tồn tại ở tầng thực tại khác, nơi thời gian, không gian và nhân quả không vận hành như thế giới quen thuộc.\n\nĐiểm cốt lõi của ngoại thần là sự bất xứng. Con người không thua vì yếu hơn một chút, mà vì cuộc đối đầu không nằm trên cùng một hệ quy chiếu. Trong nhiều tác phẩm, chỉ cần nhìn thấy, nghe tên hoặc hiểu một phần chân tướng của ngoại thần cũng đủ gây mất trí."
+      },
+      {
+        "tieu_de": "Quyền năng & cách hiện diện",
+        "noi_dung": "Ngoại thần hiếm khi xuất hiện như một nhân vật có mục tiêu rõ ràng. Chúng có thể được mô tả như khối ý thức, thực thể hình học, tiếng động ngoài tần số, hoặc một hiện tượng bao trùm cả hành tinh. Quyền năng của chúng thường không được liệt kê như bảng kỹ năng, mà thể hiện qua hệ quả: luật vật lý biến dạng, giấc mơ bị xâm nhập, thành phố sụp đổ, hoặc toàn bộ loài người bị xem như cát bụi.\n\nSự hiện diện của ngoại thần thường gián tiếp. Thay vì tự hành động, chúng để lại dấu vết qua giáo phái, cổ vật, vùng không gian bị ô nhiễm, hoặc những sinh vật hạ cấp làm trung gian. Cách kể này giữ được cảm giác quá lớn để nhìn thẳng, đồng thời tạo không gian cho nhân vật điều tra."
+      },
+      {
+        "tieu_de": "Quan hệ với con người",
+        "noi_dung": "Trong truyện có ngoại thần, con người thường không \"thắng\" theo nghĩa tiêu diệt. Mục tiêu thực tế hơn là trì hoãn nghi lễ, đóng cánh cổng, phong ấn dấu vết, hoặc giữ cho chân tướng không lan rộng. Tri thức là con dao hai lưỡi: càng biết nhiều, càng có cơ hội sống sót, nhưng cũng càng dễ bị kéo vào sự điên loạn.\n\nMô-típ này tạo ra một kiểu kinh dị khác với quái vật thông thường. Nỗi sợ không đến từ cú cắn hay vết cào, mà đến từ việc nhận ra thế giới không được xây cho con người. Ngoại thần vì thế thường đại diện cho giới hạn của hiểu biết và sự mong manh của ý nghĩa."
+      }
+    ],
     "dac_diem": [
-      "Ngoài không gian và thời gian",
-      "Không thể hiểu hoặc chống lại",
-      "Chỉ hiện diện đã đủ hủy diệt"
+      "Tồn tại ngoài quy luật không gian-thời gian quen thuộc",
+      "Không thể hiểu trọn bằng logic con người",
+      "Sự hiện diện gây ô nhiễm thực tại hoặc lý trí",
+      "Ít có động cơ nhân loại như thù hận hay tham vọng",
+      "Thường xuất hiện gián tiếp qua dấu vết, giáo phái hoặc vật thể",
+      "Gần như không thể bị tiêu diệt theo nghĩa thông thường"
     ],
     "vi_du": [
       {
-        "tac_pham": "Lovecraft",
-        "chi_tiet": "Azathoth và Yog-Sothoth là các Outer God."
+        "tac_pham": "Cthulhu Mythos (H. P. Lovecraft)",
+        "chi_tiet": "Azathoth và Yog-Sothoth là các thực thể vượt ngoài trật tự nhân loại, nơi con người chỉ là sinh vật nhỏ bé trước vũ trụ vô cảm."
       },
       {
         "tac_pham": "SCP Foundation",
-        "chi_tiet": "Nhiều thực thể ngoài vũ trụ không thể mô tả."
+        "chi_tiet": "Nhiều dị thường cấp cao được mô tả như thực thể ngoài hiện thực, vượt khả năng ngăn chặn hoặc hiểu biết đầy đủ."
       },
       {
         "tac_pham": "Bloodborne",
-        "chi_tiet": "Các Great Ones đến từ cõi cao hơn."
+        "chi_tiet": "Các Great One đại diện cho tầng tồn tại cao hơn, tác động lên thế giới và ý thức con người bằng sự hiện diện khó lý giải."
+      },
+      {
+        "tac_pham": "The Magnus Archives",
+        "chi_tiet": "Các Thực Thể Kinh Hoàng vận hành như những lực lượng vũ trụ nuôi bằng nỗi sợ, vượt khỏi khuôn khổ thiện ác thông thường."
       }
     ],
-    "bien_the": "Có thể vô tri như thiên nhiên hoặc ác ý một cách khó hiểu.",
+    "bien_the": "Có dị bản coi ngoại thần hoàn toàn vô tri, giống thiên tai vũ trụ; có dị bản cho chúng có ý chí nhưng không thể dịch sang ngôn ngữ con người. Một số tác phẩm biến mô-típ này thành thần mạnh có thể đánh bại, làm giảm tính cosmic horror.",
+    "lien_quan": [
+      "eldritch",
+      "tan-the",
+      "huy-diet",
+      "giac-mo"
+    ],
     "tags": [
       "ngoai_than",
-      "cosmic_horror"
+      "outer_god",
+      "cosmic_horror",
+      "vu_tru",
+      "than_linh"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Cthulhu Mythos deities)",
+      "TV Tropes (Eldritch Abomination)",
+      "The Call of Cthulhu",
+      "Bloodborne"
+    ]
   },
   {
     "id": "than-gia",
@@ -930,7 +960,7 @@
     "ten_khac": [
       "Demigod",
       "Á Thần",
-      "Hercules"
+      "Half-god"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 20,
@@ -939,37 +969,68 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Con của thần và người, mang sức mạnh vượt trội nhưng vẫn chịu giới hạn và định mệnh con người.",
+    "pham_vi": "Hồ sơ này nói về những nhân vật mang dòng máu hoặc bản chất nửa thần nửa phàm, đứng giữa thế giới người và thần linh. Không bao gồm thần hoàn toàn hay người phàm chỉ được ban sức mạnh tạm thời.",
+    "mo_ta": "Bán thần là tồn tại lai giữa thần và người, mang sức mạnh vượt trội nhưng vẫn chịu giới hạn của thân phận phàm trần. Họ thường đóng vai anh hùng, cầu nối hoặc bi kịch giữa hai thế giới.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bán thần là mô-típ phổ biến trong thần thoại và fantasy anh hùng. Họ sinh ra từ ranh giới giữa hai cõi: một bên là quyền năng, tuổi thọ hoặc định mệnh của thần linh; bên còn lại là nỗi đau, cái chết và lựa chọn của con người. Chính sự lai ghép này tạo ra sức hút của mô-típ.\n\nKhác với thần linh hoàn chỉnh, bán thần thường phải chứng minh vị trí của mình. Họ có thể mạnh hơn người thường nhưng chưa chắc được thần giới chấp nhận. Vì vậy nhiều câu chuyện về bán thần xoay quanh huyết thống, thử thách và câu hỏi họ thuộc về đâu."
+      },
+      {
+        "tieu_de": "Nguồn gốc & sức mạnh",
+        "noi_dung": "Nguồn gốc phổ biến nhất là con của một vị thần và một người phàm. Một số tác phẩm mở rộng sang người được thần linh truyền huyết, mang mảnh thần cách, hoặc được sinh ra từ nghi lễ pha trộn sức mạnh thần. Dù cơ chế khác nhau, điểm chung là nhân vật sở hữu năng lực vượt ngưỡng người thường nhưng không đạt tới mức toàn năng.\n\nSức mạnh của bán thần thường phản ánh lĩnh vực của cha mẹ thần: sức mạnh thể chất, điều khiển sấm sét, ảnh hưởng lên biển, hoặc khả năng chữa lành. Tuy nhiên họ cũng có giới hạn rõ ràng: cơ thể có thể bị thương, cảm xúc dễ bị tổn thương, và định mệnh thường gắn với mất mát. Giới hạn này giúp bán thần phù hợp với vai trò nhân vật trung tâm hơn là một vị thần xa vời."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Bán thần thường là anh hùng của hành trình thử thách. Họ đi vào những nơi người thường không đến được, đối đầu quái vật hoặc giải quyết mâu thuẫn giữa thần và người. Vì đứng giữa hai thế giới, họ cũng là nhân vật thích hợp để đặt câu hỏi về công lý của thần linh, giá trị của phàm nhân và ý nghĩa của danh dự.\n\nTrong fantasy hiện đại, bán thần có thể được viết như học viên, chiến binh, hoặc người mang lời nguyền huyết thống. Huyết thống thần thánh vừa là đặc quyền vừa là gánh nặng: nó mang lại sức mạnh, nhưng cũng kéo nhân vật vào xung đột, định kiến và kỳ vọng mà họ không chọn."
+      }
+    ],
     "dac_diem": [
-      "Sức mạnh lai",
-      "Yếu điểm phàm trần",
-      "Thường là anh hùng hoặc cầu nối giữa hai cõi"
+      "Mang huyết thống hoặc bản chất lai thần-người",
+      "Sức mạnh vượt người thường nhưng có giới hạn",
+      "Thường gắn với lời tiên tri hoặc thử thách anh hùng",
+      "Bị kéo giữa thế giới thần linh và thế giới phàm",
+      "Có thể được tôn kính, sợ hãi hoặc ruồng bỏ",
+      "Dễ trở thành nhân vật trung tâm của hành trình trưởng thành"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Hercules là con của Zeus và một người phàm."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Heracles là con của Zeus và Alcmene, nổi tiếng với sức mạnh phi thường và chuỗi kỳ công anh hùng."
       },
       {
-        "tac_pham": "Percy Jackson",
-        "chi_tiet": "Các á thần là con của thần Hy Lạp."
+        "tac_pham": "Percy Jackson & the Olympians",
+        "chi_tiet": "Các á thần là con của thần Olympus và người phàm, phải chiến đấu với quái vật và định mệnh gắn với thế giới thần."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Nhân vật chính mang dòng máu thần."
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Nhiều anh hùng mang dòng dõi thần hoặc được thần bảo trợ, đứng giữa trật tự thần linh và số phận con người."
+      },
+      {
+        "tac_pham": "Fate (series)",
+        "chi_tiet": "Nhiều Anh Linh có nguồn gốc bán thần, kết hợp danh tiếng huyền thoại với phẩm chất con người."
       }
     ],
-    "bien_the": "Có thể được tôn thờ như thần hoặc bị ruồng bỏ vì là nửa phàm.",
+    "bien_the": "Có dị bản bán thần gần như thần hoàn toàn, chỉ thiếu sự bất tử; có dị bản họ mạnh hơn người thường rất ít nhưng mang vận mệnh đặc biệt. Một số tác phẩm hiện đại biến bán thần thành một nhóm xã hội riêng với luật lệ và trường huấn luyện.",
+    "lien_quan": [
+      "ngoai-than",
+      "dinh-menh",
+      "nhan-quyen-nang",
+      "linh-hon"
+    ],
     "tags": [
       "ban_than",
-      "anh_hung"
+      "demigod",
+      "anh_hung",
+      "huyet_thong",
+      "than_thoai"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Demigod)",
+      "Percy Jackson & the Olympians",
+      "Greek mythology",
+      "Fate/stay night"
+    ]
   },
   {
     "id": "bao-ho",
