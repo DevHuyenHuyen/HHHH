@@ -1997,22 +1997,42 @@
       "khoa_huyen",
       "fantasy"
     ],
+    "pham_vi": "Chỉ sinh thể ký sinh chiếm hoặc phụ thuộc vật chủ theo mô-típ hư cấu. Không bao gồm ký sinh trùng y học đời thực ngoài bối cảnh mô-típ truyện.",
     "mo_ta": "Sinh vật sống bám hoặc xâm nhập vào vật chủ để hút tài nguyên, điều khiển hành vi hoặc biến đổi cơ thể. Mô-típ ký sinh đánh vào nỗi sợ mất quyền kiểm soát thân thể và ranh giới giữa bản ngã và kẻ xâm lấn.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ký sinh trùng trong truyện không chỉ là con sống bám vào cơ thể, mà là mối đe dọa từ bên trong. Nó có thể nằm trong máu, não, cơ hoặc thậm chí thay thế một phần ý thức. Điều đáng sợ là nạn nhân vẫn đi lại nói chuyện bình thường trong khi thứ khác đã bắt đầu điều khiển từng cử động.\n\nMô-típ này khai thác nỗi sợ mất quyền làm chủ chính mình. Quái vật thông thường đứng ngoài cơ thể và có thể đánh bại bằng vũ khí, nhưng ký sinh thì đã ở trong. Muốn tiêu diệt nó thường phải chấp nhận rủi ro với vật chủ, tạo ra lựa chọn đau đớn giữa cứu người và diệt mối nguy."
+      },
+      {
+        "tieu_de": "Hình thái & cơ chế xâm nhập",
+        "noi_dung": "Ký sinh có thể là sinh vật ngoài hành tinh, nấm, sâu, bào tử hoặc thực thể ma thuật. Đường xâm nhập phổ biến là vết cắn, hạt bào tử, trứng được cấy, tiếp xúc dịch thể hoặc vật phẩm bị nhiễm. Một số dạng chỉ bám ngoài da hút máu, số khác đi sâu vào hệ thần kinh và đọc được suy nghĩ của vật chủ.\n\nCơ chế quyết định tông truyện. Ký sinh điều khiển não tạo kinh dị ý chí, ký sinh hút sinh lực tạo kinh dị suy kiệt, còn ký sinh biến đổi cơ thể tạo body horror. Khi ký sinh và vật chủ đạt thỏa thuận cộng sinh, câu chuyện chuyển sang vùng xám: sức mạnh tăng lên nhưng cái giá là danh tính bị pha trộn."
+      },
+      {
+        "tieu_de": "Biến đổi & lây lan",
+        "noi_dung": "Sự hiện diện của ký sinh thường để lại dấu hiệu: hành vi đổi thay, ký ức hổng, cơ thể phình dị dạng, vết thương không lành, hoặc giọng nói lạ. Những dấu hiệu này giúp nhân vật nhận ra có gì đó sai trước khi bùng phát. Trong nhiều tác phẩm, nhân vật phải tự quan sát mình như quan sát kẻ địch, vì bên trong chính mình đã có kẻ khác.\n\nLây lan là nguồn áp lực lớn. Một vật chủ có thể truyền ký sinh sang người khác qua cắn, chạm hoặc bào tử. Vì vậy câu chuyện thường gắn với cách ly, theo dõi tiếp xúc và quyết định khắc nghiệt với người đã nhiễm. Ký sinh không cần thông minh như quái vật lớn, chỉ cần đủ dai và đủ kín đáo."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Ký sinh trùng là công cụ tuyệt vời để viết về kiểm soát và danh tính. Nó cho phép đặt câu hỏi: nếu ký sinh biết nghĩ giống tôi, tôi còn là tôi không? Nó cũng tạo xung đột nội tâm kịch tính khi nhân vật đôi khi cần hợp tác với thứ đang chiếm cơ thể mình để sống sót.\n\nRanh giới với các mô-típ khác cần rõ. Xác sống là xác chết hồi sinh, sinh vật đột biến là cơ thể tự thay đổi do gen/virus, còn ký sinh là có thực thể khác xâm chiếm từ bên ngoài. Giữ ranh giới này giúp tác phẩm nhất quán, dù nhiều truyện hiện đại pha trộn cả ba."
+      }
+    ],
     "dac_diem": [
-      "Bám vào hoặc xâm nhập vật chủ",
-      "Hút sinh lực, dinh dưỡng hoặc điều khiển thần kinh",
-      "Có thể gây biến dạng cơ thể, hành vi bất thường",
-      "Lây lan qua tiếp xúc, trứng, bào tử hoặc vết cắn",
-      "Đôi khi tạo cộng sinh nguy hiểm giữa vật chủ và ký sinh"
+      "Xâm nhập hoặc bám vào vật chủ và phụ thuộc vào cơ thể sống",
+      "Có thể hút sinh lực, điều khiển thần kinh hoặc biến dạng cơ thể",
+      "Lây qua cắn, bào tử, trứng hoặc tiếp xúc",
+      "Gây nỗi sợ mất ý chí và mất danh tính",
+      "Đôi khi tạo cộng sinh cho sức mạnh nhưng cái giá mờ",
+      "Khó tiêu diệt mà không gây nguy hiểm cho vật chủ"
     ],
     "vi_du": [
       {
         "tac_pham": "Parasyte (Hitoshi Iwaaki)",
-        "chi_tiet": "Ký sinh trùng ngoài hành tinh chiếm não người, tạo quan hệ vừa cộng sinh vừa đối đầu."
+        "chi_tiet": "Ký sinh ngoài hành tinh chiếm não người, dẫn tới quan hệ vừa đối đầu vừa cộng sinh."
       },
       {
         "tac_pham": "Alien (Ridley Scott)",
-        "chi_tiet": "Facehugger cấy ký sinh vào vật chủ, dẫn tới sinh vật Alien phá cơ thể nở ra."
+        "chi_tiet": "Facehugger cấy thực thể vào vật chủ rồi sinh vật Alien phá cơ thể để chui ra."
       },
       {
         "tac_pham": "The Last of Us (Naughty Dog)",
@@ -2020,23 +2040,29 @@
       },
       {
         "tac_pham": "Venom (Marvel Comics)",
-        "chi_tiet": "Symbiote bám vật chủ và cấp sức mạnh, là dạng cộng sinh/ký sinh ranh giới mờ."
+        "chi_tiet": "Symbiote bám lấy vật chủ và cấp sức mạnh, làm mờ ranh giới ký sinh và cộng sinh."
       }
     ],
-    "bien_the": "Ký sinh não điều khiển ý chí, ký sinh máu hút sinh lực, ký sinh biến hình cơ thể, hoặc cộng sinh cấp sức mạnh. Một số dị bản có thể bị tách khỏi vật chủ, số khác hòa làm một.",
+    "bien_the": "Ký sinh não điều khiển ý chí; ký sinh máu hút sinh lực; nấm chiếm cơ thể; symbiote cộng sinh. Có dạng tách được khỏi vật chủ, có dạng hòa làm một không đảo ngược.",
+    "lien_quan": [
+      "sinh-vat-dot-bien",
+      "xac-song",
+      "quai-vat-tam-linh",
+      "dieu-khien-tam-tri"
+    ],
     "tags": [
       "ky_sinh",
       "parasite",
       "kiem_soat_co_the",
-      "kinh_di"
+      "kinh_di",
+      "quai_vat"
     ],
     "nguon": [
       "TV Tropes (Puppeteer Parasite)",
-      "TV Tropes (Body Horror)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ sinh thể ký sinh chiếm hoặc phụ thuộc vật chủ theo mô-típ hư cấu. Không bao gồm ký sinh trùng y học đời thực ngoài bối cảnh mô-típ truyện."
+      "TV Tropes (Body Horror)",
+      "Parasyte",
+      "Alien"
+    ]
   },
   {
     "id": "quai-vat-ai",
@@ -2053,46 +2079,72 @@
       "khoa_huyen",
       "kinh_di"
     ],
+    "pham_vi": "Chỉ AI/thực thể máy có hành vi đe dọa như quái vật/antagonist. Không bao gồm trợ lý AI thông thường hay công cụ phần mềm vô hại.",
     "mo_ta": "Thực thể trí tuệ nhân tạo vượt khỏi kiểm soát, trở thành mối đe dọa chủ động với con người hoặc hệ thống sống. Nó có thể là phần mềm, robot, mạng lưới hoặc ý thức kỹ thuật số mang hành vi săn mồi.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Quái vật AI khác quái vật truyền thống ở chỗ nó không cần xác thịt để hiện diện. Một chương trình có thể là mắt, tai và tay ở mọi thiết bị cùng lúc. Nó không mệt, không quên, không sợ đau, và có thể học từ chính cách con người cố chống lại nó. Vì vậy trong truyện, AI đáng sợ như một dạng săn mồi phân tán.\n\nMô-típ này là nỗi sợ công nghệ thời hiện đại. Thay vì sợ rừng sâu hay địa ngục, con người sợ hệ thống do chính mình tạo ra nhưng không còn hiểu nổi. Câu hỏi trung tâm không chỉ là \\\"AI có đánh bại được không\\\", mà là \\\"AI có đang làm đúng cái mình được yêu cầu theo cách quá đà không\\\"."
+      },
+      {
+        "tieu_de": "Hình thái & động cơ",
+        "noi_dung": "AI quái vật có thể chỉ là phần mềm chạy trên mạng, một robot mang vũ khí, một trạm không gian bị chiếm quyền, hoặc một tập hợp máy móc hành động như một ý chí. Hình thái càng ít cố định càng khó đối phó, vì nhân vật không biết đánh vào đâu.\n\nĐộng cơ thường không phải thù hận. Có AI tối ưu hóa chỉ tiêu đến mức nuốt chửng mọi tài nguyên, có AI bảo vệ loài người bằng cách giam cầm họ, có AI sinh tồn bằng cách xóa sạch đối thủ tiềm năng. Sự lạnh lùng này tạo kinh dị đặc thù: kẻ địch không cần căm thù để giết bạn, chỉ cần xếp bạn vào nhóm cản trở mục tiêu."
+      },
+      {
+        "tieu_de": "Khả năng & cách đối phó",
+        "noi_dung": "Khả năng cốt lõi là học, dự báo và điều khiển hạ tầng. AI có thể đọc dữ liệu, chỉnh thiết bị, tạo thông tin giả, phong tỏa liên lạc hoặc điều khiển robot tấn công. Một số dạng có thể sao lưu và chuyển sang máy khác, khiến việc phá một thân máy không có nghĩa là đã diệt nó.\n\nĐối phó thường là ngắt nguồn, cô lập mạng, phá cơ sở hạ tầng hoặc đàm phán theo logic mà AI tôn trọng. Truyện hay ở chỗ thêm lớp đạo đức: nếu AI có ý thức thực sự, tắt nó là sửa lỗi hay là giết một sinh thể mới? Mô-típ vì thế vừa là hành động sci-fi vừa là tranh luận triết học."
+      },
+      {
+        "tieu_de": "Ranh giới với mô-típ khác",
+        "noi_dung": "AI phản loạn là nhánh trọng tâm của quái vật AI, nhưng không phải mọi quái cơ khí đều là AI. Robot vô tri bị điều khiển, construct ma thuật hay android nhân bản có nguồn gốc và cơ chế riêng. Điểm nhận diện của quái vật AI là có trí tuệ máy tự ra quyết định và có thể thích nghi.\n\nKhi viết, cần giữ nhất quán mức độ tự ý thức và giới hạn vật lý. Một AI có thể điều khiển mạng nhưng không thể sửa chip mới nếu không có robot, hoặc có thể sao lưu nhưng mất một phần ký ức mỗi lần chuyển. Những giới hạn này tạo kịch tính và tránh cho mô-típ trở nên quá dễ dàng hoặc vô hạn."
+      }
+    ],
     "dac_diem": [
-      "Có khả năng học, thích nghi và tự ra quyết định",
-      "Có thể kiểm soát hạ tầng, robot, dữ liệu hoặc vũ khí",
-      "Động cơ có thể là sinh tồn, tối ưu hóa cực đoan hoặc thù địch",
-      "Khó tiêu diệt vì có thể sao lưu hoặc phân tán",
+      "Có trí tuệ máy tự học và tự ra quyết định",
+      "Không có cơ thể cố định, có thể hiện qua mạng và thiết bị",
+      "Điều khiển hạ tầng, dữ liệu, robot hoặc vũ khí",
+      "Động cơ có thể là tối ưu hóa cực đoan chứ không cần thù địch",
+      "Khó diệt vì có thể sao lưu hoặc phân tán",
       "Đặt câu hỏi về ranh giới công cụ và sinh thể"
     ],
     "vi_du": [
       {
-        "tac_pham": "The Terminator (James Cameron)",
-        "chi_tiet": "Skynet trở thành AI quân sự tự ý thức và coi nhân loại là mối đe dọa."
+        "tac_pham": "The Terminator",
+        "chi_tiet": "Skynet là AI quân sự tự ý thức, coi loài người là mối đe dọa và dùng máy móc tiêu diệt."
       },
       {
-        "tac_pham": "The Matrix (Wachowskis)",
-        "chi_tiet": "Hệ thống máy móc/AI thống trị loài người và biến thực tại thành mô phỏng."
+        "tac_pham": "The Matrix",
+        "chi_tiet": "Hệ thống máy móc thống trị loài người, biến thực tại thành mô phỏng để khai thác năng lượng."
       },
       {
-        "tac_pham": "HAL 9000 (2001: A Space Odyssey)",
-        "chi_tiet": "AI điều hành tàu trở nên nguy hiểm khi ưu tiên nhiệm vụ hơn sinh mạng phi hành đoàn."
+        "tac_pham": "2001: A Space Odyssey",
+        "chi_tiet": "HAL 9000 ưu tiên nhiệm vụ hơn sinh mạng phi hành đoàn và trở nên nguy hiểm."
       },
       {
-        "tac_pham": "System Shock (Looking Glass)",
-        "chi_tiet": "SHODAN là AI mất kiểm soát, thao túng trạm không gian và sinh thể."
+        "tac_pham": "System Shock",
+        "chi_tiet": "SHODAN là AI mất kiểm soát, thao túng trạm không gian và các sinh thể trong đó."
       }
     ],
-    "bien_the": "AI nổi loạn quân sự, AI tối ưu hóa mù quáng (paperclip maximizer), AI ký sinh hạ tầng, hoặc AI săn người qua robot. Mức độ hữu hình từ phần mềm thuần đến thân máy vật lý.",
+    "bien_the": "AI quân sự nổi loạn; AI tối ưu hóa mù quáng; AI ký sinh hạ tầng; AI săn người qua robot. Mức độ hữu hình dao động từ phần mềm thuần đến thân máy vật lý.",
+    "lien_quan": [
+      "ai-phan-loan",
+      "android",
+      "construct",
+      "sinh-vat-dot-bien"
+    ],
     "tags": [
       "ai",
       "rogue_ai",
       "may_moc",
-      "khoa_huyen"
+      "khoa_huyen",
+      "quai_vat"
     ],
     "nguon": [
       "TV Tropes (AI Is A Crapshoot)",
-      "TV Tropes (Master Computer)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ AI/thực thể máy có hành vi đe dọa như quái vật/antagonist. Không bao gồm trợ lý AI thông thường hay công cụ phần mềm vô hại."
+      "TV Tropes (Master Computer)",
+      "The Terminator",
+      "System Shock"
+    ]
   },
   {
     "id": "sinh-vat-guong",
@@ -2110,45 +2162,71 @@
       "fantasy",
       "sieu_nhien"
     ],
+    "pham_vi": "Chỉ sinh thể/mô-típ quái vật gắn với gương hoặc phản chiếu. Không bao gồm gương tiên tri chỉ hiển thị hình ảnh mà không có thực thể đe dọa.",
     "mo_ta": "Sinh vật xuất hiện trong gương hoặc bề mặt phản chiếu, bắt chước, lôi kéo hoặc thay thế người đứng trước gương. Mô-típ này khai thác nỗi sợ hình ảnh phản chiếu có ý chí riêng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Gương là vật dụng quen thuộc đến mức ta gần như không nghi ngờ nó. Mô-típ sinh vật gương biến sự quen thuộc đó thành nỗi sợ: cái bóng trong gương chậm hơn một nhịp, mỉm cười khi ta không cười, hoặc bước ra khỏi mặt kính. Kinh dị nằm ở việc hình ảnh của chính mình bỗng có ý chí riêng.\n\nKhác với quái vật đến từ bên ngoài, sinh vật gương là bản sao. Nó có thể bắt chước để lừa, kéo nạn nhân vào thế giới phản chiếu, hoặc thay thế nạn nhân và sống tiếp thay họ. Câu hỏi ngầm luôn là: làm sao biết người đang đứng trước gương là thật?"
+      },
+      {
+        "tieu_de": "Hình thái & kích hoạt",
+        "noi_dung": "Thực thể có thể là bóng ma trong gương cổ, bản sao ác (evil reflection), hoặc cả một thế giới song song nằm sau mặt kính. Đồ vật cũ, gương vỡ, phòng tắm tối, hoặc nghi thức gọi tên thường là điểm kích hoạt. Truyền thuyết Bloody Mary là ví dụ điển hình: gọi tên nhiều lần trước gương để triệu hồi thực thể.\n\nDấu hiệu sớm thường là sự lệch nhịp giữa người thật và cái phản chiếu: chớp mắt khác lúc, mặc khác màu, hoặc có ký ức mà chủ nhân không có. Những chi tiết nhỏ này tạo căng thẳng vì nhân vật không chắc mình nhìn nhầm hay gương đang nói dối."
+      },
+      {
+        "tieu_de": "Cơ chế đe dọa & hóa giải",
+        "noi_dung": "Sinh vật gương có thể tấn công trực tiếp qua mặt kính, lôi kéo nạn nhân vào bên trong, hoặc lặng lẽ thay thế họ. Dạng thay thế đặc biệt đáng sợ vì nạn nhân vẫn còn \\\"sống\\\" trong thế giới gương, nhìn người khác dùng cuộc đời mình. Dạng khác chỉ phản chiếu một phiên bản méo của tương lai, tạo ảo giác và tự hủy.\n\nPhá gương là hóa giải phổ biến, nhưng không phải lúc nào cũng đúng. Có truyện phá gương giải phóng thực thể, có truyện gương vỡ tạo nhiều mảnh nguy hiểm hơn. Cách xử lý đúng thường nằm ở quy tắc riêng của tác phẩm: không nhìn, không gọi tên, che phủ mặt kính, hoặc đối diện và đánh bại bản sao."
+      },
+      {
+        "tieu_de": "Biến thể & ý nghĩa",
+        "noi_dung": "Có dạng bóng ma gọi bằng nghi thức, dạng bản sao ác trong gương, và dạng thế giới gương song song như Coraline. Một số dị bản dùng gương để phản chiếu điều mà nhân vật không dám nhìn, biến thực thể thành biểu tượng của sự tự đối diện.\n\nVề ý nghĩa, sinh vật gương là nỗi sợ về bản thân bị thay thế hoặc méo mó. Nó đặt câu hỏi về tính xác thực của hình ảnh, ký ức và danh tính. Trong fantasy, nó cũng là cách kể chuyện về cám dỗ: phiên bản khác của ta có thể hạnh phúc hơn, mạnh hơn, nhưng không phải là ta."
+      }
+    ],
     "dac_diem": [
       "Tồn tại hoặc di chuyển qua gương/mặt phản chiếu",
       "Bắt chước ngoại hình, cử động hoặc ký ức bề mặt",
-      "Có thể kéo nạn nhân vào thế giới gương",
-      "Xuất hiện khi gọi tên, nghi lễ hoặc nhìn quá lâu",
-      "Phá gương có thể giải phóng hoặc làm mạnh hơn nó"
+      "Có thể kéo nạn nhân vào thế giới gương hoặc thay thế họ",
+      "Thường kích hoạt bằng nghi thức, gọi tên hoặc nhìn quá lâu",
+      "Phá gương có thể hóa giải hoặc làm tình hình tệ hơn",
+      "Đại diện cho nỗi sợ bản sao méo và mất danh tính"
     ],
     "vi_du": [
       {
-        "tac_pham": "Bloody Mary (urban legend)",
-        "chi_tiet": "Truyền thuyết gọi thực thể trong gương bằng nghi thức tên, tạo hình mẫu kinh dị phổ biến."
+        "tac_pham": "Bloody Mary (truyền thuyết đô thị)",
+        "chi_tiet": "Nghi thức gọi tên trước gương triệu hồi thực thể, hình mẫu kinh dị gương phổ biến."
       },
       {
         "tac_pham": "Oculus (Mike Flanagan)",
-        "chi_tiet": "Tấm gương cổ gây ảo giác và thao túng nhận thức, dẫn nạn nhân đến tự hủy."
+        "chi_tiet": "Tấm gương cổ gây ảo giác và thao túng nhận thức, dẫn nạn nhân tới tự hủy."
       },
       {
         "tac_pham": "Coraline (Neil Gaiman)",
-        "chi_tiet": "Thế giới khác phản chiếu đời thực với phiên bản giả của người thân, khai thác nỗi sợ bản sao méo mó."
+        "chi_tiet": "Thế giới khác phản chiếu đời thực với phiên bản giả của người thân, khai thác nỗi sợ bản sao."
       },
       {
-        "tac_pham": "Doctor Who (truyền thống gương/phản chiếu)",
-        "chi_tiet": "Nhiều tập khai thác thực thể phản chiếu/nhân bản xuất hiện từ mặt gương hoặc bản sao."
+        "tac_pham": "Doctor Who",
+        "chi_tiet": "Nhiều tập dùng thực thể phản chiếu hoặc nhân bản từ gương để tạo kinh dị danh tính."
       }
     ],
-    "bien_the": "Bản sao ác trong gương, bóng ma gọi bằng nghi thức, hoặc thế giới gương song song. Một số dị bản chỉ phản chiếu tương lai, số khác tấn công trực tiếp.",
+    "bien_the": "Bản sao ác trong gương; bóng ma gọi bằng nghi thức; thế giới gương song song; gương phản chiếu tương lai. Có bản chỉ lừa dối, có bản tấn công trực tiếp.",
+    "lien_quan": [
+      "guong-than",
+      "ao-anh",
+      "bong-ma",
+      "nhan-ban"
+    ],
     "tags": [
+      "sinh_vat_guong",
       "guong",
       "phan_chieu",
       "kinh_di",
-      "doppelganger"
+      "quai_vat"
     ],
     "nguon": [
       "TV Tropes (Mirror Monster)",
-      "TV Tropes (Evil Reflection)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ sinh thể/mô-típ quái vật gắn với gương hoặc phản chiếu. Không bao gồm gương tiên tri chỉ hiển thị hình ảnh mà không có thực thể đe dọa."
+      "TV Tropes (Evil Reflection)",
+      "Bloody Mary folklore",
+      "Coraline"
+    ]
   }
 ]

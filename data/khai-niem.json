@@ -82,39 +82,72 @@
       "fantasy",
       "huyen_huyen"
     ],
+    "pham_vi": "Chỉ mô-típ định mệnh/sứ mệnh cá nhân được báo trước hoặc an bài, thường gắn với lời tiên tri và lựa chọn của nhân vật. Không đồng nhất với số phận chung của thế giới hay khái niệm duyên nghiệp nói chung.",
     "mo_ta": "Khác với vận mệnh chung, định mệnh là sứ mệnh hoặc con đường đã an bài cho một cá nhân. Thường gắn với lời tiên tri và xung đột giữa tuân theo hay chống lại nó.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Định mệnh là cách truyện đặt một câu hỏi rất cũ: cuộc đời này đã được viết sẵn hay nhân vật tự viết? Khác với lời tiên tri nói về thế giới nói chung, định mệnh thường khoanh vùng vào một người. Người đó được gọi là người được chọn, kẻ sẽ cứu thế giới, hoặc kẻ sẽ gây ra tai họa.\n\nSức căng của mô-típ nằm ở chỗ vừa hứa hẹn ý nghĩa vừa tước đi tự do. Nếu mọi thứ đã an bài, nỗ lực của nhân vật là thật hay chỉ là diễn lại? Nếu có thể chống lại, lời tiên tri còn đáng tin không? Những câu hỏi này khiến định mệnh là công cụ mạnh cho cả fantasy sử thi lẫn bi kịch cá nhân."
+      },
+      {
+        "tieu_de": "Nguồn gốc & hình thức báo trước",
+        "noi_dung": "Định mệnh thường đến qua lời tiên tri, lời giải thích của thần linh, dấu hiệu huyền thoại, vật phẩm kế thừa hoặc lời kể từ quá khứ. Truyền thông càng trang trọng, tính ràng buộc càng lớn. Một lời sấm từ đền thờ khó phủ nhận hơn cảm giác mơ hồ của một bà già làng.\n\nTuy nhiên, lời báo trước luôn có khoảng trống diễn giải. Tên gọi có thể chỉ đúng một người trong nhiều ứng viên. Một chi tiết nhỏ trong lời tiên tri có thể đảo ngược ý nghĩa. Chính sự mơ hồ này tạo không gian cho nhân vật hiểu sai, cho kẻ khác thao túng, hoặc cho câu chuyện bẻ hướng ở chương cuối."
+      },
+      {
+        "tieu_de": "Chấp nhận hay phản kháng",
+        "noi_dung": "Nhân vật có thể chấp nhận định mệnh như trách nhiệm, cố trốn chạy, hoặc cố định nghĩa lại nó theo ý mình. Mỗi lựa chọn tạo một kiểu truyện khác nhau. Chấp nhận tạo biểu tượng anh hùng; trốn chạy tạo bi kịch và truy đuổi; định nghĩa lại tạo thông điệp rằng định mệnh chỉ là khung, còn nội dung do con người điền vào.\n\nMột dạng đặc biệt là tiên tri tự ứng nghiệm: nhân vật nghe lời tiên tri rồi hành động theo cách khiến nó thành sự thật. Ở dạng này, định mệnh không phải lực lượng siêu nhiên, mà là hệ quả của niềm tin. Đây là cách tinh tế để viết về sức mạnh của kỳ vọng và nỗi sợ."
+      },
+      {
+        "tieu_de": "Biến thể & ý nghĩa",
+        "noi_dung": "Có định mệnh anh hùng cứu thế giới, định mệnh bi kịch dẫn tới tội lỗi, định mệnh bị làm giả để thao túng, và định mệnh được chứng minh là chỉ một cách diễn giải sau cùng. Ranh giới với tiền triว่า cần giữ: tiền tri là năng lực biết trước, định mệnh là con đường được an bài cho một cá nhân.\n\nÝ nghĩa cốt lõi của định mệnh là câu hỏi về tự do và trách nhiệm. Dù nhân vật tuân theo hay chống lại, điều quan trọng là họ phải lựa chọn có ý thức. Một định mệnh hay không phải là cái kết đã khóa sẵn, mà là áp lực buộc nhân vật phải trả lời: mình là ai khi biết trước điều sẽ xảy ra?"
+      }
+    ],
     "dac_diem": [
-      "Gắn với một cá nhân cụ thể",
-      "Thường được báo trước bằng tiên tri",
-      "Tạo xung đột giữa tuân theo và phản kháng"
+      "Gắn với một cá nhân cụ thể而不是 tập thể",
+      "Thường được báo trước bằng tiên tri hoặc dấu hiệu",
+      "Tạo xung đột giữa tuân theo, trốn chạy và định nghĩa lại",
+      "Có thể tự ứng nghiệm qua chính hành động của nhân vật",
+      "Dễ bị thao túng vì lời báo trước luôn có khoảng mơ hồ",
+      "Đặt câu hỏi về tự do ý chí và trách nhiệm cá nhân"
     ],
     "vi_du": [
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Lời tiên tri về người được chọn đánh bại Voldemort."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Lời tiên tri về người được chọn để đánh bại Voldemort đặt định mệnh lên vai Harry."
       },
       {
-        "tac_pham": "The Matrix",
-        "chi_tiet": "Neo bị cho là Đấng Cứu Thế theo định mệnh."
+        "tac_pham": "The Matrix (Wachowskis)",
+        "chi_tiet": "Neo được xem là Đấng Cứu Thế, nhưng câu chuyện liên tục đặt nghi vấn về tính đúng của lời đó."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Anh hùng phải chọn chấp nhận hoặc phá vỡ định mệnh."
+        "tac_pham": "Star Wars",
+        "chi_tiet": "Lời tiên tri về việc cân bằng lực lượng dẫn Luke và sau này là Rey vào vai trò định mệnh."
+      },
+      {
+        "tac_pham": "Macbeth (Shakespeare)",
+        "chi_tiet": "Lời tiên tri của các phù thủy thúc đẩy Macbeth tự biến lời nói thành bi kịch, ví dụ điển hình của tiên tri tự ứng nghiệm."
       }
     ],
-    "bien_the": "Định mệnh có thể là tự ứng nghiệm hoặc chỉ là cách diễn giải của con người.",
+    "bien_the": "Định mệnh anh hùng; định mệnh bi kịch; định mệnh bị làm giả; định mệnh tự ứng nghiệm. Có bản chứng minh định mệnh là thật, có bản chỉ là diễn giải của con người.",
+    "lien_quan": [
+      "tien-tri",
+      "tien-kien",
+      "tu-do-y-chi",
+      "dinh-menh-than"
+    ],
     "tags": [
       "dinh_menh",
       "tien_tri",
-      "nguoi_duoc_chon"
+      "nguoi_duoc_chon",
+      "khai_niem",
+      "tu_do_y_chi"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Destiny)",
+      "TV Tropes (Chosen One)",
+      "Harry Potter",
+      "Macbeth"
+    ]
   },
   {
     "id": "cai-chet",
@@ -132,38 +165,72 @@
       "kinh_di",
       "than_thoai"
     ],
+    "pham_vi": "Chỉ khái niệm kết thúc sự sống, thường được nhân cách hóa thành Tử Thần hoặc người dẫn linh hồn. Không đồng nhất với một cái chết cụ thể trong truyện hay với sự hồi sinh/xác sống.",
     "mo_ta": "Khái niệm kết thúc sự sống, thường được nhân cách hóa thành Tử Thần hoặc người dẫn linh hồn. Trong fantasy, cái chết có thể bị đánh bại, trì hoãn hoặc đánh tráo.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cái chết là khái niệm duy nhất mà mọi nhân vật đều biết nhưng không ai trải nghiệm trọn vẹn để kể lại. Vì vậy truyện thường phải nhân cách hóa nó: Tử Thần với lưỡi hái, thần Thanatos, shinigami, hoặc một người dẫn đường lặng lẽ. Nhân cách hóa giúp cái chết có thể đối thoại, thương lượng, bị lừa hoặc bị đánh bại.\n\nTrong fantasy, cái chết hiếm khi chỉ là dấu chấm hết. Nó là ranh giới có thể bị trì hoãn bằng thuốc trường sinh, bị đánh tráo bằng tế lễ, hoặc bị phá vỡ bằng lời nguyền. Một thế giới có phép thuật hồi sinh sẽ phải trả lời: nếu chết rồi sống lại, điều gì đã thực sự thay đổi?"
+      },
+      {
+        "tieu_de": "Nhân cách hóa & biểu tượng",
+        "noi_dung": "Hình ảnh Tử Thần phương Tây với áo choàng đen và lưỡi hái nhấn mạnh vai trò gặt hái và dẫn linh hồn. Thanatos trong thần thoại Hy Lạp là hiện thân trung lập của cái chết. Shinigami trong văn hóa Nhật vừa dẫn linh hồn vừa mang sắc thái riêng của tôn giáo và truyện tranh hiện đại. Dù khác vỏ bọc, các biến thể đều gán cho cái chết một ý chí hoặc một nghi thức.\n\nBiểu tượng đi kèm rất quan trọng: lưỡi hái, đồng hồ cát, hoa sen, cánh bướm, cửa ngõ, con thuyền qua sông. Mỗi biểu tượng gợi một cách nhìn về cái chết: thu hoạch, thời gian hết, biến đổi, hoặc hành trình. Khi tác phẩm chọn biểu tượng nào, nó đang chọn tông của câu chuyện."
+      },
+      {
+        "tieu_de": "Quy luật & ngoại lệ",
+        "noi_dung": "Quy luật mặc định là cái chết không thể tránh. Nhân vật có thể trì hoãn, lừa dối hoặc tạm rời ranh giới, nhưng cuối cùng vẫn phải trả giá. Những ngoại lệ — hồi sinh, bất tử, đánh tráo số phận — chỉ có sức nặng khi quy luật nền được giữ rõ. Nếu cái chết quá dễ bị bẻ, mất mát trong truyện sẽ mất trọng lượng.\n\nCái chết cũng thường đi kèm nghi thức: rửa thân, đốt, chôn, đọc kinh, hoặc dẫn đường. Việc thực hiện sai nghi thức có thể tạo ra bóng ma, xác sống hoặc lời nguyền. Nhờ vậy, nhân cách hóa cái chết không chỉ là tạo một nhân vật, mà là tạo cả một hệ luật về thế giới bên kia."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Cái chết tạo ranh giới cho mọi lựa chọn. Nó khiến hy sinh có nghĩa, khiến mất mát đau, và khiến việc kéo dài sự sống trở thành cám dỗ đạo đức. Nhân vật có thể sợ nó, tôn trọng nó, thương lượng với nó, hoặc cố vượt qua nó. Mỗi thái độ phản ánh cách tác phẩm nhìn về cuộc sống.\n\nRanh giới với các mô-típ liên quan cần rõ: linh hồn là phần tiếp tục sau chết, luân hồi là vòng tái sinh, xác sống là xác chết hồi sinh mà không có nghi thức trọn vẹn. Cái chết là cổng, không phải căn phòng bên trong. Giữ nó là ranh giới giúp truyện không lẫn giữa \\\"đi qua cổng\\\" và \\\"bị kẹt lại ở cổng\\\"."
+      }
+    ],
     "dac_diem": [
-      "Không thể tránh khỏi (thường)",
-      "Dẫn linh hồn sang thế giới bên kia",
-      "Có thể bị lừa hoặc đánh tráo"
+      "Là ranh giới cuối của sự sống, thường được nhân cách hóa",
+      "Có thể dẫn linh hồn hoặc giữ vai trò trung lập tất yếu",
+      "Gắn với nghi thức và biểu tượng gặt hái, dẫn đường",
+      "Trong fantasy có thể bị trì hoãn, lừa hoặc đánh tráo",
+      "Tạo trọng lượng cho hy sinh và mất mát",
+      "Khác với linh hồn, luân hồi hay xác sống ở chỗ là cổng chứ không phải trạng thái"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Thanatos là hiện thân của cái chết."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Thanatos là hiện thân của cái chết, thường được mô tả trung lập và dẫn linh hồn sang âm phủ."
       },
       {
         "tac_pham": "Văn hóa phương Tây",
-        "chi_tiet": "Grim Reaper dẫn linh hồn bằng lưỡi hái."
+        "chi_tiet": "Grim Reaper với lưỡi hái là hình ảnh tử thần phổ biến trong truyện và điện ảnh."
       },
       {
-        "tac_pham": "Nhật Bản",
-        "chi_tiet": "Shinigami là thần chết dẫn linh hồn."
+        "tac_pham": "Văn hóa Nhật / shinigami",
+        "chi_tiet": "Shinigami vừa là thần chết dẫn linh hồn vừa xuất hiện phổ biến trong manga và anime hiện đại."
+      },
+      {
+        "tac_pham": "Death (Discworld, Terry Pratchett)",
+        "chi_tiet": "Tử Thần được nhân cách hóa thành nhân vật có tính cách, cho thấy cái chết có thể vừa đáng sợ vừa hài hước."
       }
     ],
-    "bien_the": "Từ thế lực trung lập tất yếu đến kẻ thù có thể bị đánh bại.",
+    "bien_the": "Tử thần trung lập dẫn đường; thần chết có ý chí; cái chết bị đánh bại hoặc thương lượng; cái chết như cổng sang thế giới khác. Có bản nhấn mạnh nghi thức, có bản nhấn mạnh tự do lựa chọn.",
+    "lien_quan": [
+      "linh-hon",
+      "luan-hoi",
+      "nghiep",
+      "su-that"
+    ],
     "tags": [
       "cai_chet",
+      "tu_than",
       "nhan_cach_hoa",
+      "khai_niem",
       "linh_hon"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Death)",
+      "TV Tropes (Death Personified)",
+      "Greek mythology (Thanatos)",
+      "Discworld"
+    ]
   },
   {
     "id": "thoi-gian",

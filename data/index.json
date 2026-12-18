@@ -1207,10 +1207,11 @@
       "ky_sinh",
       "parasite",
       "kiem_soat_co_the",
-      "kinh_di"
+      "kinh_di",
+      "quai_vat"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "quai-vat-ai",
@@ -1223,10 +1224,11 @@
       "ai",
       "rogue_ai",
       "may_moc",
-      "khoa_huyen"
+      "khoa_huyen",
+      "quai_vat"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "sinh-vat-guong",
@@ -1236,13 +1238,14 @@
     "so_trong_nhom": 27,
     "ma_ho_so": "№189QV27",
     "tags": [
+      "sinh_vat_guong",
       "guong",
       "phan_chieu",
       "kinh_di",
-      "doppelganger"
+      "quai_vat"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "van-menh",
@@ -1269,10 +1272,12 @@
     "tags": [
       "dinh_menh",
       "tien_tri",
-      "nguoi_duoc_chon"
+      "nguoi_duoc_chon",
+      "khai_niem",
+      "tu_do_y_chi"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "cai-chet",
@@ -1283,11 +1288,13 @@
     "ma_ho_so": "№59KN3",
     "tags": [
       "cai_chet",
+      "tu_than",
       "nhan_cach_hoa",
+      "khai_niem",
       "linh_hon"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "thoi-gian",
