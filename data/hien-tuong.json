@@ -54,7 +54,7 @@
     "ten_khac": [
       "Apocalypse",
       "Doomsday",
-      "Mạt Thế"
+      "Ngày Tận Thế"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 86,
@@ -64,38 +64,76 @@
       "khoa_huyen",
       "kinh_di"
     ],
-    "mo_ta": "Sự kiện hoặc bối cảnh ngày tận cùng của thế giới, thường do chiến tranh, dịch bệnh, thiên tai hoặc thế lực siêu nhiên.",
+    "pham_vi": "Chỉ hiện tượng hoặc sự kiện dẫn đến sụp đổ quy mô thế giới/c nền văn minh, hoặc được nhận thức là thời khắc kết thúc của thế giới. Không dùng cho thảm họa cục bộ nếu không kéo theo đổ vỡ toàn hệ thống.",
+    "mo_ta": "Tận thế là hiện tượng đánh dấu sự sụp đổ của thế giới quen thuộc, có thể đến từ chiến tranh, dịch bệnh, thiên tai, sinh vật siêu nhiên hoặc biến cố vũ trụ. Sau tận thế, luật sống và trật tự xã hội phải được lập lại.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tận thế là mô-típ về điểm gãy của nền văn minh. Nó không chỉ là một thảm họa lớn, mà là biến cố khiến các hệ thống từng duy trì đời sống bình thường ngừng hoạt động: chính quyền, luật pháp, lương thực, y tế, truyền thông và niềm tin chung vào tương lai. Trong nhiều tác phẩm, tận thế là ranh giới giữa \"thế giới cũ\" và \"thế giới sau đó\".\n\nTận thế có thể xảy ra trong một khoảnh khắc hoặc tích lũy dần. Một vụ va chạm thiên thạch, chiến tranh hạt nhân hay lời phán xét thần thoại có thể kết thúc thế giới rất nhanh. Ngược lại, biến đổi khí hậu, dịch bệnh hoặc suy kiệt tài nguyên có thể làm xã hội rã ra từng lớp. Điểm chung là quy mô đủ lớn để con người không thể quay về trạng thái cũ."
+      },
+      {
+        "tieu_de": "Nguyên nhân & diễn biến",
+        "noi_dung": "Nguyên nhân tận thế thường phản ánh nỗi lo của thời đại. Khoa học viễn tưởng hay dùng chiến tranh hạt nhân, AI vượt kiểm soát, thảm họa sinh học hoặc va chạm vũ trụ. Kinh dị và giả tưởng dùng dịch xác sống, quái vật, lời nguyền, thần linh giáng phạt hoặc cổng dị giới mở ra. Mỗi loại nguyên nhân tạo ra một kiểu thế giới hậu tận thế khác nhau.\n\nDiễn biến của tận thế thường gồm ba pha: dấu hiệu ban đầu bị bỏ qua, cú sụp đổ làm đứt gãy hệ thống, và giai đoạn sống sót sau đó. Giai đoạn thứ ba là nơi nhiều câu chuyện thật sự bắt đầu. Khi hàng hóa khan hiếm, thông tin đứt đoạn và bạo lực gia tăng, các nhân vật buộc phải chọn giữa đạo đức cũ và quy tắc mới để tồn tại."
+      },
+      {
+        "tieu_de": "Quy mô & hệ quả",
+        "noi_dung": "Hệ quả lớn nhất của tận thế là mất niềm tin vào sự ổn định. Thứ từng được xem là hiển nhiên — điện, nước, luật, tiền tệ, biên giới — trở nên mong manh. Các cộng đồng nhỏ hình thành để thay thế nhà nước, nhưng cũng kéo theo tranh chấp tài nguyên, thủ lĩnh mới và những chuẩn mực đạo đức khác.\n\nTận thế cũng thay đổi cách kể chuyện về con người. Khi nền văn minh biến mất, câu hỏi không còn là \"ai thành công\" mà là \"ai còn giữ được điều gì\". Vì vậy mô-típ này thường đi cùng chủ đề sinh tồn, ký ức về thế giới cũ, tội lỗi tập thể và hy vọng mong manh về việc dựng lại một trật tự khác."
+      },
+      {
+        "tieu_de": "Cách ứng phó trong tác phẩm",
+        "noi_dung": "Nhân vật trong bối cảnh tận thế thường ứng phó bằng ba hướng: chạy trốn, thích nghi hoặc tái thiết. Chạy trốn là phản ứng tức thời trước hỗn loạn. Thích nghi tạo ra kỹ năng sinh tồn, nhóm liên minh và luật lệ tạm thời. Tái thiết là nỗ lực dài hơi hơn, như xây lại cộng đồng, lưu giữ tri thức hoặc tìm nguyên nhân của thảm họa.\n\nCác tác phẩm cũng dùng \"tận thế\" như một phép thử giá trị. Khi không còn phần thưởng xã hội thông thường, hành động của nhân vật bộc lộ rõ động cơ thật: bảo vệ gia đình, giữ phẩm giá, chiếm đoạt quyền lực, hoặc cứu người lạ. Nhờ vậy, tận thế không chỉ là bối cảnh hủy diệt mà còn là khung để hỏi xã hội đáng sống cần những gì."
+      }
+    ],
     "dac_diem": [
-      "Phá hủy nền văn minh",
-      "Đảo lộn trật tự xã hội",
-      "Mở ra kỷ nguyên sinh tồn"
+      "Sụp đổ hệ thống xã hội và hạ tầng trên quy mô lớn",
+      "Có thể xảy ra đột ngột hoặc tích lũy dần",
+      "Nguyên nhân đến từ thiên tai, con người, công nghệ hoặc siêu nhiên",
+      "Tạo ranh giới giữa thế giới cũ và thế giới sau thảm họa",
+      "Đẩy nhân vật vào trạng thái sinh tồn và lựa chọn đạo đức",
+      "Thường kéo theo tái thiết, hỗn loạn hoặc diệt vong"
     ],
     "vi_du": [
       {
-        "tac_pham": "The Walking Dead",
-        "chi_tiet": "Dịch bệnh xác sống khiến xã hội sụp đổ."
+        "tac_pham": "The Road (Cormac McCarthy)",
+        "chi_tiet": "Thế giới sau thảm họa không rõ nguyên nhân rơi vào tro tàn, nơi cha con phải đi tìm sự sống và giữ lại nhân tính."
       },
       {
         "tac_pham": "Mad Max",
-        "chi_tiet": "Chiến tranh hạt nhân biến thế giới thành hoang mạc."
+        "chi_tiet": "Chiến tranh và suy sụp tài nguyên biến thế giới thành hoang mạc, nơi bạo lực và nhiên liệu quyết định quyền lực."
       },
       {
-        "tac_pham": "Nhiều web novel mạt thế",
-        "chi_tiet": "Hệ thống giáng lâm cùng quái vật và dị năng."
+        "tac_pham": "The Walking Dead",
+        "chi_tiet": "Đại dịch xác sống phá hủy trật tự xã hội, khiến các nhóm người sống phải tự đặt ra luật sinh tồn."
+      },
+      {
+        "tac_pham": "Neon Genesis Evangelion",
+        "chi_tiet": "Các biến cố mang tên Impact đe dọa xóa sổ nhân loại và gắn tận thế với khủng hoảng tồn tại."
+      },
+      {
+        "tac_pham": "Dr. Stone",
+        "chi_tiet": "Một hiện tượng bí ẩn hóa đá toàn nhân loại, tạo ra bối cảnh tái khởi động nền văn minh từ con số không."
       }
     ],
-    "bien_the": "Có thể là tận thế từ từ hoặc xảy ra trong chốc lát.",
+    "bien_the": "Tận thế tức thời đến từ cú sốc đơn lẻ; tận thế chậm là quá trình sụp đổ kéo dài. Có dị bản thiên về sinh tồn vật chất, có dị bản thiên về tôn giáo, sinh thái hoặc công nghệ. Một số tác phẩm dùng tận thế như nền mở đầu, số khác đặt tận thế như đích đến cần ngăn chặn.",
+    "lien_quan": [
+      "dai-hong-thuy",
+      "ragnarok",
+      "dich-benh-toan-cau",
+      "nguoi-chet-troi-day"
+    ],
     "tags": [
+      "tan_the",
+      "apocalypse",
       "mat_the",
+      "sup_do",
       "sinh_ton"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Apocalypse)",
+      "TV Tropes (The End of the World as We Know It)",
+      "The Road",
+      "Mad Max"
+    ]
   },
   {
     "id": "he-thong-giang-lam",

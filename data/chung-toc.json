@@ -203,47 +203,76 @@
       "fantasy",
       "than_thoai"
     ],
-    "mo_ta": "Chủng tộc humanoid tai nhọn, tuổi thọ dài và gắn với rừng, ma thuật hoặc nghệ thuật tinh xảo. Trong fantasy hiện đại, elf thường đại diện cho sự thanh lịch, ký ức dài và cái nhìn vượt khỏi đời người.",
+    "pham_vi": "Bao gồm elf trong fantasy và thần thoại Bắc Âu theo nghĩa mô-típ chủng tộc/tiên tộc. Không bao gồm các linh hồn tự nhiên nhỏ bé kiểu fairy trừ khi tác phẩm gọi chung là elf.",
+    "mo_ta": "Chủng tộc humanoid tai nhọn, tuổi thọ dài và gắn với rừng, ma thuật hoặc nghệ thuật tinh xảo. Trong fantasy, elf thường đại diện cho ký ức dài, sự thanh lịch và cái nhìn vượt khỏi đời người ngắn ngủi.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Elf là một trong những chủng tộc nền của fantasy, thường được miêu tả như những sinh thể giống người nhưng có tuổi thọ dài, giác quan sắc bén và văn hóa gắn với vẻ đẹp, nghi lễ hoặc ma thuật. Trong nhiều thế giới, elf không chỉ là \"người có tai nhọn\" mà là một nhịp sống khác: họ nhìn lịch sử theo thế kỷ, nên quyết định của họ thường chậm, thận trọng và mang dấu ấn của ký ức rất dài.\n\nHình ảnh elf thay đổi mạnh theo truyền thống. Thần thoại Bắc Âu có các álfar gắn với ánh sáng, tự nhiên và sức mạnh khó nắm bắt. Fantasy hiện đại, đặc biệt sau ảnh hưởng của Tolkien, phổ biến hóa hình tượng elf cao quý, yêu rừng và tinh thông cung tên hoặc ma pháp. Cũng có những tác phẩm biến elf thành chủng tộc kiêu ngạo, suy tàn, hoặc xa lạ với con người."
+      },
+      {
+        "tieu_de": "Sinh học & hình thái",
+        "noi_dung": "Đặc điểm nhận diện phổ biến nhất của elf là đôi tai nhọn, thân hình mảnh, cử động nhẹ và khuôn mặt có cảm giác vượt thời gian. Nhiều tác phẩm cho elf thị lực tốt trong đêm, thính giác nhạy, phản xạ nhanh và ít chịu ảnh hưởng của bệnh tật hay lão hóa. Tuổi thọ dài khiến ngoại hình của elf thường không phản ánh đúng số tuổi thật, tạo khoảng cách xã hội với các chủng tộc sống ngắn hơn.\n\nDù được gọi là \"bất tử\" trong vài bối cảnh, elf hiếm khi bất khả xâm phạm. Họ vẫn có thể chết vì vũ khí, bệnh tật, ma thuật hoặc bi kịch cá nhân. Điểm khác biệt nằm ở tốc độ sống: elf trưởng thành chậm, già đi chậm, và mang ký ức qua nhiều thời đại. Chính yếu tố này khiến mất mát của elf thường mang sắc thái lịch sử, không chỉ là mất mát cá nhân."
+      },
+      {
+        "tieu_de": "Văn hóa & xã hội",
+        "noi_dung": "Xã hội elf thường được xây quanh rừng, thành phố cổ, vương quốc ẩn hoặc những vùng đất gắn với phép thuật. Các tác phẩm hay gắn elf với cung tên, kiếm mảnh, nghệ thuật chế tác tinh xảo, âm nhạc và ngôn ngữ riêng. Do sống lâu, elf có xu hướng coi trọng truyền thống, lời thề, và hậu quả dài hạn của hành động.\n\nMối quan hệ giữa elf và các chủng tộc khác thường căng thẳng vì khác nhịp sống. Người lùn có thể thấy elf thiếu thực dụng, con người thấy elf xa cách, còn elf thấy các chủng tộc ngắn tuổi hấp tấp. Tuy vậy, elf cũng thường là người giữ tri thức cổ, người dẫn đường trong rừng, hoặc đồng minh quan trọng khi thế giới đối mặt với mối đe dọa cũ đã quay lại."
+      },
+      {
+        "tieu_de": "Năng lực & giới hạn",
+        "noi_dung": "Năng lực của elf phụ thuộc từng tác phẩm, nhưng thường xoay quanh giác quan nhạy, độ chính xác cao, sự hài hòa với tự nhiên và năng khiếu ma thuật. Elf rừng thường giỏi ẩn mình, săn bắn và di chuyển trong địa hình tự nhiên. High elf thường gắn với tri thức, phép thuật và thủ công tinh vi. Dark elf hoặc drow thường mang sắc thái dưới lòng đất, chính trị khắc nghiệt và ma thuật bóng tối.\n\nGiới hạn của elf cũng là chất liệu kể chuyện quan trọng. Tuổi thọ dài có thể khiến họ chậm thích nghi, gắn với quá khứ hoặc đánh mất cảm giác cấp bách. Số lượng elf thường ít, tỷ lệ sinh thấp, nên chiến tranh kéo dài có thể đe dọa cả chủng tộc. Những giới hạn này giúp elf không trở thành một chủng tộc \"hoàn hảo\" mà là một cộng đồng có sức mạnh và cái giá riêng."
+      }
+    ],
     "dac_diem": [
-      "Tai nhọn, vóc dáng thanh mảnh",
-      "Tuổi thọ dài hoặc gần bất tử",
-      "Giác quan nhạy bén, đặc biệt thị giác và thính giác",
-      "Gắn với cung tên, ma thuật hoặc rừng xanh",
-      "Văn hóa coi trọng nghệ thuật, nghi lễ và ký ức"
+      "Tai nhọn, vóc dáng thanh mảnh, cử động nhẹ",
+      "Tuổi thọ dài, ký ức trải qua nhiều thời đại",
+      "Giác quan nhạy bén và phản xạ tốt",
+      "Gắn với rừng, cung tên, ma thuật hoặc thủ công tinh xảo",
+      "Văn hóa coi trọng nghi lễ, lời thề và truyền thống",
+      "Thường có phân nhánh như elf rừng, high elf, dark elf"
     ],
     "vi_du": [
       {
         "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
-        "chi_tiet": "Các tộc Eldar như Legolas và Galadriel có tuổi thọ dài, ngôn ngữ riêng và liên hệ sâu với lịch sử Trung Địa."
+        "chi_tiet": "Các tộc Eldar như Legolas và Galadriel có tuổi thọ dài, ngôn ngữ riêng và vai trò gắn với lịch sử Trung Địa."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Elf là chủng tộc chơi được với nhiều phân nhánh như high elf, wood elf và drow, mỗi nhánh có văn hóa riêng."
+        "chi_tiet": "Elf là chủng tộc chơi được với nhiều phân nhánh như high elf, wood elf và drow, mỗi nhánh có văn hóa và năng lực khác nhau."
       },
       {
         "tac_pham": "The Witcher (Andrzej Sapkowski)",
         "chi_tiet": "Aen Seidhe và Aen Elle là các tộc elf cổ xưa, đối mặt với suy tàn và xung đột với loài người."
       },
       {
-        "tac_pham": "Norse mythology",
-        "chi_tiet": "Álfar là những thực thể siêu nhiên gắn với ánh sáng, tự nhiên và sức mạnh khó nắm bắt."
+        "tac_pham": "The Elder Scrolls",
+        "chi_tiet": "Các tộc mer như Altmer, Bosmer và Dunmer thể hiện nhiều biến thể văn hóa, tôn giáo và chính trị của mô-típ elf."
+      },
+      {
+        "tac_pham": "Frieren: Beyond Journey's End",
+        "chi_tiet": "Frieren là elf sống gần như bất tử, qua đó làm nổi bật sự khác biệt giữa nhịp thời gian của elf và con người."
       }
     ],
-    "bien_the": "Elf rừng sống gần tự nhiên; high elf gắn với ma thuật và tri thức; dark elf sống dưới lòng đất hoặc mang văn hóa đối lập. Một số tác phẩm biến elf thành tiên cổ xưa, xa lạ và nguy hiểm hơn hình ảnh fantasy phổ thông.",
+    "bien_the": "Elf rừng gắn với tự nhiên và săn bắn; high elf gắn với ma thuật và tri thức; dark elf gắn với địa hạ hoặc xã hội khắc nghiệt. Một số tác phẩm giữ elf cao quý, trong khi các tác phẩm khác viết elf như chủng tộc xa lạ, nguy hiểm hoặc đang suy tàn.",
+    "lien_quan": [
+      "dwarf",
+      "fae",
+      "orc",
+      "dragonkin"
+    ],
     "tags": [
       "elf",
       "tien_toc",
       "fantasy",
+      "chung_toc",
       "tuoi_tho_dai"
     ],
     "nguon": [
       "Wikipedia (Elf)",
       "Tolkien Gateway (Elves)",
-      "D&D Beyond (Elf)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Bao gồm elf trong fantasy và thần thoại Bắc Âu theo nghĩa mô-típ chủng tộc/tiên tộc. Không bao gồm các linh hồn tự nhiên nhỏ bé kiểu fairy trừ khi tác phẩm gọi chung là elf."
+      "D&D Beyond (Elf)",
+      "The Elder Scrolls lore"
+    ]
   },
   {
     "id": "dwarf",

@@ -798,7 +798,8 @@
     "ten": "Hộp Pandora",
     "ten_khac": [
       "Pandora's Box",
-      "Chiếc Hộp Tai Họa"
+      "Chiếc Hộp Pandora",
+      "Hũ Pandora"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 150,
@@ -808,38 +809,72 @@
       "fantasy",
       "kinh_di"
     ],
-    "mo_ta": "Chiếc hộp chứa mọi tai họa và bí mật, khi mở ra sẽ giải phóng điều xấu nhưng cũng có thể còn lại hy vọng.",
+    "pham_vi": "Hồ sơ này nói về mô-típ chiếc hộp/vật chứa phong ấn tai họa được mở ra, bắt nguồn từ Pandora và các biến thể hư cấu cùng cấu trúc. Không phải mọi vật phong ấn nói chung; trọng tâm là hành vi mở và hậu quả lan tràn.",
+    "mo_ta": "Hộp Pandora là vật phẩm phong ấn tai họa: một lần mở ra có thể giải phóng điều ác, hỗn loạn hoặc bí mật không thể thu hồi. Điểm còn lại sau cùng thường là hy vọng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hộp Pandora là mô-típ vật phẩm mang tính cảnh báo. Giá trị của nó không nằm ở hình dạng chiếc hộp, mà ở cấu trúc câu chuyện: có một thứ bị nhốt lại, có một lệnh cấm hoặc rủi ro rõ ràng, và có khoảnh khắc tò mò hay tuyệt vọng khiến phong ấn bị phá. Sau khoảnh khắc đó, thế giới thay đổi theo hướng không thể quay lại như cũ.\n\nTrong thần thoại Hy Lạp, Pandora mở chiếc bình/hộp và giải phóng các tai họa vào thế giới, còn lại hy vọng. Từ câu chuyện này, \"hộp Pandora\" trở thành ẩn dụ văn hóa cho hành động mở ra một chuỗi hậu quả vượt tầm kiểm soát. Trong fantasy và kinh dị, mô-típ được hiện thực hóa thành vật phẩm thật: rương nguyền, hộp phong ấn quỷ, cổ vật chứa bệnh dịch hoặc thiết bị giam giữ tri thức cấm."
+      },
+      {
+        "tieu_de": "Nguồn gốc & hình thức",
+        "noi_dung": "Về hình thức, vật phẩm có thể là hộp, hũ, rương, phong thư, quan tài nhỏ hoặc bất kỳ vật chứa nào mang ý nghĩa phong ấn. Nó thường đi kèm dấu hiệu nhận biết: khóa lạ, chữ cổ, lớp niêm phong, lời cảnh báo, hoặc vị trí bị chôn giấu có chủ đích. Những chi tiết này báo cho người đọc biết vật phẩm không phải đồ vật vô hại.\n\nNguồn gốc của hộp Pandora trong truyện thường gắn với thần linh, pháp sư, nền văn minh thất lạc hoặc một tổ chức muốn cô lập mối nguy. Có loại được tạo ra để trừng phạt, có loại để bảo vệ thế giới khỏi thứ bên trong, có loại là bẫy thử lòng người. Dù mục đích khác nhau, vật phẩm luôn mang hai lớp ý nghĩa: phong ấn và cám dỗ."
+      },
+      {
+        "tieu_de": "Công dụng & điều kiện",
+        "noi_dung": "Công dụng bề ngoài của hộp Pandora là giam giữ. Nó có thể chứa tai họa, quỷ dữ, bệnh tật, ký ức, chiến tranh, hoặc tri thức quá nguy hiểm. Nhưng công dụng thực sự trong cốt truyện là tạo ra quyết định mở hay không mở. Nhân vật có thể bị thúc đẩy bởi tò mò, tham vọng, lòng tốt đặt sai chỗ, hoặc niềm tin rằng họ có thể kiểm soát thứ bên trong.\n\nĐiều kiện kích hoạt thường rất đơn giản: mở nắp, bẻ khóa, đọc câu chú, làm vỡ phong ấn. Sự đơn giản này tạo tương phản với hậu quả khổng lồ. Một số dị bản thêm điều kiện phức tạp hơn như cần máu, đúng thời điểm, hoặc đúng người mở, nhưng điểm cốt lõi vẫn là một hành vi nhỏ giải phóng một hậu quả lớn."
+      },
+      {
+        "tieu_de": "Cái giá & ý nghĩa",
+        "noi_dung": "Cái giá của việc mở hộp Pandora là sự mất kiểm soát. Tai họa một khi thoát ra thường lan nhanh, khó thu hồi và buộc cả cộng đồng chịu hậu quả. Người mở hộp có thể không ác, nhưng vẫn phải đối mặt với trách nhiệm. Mô-típ này vì thế thường dùng để nói về giới hạn của tò mò và ảo tưởng kiểm soát.\n\nYếu tố \"hy vọng\" ở đáy hộp làm câu chuyện không trượt hẳn vào tuyệt vọng. Hy vọng có thể là khả năng chữa lành, cơ hội sửa sai, hoặc sức chịu đựng của con người sau thảm họa. Vì vậy hộp Pandora không chỉ biểu tượng cho tai ương, mà còn cho nghịch lý: thứ nguy hiểm nhất cũng có thể đi kèm lý do để tiếp tục."
+      }
+    ],
     "dac_diem": [
-      "Chứa tai họa hoặc bí mật",
-      "Mở ra là không thể thu hồi",
-      "Thường còn lại hy vọng"
+      "Là vật chứa phong ấn tai họa, bí mật hoặc thực thể nguy hiểm",
+      "Hành vi mở ra tạo bước ngoặt không thể đảo ngược",
+      "Hậu quả thường lan vượt khỏi người mở hộp",
+      "Gắn với tò mò, cấm kỵ và trách nhiệm",
+      "Thường còn lại một yếu tố cứu chuộc như hy vọng",
+      "Có thể là vật thật hoặc ẩn dụ trong truyện"
     ],
     "vi_du": [
       {
         "tac_pham": "Thần thoại Hy Lạp",
-        "chi_tiet": "Pandora mở hộp giải phóng mọi tai họa."
+        "chi_tiet": "Pandora mở chiếc bình/hộp và để các tai họa tràn vào thế giới, còn hy vọng ở lại bên trong."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Chiếc hộp phong ấn thế lực tối thượng."
+        "tac_pham": "Hellraiser",
+        "chi_tiet": "Hộp Lemarchand hoạt động như vật mở cổng sang trải nghiệm vượt giới hạn con người, kéo theo hậu quả kinh hoàng cho người giải nó."
       },
       {
-        "tac_pham": "Kinh dị",
-        "chi_tiet": "Mở hộp là mở đường cho quỷ dữ."
+        "tac_pham": "The Mummy (1999)",
+        "chi_tiet": "Việc mở rương chôn và sách chết đánh thức thế lực bị phong ấn, tạo ra chuỗi tai họa lan ra ngoài khu mộ."
+      },
+      {
+        "tac_pham": "God of War III",
+        "chi_tiet": "Pandora's Box là vật chứa sức mạnh gắn với diệt thần, đồng thời mang hệ quả vượt ngoài dự tính của người sử dụng."
       }
     ],
-    "bien_the": "Có thể là ẩn dụ cho tri thức nguy hiểm hoặc vật phẩm ma thuật thật.",
+    "bien_the": "Có dị bản hộp chứa quỷ, bệnh dịch, ký ức hoặc vũ khí; có dị bản \"hy vọng\" là cứu rỗi thật sự, cũng có dị bản hy vọng chỉ là thứ kéo dài đau khổ. Trong khoa học viễn tưởng, mô-típ này thường xuất hiện dưới dạng công nghệ cấm hoặc dữ liệu bị niêm phong.",
+    "lien_quan": [
+      "phong-an",
+      "loi-nguyen",
+      "than-sup-do",
+      "hy-vong"
+    ],
     "tags": [
-      "hop",
+      "hop_pandora",
+      "vat_pham",
+      "phong_an",
       "tai_hoa",
       "hy_vong"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Pandora's box)",
+      "TV Tropes (Pandora's Box)",
+      "Theogony (Hesiod)",
+      "God of War III"
+    ]
   },
   {
     "id": "vat-pham-he-thong",

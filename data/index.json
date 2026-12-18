@@ -641,10 +641,11 @@
       "elf",
       "tien_toc",
       "fantasy",
+      "chung_toc",
       "tuoi_tho_dai"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "dwarf",
@@ -1609,11 +1610,14 @@
     "so_trong_nhom": 2,
     "ma_ho_so": "№86HT2",
     "tags": [
+      "tan_the",
+      "apocalypse",
       "mat_the",
+      "sup_do",
       "sinh_ton"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "he-thong-giang-lam",
@@ -1971,10 +1975,13 @@
     "ma_ho_so": "№107HE1",
     "tags": [
       "ma_thuat",
-      "phep_thuat"
+      "magic",
+      "phep_thuat",
+      "he_thong",
+      "fantasy"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "mana",
@@ -2153,10 +2160,13 @@
     "ma_ho_so": "№120NL7",
     "tags": [
       "bat_tu",
-      "tai_sinh"
+      "immortality",
+      "truong_sinh",
+      "tai_sinh",
+      "nang_luc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "bien-hinh",
@@ -2887,12 +2897,14 @@
     "so_trong_nhom": 18,
     "ma_ho_so": "№150VP18",
     "tags": [
-      "hop",
+      "hop_pandora",
+      "vat_pham",
+      "phong_an",
       "tai_hoa",
       "hy_vong"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "vat-pham-he-thong",

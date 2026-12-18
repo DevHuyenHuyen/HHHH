@@ -293,7 +293,8 @@
     "ten": "Bất Tử",
     "ten_khac": [
       "Immortality",
-      "Tái Sinh"
+      "Trường Sinh",
+      "Vĩnh Sinh"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 120,
@@ -303,38 +304,72 @@
       "kinh_di",
       "khoa_huyen"
     ],
-    "mo_ta": "Năng lực không chết hoặc tái sinh sau khi chết. Thường đi kèm cái giá về tinh thần hoặc nhân tính.",
+    "pham_vi": "Chỉ năng lực hoặc trạng thái không chết theo nghĩa vượt qua giới hạn sống-chết thông thường. Không bao gồm việc chỉ sống lâu hơn bình thường nếu vẫn chết già như người thường ở quy mô khác.",
+    "mo_ta": "Bất tử là năng lực hoặc trạng thái vượt khỏi cái chết thông thường, có thể bằng không già, tái sinh, hoặc không thể bị hủy diệt. Sức hấp dẫn của mô-típ này nằm ở cái giá phải trả.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bất tử là mô-típ vừa được khao khát vừa bị nghi ngờ. Ở bề mặt, nó hứa hẹn thoát khỏi bệnh tật, lão hóa và cái chết. Nhưng trong kể chuyện, bất tử hiếm khi là phần thưởng trọn vẹn. Sống mãi đồng nghĩa với chứng kiến người khác ra đi, bị mắc kẹt trong ký ức, hoặc mang một cơ thể không còn hoàn toàn là người.\n\nCó nhiều kiểu bất tử. Một nhân vật có thể không bao giờ già, có thể hồi phục sau vết thương chí mạng, hoặc có thể chết rồi sống lại. Mỗi kiểu tạo ra câu hỏi khác nhau: họ sợ điều gì, họ có thể bị đánh bại không, và sống lâu như vậy biến họ thành ai."
+      },
+      {
+        "tieu_de": "Cơ chế & biểu hiện",
+        "noi_dung": "Cơ chế bất tử thường được giải thích bằng ma thuật, thần lực, công nghệ, lời nguyền, hoặc quy luật sinh học đặc biệt. Có nhân vật bất tử vì cơ thể tự tái tạo. Có nhân vật chỉ bất tử khi một vật giữ linh hồn còn tồn tại. Có nhân vật không thể chết nhưng vẫn cảm nhận đau đớn, đói, cô lập và tổn thương tinh thần.\n\nBiểu hiện rõ nhất của bất tử là sự lệch pha với thời gian. Nhân vật có thể vượt qua chiến tranh, dịch bệnh, thời đại và các triều đại. Nhưng sự bất biến của cơ thể không đồng nghĩa với sự bất biến của tâm trí. Ký ức quá dài, mất mát lặp lại và cảm giác không còn điểm kết có thể bào mòn nhân tính."
+      },
+      {
+        "tieu_de": "Cấp độ & điều kiện",
+        "noi_dung": "Không phải bất tử nào cũng giống nhau. Bất tử sinh học chỉ là không già hoặc già rất chậm. Bất tử tái sinh cho phép chết rồi sống lại. Bất tử hoàn toàn khiến nhân vật gần như không thể bị hủy diệt. Ngoài ra còn có bất tử có điều kiện: chỉ chết khi bị chặt đầu, chỉ chết khi vật phong ấn bị phá, hoặc chỉ chết dưới một loại vũ khí nhất định.\n\nCác điều kiện này rất quan trọng vì chúng giữ cho câu chuyện còn rủi ro. Một nhân vật bất tử nhưng có điểm yếu sẽ tạo được căng thẳng chiến đấu. Một nhân vật bất tử tuyệt đối thì xung đột thường chuyển sang tinh thần, đạo đức hoặc giam giữ. Vì vậy, mức độ bất tử quyết định loại câu chuyện có thể kể."
+      },
+      {
+        "tieu_de": "Cái giá & giới hạn",
+        "noi_dung": "Cái giá của bất tử thường là sự cô đơn. Người bất tử nhìn bạn bè, gia đình và nền văn minh mình từng biết biến mất. Họ có thể trở nên thờ ơ, hoài nghi hoặc mất động lực sống. Trong một số tác phẩm, bất tử còn đi kèm đói khát bất tận, lời nguyền, sự săn đuổi, hoặc mất dần cảm xúc người.\n\nGiới hạn của bất tử cũng là cách thế giới tự bảo vệ khỏi nó. Có thể có phong ấn, vũ khí chuyên biệt, điều kiện phá hủy linh hồn, hoặc cái giá phải trả mỗi lần hồi sinh. Khi cái giá đủ lớn, bất tử không còn là ước mơ đơn giản mà trở thành câu hỏi: sống mãi có đáng không, và điều gì khiến một đời sống có ý nghĩa khi nó không kết thúc."
+      }
+    ],
     "dac_diem": [
-      "Không chết hoặc tái sinh",
-      "Hồi phục sau tổn thương",
-      "Có thể có điểm yếu đặc biệt"
+      "Vượt qua cái chết hoặc lão hóa thông thường",
+      "Có nhiều dạng: không già, tái sinh, bất khả hủy",
+      "Thường đi kèm điểm yếu, điều kiện hoặc vật ràng buộc",
+      "Tạo lệch pha giữa nhân vật và thời gian xã hội",
+      "Hay kéo theo cô đơn, mất mát lặp lại hoặc tha hóa",
+      "Có thể là phước lành, lời nguyền hoặc thí nghiệm"
     ],
     "vi_du": [
       {
         "tac_pham": "Highlander",
-        "chi_tiet": "Người bất tử chỉ chết khi bị chặt đầu."
+        "chi_tiet": "Các Immortal sống qua nhiều thế kỷ và chỉ có thể bị giết khi bị chặt đầu, biến sự bất tử thành cuộc săn đuổi dài hạn."
       },
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Trường sinh linh giá giúp tránh chết."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Trường Sinh Linh Giá được dùng để kéo dài sự sống bằng ma thuật, nhưng cái giá là lệ thuộc vào vật chứa và đánh đổi nhân tính."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Bất tử là lời nguyền hơn là món quà."
+        "tac_pham": "Frieren: Beyond Journey's End",
+        "chi_tiet": "Tuổi thọ gần như bất tận của Frieren khiến cô nhìn thời gian khác con người và phải học cách hiểu giá trị của những năm tháng ngắn ngủi."
+      },
+      {
+        "tac_pham": "Ajin",
+        "chi_tiet": "Ajin có thể hồi sinh sau cái chết, khiến cơ thể bất tử trở thành đối tượng sợ hãi, thí nghiệm và truy lùng."
       }
     ],
-    "bien_the": "Có thể là bất tử thực sự, tái sinh liên tục hoặc chỉ chậm lão hóa.",
+    "bien_the": "Bất tử không già là sống mãi nhưng vẫn có thể chết do bạo lực. Bất tử tái sinh là chết rồi hồi sinh. Bất tử tuyệt đối gần như không thể bị tiêu diệt. Bất tử có điều kiện gắn với vật chứa, nghi lễ, điểm yếu hoặc quy luật riêng của thế giới.",
+    "lien_quan": [
+      "luan-hoi",
+      "linh-hon",
+      "phuong-hoang",
+      "hop-pandora"
+    ],
     "tags": [
       "bat_tu",
-      "tai_sinh"
+      "immortality",
+      "truong_sinh",
+      "tai_sinh",
+      "nang_luc"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Immortality in fiction)",
+      "TV Tropes (Immortality)",
+      "Highlander",
+      "Ajin"
+    ]
   },
   {
     "id": "bien-hinh",
