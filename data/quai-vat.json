@@ -315,40 +315,72 @@
       "mat_the",
       "kinh_di"
     ],
-    "mo_ta": "Xác chết hồi sinh, di chuyển chậm hoặc nhanh, lây nhiễm qua vết cắn. Biểu tượng đại dịch và sụp đổ xã hội.",
+    "pham_vi": "Chỉ mô-típ xác chết bị tái hoạt động hoặc cơ thể người bị biến đổi thành kẻ tấn công theo bản năng bầy đàn trong bối cảnh kinh dị/mạt thế. Không đồng nhất với ma cà rồng hay người chết sống có ý thức hoàn chỉnh.",
+    "mo_ta": "Xác sống là cơ thể chết hoặc bị nhiễm bệnh mất nhân tính, di chuyển và tấn công người sống. Chúng là biểu tượng của đại dịch, bầy đàn và sự sụp đổ của trật tự xã hội.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Xác sống là hình ảnh kinh dị của sự sống bị rút hết ý nghĩa. Chúng có thể mang hình hài người quen, nhưng không còn tư duy, đạo đức hay ký ức theo nghĩa con người. Điều còn lại là bản năng di chuyển, săn mồi hoặc lây nhiễm. Vì vậy xác sống đáng sợ không chỉ vì nguy hiểm, mà vì chúng là phiên bản rỗng của chính con người.\n\nTrong mạt thế, xác sống còn là công cụ kể chuyện về xã hội. Khi số lượng tăng lên, mọi hệ thống dựa trên niềm tin và hạ tầng bắt đầu gãy. Xác sống không cần thông minh; chỉ cần đủ đông, đủ dai và luôn xuất hiện đúng lúc con người yếu nhất."
+      },
+      {
+        "tieu_de": "Đặc điểm & hành vi",
+        "noi_dung": "Xác sống thường có ngoại hình phân hủy, vết thương hở, ánh mắt trống hoặc cử động bất thường. Có loại chậm rãi lê bước, tạo cảm giác áp lực mòn mỏi; có loại chạy nhanh, tạo hoảng loạn tức thì. Điểm chung là khả năng chịu đau kém hoặc không có, khiến chúng tiếp tục tấn công dù bị thương nặng.\n\nHành vi đặc trưng là bầy đàn. Một xác sống có thể bị né, nhưng hàng chục xác sống biến không gian thành mê cung nguy hiểm. Nhiều tác phẩm đặt quy tắc tiêu diệt rõ ràng như phá hủy não, cắt đầu hoặc đốt cháy. Quy tắc này giúp người sống có chiến lược thay vì chỉ hoảng sợ."
+      },
+      {
+        "tieu_de": "Lây nhiễm & nguồn gốc",
+        "noi_dung": "Nguồn gốc xác sống rất đa dạng. Virus và ký sinh trùng tạo cảm giác khoa học giả định, phù hợp với bối cảnh đại dịch. Nguyền rủa, ma thuật hoặc nghi lễ tạo cảm giác siêu nhiên. Dù nguồn nào, cơ chế lây nhiễm thường là vết cắn, máu, bào tử hoặc tiếp xúc dịch thể. Chính cơ chế này khiến mỗi vết thương nhỏ cũng có thể là án tử.\n\nMột số dị bản phân biệt \"undead\" (xác chết thực sự sống lại) và \"infected\" (người còn sống nhưng bị bệnh điều khiển). Sự phân biệt này ảnh hưởng cách xử lý: undead thuần túy có thể không cần ăn hay thở, còn infected có thể chết đói, suy kiệt hoặc bị chữa. Khi viết hoặc dùng mô-típ, ranh giới này nên được giữ nhất quán."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Xác sống tạo ra áp lực nền liên tục. Chúng không ngủ, không thương lượng và không mệt như con người. Nhờ đó, nhân vật luôn trong trạng thái thiếu an toàn, buộc phải cân nhắc tiếng ồn, ánh sáng, đường đi và tài nguyên. Bối cảnh nào từng bình thường — siêu thị, trường học, ga tàu — cũng có thể thành bẫy.\n\nMô-típ này cũng dùng để soi xã hội. Khi luật pháp biến mất, nhóm người sống phải quyết định họ là cộng đồng hay chỉ là đám sống sót. Xác sống là mối nguy rõ ràng; con người là mối nguy phức tạp hơn. Sức bền của mô-típ đến từ sự kết hợp giữa kinh dị thể xác và kịch tính đạo đức."
+      }
+    ],
     "dac_diem": [
-      "Không đau hoặc bất tử",
-      "Lây nhiễm qua cắn",
-      "Bầy đàn đông đảo",
-      "Chỉ chết khi phá hủy não"
+      "Mất nhân tính, hành động theo bản năng hoặc nhiễm bệnh",
+      "Thường lây lan qua cắn, máu hoặc tác nhân sinh học/siêu nhiên",
+      "Nguy hiểm vì số lượng, sức bền và áp lực liên tục",
+      "Có quy tắc tiêu diệt riêng tùy tác phẩm",
+      "Biến không gian đời thường thành địa hình sinh tồn",
+      "Gắn mạnh với bối cảnh mạt thế và đại dịch"
     ],
     "vi_du": [
       {
-        "tac_pham": "Night of the Living Dead",
-        "chi_tiet": "Khởi đầu hình mẫu zombie hiện đại."
+        "tac_pham": "Night of the Living Dead (1968)",
+        "chi_tiet": "Đặt nền cho zombie hiện đại: người chết trỗi dậy bao vây người sống và bẻ gãy trật tự quen thuộc."
       },
       {
         "tac_pham": "The Walking Dead",
-        "chi_tiet": "Xác sống là bối cảnh sụp đổ xã hội."
+        "chi_tiet": "Xác sống tạo nền nguy hiểm thường trực, trong khi xung đột chính nằm ở cách các nhóm người sống đối xử với nhau."
       },
       {
         "tac_pham": "Resident Evil",
-        "chi_tiet": "Virus biến người thành xác sống đột biến."
+        "chi_tiet": "Virus T và các biến thể tạo ra xác sống cùng nhiều dị thể, kết hợp kinh dị sinh học với hành động."
+      },
+      {
+        "tac_pham": "Train to Busan (2016)",
+        "chi_tiet": "Zombie tốc độ cao gây hỗn loạn tức thì trong không gian kín, nhấn mạnh nguy cơ bùng nổ nhanh."
       }
     ],
-    "bien_the": "Từ chậm chạp vô tri đến nhanh nhẹn và có tổ chức.",
+    "bien_the": "Zombie chậm cổ điển; infected chạy nhanh; xác sống đột biến có năng lực đặc biệt; xác sống do phép thuật/necromancy. Ranh giới undead-infected thay đổi theo tác phẩm.",
+    "lien_quan": [
+      "nguoi-chet-troi-day",
+      "dich-benh-toan-cau",
+      "ky-sinh-trung",
+      "tan-the"
+    ],
     "tags": [
+      "xac_song",
       "zombie",
+      "undead",
       "mat_the",
-      "dich_benh"
+      "kinh_di"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Zombie)",
+      "TV Tropes (Our Zombies Are Different)",
+      "Night of the Living Dead",
+      "Resident Evil"
+    ]
   },
   {
     "id": "bong-ma",
@@ -356,7 +388,8 @@
     "ten_khac": [
       "Ghost",
       "Specter",
-      "Hồn Ma"
+      "Hồn Ma",
+      "U Hồn"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 34,
@@ -366,39 +399,72 @@
       "sieu_nhien",
       "fantasy"
     ],
-    "mo_ta": "Linh hồn người chết còn lưu luyến, thường gắn với nơi chết hoặc oan khuất. Có thể vô hại hoặc cực kỳ nguy hiểm.",
+    "pham_vi": "Hồ sơ này nói về bóng ma như dấu vết linh hồn/ý thức của người chết còn lưu lại và tác động lên thế giới sống. Không bao gồm xác sống có thân xác, cũng không bao gồm linh hồn chỉ xuất hiện như khái niệm trừu tượng không có hành vi ám ảnh.",
+    "mo_ta": "Bóng ma là tàn ảnh của người chết còn vương vấn, thường gắn với nơi chết, vật sở hữu hoặc nỗi oan chưa giải. Nó có thể chỉ là hiện tượng ám ảnh hoặc trở thành mối nguy chủ động.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bóng ma là một trong những hình tượng kinh dị bền nhất vì nó đặt nỗi sợ ngay trong không gian quen thuộc. Không cần quái vật xa lạ từ nơi khác đến, bóng ma biến chính căn nhà, hành lang, ngôi mộ hay con đường cũ thành nơi có thứ gì đó chưa chịu rời đi. Thứ còn lại có thể là ký ức, oán hận, tình thương, hoặc một mảnh ý thức chưa buông bỏ.\n\nTrong nhiều truyền thống, bóng ma không chỉ để hù dọa. Nó là cách kể chuyện về cái chết chưa trọn vẹn: người chết oan, lời hứa chưa giữ, bí mật bị chôn giấu. Vì vậy bóng ma thường vừa là mối đe dọa vừa là dấu vết của một câu chuyện chưa được khép lại."
+      },
+      {
+        "tieu_de": "Hình thái & dấu hiệu",
+        "noi_dung": "Bóng ma thường được mô tả như bóng người mờ, thân thể trong suốt, tiếng bước chân không có người, hơi lạnh đột ngột, mùi quen thuộc hoặc đồ vật tự di chuyển. Có tác phẩm cho bóng ma giữ hình dạng như lúc sống, có tác phẩm chỉ cho thấy bóng đen, tiếng gọi hay ảo ảnh lặp lại. Mức độ hiện hình phụ thuộc vào quy luật thế giới và cường độ vương vấn.\n\nNơi bóng ma xuất hiện thường có ý nghĩa. Một căn phòng bị ám vì cái chết xảy ra ở đó; một món đồ giữ ma vì nó gắn với ký ức mạnh; một con người bị theo vì lời nguyền hoặc nợ chưa trả. Những chi tiết này giúp bóng ma không phải hiện tượng ngẫu nhiên mà là hậu quả của một mối liên kết cụ thể."
+      },
+      {
+        "tieu_de": "Tương tác & nguy hiểm",
+        "noi_dung": "Không phải bóng ma nào cũng tấn công trực tiếp. Có loại chỉ lặp lại hành động cũ như một ký ức bị kẹt, có loại cố cảnh báo người sống, có loại thao túng môi trường để gây sợ hãi. Nhưng cũng có bóng ma hấp thụ sinh lực, nhập thân, đẩy người vào ảo giác hoặc khiến nạn nhân tự gây tai nạn. Mức nguy hiểm vì thế nằm trong ý chí và quy tắc ràng buộc của nó.\n\nBóng ma thường khó đối phó bằng vũ lực thường. Đạn và dao có thể vô nghĩa nếu nó không có thân xác. Thay vào đó, nhân vật phải tìm nguồn gốc: tên thật, hài cốt, món đồ liên kết, mối oan, hoặc nghi lễ tiễn đưa. Cách giải quyết này biến truyện bóng ma thành truyện điều tra, nơi hiểu chuyện quá khứ là chìa khóa để chấm dứt hiện tại."
+      },
+      {
+        "tieu_de": "Biến thể & ý nghĩa",
+        "noi_dung": "Có bóng ma hiền lành chỉ muốn được nhớ hoặc được an táng đúng. Có bóng ma báo thù nhắm vào đúng người gây tội. Có bóng ma ô nhiễm nơi ở, trở thành tai họa lan sang cả người vô tội. Biến thể cực đoan trong kinh dị thường biến bóng ma thành thực thể ăn nỗi sợ, gần với ác linh hơn là tàn ảnh con người.\n\nÝ nghĩa cốt lõi của bóng ma là quá khứ không chịu biến mất. Nó nhắc rằng hành động bỏ dở, tội lỗi bị che giấu hoặc mất mát chưa được gọi tên sẽ còn đòi chỗ đứng. Vì vậy, xua đuổi bóng ma đôi khi không phải \"đánh thắng\", mà là sửa lại điều đã sai hoặc giúp linh hồn buông bỏ."
+      }
+    ],
     "dac_diem": [
-      "Vô hình, xuyên vật chất",
-      "Ám ảnh địa điểm",
-      "Gắn với oan hồn và nghiệp",
-      "Sợ muối hoặc vật thánh (tùy)"
+      "Gắn với người chết, địa điểm, vật phẩm hoặc mối oan",
+      "Có thể vô hình, xuyên vật chất hoặc hiện hình mờ",
+      "Gây ám ảnh bằng tiếng động, ảo giác, cảm giác lạnh",
+      "Khó bị thương bởi vũ khí vật lý thông thường",
+      "Thường cần điều tra nguyên nhân để hóa giải",
+      "Có thể hiền, trung lập hoặc thù địch"
     ],
     "vi_du": [
       {
-        "tac_pham": "Truyện ma dân gian",
-        "chi_tiet": "Oan hồn quấy phá nơi chết oan."
+        "tac_pham": "Truyền thuyết dân gian / chuyện ma",
+        "chi_tiet": "Oan hồn hiện về đòi công lý hoặc quấy nhiễu nơi mình chết, là mô-típ bóng ma phổ biến trong văn hóa Á Đông và phương Tây."
       },
       {
-        "tac_pham": "The Conjuring",
-        "chi_tiet": "Hồn ma ám ảnh gia đình."
+        "tac_pham": "The Sixth Sense (1999)",
+        "chi_tiet": "Những bóng ma xuất hiện với mong muốn được lắng nghe, nhấn mạnh khía cạnh chưa hoàn tất của người chết."
       },
       {
-        "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Ghost là sinh vật bất tử gắn với cái chết."
+        "tac_pham": "Ju-On: The Grudge (2002)",
+        "chi_tiet": "Lời nguyền và bóng ma bám theo địa điểm, khiến nơi xảy ra bi kịch trở thành nguồn ám ảnh lan rộng."
+      },
+      {
+        "tac_pham": "Phasmophobia (Kinetic Games)",
+        "chi_tiet": "Trò chơi biến việc nhận diện dấu hiệu bóng ma thành quy trình điều tra dựa trên bằng chứng."
       }
     ],
-    "bien_the": "Từ linh hồn đáng thương đến thế lực thù địch thuần ác.",
+    "bien_the": "Oan hồn báo thù, bóng ma ký ức lặp lại, poltergeist gây nhiễu vật thể, hồn ma bảo vệ nơi chôn cất. Một số thế giới phân biệt ghost, wraith, specter theo mức độ thù địch và vật chất hóa.",
+    "lien_quan": [
+      "linh-hon",
+      "nguoi-chet-troi-day",
+      "loi-nguyen",
+      "bong-toi"
+    ],
     "tags": [
-      "ma",
-      "linh_hon",
+      "bong_ma",
+      "ghost",
+      "hon_ma",
+      "am_anh",
       "kinh_di"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Ghost)",
+      "TV Tropes (Our Ghosts Are Different)",
+      "Ju-On: The Grudge",
+      "The Sixth Sense"
+    ]
   },
   {
     "id": "xac-uop",
@@ -978,7 +1044,8 @@
     "ten_khac": [
       "Nhớt",
       "Gel",
-      "Ooze"
+      "Ooze",
+      "Blob"
     ],
     "loai": "quai_vat",
     "so_toan_cuc": 49,
@@ -987,38 +1054,72 @@
       "fantasy",
       "litrpg"
     ],
-    "mo_ta": "Sinh vật nhớt vô định hình, thường yếu nhưng có thể tiến hóa hoặc hấp thụ. Phổ biến trong game và web novel.",
+    "pham_vi": "Chỉ sinh vật vô định hình dạng nhớt/gel trong fantasy, game và light novel. Không bao gồm chất lỏng bình thường hay ký sinh trùng vi mô ngoài bối cảnh sinh vật/quái vật hư cấu.",
+    "mo_ta": "Slime là sinh vật vô định hình cấu tạo từ khối nhớt hoặc gel, thường gặp như quái vật yếu trong game. Dù đơn giản, slime có thể trở nên nguy hiểm khi biết ăn mòn, phân tách hoặc tiến hóa.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Slime là một trong những quái vật dễ nhận diện nhất của fantasy game. Hình dạng chỉ là một khối nhầy tròn, màu xanh hoặc trong suốt, di chuyển chậm. Chính sự đơn giản đó khiến slime trở thành \"kẻ địch đầu tiên\" quen thuộc: dễ hiểu, dễ đánh, và giúp người chơi học cơ chế chiến đấu.\n\nNhưng slime không chỉ là quái vật tập bắn. Nhiều tác phẩm dùng sự vô định hình của nó để tạo biến thể đáng sợ hoặc hài hước. Một khối nhớt có thể nuốt đồ vật, chui qua khe hẹp, chia đôi khi bị chém, hoặc hấp thụ thuộc tính mới. Từ hình dạng tối giản, slime mở ra rất nhiều cách thiết kế."
+      },
+      {
+        "tieu_de": "Sinh học & hành vi",
+        "noi_dung": "Cơ thể slime thường không có xương, cơ hay cơ quan cố định như sinh vật thông thường. Nó di chuyển bằng cách trượt, co giãn hoặc kéo khối thân về phía trước. Nhiều thiết lập cho slime có lõi hoặc hạt nhân; phá hủy lõi sẽ đánh bại nó. Một số loại lại chỉ phản ứng với nhiệt, lạnh, ma thuật hoặc muối.\n\nHành vi của slime thường đơn giản: trôi đến nguồn thức ăn, hấp thụ, tiêu hóa. Sự đơn giản này phù hợp với vai trò quái vật bản đồ đầu. Tuy nhiên, khi slime được viết có ý thức, nó có thể học, bắt chước, giao tiếp hoặc xây dựng xã hội. Đây là bước chuyển từ quái vật môi trường sang nhân vật thực sự."
+      },
+      {
+        "tieu_de": "Năng lực & biến thể",
+        "noi_dung": "Năng lực đặc trưng của slime là hấp thụ. Nó có thể nuốt kim loại, gỗ, da thịt hoặc ma lực rồi hòa tan từ từ. Một số slime mang tính axit, làm hỏng áo giáp. Một số chứa độc, băng, lửa hoặc điện. Có loại phân tách thành nhiều khối nhỏ khi bị chém, khiến vũ khí vật lý thông thường kém hiệu quả.\n\nBiến thể mạnh nhất trong fantasy hiện đại là slime tiến hóa. Thay vì chỉ là quái yếu, slime có thể hấp thụ kỹ năng của con mồi, tích lũy trí thông minh và đổi hình dạng. Biến thể này đảo ngược kỳ vọng: thứ bị coi là cấp thấp nhất lại trở thành mối đe dọa hoặc nhân vật chính có khả năng thích nghi vô hạn."
+      },
+      {
+        "tieu_de": "Vai trò trong game & truyện",
+        "noi_dung": "Trong game, slime là công cụ dạy luật. Người chơi học đánh, né, nhặt vật phẩm và nhận biết phản ứng nguyên tố. Trong kinh dị, slime có thể là blob ăn mòn mọi thứ, tạo cảm giác ghê sợ từ vật chất không có mặt người. Trong isekai/LitRPG, slime thường gắn với chủ đề tiến hóa và hấp thụ.\n\nSlime còn mang tính biểu tượng ngộ nghĩnh. Hình tròn, mắt đơn giản và màu sáng khiến nó dễ trở thành linh vật. Chính sự lưỡng tính này — vừa dễ thương vừa có thể ăn mòn — làm slime sống lâu trong văn hóa đại chúng. Một khối nhớt nhỏ có thể là trò đùa, bài học, hoặc ác mộng tùy cách thế giới dùng nó."
+      }
+    ],
     "dac_diem": [
-      "Hấp thụ và phân giải",
-      "Tiến hóa",
-      "Khó bị đánh trúng"
+      "Thân thể vô định hình, trượt và co giãn linh hoạt",
+      "Có thể hấp thụ, hòa tan hoặc bao bọc mục tiêu",
+      "Thường có lõi, điểm yếu nguyên tố hoặc quy tắc riêng",
+      "Dễ dùng làm quái vật khởi đầu trong game/fantasy",
+      "Có thể phân tách, biến tính hoặc tiến hóa",
+      "Dao động từ hài hước đến nguy hiểm"
     ],
     "vi_du": [
       {
+        "tac_pham": "Dragon Quest (Enix)",
+        "chi_tiet": "Slime là quái vật biểu tượng của series, với thiết kế đơn giản và vai trò quái vật mở đầu quen thuộc."
+      },
+      {
+        "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
+        "chi_tiet": "Rimuru bắt đầu là slime yếu nhưng tiến hóa bằng kỹ năng hấp thụ và phân tích, đảo ngược vị thế quái vật cấp thấp."
+      },
+      {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Ooze phân giải vũ khí và áo giáp."
+        "chi_tiet": "Các loài ooze/slime như gelatinous cube là mối nguy hầm ngục có khả năng hòa tan và nuốt chửng vật cản."
       },
       {
-        "tac_pham": "Dragon Quest",
-        "chi_tiet": "Slime là quái vật biểu tượng của series."
-      },
-      {
-        "tac_pham": "That Time I Got Reincarnated as a Slime",
-        "chi_tiet": "Slime tiến hóa thành thế lực mạnh."
+        "tac_pham": "The Blob (1958)",
+        "chi_tiet": "Khối sinh vật vô định hình nuốt chửng mọi thứ trên đường đi, thể hiện phiên bản kinh dị của mô-típ slime/blob."
       }
     ],
-    "bien_the": "Từ quái vật yếu nhất đến sinh vật tiến hóa vô hạn.",
+    "bien_the": "Slime yếu trong hầm ngục; slime nguyên tố (lửa, băng, độc); ooze ăn mòn; slime tiến hóa có trí tuệ. Một số tác phẩm cho slime làm thú cưng, vật nuôi hoặc nhân vật chính.",
+    "lien_quan": [
+      "ky-sinh-trung",
+      "ham-nguc-xuat-hien",
+      "nhiem-vu",
+      "ma-thuat"
+    ],
     "tags": [
       "slime",
-      "tien_hoa"
+      "ooze",
+      "quai_vat",
+      "tien_hoa",
+      "litrpg"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Slime)",
+      "TV Tropes (Blob Monster)",
+      "Dragon Quest",
+      "That Time I Got Reincarnated as a Slime"
+    ]
   },
   {
     "id": "golem",

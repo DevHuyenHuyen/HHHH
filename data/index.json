@@ -473,12 +473,14 @@
     "so_trong_nhom": 5,
     "ma_ho_so": "№33QV5",
     "tags": [
+      "xac_song",
       "zombie",
+      "undead",
       "mat_the",
-      "dich_benh"
+      "kinh_di"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "bong-ma",
@@ -488,12 +490,14 @@
     "so_trong_nhom": 6,
     "ma_ho_so": "№34QV6",
     "tags": [
-      "ma",
-      "linh_hon",
+      "bong_ma",
+      "ghost",
+      "hon_ma",
+      "am_anh",
       "kinh_di"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "xac-uop",
@@ -1043,10 +1047,13 @@
     "ma_ho_so": "№49QV17",
     "tags": [
       "slime",
-      "tien_hoa"
+      "ooze",
+      "quai_vat",
+      "tien_hoa",
+      "litrpg"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "golem",
@@ -1665,11 +1672,14 @@
     "so_trong_nhom": 5,
     "ma_ho_so": "№89HT5",
     "tags": [
+      "dai_hong_thuy",
       "hong_thuy",
-      "thanh_tay"
+      "thanh_tay",
+      "than_thoai",
+      "tan_the"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ragnarok",
@@ -1945,10 +1955,11 @@
       "isekai",
       "chuyen_sinh",
       "di_gioi",
-      "xuyen_khong"
+      "xuyen_khong",
+      "fantasy"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "thuc-tinh-toan-cau",

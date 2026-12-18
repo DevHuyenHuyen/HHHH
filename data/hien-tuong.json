@@ -235,7 +235,8 @@
     "ten": "Đại Hồng Thủy",
     "ten_khac": [
       "Great Flood",
-      "Hồng Thủy"
+      "Hồng Thủy",
+      "Đại Hồng Thủy Diệt Thế"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 89,
@@ -245,37 +246,72 @@
       "fantasy",
       "mat_the"
     ],
-    "mo_ta": "Trận lụt khổng lồ mang tính hủy diệt hoặc thanh tẩy, xuất hiện trong nhiều nền văn hóa và tác phẩm hư cấu.",
+    "pham_vi": "Chỉ sự kiện lụt ở quy mô thần thoại/hủy diệt làm thay đổi thế giới, nền văn minh hoặc kỷ nguyên. Không bao gồm lũ lụt địa phương thông thường.",
+    "mo_ta": "Đại hồng thủy là trận lụt hủy diệt nhấn chìm đất đai và xóa sổ trật tự cũ. Trong thần thoại và giả tưởng, nó thường mang ý nghĩa trừng phạt, thanh tẩy hoặc tái khởi đầu thế giới.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Đại hồng thủy là một trong những hình ảnh tận thế cổ xưa nhất. Nước dâng lên không chỉ phá nhà cửa mà xóa đi cả biên giới, thành phố và ký ức của một thời đại. Trong nhiều truyền thống, đây không phải thiên tai bình thường mà là biến cố mang ý nghĩa vũ trụ: thế giới cũ đã hỏng đến mức cần bị cuốn trôi.\n\nSức mạnh biểu tượng của đại hồng thủy nằm ở tính bao phủ. Khác với lửa chỉ thiêu một vùng, nước có thể nhấn chìm tất cả. Vì vậy mô-típ này thường gắn với ý niệm thanh tẩy, phán xét và tái sinh. Sau cơn nước lớn, những gì còn sót lại phải bắt đầu lại từ nền ẩm ướt của thế giới mới."
+      },
+      {
+        "tieu_de": "Nguyên nhân & diễn biến",
+        "noi_dung": "Nguyên nhân có thể là thần linh trừng phạt, vỡ đập vũ trụ, băng tan, mưa kéo dài, hay thảm họa siêu nhiên. Trong thần thoại, đại hồng thủy thường đến như một quyết định của đấng tối cao. Trong khoa học viễn tưởng hoặc mạt thế, nó có thể đến từ biến đổi khí hậu cực đoan, va chạm thiên thạch hoặc công nghệ thất bại.\n\nDiễn biến thường có dấu hiệu cảnh báo, nhưng quy mô thật vẫn vượt sức tưởng tượng. Người sống sót phải tìm nơi cao, tàu, rương, hoặc công trình trú ẩn. Câu chuyện thường đặt nhân vật giữa hai lựa chọn: cứu bao nhiêu người, giữ lại tri thức nào, và mang theo thứ gì sang thế giới sau nước rút."
+      },
+      {
+        "tieu_de": "Hậu quả & tái lập",
+        "noi_dung": "Sau đại hồng thủy, bản đồ có thể đổi hẳn. Vùng đất cũ thành đáy biển, di tích bị chôn dưới bùn, và các cộng đồng sống sót bị cắt đứt khỏi nhau. Hậu quả không chỉ là chết chóc mà là mất continuity lịch sử: sách vở, giống nòi, ngôn ngữ và tri thức có thể biến mất.\n\nMô-típ này vì vậy thường dẫn tới giai đoạn tái lập. Người sống sót trở thành hạt giống của xã hội mới. Họ kể lại câu chuyện về trận lụt như lời cảnh báo cho thế hệ sau. Trong fantasy, đại hồng thủy cũng là cách giải thích các tàn tích dưới nước, lục địa mất tích hoặc những nền văn minh biến mất."
+      },
+      {
+        "tieu_de": "Biến thể & ý nghĩa",
+        "noi_dung": "Có biến thể mang tính thần thoại, nơi nước là công cụ của thần. Có biến thể sinh thái, nơi đại hồng thủy là phản ứng của tự nhiên. Có biến thể vũ trụ, nơi nước tràn từ cõi khác hoặc từ cơ chế tái tạo thế giới. Dù vậy, cấu trúc chung vẫn là: quá nhiều nước, quá ít đất, và một ranh giới lịch sử bị xóa.\n\nĐại hồng thủy thường mang hai nghĩa song song. Nó là hủy diệt, nhưng cũng là rửa sạch. Điều bị rửa có thể là tội lỗi, sự kiêu ngạo, hay một nền văn minh bế tắc. Câu hỏi còn lại sau cùng là: thứ gì đáng được đưa lên chiếc tàu, và thế giới mới sẽ khác gì thế giới đã chìm."
+      }
+    ],
     "dac_diem": [
-      "Nhấn chìm thế giới",
-      "Mang tính thanh tẩy hoặc trừng phạt",
-      "Mở ra kỷ nguyên mới"
+      "Nước nhấn chìm đất đai ở quy mô hủy diệt",
+      "Gắn với thanh tẩy, trừng phạt hoặc tái khởi đầu",
+      "Xóa sổ trật tự cũ và tạo ranh giới kỷ nguyên",
+      "Đẩy nhân vật vào lựa chọn sinh tồn và bảo tồn tri thức",
+      "Có thể do thần linh, tự nhiên hoặc thảm họa siêu nhiên",
+      "Để lại di sản về tàn tích, huyền thoại và thế giới mới"
     ],
     "vi_du": [
       {
-        "tac_pham": "Kinh Thánh",
-        "chi_tiet": "Noah đóng tàu cứu sinh vật khỏi đại hồng thủy."
+        "tac_pham": "Kinh Thánh / Câu chuyện Noah",
+        "chi_tiet": "Đại hồng thủy là phép phán xét diệt thế, còn tàu Noah bảo tồn sự sống để tái lập nhân loại."
       },
       {
-        "tac_pham": "Thần thoại Lưỡng Hà",
-        "chi_tiet": "Utnapishtim được cảnh báo về trận lụt diệt thế."
+        "tac_pham": "Sử thi Gilgamesh",
+        "chi_tiet": "Utnapishtim sống sót qua trận lụt lớn do thần linh gửi xuống, một trong những bản hồng thủy sớm của văn học thế giới."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Hồng thủy xóa sổ nền văn minh cũ."
+        "tac_pham": "Thần thoại Hy Lạp (Deucalion)",
+        "chi_tiet": "Zeus gửi hồng thủy trừng phạt loài người, và Deucalion cùng Pyrrha tái tạo nhân loại sau đó."
+      },
+      {
+        "tac_pham": "Ponyo (Hayao Miyazaki)",
+        "chi_tiet": "Nước biển dâng tràn và biến cảnh quan thế giới, dùng hình ảnh hồng thủy như phép biến đổi vừa đe dọa vừa kỳ ảo."
       }
     ],
-    "bien_the": "Có thể là hình phạt thần thánh hoặc thảm họa tự nhiên.",
+    "bien_the": "Hồng thủy trừng phạt thần thánh; hồng thủy tái tạo thế giới; hồng thủy sinh thái/mạt thế; nước từ cõi khác tràn vào. Có dị bản nhấn mạnh tàu cứu nạn, có dị bản nhấn mạnh thế giới sau ngập.",
+    "lien_quan": [
+      "tan-the",
+      "ragnarok",
+      "thien-kiep",
+      "luan-hoi"
+    ],
     "tags": [
+      "dai_hong_thuy",
       "hong_thuy",
-      "thanh_tay"
+      "thanh_tay",
+      "than_thoai",
+      "tan_the"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Flood myth)",
+      "Epic of Gilgamesh",
+      "Genesis flood narrative",
+      "Greek mythology (Deucalion)"
+    ]
   },
   {
     "id": "ragnarok",
@@ -1234,8 +1270,9 @@
     "ten": "Dị Giới Chuyển Sinh",
     "ten_khac": [
       "Isekai",
-      "Chuyển sinh dị giới",
-      "Dị thế giới"
+      "Chuyển Sinh Dị Giới",
+      "Dị Thế Giới",
+      "Xuyên Không Dị Giới"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 190,
@@ -1245,46 +1282,72 @@
       "huyen_huyen",
       "litrpg"
     ],
-    "mo_ta": "Hiện tượng nhân vật bị đưa hoặc tái sinh sang một thế giới khác, thường mang theo ký ức kiếp cũ và nhận lợi thế đặc biệt. Mô-típ này tạo khung để khám phá luật lệ thế giới mới và tái thiết thân phận nhân vật.",
+    "pham_vi": "Chỉ hiện tượng/mô-típ chuyển sang thế giới khác có vai trò khởi đầu hoặc trục chính của cốt truyện. Không bao gồm du lịch giữa các quốc gia trong cùng thế giới, và không đồng nhất với mọi dạng xuyên thời gian.",
+    "mo_ta": "Dị giới chuyển sinh là mô-típ nhân vật rời thế giới cũ để sống ở một thế giới khác, thường bằng triệu hồi, cổng không gian, chết rồi tái sinh hoặc mắc kẹt. Nó tạo ra cú sốc luật lệ mới và cơ hội viết lại thân phận.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Dị giới chuyển sinh đưa một nhân vật quen với thế giới này sang một thế giới vận hành bằng quy tắc khác. Phép thuật có thật, quái vật là mối nguy thường ngày, hoặc xã hội phân cấp bằng cấp độ và nghề nghiệp. Cú chuyển này cho phép câu chuyện vừa khám phá thế giới mới vừa nhìn lại thế giới cũ qua ký ức của nhân vật.\n\nSức hút của isekai nằm ở \"bắt đầu lại\". Nhân vật có thể bỏ thân phận cũ, mang theo tri thức hiện đại, hoặc nhận cơ hội sống lần hai. Nhưng thế giới mới không chỉ là phần thưởng. Nó có luật, nguy hiểm và giá trị khác, buộc nhân vật phải thích nghi thay vì chỉ hưởng lợi thế."
+      },
+      {
+        "tieu_de": "Cơ chế chuyển thế giới",
+        "noi_dung": "Có nhiều kiểu isekai. Triệu hồi anh hùng đưa nhân vật sang thế giới khác theo nghi lễ. Chuyển sinh xảy ra sau cái chết, thường với ký ức kiếp trước. Xuyên cổng/cửa ảo đưa nhân vật qua ranh giới không gian. Cũng có trường hợp bị mắc kẹt trong game hoặc thế giới sách. Mỗi cơ chế đặt câu hỏi khác nhau: có thể quay về không, thân thể cũ còn không, và ai chịu trách nhiệm cho cú chuyển này?\n\nLợi thế ban đầu cũng đa dạng. Nhân vật có thể có hệ thống, kiến thức khoa học, kỹ năng game, hay chỉ có kinh nghiệm sống. Có tác phẩm cho lợi thế áp đảo, có tác phẩm cho nhân vật yếu hơn người bản địa. Mức lợi thế quyết định isekai là fantasy wish-fulfillment, sinh tồn, hay chính trị thế giới mới."
+      },
+      {
+        "tieu_de": "Xung đột & thích nghi",
+        "noi_dung": "Xung đột trung tâm là va chạm giữa hai bộ quy tắc. Nhân vật quen quyền con người, công nghệ, tiền tệ hiện đại hoặc đạo đức hiện đại phải đối mặt với nô lệ, quái vật, quý tộc, giáo hội và phép thuật. Sự hiểu biết từ thế giới cũ có thể là lợi thế, nhưng cũng có thể gây ngạo mạn hoặc hiểu sai hoàn cảnh.\n\nThích nghi không chỉ là học phép. Nhân vật phải kiếm chỗ đứng xã hội, học ngôn ngữ, hiểu luật lực lượng và xây quan hệ mới. Một isekai hay thường khiến thế giới mới có giá thật: nhân vật có thể mất người mới quen, mắc sai lầm chính trị, hoặc nhận ra mình không còn là trung tâm như tưởng."
+      },
+      {
+        "tieu_de": "Biến thể & chủ đề",
+        "noi_dung": "Isekai có biến thể chuyển sinh thành người, thành quái vật, thành nhân vật phản diện, hoặc bị triệu hồi cùng cả lớp. Có bản thiên xây dựng vương quốc, bản thiên phiêu lưu tổ đội, bản thiên sinh tồn tối tăm. Dù biến thể nào, mô-típ vẫn hỏi cùng một câu: khi mọi thứ quen thuộc bị bỏ lại, con người giữ lại phần nào của chính mình?\n\nChủ đề phổ biến là cơ hội thứ hai, lạc lõng, tự do và trách nhiệm. Thế giới mới có thể đẹp hơn, nhưng cũng có thể tàn nhẫn hơn. Isekai hiệu quả khi không dùng thế giới mới chỉ làm phông cho nhân vật thắng dễ, mà để nhân vật phải trả lời sống ra sao khi được viết lại cuộc đời."
+      }
+    ],
     "dac_diem": [
-      "Chuyển thế giới bằng chết, triệu hồi, cổng hoặc tai nạn",
-      "Nhân vật thường giữ ký ức/tri thức từ thế giới cũ",
-      "Thường kèm năng lực đặc biệt, hệ thống hoặc kiến thức lợi thế",
-      "Xung đột giữa giá trị cũ và luật lệ thế giới mới",
-      "Có thể là chuyển sinh, xuyên không hoặc bị triệu hồi"
+      "Nhân vật rời thế giới gốc sang thế giới khác",
+      "Thường giữ ký ức, tri thức hoặc thân phận tinh thần cũ",
+      "Có thể đi kèm hệ thống, cheat, triệu hồi hoặc tái sinh",
+      "Xung đột đến từ khác biệt luật lệ và giá trị giữa hai thế giới",
+      "Mở ra chủ đề cơ hội thứ hai và thích nghi",
+      "Có nhiều biến thể từ phiêu lưu nhẹ đến sinh tồn đen tối"
     ],
     "vi_du": [
       {
         "tac_pham": "Mushoku Tensei (Rifujin na Magonote)",
-        "chi_tiet": "Nhân vật chính tái sinh ở thế giới phép thuật với ký ức kiếp trước và nỗ lực sống lại cuộc đời."
+        "chi_tiet": "Nhân vật tái sinh ở thế giới phép thuật và dùng ký ức kiếp trước để sống lại một cuộc đời khác."
       },
       {
         "tac_pham": "Re:Zero (Tappei Nagatsuki)",
-        "chi_tiet": "Subaru bị đưa tới dị giới và nhận năng lực 'Return by Death', nhấn mạnh cái giá tâm lý."
+        "chi_tiet": "Subaru bị đưa tới dị giới nhưng lợi thế đi kèm cái giá tâm lý nặng, làm nổi bật mặt tối của isekai."
       },
       {
-        "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
-        "chi_tiet": "Nhân vật tái sinh thành slime ở dị giới và xây dựng quốc gia quái vật."
+        "tac_pham": "Spirited Away (Hayao Miyazaki)",
+        "chi_tiet": "Chihiro lạc vào thế giới linh hồn và phải thích nghi với luật lệ lạ để cứu cha mẹ và trở về."
       },
       {
         "tac_pham": "Digimon Adventure",
-        "chi_tiet": "Nhóm trẻ bị đưa sang Digital World, đại diện cho dạng isekai bị cuốn vào thế giới khác."
+        "chi_tiet": "Nhóm trẻ bị cuốn vào Digital World, đại diện cho isekai nhóm bị đưa sang thế giới khác mà không chuẩn bị trước."
       }
     ],
-    "bien_the": "Chuyển sinh (tái sinh từ đầu), triệu hồi anh hùng, xuyên sách/game, hoặc bị kẹt trong thế giới ảo. Mức độ lợi thế của nhân vật dao động từ áp đảo đến yếu thế.",
+    "bien_the": "Triệu hồi anh hùng; tái sinh sau chết; xuyên vào game/sách; bị mắc kẹt ở thế giới khác; chuyển sinh thành quái vật hoặc phản diện. Lợi thế có thể rất lớn hoặc gần như không có.",
+    "lien_quan": [
+      "ham-nguc-xuat-hien",
+      "khe-nut-khong-gian",
+      "luan-hoi",
+      "thuc-tinh-toan-cau"
+    ],
     "tags": [
       "isekai",
       "chuyen_sinh",
       "di_gioi",
-      "xuyen_khong"
+      "xuyen_khong",
+      "fantasy"
     ],
     "nguon": [
       "Wikipedia (Isekai)",
-      "TV Tropes (Isekai)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ hiện tượng/mô-típ chuyển sang thế giới khác có vai trò khởi đầu cốt truyện. Không bao gồm du lịch bình thường giữa các quốc gia trong cùng thế giới."
+      "TV Tropes (Isekai)",
+      "Mushoku Tensei",
+      "Re:Zero"
+    ]
   },
   {
     "id": "thuc-tinh-toan-cau",
