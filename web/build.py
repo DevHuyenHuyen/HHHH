@@ -875,7 +875,7 @@ def build_about():
       <h2>Website này là gì</h2>
       <p>Đây là một thư viện tra cứu các mô-típ quen thuộc của văn học và truyền thông giả tưởng: rồng, ma cà rồng, lời nguyền, hệ thống cấp độ, cổ vật phong ấn, chủng tộc, năng lực… Mỗi hồ sơ trả lời ba câu hỏi cơ bản: khái niệm này là gì, nó vận hành ra sao, và nó xuất hiện như thế nào trong các tác phẩm khác nhau.</p>
       <p>Nội dung được chia thành hai tầng. Phần tóm tắt đủ ngắn để quét nhanh trong thư viện. Khi hồ sơ đã có bài chi tiết, phần này đi sâu vào nguồn gốc, cơ chế, biến thể và ví dụ, phù hợp khi bạn cần hiểu kỹ hoặc đối chiếu nhiều cách xử lý.</p>
-      <p class="callout"><b>Hiện trạng biên soạn:</b> hồ sơ <b>Rồng phương Tây</b> đã có bài chi tiết đầy đủ làm mẫu. Các hồ sơ còn lại đã có tóm tắt, đặc điểm nhận diện và ví dụ tác phẩm; phần bài chi tiết sẽ được bổ sung dần.</p>
+      <p class="callout"><b>Hiện trạng biên soạn:</b> <b>{len(ITEMS)} hồ sơ</b> đã có tóm tắt, đặc điểm nhận diện và ví dụ. <b>{len([i for i in ITEMS if i.get('bai_viet')])}</b> hồ sơ đã có bài chi tiết đầy đủ; phần còn lại sẽ được bổ sung dần theo cùng khuôn.</p>
 
       <h2>Bạn có thể tìm thấy gì</h2>
       <p>Hiện có <b>{len(ITEMS)} hồ sơ</b> trong <b>{len(TYPES)} nhóm</b>:</p>
@@ -889,6 +889,7 @@ def build_about():
         <li><b>Lọc theo nhóm và thể loại.</b> Dùng các nút lọc trong thư viện để thu hẹp phạm vi. Bộ lọc được đồng bộ vào địa chỉ trang, thuận tiện khi muốn chia sẻ một truy vấn cụ thể.</li>
         <li><b>Mở ngẫu nhiên.</b> Nút “Mở ngẫu nhiên” đưa bạn tới một hồ sơ bất kỳ — cách nhanh để khám phá những mục nằm ngoài từ khóa quen thuộc.</li>
         <li><b>Đi theo liên kết.</b> Cuối mỗi hồ sơ có phần hồ sơ liên quan, dựa trên tag, nhóm và thể loại. Đây là cách đọc theo cụm chủ đề thay vì tra từng mục rời rạc.</li>
+        <li><b>Lưu để đọc lại.</b> Mỗi hồ sơ có thể được đánh dấu và ghi chú; dữ liệu lưu cục bộ trên thiết bị của bạn (không gửi đi đâu).</li>
       </ul>
 
       <h2>Một hồ sơ gồm những gì</h2>
@@ -1058,8 +1059,9 @@ def main():
     for item in ITEMS:
         write(DIST / "muc" / f"{item['id']}.html", build_detail(item, image_map))
 
+    detailed = sum(1 for item in ITEMS if item.get("bai_viet"))
     print(f"Đã build {len(ITEMS)} hồ sơ + 5 trang chính vào {DIST}")
-    print(f"Ảnh đang dùng: {len(image_map)}")
+    print(f"Bài chi tiết: {detailed}/{len(ITEMS)} · Ảnh đang dùng: {len(image_map)}")
     print("Xem thử: python3 -m http.server 8080 -d dist")
 
 

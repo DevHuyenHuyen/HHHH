@@ -35,7 +35,7 @@ Mở <http://localhost:8080>. Không cần Node.js hay thư viện ngoài.
 - 8 nhóm: Thần linh · Chủng tộc · Quái vật · Khái niệm · Hiện tượng · Hệ thống · Năng lực · Vật phẩm
 - Số hiệu lưu trữ cho từng hồ sơ, dạng `№29QV1` (xem bên dưới)
 - Tìm kiếm **không dấu**, tìm cả bằng số hiệu (`29qv1`, `qv1`), lọc theo nhóm/thể loại, sắp xếp, đồng bộ URL
-- 150 trang hồ sơ chi tiết + hồ sơ liên quan + điều hướng trước/sau
+- 199 trang hồ sơ + hồ sơ liên quan + điều hướng trước/sau
 - Nút mở ngẫu nhiên, sao chép liên kết, menu di động, chế độ giảm chuyển động
 - Banner ảnh tùy chọn, thay/thu hồi ảnh nhanh qua `web/images/manifest.json`
 
@@ -55,7 +55,7 @@ Cấp số cho hồ sơ mới: `python3 data/assign_numbers.py` (chỉ điền s
 ## Dữ liệu
 
 - `data/all.json` là nguồn chính để build.
-- Hiện có 150 hồ sơ; `rong` (Rồng phương Tây) là hồ sơ mẫu đã có bài chi tiết đầy đủ, 149 hồ sơ còn lại dùng tóm tắt `mo_ta` cho phần tổng quan.
+- Hiện có 199 hồ sơ; 5 hồ sơ đã có `bai_viet` chi tiết đầy đủ (`rong`, `ma-ca-rong`, `nguoi-soi`, `van-menh`, `linh-hon`), các hồ sơ còn lại dùng tóm tắt và sẽ được bổ sung dần.
 - `data/taxonomy.json` quy định 8 loại, mã nhóm, màu, glyph và thứ tự.
 - `data/STYLE.md` là quy chuẩn biên soạn.
 - `python3 data/validate.py` kiểm tra schema, số hiệu và liên kết.
@@ -84,6 +84,7 @@ Xem `web/images/README.md`. Tóm tắt: đặt ảnh vào `web/images/`, khai b�
 ## Triển khai
 
 - **Cloudflare Pages**: build command `python3 web/build.py`, output `dist`
-- **GitHub Pages / Netlify**: chạy build trong CI rồi deploy `dist`
+- **GitHub Pages**: workflow `.github/workflows/pages.yml` tự chạy `python3 web/build.py` rồi deploy `dist`
+- **Netlify**: chạy build trong CI rồi deploy `dist`
 
 Chi tiết: `web/README.md`.
