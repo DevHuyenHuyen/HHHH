@@ -1407,10 +1407,12 @@
     "tags": [
       "luan_hoi",
       "tai_sinh",
-      "nghiep"
+      "nghiep",
+      "linh_hon",
+      "khai_niem"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tien-tri",
@@ -1421,10 +1423,13 @@
     "ma_ho_so": "№67KN11",
     "tags": [
       "tien_tri",
-      "nguoi_duoc_chon"
+      "prophecy",
+      "loi_sam",
+      "khai_niem",
+      "tuong_lai"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "loi-nguyen",
@@ -1435,10 +1440,13 @@
     "ma_ho_so": "№68KN12",
     "tags": [
       "loi_nguyen",
-      "phep_thuat"
+      "curse",
+      "nguyen_rua",
+      "khai_niem",
+      "sieu_nhien"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "khe-uoc",
@@ -1449,10 +1457,13 @@
     "ma_ho_so": "№69KN13",
     "tags": [
       "khe_uoc",
-      "giao_keo"
+      "contract",
+      "pact",
+      "khai_niem",
+      "sieu_nhien"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "giac-mo",
@@ -1463,10 +1474,13 @@
     "ma_ho_so": "№70KN14",
     "tags": [
       "giac_mo",
-      "tiem_thuc"
+      "dream",
+      "coi_mong",
+      "tiem_thuc",
+      "khai_niem"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ky-uc",

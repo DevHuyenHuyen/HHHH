@@ -5878,7 +5878,8 @@
     "ten": "Luân Hồi",
     "ten_khac": [
       "Reincarnation",
-      "Chuyển Sinh"
+      "Chuyển Sinh",
+      "Vòng Tái Sinh"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 66,
@@ -5888,46 +5889,80 @@
       "huyen_huyen",
       "than_thoai"
     ],
+    "pham_vi": "Chu kỳ chết và tái sinh của linh hồn theo quy luật nghiệp hoặc cơ chế thế giới. Không đồng nhất với trọng sinh isekai đơn lẻ không có vòng lặp, và không đồng nhất với hồi sinh xác chết.",
     "mo_ta": "Chu kỳ chết và tái sinh, linh hồn đầu thai theo nghiệp. Nhân vật có thể mang ký ức kiếp trước hoặc tìm cách thoát khỏi vòng lặp.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Luân hồi là cơ chế cho rằng cái chết không phải điểm cuối mà là cửa quay lại. Linh hồn rời thân xác, chịu tác động của nghiệp hoặc luật thế giới, rồi đầu thai vào kiếp khác. Ý niệm này vừa mang hy vọng tiếp tục, vừa mang nỗi nặng: những gì chưa giải quyết có thể theo sang lần sống sau.\n\nTrong truyện giả tưởng, luân hồi tạo ra chiều sâu thời gian cho nhân vật. Một cuộc gặp ở hiện tại có thể là món nợ của kiếp trước; một kẻ thù có thể từng là người thân. Nhờ vậy, mối quan hệ không chỉ bắt đầu ở chương một mà kéo dài qua nhiều đời."
+      },
+      {
+        "tieu_de": "Cơ chế & ký ức",
+        "noi_dung": "Cơ chế luân hồi thường gồm ba phần: cái chết, phán xét hoặc tự vận hành theo nghiệp, rồi tái sinh. Một số thế giới có hệ thống sổ sách linh hồn, một số chỉ để nghiệp tự dẫn đường. Hình thức đầu thai cũng đa dạng: làm người, làm yêu, làm vật khác, hoặc chuyển sang thế giới khác.\n\nKý ức là biến số quan trọng. Đầu thai không ký ức tạo cảm giác số phận mơ hồ, nơi nghiệp là sức kéo vô hình. Đầu thai có ký ức tạo lợi thế và bi kịch: nhân vật biết mình từng là ai, nhưng phải sống trong thân phận mới. Truyện web novel thường dùng biến thể có ký ức để khai thác \"sống lại làm lại\", còn thần thoại thường nhấn mạnh quy luật hơn là lợi thế cá nhân."
+      },
+      {
+        "tieu_de": "Thoát vòng lặp & cái giá",
+        "noi_dung": "Nhiều truyền thống coi mục tiêu không phải tái sinh mãi, mà là thoát khỏi vòng lặp. Muốn thoát, nhân vật có thể phải trả hết nghiệp, đạt giác ngộ, phá vỡ cơ chế luân hồi, hoặc chấp nhận một đánh đổi lớn. Ngược lại, kẻ bám chấp quá mạnh có thể bị kẹt lại, tái sinh méo mó hoặc trở thành oan hồn.\n\nVòng lặp cũng có thể là lời nguyền. Một linh hồn bị ép sống lại mãi cho tới khi hoàn thành điều kiện nào đó sẽ biến luân hồi thành nhà tù. Cách viết này làm rõ ranh giới: luân hồi tự nhiên là quy luật, còn luân hồi bị cưỡng ép là hình phạt. Cái giá của việc can thiệp vào vòng lặp thường là mất ký ức, mất nhân tính hoặc làm lệch nghiệp của người khác."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Luân hồi cho phép truyện bàn về trách nhiệm dài hạn. Nếu một hành động còn vang sang kiếp sau, nhân vật không thể sống như thể mọi thứ kết thúc ở cái chết. Đồng thời nó cũng đặt câu hỏi nhân từ: một người có nên bị trừng phạt cho lỗi họ không nhớ?\n\nRanh giới cần rõ: luân hồi là chu kỳ tái sinh, nghiệp là thứ quyết định hướng của chu kỳ đó, còn linh hồn là chủ thể đi qua chu kỳ. Cái chết là cánh cửa, không phải cơ chế lặp. Tách rõ các khái niệm này giúp thế giới quan nhất quán và tránh gọi mọi kiểu \"sống lại\" là luân hồi."
+      }
+    ],
     "dac_diem": [
-      "Đầu thai sau khi chết",
-      "Mang ký ức hoặc nghiệp từ kiếp trước",
-      "Có thể thoát khỏi vòng lặp"
+      "Linh hồn tái sinh sau khi chết theo nghiệp hoặc quy luật",
+      "Có thể giữ hoặc mất ký ức kiếp trước",
+      "Tạo liên kết nhân quả kéo dài qua nhiều đời",
+      "Có thể là quy luật tự nhiên hoặc lời nguyền cưỡng ép",
+      "Mở ra chủ đề chuộc lỗi, giác ngộ và thoát vòng lặp",
+      "Khác trọng sinh/isekai đơn lẻ ở tính chu kỳ"
     ],
     "vi_du": [
       {
         "tac_pham": "Phật giáo / Ấn Độ giáo",
-        "chi_tiet": "Linh hồn luân hồi theo nghiệp."
+        "chi_tiet": "Linh hồn luân hồi theo nghiệp, với mục tiêu cuối cùng là giải thoát khỏi vòng tái sinh."
       },
       {
-        "tac_pham": "Nhiều web novel",
-        "chi_tiet": "Nhân vật trọng sinh với ký ức kiếp trước."
+        "tac_pham": "Mushoku Tensei (Rifujin na Magonote)",
+        "chi_tiet": "Nhân vật chết rồi tái sinh ở thế giới khác với ký ức kiếp trước, khai thác mặt \"chuyển sinh\" của mô-típ."
       },
       {
-        "tac_pham": "Fantasy",
-        "chi_tiet": "Lời nguyền buộc linh hồn tái sinh mãi mãi."
+        "tac_pham": "Tây Du Ký (Ngô Thừa Ân)",
+        "chi_tiet": "Hành trình chuộc nghiệp và giải thoát gắn với quan niệm luân hồi, quả báo qua nhiều kiếp."
+      },
+      {
+        "tac_pham": "Re:Zero (Tappei Nagatsuki)",
+        "chi_tiet": "Vòng lặp chết-quay lại tạo cảm giác luân hồi cưỡng ép, nơi nhân vật phải trả giá tâm lý cho mỗi lần trở về."
       }
     ],
-    "bien_the": "Có thể là đầu thai có ký ức, không ký ức hoặc chuyển sinh sang thế giới khác.",
+    "bien_the": "Đầu thai không ký ức; đầu thai giữ ký ức; chuyển sinh sang thế giới khác; vòng lặp cưỡng ép. Có bản coi luân hồi là quy luật, có bản coi là nhà tù.",
+    "lien_quan": [
+      "nghiep",
+      "linh-hon",
+      "cai-chet",
+      "dinh-menh"
+    ],
     "tags": [
       "luan_hoi",
       "tai_sinh",
-      "nghiep"
+      "nghiep",
+      "linh_hon",
+      "khai_niem"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Reincarnation)",
+      "TV Tropes (Reincarnation)",
+      "Mushoku Tensei",
+      "Buddhist concepts of rebirth"
+    ]
   },
   {
     "id": "tien-tri",
     "ten": "Tiên Tri",
     "ten_khac": [
       "Prophecy",
-      "Lời Sấm"
+      "Lời Sấm",
+      "Dự Ngôn"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 67,
@@ -5936,45 +5971,80 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Lời dự báo về tương lai có tính ràng buộc trong cốt truyện, thường mơ hồ và cần diễn giải. Không bao gồm dự đoán thông thường bằng dữ liệu hay suy luận logic không mang yếu tố tiên tri.",
     "mo_ta": "Lời dự báo tương lai, thường mơ hồ và tự ứng nghiệm. Là công cụ cốt truyện và nguồn bi kịch khi nhân vật cố tránh né nó.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tiên tri là lời nói về tương lai vang vào hiện tại. Nó có thể đến từ thần linh, giấc mơ, ngôi đền, hoặc một người mang năng lực nhìn thấy điều chưa xảy ra. Sức mạnh của tiên tri không nằm ở việc đúng ngay lập tức, mà ở việc nó thay đổi cách mọi người hành động từ lúc nghe thấy nó.\n\nTrong truyện, tiên tri thường mơ hồ. Nó dùng ẩn dụ, thiếu chủ ngữ, hoặc đúng theo nghĩa mà không ai ngờ tới. Chính khoảng mơ hồ đó tạo kịch tính: nhân vật phải đoán, và mỗi cách đoán đều có thể đẩy họ đến đúng kết cục mà họ muốn tránh."
+      },
+      {
+        "tieu_de": "Cách vận hành & diễn giải",
+        "noi_dung": "Một lời tiên tri thường có ba lớp: điều được nói ra, điều người nghe hiểu, và điều thực sự xảy ra. Sự lệch giữa ba lớp này là động cơ của nhiều bi kịch. Oedipus chạy trốn lời sấm để không giết cha cưới mẹ, nhưng chính việc chạy trốn lại đưa anh tới nơi lời sấm thành thật.\n\nTiên tri cũng có thể là công cụ quyền lực. Ai kiểm soát cách diễn giải lời sấm sẽ kiểm soát hành động của đám đông. Một triều đình có thể dựng vua theo lời tiên tri, hoặc loại bỏ một đứa trẻ vì sợ nó ứng nghiệm. Vì vậy tiên tri không chỉ là siêu nhiên, mà còn là chính trị của niềm tin."
+      },
+      {
+        "tieu_de": "Tự ứng nghiệm & phản kháng",
+        "noi_dung": "Tiên tri tự ứng nghiệm xảy ra khi nỗ lực tránh né chính là nguyên nhân tạo ra kết quả. Mô-típ này đặt câu hỏi về tự do ý chí: nếu biết trước tương lai, ta có thật sự chọn khác được không? Có truyện trả lời \"không\" để tạo bi kịch, có truyện trả lời \"có\" nhưng phải trả giá rất lớn.\n\nCũng có những tiên tri chỉ là một khả năng. Trong các thế giới đa nhánh, lời tiên tri có thể là cảnh báo về một tương lai có xác suất cao, không phải kết cục cố định. Khi đó giá trị của tiên tri là cho nhân vật cơ hội chuẩn bị, không phải xiềng xích. Cách tác phẩm chọn cơ chế này sẽ quyết định giọng kể: định mệnh hay hy vọng."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Tiên tri là cách kể chuyện về nỗi sợ tương lai. Con người muốn biết trước để an tâm, nhưng biết trước đôi khi lại làm mất tự do. Một lời tiên tri tốt không tặng đáp án; nó buộc nhân vật bộc lộ bản chất khi đứng trước điều chưa xảy ra.\n\nRanh giới cần rõ: tiên tri là lời dự báo/cơ chế báo trước, tiên kiến là khả năng nhìn thấy, còn định mệnh là con đường gắn với một cá nhân. Ba thứ liên quan nhưng không giống nhau. Khi phân biệt rõ, truyện sẽ tránh việc dùng \"tiên tri\" cho mọi thứ liên quan tới tương lai."
+      }
+    ],
     "dac_diem": [
-      "Dự báo tương lai",
-      "Mơ hồ, nhiều cách hiểu",
-      "Thường tự ứng nghiệm"
+      "Dự báo tương lai bằng lời sấm, giấc mơ hoặc dấu hiệu",
+      "Thường mơ hồ và có nhiều cách diễn giải",
+      "Có thể tự ứng nghiệm do chính nỗ lực tránh né",
+      "Dễ trở thành công cụ chính trị hoặc tôn giáo",
+      "Tạo căng thẳng giữa biết trước và tự do lựa chọn",
+      "Khác tiên kiến (năng lực) và định mệnh (sứ mệnh cá nhân)"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Oedipus cố tránh lời sấm nhưng chính nỗ lực ấy ứng nghiệm nó."
+        "tac_pham": "Thần thoại Hy Lạp (Oedipus)",
+        "chi_tiet": "Lời sấm về việc Oedipus giết cha cưới mẹ thành hiện thực chính vì hành trình trốn tránh nó."
       },
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Lời tiên tri định hình cuộc đời Harry và Voldemort."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Lời tiên tri về Harry và Voldemort định hình cách hai bên hành động, góp phần tạo ra kẻ thù của nhau."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Người được chọn phải hoàn thành lời tiên tri."
+        "tac_pham": "Macbeth (Shakespeare)",
+        "chi_tiet": "Lời tiên tri của các phù thủy gieo tham vọng và đẩy Macbeth vào chuỗi hành động tự hủy."
+      },
+      {
+        "tac_pham": "Dune (Frank Herbert)",
+        "chi_tiet": "Khả năng thấy trước tương lai cho Paul quyền lực nhưng cũng bẫy anh trong những viễn cảnh khó thoát."
       }
     ],
-    "bien_the": "Có thể là sự thật tuyệt đối, trò lừa hoặc chỉ là một khả năng trong nhiều tương lai.",
+    "bien_the": "Lời sấm thần thánh; tiên tri tự ứng nghiệm; tiên tri giả để thao túng; tiên tri như cảnh báo xác suất. Có bản tuyệt đối, có bản có thể đổi bằng lựa chọn.",
+    "lien_quan": [
+      "dinh-menh",
+      "tien-kien",
+      "giac-mo",
+      "thoi-gian"
+    ],
     "tags": [
       "tien_tri",
-      "nguoi_duoc_chon"
+      "prophecy",
+      "loi_sam",
+      "khai_niem",
+      "tuong_lai"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Prophecy)",
+      "TV Tropes (Self-Fulfilling Prophecy)",
+      "Oedipus myth",
+      "Harry Potter"
+    ]
   },
   {
     "id": "loi-nguyen",
     "ten": "Lời Nguyền",
     "ten_khac": [
       "Curse",
-      "Hex"
+      "Hex",
+      "Nguyền Rủa"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 68,
@@ -5984,37 +6054,72 @@
       "kinh_di",
       "sieu_nhien"
     ],
+    "pham_vi": "Hiệu ứng nguyền rủa siêu nhiên kéo dài, gắn với điều kiện kích hoạt hoặc điều kiện hóa giải. Không bao gồm mọi phép thuật gây hại tức thời; lời nguyền nhấn mạnh tính dai dẳng và ràng buộc.",
     "mo_ta": "Phép thuật trừng phạt kéo dài, có thể truyền qua nhiều thế hệ. Thường có điều kiện hóa giải hoặc cái giá phải trả.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Lời nguyền là hình phạt không kết thúc ở một cú đánh. Nó bám vào người, vật, dòng máu hoặc nơi chốn, rồi tiếp tục gây hại theo thời gian. Khác với phép tấn công trực tiếp, lời nguyền tạo cảm giác bị truy đuổi bởi một thứ vô hình: ngày nào cũng ở đó, âm thầm và khó thoát.\n\nSức mạnh kể chuyện của lời nguyền nằm ở điều kiện. Nó thường có nguyên nhân, có luật, và có cách phá. Vì vậy nhân vật không chỉ bị hại mà còn phải điều tra: ai nguyền, vì sao, và cái giá để gỡ là gì. Lời nguyền biến tai họa thành câu đố."
+      },
+      {
+        "tieu_de": "Hình thức & cách lây",
+        "noi_dung": "Lời nguyền có thể đặt trực tiếp bằng lời nói, nghi lễ, vật phẩm, hoặc vết máu. Nó có thể nhắm vào một người cụ thể, một gia tộc, một vùng đất, hoặc bất kỳ ai chạm vào món đồ bị nguyền. Mức độ lan cũng khác nhau: có loại chỉ hành hạ một nạn nhân, có loại truyền qua thế hệ như món nợ không xin phép.\n\nHình phạt của nguyền rất đa dạng: bệnh tật lạ, bất tử đau đớn, biến hình, xui rủi liên tục, hoặc bị tách khỏi người mình yêu. Dạng tinh vi nhất là nguyền có điều kiện kích hoạt — chỉ phát tác khi trăng tròn, khi nói dối, khi yêu ai đó. Điều kiện này làm lời nguyền giống một bản hợp đồng méo mó hơn là một đòn phép đơn giản."
+      },
+      {
+        "tieu_de": "Hóa giải & cái giá",
+        "noi_dung": "Phá lời nguyền hiếm khi chỉ là niệm câu thần chú. Nó có thể đòi phải hoàn thành điều kiện, trả lại món đồ, sửa một lỗi cũ, hoặc trả một cái giá tương đương. Nhiều câu chuyện cổ tích dùng \"nụ hôn tình yêu đích thực\" như cách hóa giải, nhưng các phiên bản tối hơn thường đòi thứ đắt hơn: ký ức, tuổi thọ, hoặc mạng sống khác.\n\nCái giá quan trọng vì nó giữ đạo đức của câu chuyện. Nếu hóa giải quá dễ, lời nguyền chỉ là bất tiện. Nếu hóa giải đòi hy sinh thật, nhân vật phải cân nhắc mình đang cứu ai và bằng cách nào. Đôi khi cách phá nguyền tệ hơn chính lời nguyền, tạo ra lựa chọn không có đáp án sạch."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Lời nguyền thường tượng trưng cho hậu quả kéo dài của một lỗi lầm. Nó có thể là công lý méo mó, sự trả thù, hoặc di sản của bạo lực vượt qua đời người gây ra. Vì vậy lời nguyền hay gắn với chủ đề gia tộc, tội lỗi và tha thứ.\n\nRanh giới cần rõ: lời nguyền nhấn mạnh tính kéo dài và điều kiện; phép gây hại tức thời không phải lời nguyền. Nó cũng khác nghiệp ở chỗ nghiệp là quy luật nhân quả rộng, còn lời nguyền thường là tác động có chủ đích hoặc có nghi thức. Tách rõ giúp tránh dùng một nhãn cho mọi hiệu ứng xấu."
+      }
+    ],
     "dac_diem": [
-      "Kéo dài, dai dẳng",
-      "Có điều kiện hóa giải",
-      "Có thể truyền qua thế hệ"
+      "Hiệu ứng kéo dài, dai dẳng, không kết thúc sau một lần",
+      "Thường có điều kiện kích hoạt và điều kiện hóa giải",
+      "Có thể bám vào người, vật, nơi chốn hoặc dòng máu",
+      "Mang tính trừng phạt, trả thù hoặc di sản tai họa",
+      "Hóa giải thường đòi cái giá tương xứng",
+      "Khác phép sát thương tức thời ở tính ràng buộc lâu dài"
     ],
     "vi_du": [
       {
-        "tac_pham": "Cổ tích",
-        "chi_tiet": "Công chúa ngủ trăm năm vì lời nguyền."
+        "tac_pham": "Cổ tích Sleeping Beauty",
+        "chi_tiet": "Lời nguyền khiến công chúa ngủ trăm năm, chỉ được hóa giải khi điều kiện định mệnh xảy ra."
       },
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Lời nguyền giết chóc và các lời nguyền độc ác."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Các Unforgivable Curses và lời nguyền gắn với vật thể tối cho thấy nguyền có thể vừa tức hại vừa dai dẳng."
       },
       {
-        "tac_pham": "Kinh dị",
-        "chi_tiet": "Lời nguyền truyền qua vật hoặc dòng máu."
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Lời nguyền sinh ra từ cảm xúc tiêu cực và bám vào người/vật, tạo hệ sinh thái nguyền rõ ràng."
+      },
+      {
+        "tac_pham": "The Ring (2002)",
+        "chi_tiet": "Lời nguyền truyền qua băng video với điều kiện và thời hạn, biến nguyền thành cơ chế lan truyền."
       }
     ],
-    "bien_the": "Có thể là hình phạt công bằng hoặc tai họa vô cớ.",
+    "bien_the": "Nguyền cá nhân; nguyền gia tộc; nguyền vật phẩm; nguyền địa điểm. Có bản có thể hóa giải, có bản chỉ có thể chuyển đi hoặc chịu hết.",
+    "lien_quan": [
+      "nghiep",
+      "khe-uoc",
+      "bong-ma",
+      "di-vat-nguyen-rua"
+    ],
     "tags": [
       "loi_nguyen",
-      "phep_thuat"
+      "curse",
+      "nguyen_rua",
+      "khai_niem",
+      "sieu_nhien"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Curse)",
+      "TV Tropes (Curse)",
+      "Sleeping Beauty",
+      "Jujutsu Kaisen"
+    ]
   },
   {
     "id": "khe-uoc",
@@ -6032,45 +6137,80 @@
       "kinh_di",
       "huyen_huyen"
     ],
+    "pham_vi": "Giao kèo ràng buộc bằng phép thuật/lời thề với thực thể, hệ thống hoặc lực lượng siêu nhiên. Không bao gồm hợp đồng pháp lý thông thường không có cơ chế siêu nhiên cưỡng chế.",
     "mo_ta": "Giao kèo ràng buộc giữa người và thực thể siêu nhiên, ban sức mạnh với cái giá. Phá vỡ thường phải trả giá đắt.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Khế ước là giao kèo có răng cưa. Nó không chỉ dựa trên niềm tin hay chữ ký, mà được thế giới siêu nhiên cưỡng chế. Khi lời thề được nói ra, một lực lượng lớn hơn sẽ đứng ra đảm bảo điều khoản: ban sức mạnh, giám sát, và trừng phạt nếu phá vỡ.\n\nMô-típ này hấp dẫn vì nó biến ham muốn thành hợp đồng. Nhân vật muốn tri thức, sức mạnh, sự sống hay tình yêu; thực thể kia muốn linh hồn, tự do, ký ức hoặc phục vụ. Câu chuyện hay nằm ở chỗ điều khoản nghe có vẻ công bằng cho tới khi đến lúc trả giá."
+      },
+      {
+        "tieu_de": "Điều khoản & cái giá",
+        "noi_dung": "Một khế ước thường có bốn phần: bên tham gia, quyền lợi, nghĩa vụ, và hình phạt. Quyền lợi có thể là sức mạnh tức thì, triệu hồi linh thú, hay một điều ước. Nghĩa vụ có thể là phục vụ, không được nói dối, không được phản bội, hoặc phải hiến tế thứ gì đó định kỳ. Phần nguy hiểm nhất thường nằm ở chữ nhỏ: điều khoản mơ hồ mà bên mạnh hơn hiểu khác bên yếu hơn.\n\nCái giá là linh hồn của khế ước. Nếu không có giá, nó chỉ là quà tặng. Giá có thể trả ngay, trả dần, hoặc trả khi nhân vật tưởng là đã xong. Mô-típ Faust là ví dụ kinh điển: tri thức và khoái lạc đổi bằng linh hồn, và hóa đơn đến khi hạn chót chạm tới."
+      },
+      {
+        "tieu_de": "Ràng buộc & phá vỡ",
+        "noi_dung": "Sự cưỡng chế làm khế ước khác hợp đồng thường. Phá vỡ có thể gây đau đớn tức thì, mất sức mạnh, mất linh hồn, hoặc kích hoạt lời nguyền. Một số khế ước khắc dấu lên cơ thể, một số gắn vào tên thật, một số trói bằng lời nói. Vì vậy nhân vật không thể \"bùng\" như bỏ một thỏa thuận đời thường.\n\nNhưng khế ước cũng có kẽ hở. Nhân vật thông minh có thể tìm cách diễn giải lại điều khoản, đáp ứng đúng chữ nhưng không đúng ý, hoặc tìm thực thể cao hơn để vô hiệu. Những màn đấu trí kiểu này rất hấp dẫn vì chiến thắng đến từ ngôn ngữ và logic, không chỉ từ sức mạnh."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Khế ước là ẩn dụ cho sự thỏa hiệp. Nó hỏi: bạn sẵn sàng bán phần nào của mình để có thứ mình muốn? Khi khế ước được viết tốt, người đọc vừa hiểu lý do nhân vật ký, vừa thấy rõ cái bẫy phía trước. Đó là bi kịch của lựa chọn trong hoàn cảnh tuyệt vọng.\n\nRanh giới cần rõ: khế ước khác lời nguyền ở chỗ thường có sự đồng ý ban đầu (dù bị lừa). Nó cũng khác lời thề thông thường vì có cơ chế siêu nhiên cưỡng chế. Giữ ranh giới này giúp mô-típ \"giao kèo\" không bị trộn với mọi loại ràng buộc."
+      }
+    ],
     "dac_diem": [
-      "Ràng buộc bằng ma thuật",
-      "Ban sức mạnh kèm điều kiện",
-      "Phá vỡ phải trả giá"
+      "Ràng buộc bằng sức mạnh siêu nhiên, không chỉ bằng lời hứa",
+      "Có quyền lợi, nghĩa vụ, điều kiện và hình phạt rõ hoặc mập mờ",
+      "Thường trao sức mạnh/điều ước với cái giá tương xứng",
+      "Phá vỡ gây hậu quả tức thì hoặc kéo dài",
+      "Có thể bị lách bằng diễn giải điều khoản",
+      "Khác lời nguyền ở điểm thường có sự đồng ý ban đầu"
     ],
     "vi_du": [
       {
-        "tac_pham": "Faust",
-        "chi_tiet": "Faust bán linh hồn cho quỷ để đổi lấy tri thức."
+        "tac_pham": "Faust (Goethe)",
+        "chi_tiet": "Faust giao kèo với Mephistopheles để đổi linh hồn lấy tri thức và trải nghiệm, mẫu mực của khế ước với quỷ."
       },
       {
         "tac_pham": "Puella Magi Madoka Magica",
-        "chi_tiet": "Thiếu nữ đổi ước nguyện lấy việc chiến đấu."
+        "chi_tiet": "Kyubey trao một điều ước đổi lấy việc các cô gái trở thành ma pháp thiếu nữ, cho thấy điều khoản mập mờ che giấu cái giá."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Pháp sư ký khế ước với linh thú."
+        "tac_pham": "The Witcher (Andrzej Sapkowski)",
+        "chi_tiet": "Nhiều câu chuyện dùng khế ước định mệnh/lời thề với điều kiện bất ngờ, nơi chữ nghĩa quyết định kết cục."
+      },
+      {
+        "tac_pham": "Chainsaw Man (Tatsuki Fujimoto)",
+        "chi_tiet": "Con người và quỷ lập khế ước bằng cách trả giá một phần thân thể hoặc tuổi thọ để mượn sức mạnh."
       }
     ],
-    "bien_the": "Có thể là giao kèo công bằng hoặc bẫy lừa đảo.",
+    "bien_the": "Khế ước với quỷ/thần; khế ước triệu hồi; khế ước máu; khế ước hệ thống. Có bản công bằng rõ ràng, có bản là bẫy ngôn từ.",
+    "lien_quan": [
+      "loi-nguyen",
+      "dinh-menh",
+      "ma-thuat",
+      "linh-hon"
+    ],
     "tags": [
       "khe_uoc",
-      "giao_keo"
+      "contract",
+      "pact",
+      "khai_niem",
+      "sieu_nhien"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Deal with the Devil)",
+      "TV Tropes (Deal with the Devil)",
+      "Faust",
+      "Chainsaw Man"
+    ]
   },
   {
     "id": "giac-mo",
     "ten": "Giấc Mơ",
     "ten_khac": [
       "Dream",
-      "Cõi Mộng"
+      "Cõi Mộng",
+      "Mộng Cảnh"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 70,
@@ -6079,38 +6219,72 @@
       "fantasy",
       "kinh_di"
     ],
+    "pham_vi": "Giấc mơ như không gian/cơ chế trong hư cấu: nơi ý thức hoạt động, có thể bị xâm nhập hoặc kết nối thế giới khác. Không dùng cho mọi cảnh mơ thoáng qua không có vai trò mô-típ.",
     "mo_ta": "Cõi riêng nơi ý thức hoạt động. Trong fantasy, giấc mơ là cổng tới thế giới khác hoặc nơi thực thể xâm nhập.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Giấc mơ là nơi con người vừa ở gần mình nhất vừa mất kiểm soát nhất. Khi ngủ, lý trí lỏng ra, ký ức pha với sợ hãi, và những điều không thể nói thành lời có hình dạng. Vì vậy trong hư cấu, giấc mơ không chỉ là cảnh ngủ, mà là một không gian kể chuyện riêng với luật riêng.\n\nMô-típ này có thể dịu hoặc kinh hoàng. Một giấc mơ có thể là thông điệp, lời tiên tri, nơi gặp người đã mất. Nhưng nó cũng có thể là bẫy, nơi quái vật xâm nhập và cái chết trong mộng để lại hậu quả thật. Ranh giới giữa mộng và thực chính là nguồn căng thẳng."
+      },
+      {
+        "tieu_de": "Cõi mộng & quy luật",
+        "noi_dung": "Khi được viết như một \"cõi mộng\", giấc mơ có địa lý, cư dân và quy luật. Thời gian có thể trôi khác, hình dạng có thể đổi theo cảm xúc, và những vật sợ hãi có thể thành quái vật thật. Một số tác phẩm cho phép nhân vật bước vào mộng có ý thức, giao chiến hoặc đánh cắp thông tin.\n\nQuy luật cõi mộng thường gắn với tâm trí của người mơ. Nỗi sợ tạo quái vật, ký ức tạo căn phòng, bí mật tạo cánh cửa khóa. Vì thế khám phá giấc mơ cũng là khám phá nội tâm. Nhưng nếu cõi mộng có thực thể riêng sinh sống, nó không còn là tâm trí thuần túy nữa mà thành một chiều không gian khác."
+      },
+      {
+        "tieu_de": "Xâm nhập & nguy hiểm",
+        "noi_dung": "Giấc mơ là lỗ hổng phòng thủ tự nhiên. Nhân vật đang ngủ không thể chạy, và đồng đội có thể không biết họ đang bị tấn công. Thực thể xâm nhập mộng có thể gieo ác mộng, moi ký ức, điều khiển hành vi, hoặc đánh dấu nạn nhân cho thế giới thực. Kiểu nguy hiểm này đánh vào sự bất lực rất riêng.\n\nNgược lại, nhân vật cũng có thể chủ động vào mộng người khác để cứu, tra hỏi hoặc chiến đấu. Khi đó giấc mơ trở thành chiến trường tâm linh. Cái giá thường là rủi ro lạc trong mộng, không phân biệt thật-giả, hoặc mang vết thương tinh thần ra ngoài đời thực."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Giấc mơ đại diện cho tiềm thức, điều bị đè nén và những sự thật nhân vật chưa dám nói. Nó cho phép truyện nói về nỗi sợ và ham muốn bằng hình ảnh biểu tượng thay vì lời giải thích trực tiếp. Một cánh cửa không mở được trong mơ có thể đáng nhớ hơn một đoạn độc thoại dài.\n\nRanh giới cần rõ: giấc mơ khác ảo ảnh ở chỗ gắn với trạng thái ngủ/ý thức; khác tiên tri ở chỗ không phải giấc mơ nào cũng dự báo tương lai. Nó có thể là cổng, có thể là vũ khí tâm lý, hoặc có thể chỉ là tấm gương của nội tâm — tùy luật thế giới."
+      }
+    ],
     "dac_diem": [
-      "Cổng tới thế giới khác",
-      "Nơi thực thể xâm nhập",
-      "Phản ánh tiềm thức"
+      "Gắn với trạng thái ngủ, tiềm thức và ý thức",
+      "Có thể là cõi riêng với quy luật biến đổi theo cảm xúc",
+      "Cho phép xâm nhập, giao tiếp hoặc tấn công tinh thần",
+      "Làm mờ ranh giới giữa thật và tưởng tượng",
+      "Có thể chứa thông điệp, ký ức hoặc thực thể nguy hiểm",
+      "Khác ảo ảnh và tiên tri ở cơ chế và vai trò"
     ],
     "vi_du": [
       {
-        "tac_pham": "Lovecraft",
-        "chi_tiet": "Cthulhu giao tiếp qua giấc mơ."
+        "tac_pham": "Inception (Christopher Nolan)",
+        "chi_tiet": "Giấc mơ trở thành không gian có thể xâm nhập, xây dựng và đánh cắp ý tưởng."
       },
       {
-        "tac_pham": "Inception",
-        "chi_tiet": "Giấc mơ là nơi có thể xâm nhập và thao túng."
+        "tac_pham": "A Nightmare on Elm Street",
+        "chi_tiet": "Freddy Krueger giết người trong mộng, khiến giấc ngủ trở thành mối nguy chết người."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Pháp sư bước vào cõi mộng để gặp thực thể."
+        "tac_pham": "Sandman (Neil Gaiman)",
+        "chi_tiet": "The Dreaming là cõi mộng có chủ quyền và cư dân, cho thấy giấc mơ như một thế giới thực sự."
+      },
+      {
+        "tac_pham": "Paprika (Satoshi Kon)",
+        "chi_tiet": "Thiết bị xâm nhập mộng làm ranh giới mơ-thực sụp đổ, tạo hỗn loạn thị giác và tâm lý."
       }
     ],
-    "bien_the": "Có thể là ảo giác vô hại, thế giới song song hoặc vũ khí tâm lý.",
+    "bien_the": "Giấc mơ tiên báo; cõi mộng song song; ác mộng bị xâm nhập; giấc mơ lucid do nhân vật điều khiển. Có bản vô hại, có bản gây hậu quả vật lý thật.",
+    "lien_quan": [
+      "y-thuc",
+      "ky-uc",
+      "so-hai",
+      "tien-tri"
+    ],
     "tags": [
       "giac_mo",
-      "tiem_thuc"
+      "dream",
+      "coi_mong",
+      "tiem_thuc",
+      "khai_niem"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Dream)",
+      "TV Tropes (Dream Land)",
+      "Inception",
+      "The Sandman"
+    ]
   },
   {
     "id": "ky-uc",
