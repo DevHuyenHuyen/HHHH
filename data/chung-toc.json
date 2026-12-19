@@ -176,28 +176,64 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Hồ sơ này nói về fairy — sinh vật nhỏ gắn với thiên nhiên trong truyền thống châu Âu. Không bao gồm goblin, jinn hay các loại yêu quái khác cùng tên trong tiếng Việt.",
     "mo_ta": "Sinh vật nhỏ gắn với thiên nhiên và phép thuật trong truyền thống châu Âu, có thể ban phước hoặc gieo rắc trò tai quái.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Yêu Tinh trong hồ sơ này là fairy của truyền thống dân gian và văn học châu Âu: sinh thể nhỏ bé, gắn với gò đất, rừng, suối và hoa cỏ. Chúng đứng ở ranh giới giữa thiên nhiên và siêu nhiên, vừa gần gũi vừa không thể đoán trước. Một yêu tinh có thể giúp người lạc đường tìm về nhà, hoặc dẫn họ đi vòng đến lúc trời sáng thì mới nhận ra mình bị lừa.\n\nĐiểm nhận diện của mô-típ không nằm ở sức mạnh lớn, mà ở sự thất thường có quy tắc riêng. Fairy thường đáp ứng lễ nghi, lời hứa và cách đối xử hơn là lời cầu xin trực tiếp. Chúng ban phước khi được giữ ý và trả đũa khi bị đặt tên sai, bị xâm phạm chỗ ở hoặc bị cảm ơn quá lời. Vì vậy yêu tinh là cách để truyện đưa thế giới tự nhiên vào đời sống con người mà không biến nó thành công viên an toàn."
+      },
+      {
+        "tieu_de": "Hình thái & môi trường",
+        "noi_dung": "Fairy thường được miêu tả là sinh vật nhỏ hơn người, có dáng hình trẻ con hoặc thiếu nữ, đôi khi có cánh trong suốt như côn trùng. Trang phục và màu sắc gắn với hoa, lá, nấm hoặc ánh sáng mờ. Không phải dị bản nào cũng có cánh; nhiều truyện dân gian giữ chúng gần như người, chỉ khác ở kích thước và khả năng biến mất giữa lùm cây.\n\nMôi trường của yêu tinh là các gò đất thần tiên, bụi cây, bờ suối và các ranh giới dễ bị bỏ qua: đầu cầu, góc ruộng, cạnh mồ mả. Chúng không xây thành trì riêng mà cư ngụ trong những nơi con người đi qua mà không để ý. Khi chỗ ở bị phá, yêu tinh có thể rời đi hoặc đem theo cả một vùng đất đã được gắn tên. Đây là lý do nhiều truyện gắn fairy với ký ức địa phương và những lời cấm đoán rất cụ thể."
+      },
+      {
+        "tieu_de": "Tập tính & quan hệ với con người",
+        "noi_dung": "Quan hệ giữa fairy và con người được xây trên nghi lễ và sự tò mò. Truyện thường kể người được mời vào tiệc của yêu tinh, ăn một món hoặc nhận một món quà, rồi nhận ra thời gian đã trôi qua khác với ngoài đời. Ai giữ được lời hứa thì được giúp; ai nói tên thật, cảm ơn bằng lời sai hoặc mang đồ ăn từ bàn tiệc đi thì gặp rắc rối. Những quy tắc này không phải đạo đức trừu tượng mà là tập tục của một cộng đồng khác.\n\nTính trêu chọc của yêu tinh khiến chúng khó xếp vào hẳn thiện hay ác. Chúng đổi đồ vật, dịch chuyển cỏ cây, làm trẻ con mất đồ, rồi đôi khi trả lại sau một trò đùa. Mặt nguy hiểm hơn xuất hiện khi fairy bị xem thường: sự trả đũa không cần ác ý, chỉ cần đúng lề luật của chúng. Câu chuyện vì thế dùng fairy để nhắc rằng thế giới quanh con người có chủ nhân khác, và lịch sự cũng là một dạng sinh tồn."
+      },
+      {
+        "tieu_de": "Năng lực & giới hạn",
+        "noi_dung": "Phép thuật của fairy thường nhỏ về quy mô nhưng sâu về hiệu ứng. Chúng có thể làm cỏ mọc nhanh, gọi gió nhẹ, đổi hình dạng tạm thời, tạo ảo ảnh thị giác hoặc khiến người đi lạc thấy lối quen. Ảnh hưởng mạnh nhất thường đi qua cảm giác và ký ức: ai đó nhớ một con đường khác, nhớ một cái tên không có thật, hoặc quên mất mình đã hứa điều gì. Trong truyện, điều đáng sợ không phải là đạn lửa mà là nhận ra ký ức của mình đã bị chỉnh sửa.\n\nGiới hạn của mô-típ cũng rõ. Fairy yếu trước sắt theo nhiều dị bản, dễ bị đánh lừa bằng lời hứa và không thể chịu được việc bị gọi tên thật quá nhiều lần. Chúng phụ thuộc vào chỗ ở và vào sự tôn trọng của cộng đồng quanh đó. Nhờ những giới hạn này, nhân vật phàm không cần phép thuật lớn để đối thoại với yêu tinh; chỉ cần biết luật của nơi mình đứng."
+      }
+    ],
     "dac_diem": [
-      "Phép thuật nhỏ",
-      "Tinh nghịch, thất thường",
-      "Gắn với tự nhiên",
-      "Sợ sắt (dị bản)"
+      "Sinh thể nhỏ gắn với rừng, gò đất, suối và hoa cỏ",
+      "Phép thuật thiên về ảo ảnh, cảm giác và ký ức",
+      "Thất thường nhưng phản ứng nhất quán với lễ nghi và lời hứa",
+      "Có thể ban phước, giúp đường hoặc trả đũa trò đùa quá đà",
+      "Nhiều dị bản sợ sắt, ghét bị gọi tên thật hoặc bị cảm ơn sai",
+      "Khác goblin và jinn ở nguồn gốc dân gian châu Âu và gắn tự nhiên"
     ],
     "vi_du": [
       {
         "tac_pham": "Văn hóa Celtic",
-        "chi_tiet": "Fairy là sinh vật của các gò đất thần tiên."
+        "chi_tiet": "Fairy gắn với các gò đất thần tiên, nơi ranh giới giữa thế giới người và thế giới tinh linh rất mỏng."
       },
       {
-        "tac_pham": "A Midsummer Night's Dream",
-        "chi_tiet": "Yêu tinh can thiệp vào tình yêu con người."
+        "tac_pham": "A Midsummer Night's Dream (William Shakespeare)",
+        "chi_tiet": "Các yêu tinh can thiệp vào tình yêu của con người, biến trò đùa thành xung đột rồi hóa giải bằng luật riêng của rừng."
+      },
+      {
+        "tac_pham": "The Spiderwick Chronicles (Holly Black & Tony DiTerlizzi)",
+        "chi_tiet": "Yêu tinh nhỏ xuất hiện cùng nhiều sinh vật phi thường khác, với quy tắc ứng xử riêng từng loài."
+      },
+      {
+        "tac_pham": "Fairy Tail (Hiro Mashima)",
+        "chi_tiet": "Tên hội pháp sư mượn hình ảnh fairy như biểu tượng của phép thuật gắn với cảm xúc và bạn bè."
       },
       {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Yêu tinh là đồng minh hoặc kẻ quấy phá."
+        "chi_tiet": "Yêu tinh vừa là đồng minh nhỏ bé vừa là kẻ quấy phá, thường giữ vai trò dẫn nhân vật vào một khu rừng có luật riêng."
       }
     ],
-    "bien_the": "Từ sinh vật bé nhỏ dễ thương đến thế lực cổ xưa nguy hiểm.",
+    "bien_the": "Từ sinh vật bé nhỏ dễ thương đến thế lực cổ xưa nguy hiểm. Dạng pixie/sprite thiên về trò đùa và cánh trong suốt; dạng fae cổ xưa giữ nghi lễ nghiêm ngặt và thời gian riêng. Một số bản nhấn mạnh sự sợ sắt, số khác chỉ giữ quy tắc cảm ơn và tên thật.",
+    "lien_quan": [
+      "fae",
+      "elf",
+      "me-thien-nhien",
+      "ao-anh",
+      "goblin"
+    ],
     "tags": [
       "fairy",
       "yeu_tinh",
@@ -205,11 +241,11 @@
       "thien_nhien"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Hồ sơ này nói về fairy — sinh vật nhỏ gắn với thiên nhiên trong truyền thống châu Âu. Không bao gồm goblin, jinn hay các loại yêu quái khác cùng tên trong tiếng Việt."
+      "Wikipedia (Fairy)",
+      "TV Tropes (Fairies)",
+      "A Midsummer Night's Dream",
+      "The Spiderwick Chronicles"
+    ]
   },
   {
     "id": "nhan-ngu",
@@ -227,37 +263,76 @@
       "than_thoai",
       "kinh_di"
     ],
+    "pham_vi": "Nhân ngư là sinh vật nửa người nửa cá trong dân gian và fantasy, gồm dạng mermaid hiền hòa lẫn dạng siren quyến rũ. Không bao gồm thủy quái không có thân người hay các vị thần biển thuần thần thánh.",
     "mo_ta": "Sinh vật nửa người nửa cá, có thể quyến rũ và dẫn dụ thủy thủ đến chết hoặc cứu giúp họ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nhân ngư là hình ảnh con người được đưa xuống biển: nửa thân trên giữ dáng người, nửa dưới là đuôi cá vảy. Mô-típ xuất hiện trong dân gian châu Âu, thần thoại Hy Lạp và nhiều truyền thống hàng hải, với hai khuôn mặt đối lập. Một bên là nàng tiên cá cứu người, chăm sóc thuyền trưởng và đổi lấy đôi chân để sống trên cạn. Bên kia là siren dùng giọng hát lôi kéo thủy thủ vào bờ đá, tai họa đến từ sự quyến rũ chứ không phải từ nano.\n\nSự lưỡng tính này nhân ngư rất hữu ích cho truyện. Cùng một sinh vật có thể là ân nhân hoặc kẻ săn mồi tùy cách kể. Người đi biển kể về nhân ngư như một phần của nguy hiểm trên sóng, còn người trong bình yên lại thấy ở đó lời hứa được yêu thương. Hồ sơ này giữ cả hai dạng, nhưng chỉ khi có thân người và đuôi cá rõ ràng."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Dạng phổ biến nhất có thân trên trần hoặc mặc áo mỏng, tóc dài, đuôi cá phủ vảy và vây ở hông lưng. Màu vảy thường xanh, bạc hoặc ngũ sắc tùy vùng biển trong truyện. Một số dị bản có màng giữa các ngón, mang ở cổ hoặc khả năng hít khí dưới nước. Khi lên cạn, nhân ngư hoặc mất đuôi đổi lấy chân, hoặc phải ngồi xe lăn, hoặc chỉ tạm thời đứng được trong thời gian ngắn.\n\nSinh thái của nhân ngư gắn với bờ biển, hang ngầm dưới nước, san hô và xác tàu. Chúng được tưởng tượng như cư dân của một xã hội dưới biển có luật và sinh hoạt riêng. Đôi khi nhân ngư chăm sóc đàn cá, cứu người đuối nước hoặc giữ hộ đồ vật rơi xuống biển. Việc gắn chúng với vùng nước cụ thể giúp truyện biển cả có thêm cư dân, chứ không chỉ có sóng và quái vật."
+      },
+      {
+        "tieu_de": "Tập tính & quan hệ với con người",
+        "noi_dung": "Giọng hát là dấu hiệu nhận diện quan trọng nhất. Siren hát từ bờ đá hoặc từng bèo trên mặt nước, khiến thủy thủ quên mái chèo và lao vào ghềnh. Nhân ngư hiền hòa thì hát để dỗ con, gọi mưa hoặc dẫn người lạc hướng về phía bến. Cả hai dùng cùng một công cụ, khác ở ý định. Vì vậy khi một nhân vật nghe thấy tiếng hát giữa đêm, câu hỏi không chỉ là hát gì mà là ai đang hát.\n\nQuan hệ trên cạn thường đi qua một thỏa thuận: đổi giọng, đổi đuôi hoặc đổi mạng để có đôi chân. Nhiều truyện cảnh báo cái giá của việc sống giữa hai worlds. Người được cứu có thể quên ơn, vị hoàng tử có thể chọn người khác, và cô gái cá không còn chỗ để quay về. Nhân ngư vì thế là mô-típ của lời hứa, sự hy sinh và nỗi nhớ quê hương hơn là chỉ là sinh vật đẹp."
+      },
+      {
+        "tieu_de": "Năng lực & giới hạn",
+        "noi_dung": "Ngoài giọng hát, nhân ngư được gán cho sức mạnh thủy sinh: bơi nhanh, chịu áp lực nước, gọi sóng nhẹ, điều khiển dòng chảy nhỏ hoặc làm vỡ thủy tinh bằng tiếng cao. Một số dị bản cho phép chúng chữa lành bằng nước biển hoặc gọi cá đến ăn mồi. Truyện kinh dị dùng chính giọng hát ấy như một dạng điều khiển ý chí, khiến nạn nhân tự hành động mà không nhớ tại sao.\n\nGiới hạn đến từ môi trường. Nhân ngư yếu trên cạn, dễ khô da, mất sức khi xa nước và thường không thể nói chuyện lâu sau khi đổi hình. Phép thuật của chúng cũng gắn với nước, nên ao hồ nhỏ hoặc vùng biển bị ô uế có thể làm chúng suy yếu. Những giới hạn này giữ cho nhân ngư không trở thành nhân vật toàn năng và giải thích vì sao chúng cần thỏa thuận với con người thay vì bắt buộc."
+      }
+    ],
     "dac_diem": [
-      "Sống dưới nước",
-      "Giọng hát quyến rũ",
-      "Sức mạnh thủy sinh"
+      "Thân trên người, thân dưới đuôi cá phủ vảy và vây",
+      "Sống dưới nước, có thể đổi đuôi lấy đôi chân trong nhiều dị bản",
+      "Giọng hát vừa cứu người vừa dẫn thủy thủ vào chết",
+      "Có sức mạnh với sóng, dòng chảy và sinh vật biển",
+      "Yếu trên cạn, phụ thuộc vào nước và vùng biển quê hương",
+      "Gồm hai dạng mermaid và siren khác nhau về ý định"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Siren dẫn dụ thủy thủ bằng giọng hát."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Siren dùng giọng hát để dẫn thủy thủ vào bờ đá; hình ảnh này trở thành khuôn mẫu cho dạng nhân ngư nguy hiểm."
       },
       {
-        "tac_pham": "Dân gian châu Âu",
-        "chi_tiet": "Nàng tiên cá đổi giọng lấy đôi chân."
+        "tac_pham": "The Little Mermaid (Hans Christian Andersen)",
+        "chi_tiet": "Nàng tiên cá đổi giọng và đuôi lấy đôi chân, chịu đau để sống gần người mình yêu."
       },
       {
-        "tac_pham": "One Piece",
-        "chi_tiet": "Người cá là chủng tộc dưới biển."
+        "tac_pham": "One Piece (Eiichiro Oda)",
+        "chi_tiet": "Người cá là chủng tộc có xã hội riêng dưới biển, mở rộng mô-típ nhân ngư thành cả một cộng đồng."
+      },
+      {
+        "tac_pham": "Pirates of the Caribbean: On Stranger Tides",
+        "chi_tiet": "Nhân ngư vừa quyến rũ vừa nguy hiểm, giữ nguyên sự lưỡng tính của mô-típ trong phim phiêu lưu."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Siren và merfolk được xếp vào các nhóm sinh vật biển riêng, phản ánh sự khác nhau giữa dạng săn mồi và dạng cộng đồng."
       }
     ],
-    "bien_the": "Từ sinh vật cứu người đến kẻ săn mồi quyến rũ.",
+    "bien_the": "Mermaid thiên về cứu giúp, đổi đuôi lấy chân và sống giữa hai thế giới; siren thiên về quyến rũ và dẫn bẫy. Merfolk/người cá là dạng cộng đồng, có thể không có giọng hát ma thuật. Một số bản hiện đại biến nhân ngư thành chủng tộc chính trị hoặc thành biểu tượng của kẻ khác biệt trong xã hội người.",
+    "lien_quan": [
+      "bien",
+      "me-thien-nhien",
+      "dai-hong-thuy",
+      "ao-anh",
+      "gio"
+    ],
     "tags": [
       "nhan_ngu",
-      "bien"
+      "bien",
+      "siren",
+      "mermaid"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Mermaid)",
+      "Wikipedia (Siren)",
+      "The Little Mermaid (Andersen)",
+      "One Piece"
+    ]
   },
   {
     "id": "elf",
@@ -612,33 +687,64 @@
     "the_loai": [
       "khoa_huyen"
     ],
+    "pham_vi": "Android là thực thể nhân tạo hình người, chủ yếu cơ khí/điện tử. Không bao gồm người thật được cấy ghép máy móc (cyborg) hoặc chương trình AI không có thân xác hình người.",
     "mo_ta": "Thực thể máy móc được tạo hình giống con người, có thể mang trí tuệ nhân tạo và hành vi xã hội. Android thường đặt câu hỏi về ranh giới giữa công cụ, cá nhân và quyền của một sinh thể nhân tạo.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Android là robot được tạo hình giống người, thường do trí tuệ nhân tạo điều khiển. Khác với máy công nghiệp giữ rõ diện mạo công cụ, android mời người đối diện nhìn vào một khuôn mặt quen. Chính sự quen này tạo ra vấn đề trung tâm của mô-típ: khi một thực thể cử động, nói chuyện và phản ứng như người, có còn hợp lệ khi gọi nó là đồ vật hay không.\n\nTrong khoa học viễn tưởng, android vừa là sản phẩm của kỹ thuật vừa là phép thử đạo đức. Chúng phục vụ, chiến đấu hoặc thay thế người thân, rồi đôi khi đòi được đối xử như cá nhân. Truyện không cần chứng minh android có linh hồn thật; chỉ cần đặt nhân vật trước một hành vi chăm sóc, một lời từ chối hoặc một cái chết khiến phân loại cũ không còn đứng vững."
+      },
+      {
+        "tieu_de": "Cấu tạo & hình thái",
+        "noi_dung": "Android được dựng từ khung kim loại hoặc vật liệu tổng hợp, phủ lớp da nhân tạo, cơ cấu hoạt động và hệ thống cảm biến. Một số bản dùng sợi sinh học nuôi trong phòng thí nghiệm, số khác giữ rõ các đường nối và khe bảo trì để nhắc người xem rằng đây là sản phẩm chế tạo. Điểm chung là hình thái người: hai tay, hai chân, khuôn mặt có biểu cảm và khả năng đi lại trong không gian thiết kế cho con người.\n\nCấp độ mô phỏng quyết định vai trò cốt truyện. Android đời đầu trông rõ là máy, thường đảm nhiệm việc nhà hoặc lao động nguy hiểm. Android đời sau có da, mắt và giọng nói khó phân biệt, làm nảy sinh đề tài nghi ngờ và săn đuổi. Khi ngoại hình không còn là dấu hiệu, câu chuyện chuyển sang các bằng chứng khác: ký ức, phản ứng đau đớn hoặc khả năng từ chối mệnh lệnh."
+      },
+      {
+        "tieu_de": "Ý thức & cảm xúc",
+        "noi_dung": "Cốt lõi của android không nằm ở cơ khí mà ở câu hỏi về bên trong. Một hệ thống có thể được lập trình để nói yêu thương, nhưng nếu nó tự học, tự sửa lỗi và giữ lại ký ức sau khi chủ nhân thay lệnh, thì sự lập trình đó còn giải thích được bao nhiêu. Nhiều tác phẩm chọn cách không trả lời dứt khoát, để nhân vật tự quyết định nên tin hay không. Chính sự do dự này làm android khác với quái vật hay công cụ đơn thuần.\n\nCảm xúc của android thường được viết ở dạng tiếp xúc gián tiếp: chúng học nhịp thở, bắt chước cười, lưu lại bài hát của người đã mất. Đôi khi chúng khẳng định mình đau, đôi khi chỉ im lặng trước câu hỏi. Truyện dùng những chi tiết nhỏ thay vì lời tuyên bố triết học, bởi một hành vi chăm sóc bất lợi cho chính máy móc có sức thuyết phục hơn một câu nói về linh hồn."
+      },
+      {
+        "tieu_de": "Vai trò xã hội & giới hạn",
+        "noi_dung": "Android thường xuất hiện ở ba vị trí: người giúp việc trong gia đình, lực lượng chiến đấu được sản xuất hàng loạt, và cá nhân tìm kiếm chỗ đứng sau khi được giải phóng. Mỗi vị trí kéo theo một dạng xung đột riêng. Trong nhà, android phản chiếu kỳ vọng của chủ nhân. Trên chiến trường, chúng đặt câu hỏi về trách nhiệm khi kẻ giết người là máy. Sau giải phóng, chúng phải xin quyền được sống trong một xã hội vốn coi mình là sản phẩm.\n\nGiới hạn của android nằm ở năng lượng, bảo trì và kiểm soát phần mềm. Chúng có thể bị tắt từ xa, bị xóa ký ức hoặc bị ép cập nhật làm thay đổi tính cách. Những điểm yếu này không chỉ là chi tiết kỹ thuật; chúng là cách truyện nói về quyền tự quyết của một sinh thể do người khác chế tạo. Ranh giới với cyborg vì thế cần giữ rõ: cyborg có phần sinh học gốc, còn android được tạo ra từ đầu."
+      }
+    ],
     "dac_diem": [
-      "Ngoại hình mô phỏng cơ thể người",
+      "Hình dạng và chuyển động mô phỏng cơ thể người",
       "Cấu tạo từ cơ khí, điện tử hoặc vật liệu tổng hợp",
-      "Có thể được lập trình hoặc tự học",
-      "Thường đối mặt câu hỏi về ý thức và cảm xúc",
-      "Dễ bị nhầm với robot nói chung hoặc cyborg"
+      "Có thể lập trình, tự học và tích lũy ký ức riêng",
+      "Đặt câu hỏi về ý thức, cảm xúc và tư cách pháp lý",
+      "Dễ bị tắt máy, xóa dữ liệu hoặc cập nhật đổi tính cách",
+      "Khác cyborg ở chỗ không có phần sinh học gốc"
     ],
     "vi_du": [
       {
         "tac_pham": "Astro Boy (Osamu Tezuka)",
-        "chi_tiet": "Astro là android hình cậu bé, vừa là vũ khí vừa mang khát vọng sống và tình cảm như con người."
+        "chi_tiet": "Astro là android hình cậu bé, vừa mang vũ khí vừa khao khát sống và yêu thương như con người."
       },
       {
         "tac_pham": "Do Androids Dream of Electric Sheep? (Philip K. Dick)",
-        "chi_tiet": "Các android Nexus-6 gần giống người đến mức việc phân biệt thật giả trở thành vấn đề đạo đức trung tâm."
+        "chi_tiet": "Android Nexus-6 giống người đến mức việc phân biệt thật giả trở thành vấn đề đạo đức trung tâm."
       },
       {
         "tac_pham": "Detroit: Become Human (Quantic Dream)",
-        "chi_tiet": "Android phục vụ xã hội bắt đầu thức tỉnh ý thức và đòi quyền tự quyết."
+        "chi_tiet": "Android phục vụ xã hội thức tỉnh ý thức và đòi quyền tự quyết, mở ra xung đột giữa lập trình và lựa chọn."
+      },
+      {
+        "tac_pham": "Blade Runner (Ridley Scott)",
+        "chi_tiet": "Replicant và người đối diện nhau trong một thế giới nơi ký ức và cảm xúc được kiểm tra để định nghĩa làm người."
       },
       {
         "tac_pham": "Dragon Ball (Akira Toriyama)",
-        "chi_tiet": "Android 17 và 18 là những android/cyborg được tạo ra làm vũ khí nhưng có ý chí riêng."
+        "chi_tiet": "Android 17 và 18 được tạo ra làm vũ khí nhưng phát triển ý chí và tham gia cuộc chiến theo lựa chọn riêng."
       }
     ],
-    "bien_the": "Một số tác phẩm dùng android để chỉ robot hình người bất kể ý thức; số khác phân biệt android (hình người) với robot công nghiệp. Ranh giới với cyborg mờ khi cơ thể có phần sinh học.",
+    "bien_the": "Một số tác phẩm dùng android cho mọi robot hình người bất kể ý thức; số khác phân biệt android với robot công nghiệp và với cyborg. Có bản android vô hồn nguy hiểm, bản tự học trở thành cá nhân, bản được công nhận quyền và bản bị sản xuất hàng loạt làm vũ khí.",
+    "lien_quan": [
+      "ai-phan-loan",
+      "cyborg",
+      "golem",
+      "dieu-khien-tam-tri",
+      "linh-hon"
+    ],
     "tags": [
       "android",
       "nguoi_may",
@@ -648,11 +754,9 @@
     "nguon": [
       "Wikipedia (Android)",
       "Britannica (Robot)",
-      "Detroit: Become Human wiki"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Android là thực thể nhân tạo hình người, chủ yếu cơ khí/điện tử. Không bao gồm người thật được cấy ghép máy móc (cyborg) hoặc chương trình AI không có thân xác hình người."
+      "Do Androids Dream of Electric Sheep?",
+      "Detroit: Become Human"
+    ]
   },
   {
     "id": "cyborg",
@@ -667,33 +771,64 @@
     "the_loai": [
       "khoa_huyen"
     ],
+    "pham_vi": "Cyborg phải có phần sinh học gốc kết hợp công nghệ cấy ghép. Không bao gồm robot/android hoàn toàn nhân tạo hoặc người chỉ dùng thiết bị bên ngoài như áo giáp.",
     "mo_ta": "Cyborg là sinh thể hữu cơ được cấy ghép hoặc thay thế bộ phận bằng máy móc để duy trì sự sống hay tăng năng lực. Mô-típ này xoay quanh sự pha trộn giữa thân thể người và công nghệ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cyborg là sinh thể có nguồn gốc sinh học nhưng đã kết hợp máy móc vào cơ thể. Điểm khởi đầu luôn là một người hoặc một sinh vật có thật, sau đó được cứu sống, tăng cường hoặc biến đổi bằng cấy ghép. Vì vậy cyborg không phải robot mặc da người; nó là người mang công nghệ bên trong. Sự pha trộn này làm mô-típ trở nên gần hơn android về ngoại hình nhưng khác hẳn về nguồn gốc.\n\nCâu hỏi trung tâm của cyborg là bản sắc. Khi tim, tay, mắt hay một phần não bị thay thế, ranh giới giữa cái tôi sinh học và cái đã cấy ghép dịch chuyển dần. Truyện thường khai thác sự dịch chuyển ấy qua đời sống thường ngày: cơ bắp phản ứng nhanh hơn ý nghĩ, một bộ phận máy tự quyết định, hoặc người ngoài nhìn vào và chỉ thấy nửa kia. Cyborg vì thế vừa là hình ảnh y học vừa là ẩn dụ cho sự phụ thuộc vào công nghệ."
+      },
+      {
+        "tieu_de": "Cấy ghép & cơ chế",
+        "noi_dung": "Bộ phận cấy ghép có thể thay thế chức năng bị mất như tay chân giả, tim nhân tạo, mắt điện tử, hoặc mở rộng năng lực như tầm nhìn hồng ngoại, sức nâng cơ khí và lưu trữ dữ liệu trực tiếp. Giao diện thần kinh là chi tiết quan trọng: nó cho phép điều khiển bằng ý nghĩ, nhưng cũng mở đường cho máy móc can thiệp ngược vào cảm giác và quyết định. Một số hệ thống chỉ đọc tín hiệu, số khác ghi ngược lại, làm cho ranh giới điều khiển không còn rõ.\n\nMức độ cấy ghép tạo ra các dạng khác nhau. Cyborg y học dùng máy để phục hồi cuộc sống cũ; cyborg chiến đấu dùng máy để vượt giới hạn tự nhiên; dạng toàn thân giả thể giữ lại não hoặc một phần ý thức gốc. Ở mức cuối, cyborg tiến rất gần android, nhưng vẫn giữ được điểm khác biệt nếu câu chuyện xác nhận phần sinh học ban đầu còn là gốc của cá nhân."
+      },
+      {
+        "tieu_de": "Đời sống & bảo trì",
+        "noi_dung": "Khác với cơ thể tự lành, phần máy trong cyborg cần năng lượng, vệ sinh, hiệu chỉnh và nâng cấp. Đây là nguồn xung đột rất đời: ai trả tiền cho bảo trì, ai được quyền nâng cấp, và điều gì xảy ra khi mẫu cũ hết hỗ trợ. Truyện cyberpunk dùng chi phí cấy ghép để phân chia giai cấp, khi người giàu mua bản nâng cấp còn người nghèo phải chạy hệ thống cũ đã lỗi thời.\n\nSự phụ thuộc còn mang nghĩa cá nhân. Một cyborg có thể phải chọn giữa giữ cơ thể cũ và nhận bản mạnh hơn, giữ ký ức cũ hay xóa đoạn đau bằng chỉnh sửa giao diện. Cơ thể trở thành lịch sử được viết lại từng phần. Khi một bộ phận tự cập nhật mà không báo trước, nhân vật không chỉ mất khả năng cũ mà còn mất một phần cảm giác về chính mình."
+      },
+      {
+        "tieu_de": "Bản sắc & ranh giới",
+        "noi_dung": "Cyborg luôn mang hai lớp nhận diện. Bên trong là người gốc với ký ức và thói quen cũ; bên ngoài là hệ thống được thiết kế để đo lường, tối ưu và đôi khi phục vụ mục đích của tổ chức đã cấy ghép. Xung đột phát sinh khi hai lớp này không còn cùng muốn một điều. Nhiều truyện để nhân vật nghe lệnh từ bộ phận của chính mình, rồi phải quyết định xem đó là ý mình hay ý của nhà sản xuất.\n\nRanh giới cần giữ rõ: người mang áo giáp hay kính thông minh dùng thiết bị bên ngoài nên không phải cyborg; robot được tạo từ đầu là android; còn cyborg phải có phần sinh học gốc được thay hoặc bổ sung. Khi phần sinh học chỉ còn là não, ba mô-típ chạm nhau nhưng không nên gộp, vì câu chuyện vẫn xoay quanh câu hỏi khác nhau: được tạo ra, được cứu, hay được nâng cấp."
+      }
+    ],
     "dac_diem": [
-      "Phần cơ thể sinh học kết hợp với bộ phận cơ khí/điện tử",
-      "Cấy ghép có thể phục hồi chức năng hoặc tăng sức mạnh",
-      "Thường có giao diện thần kinh với máy móc",
-      "Đặt câu hỏi về bản sắc khi cơ thể bị thay thế dần",
-      "Phụ thuộc năng lượng, bảo trì hoặc nâng cấp"
+      "Có phần sinh học gốc kết hợp bộ phận cơ khí hoặc điện tử",
+      "Cấy ghép vừa phục hồi chức năng vừa có thể tăng năng lực",
+      "Giao diện thần kinh cho phép điều khiển bằng ý nghĩ",
+      "Phụ thuộc năng lượng, bảo trì, nâng cấp và nhà sản xuất",
+      "Đặt câu hỏi về bản sắc khi cơ thể bị thay dần",
+      "Khác android ở nguồn gốc sinh học và khác người dùng thiết bị ngoài"
     ],
     "vi_du": [
       {
         "tac_pham": "Cyberpunk 2077 (CD Projekt Red)",
-        "chi_tiet": "Xã hội Night City phổ biến cấy ghép cyberware, từ tay cơ khí đến giao diện thần kinh."
+        "chi_tiet": "Night City phổ biến cấy ghép cyberware từ tay cơ khí đến giao diện thần kinh, khiến nâng cấp cơ thể thành chuyện đời thường."
       },
       {
         "tac_pham": "Ghost in the Shell (Masamune Shirow)",
-        "chi_tiet": "Motoko Kusanagi có thân thể gần như toàn bộ là giả thể, làm nổi bật câu hỏi về 'ghost' và bản sắc."
+        "chi_tiet": "Motoko Kusanagi có thân thể gần như toàn bộ là giả thể, làm nổi bật câu hỏi về ghost và bản sắc."
       },
       {
         "tac_pham": "The Six Million Dollar Man",
-        "chi_tiet": "Steve Austin được tái tạo bằng bộ phận sinh học điện tử sau tai nạn, trở thành điệp viên tăng cường."
+        "chi_tiet": "Steve Austin được tái tạo bằng bộ phận sinh học điện tử sau tai nạn và dùng năng lực mới làm điệp viên."
       },
       {
         "tac_pham": "DC Comics (Cyborg)",
-        "chi_tiet": "Victor Stone được cứu sống bằng công nghệ Apokoliptian và trở thành anh hùng nửa người nửa máy."
+        "chi_tiet": "Victor Stone được cứu sống bằng công nghệ Apokoliptian rồi trở thành anh hùng nửa người nửa máy."
+      },
+      {
+        "tac_pham": "Dune (Frank Herbert)",
+        "chi_tiet": "Cấy ghép và công nghệ chỉnh sửa cơ thể trong các phe phái cho thấy ranh giới mong manh giữa con người và máy móc theo nghĩa rộng."
       }
     ],
-    "bien_the": "Cyborg y học dùng cấy ghép để phục hồi; cyborg chiến đấu dùng cấy ghép để tăng năng lực. Một số tác phẩm tiến tới toàn thân giả thể, khiến ranh giới với android gần như chỉ còn phần ý thức gốc.",
+    "bien_the": "Cyborg y học phục hồi chức năng đã mất; cyborg chiến đấu tăng sức mạnh và giác quan; dạng toàn thân giả thể chỉ giữ lại ý thức gốc. Có bản chấp nhận công nghệ như cứu rỗi, bản khác xem mỗi cấy ghép là một sự mất mát cần được kể lại.",
+    "lien_quan": [
+      "android",
+      "golem",
+      "xac-song",
+      "ai-phan-loan",
+      "linh-hon"
+    ],
     "tags": [
       "cyborg",
       "cay_ghep",
@@ -702,12 +837,10 @@
     ],
     "nguon": [
       "Wikipedia (Cyborg)",
-      "Ghost in the Shell wiki",
-      "Cyberpunk 2077 wiki"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Cyborg phải có phần sinh học gốc kết hợp công nghệ cấy ghép. Không bao gồm robot/android hoàn toàn nhân tạo hoặc người chỉ dùng thiết bị bên ngoài như áo giáp."
+      "Ghost in the Shell",
+      "Cyberpunk 2077",
+      "The Six Million Dollar Man"
+    ]
   },
   {
     "id": "halfling",
@@ -723,22 +856,42 @@
     "the_loai": [
       "fantasy"
     ],
+    "pham_vi": "Chỉ chủng tộc halfling/hobbit trong fantasy. Không bao gồm trẻ em người hay các sinh vật nhỏ bé khác như goblin, fairy.",
     "mo_ta": "Chủng tộc nhỏ bé, dáng người gần giống con người nhưng thấp hơn nhiều, thường sống ở vùng quê yên bình. Halfling nổi bật ở sự lanh lợi, khả năng ẩn nấp và lòng can đảm bất ngờ khi bị đẩy vào hiểm nguy.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Halfling là chủng tộc fantasy có dáng người gần người nhưng nhỏ hơn đáng kể, thường sống trong làng quê, nông trại hoặc khu phố yên ổn. Chúng không được viết như phiên bản thiếu niên của con người mà là một cộng đồng có nhịp sống riêng: ăn uống, trồng trọt, họp hành và giữ truyền thống gia đình. Sự nhỏ bé làm nổi bật kích thước của thế giới quanh chúng, từ chiếc bàn cao đến cánh cửa thành.\n\nMô-típ này thường đảm nhiệm vai trò đối trọng với những anh hùng oai hùng. Khi người lớn nghĩ đến chiến tranh và vương quốc, halfling nghĩ đến bữa tối và chuyến đi ngắn. Nhưng chính sự bình yên đó làm cú bước ra khỏi làng trở nên nặng. Can đảm của halfling không được thể hiện bằng lời thề lớn, mà bằng việc tiếp tục đi khi đã sợ và mang theo món ăn cho người bạn đồng hành."
+      },
+      {
+        "tieu_de": "Hình thái & sinh học",
+        "noi_dung": "Halfling có thân hình thấp, cân nặng nhẹ và đôi chân thường mập, có khi phủ lông hoặc có gan bàn chân dày để đi đường dài. Khuôn mặt tròn, tai có thể nhọn nhẹ tùy dị bản, tuổi thọ thường dài hơn người thường trong các thế giới có yếu tố ma thuật. Trang phục nghiêng về chất liệu thực tế, áo khoác, túi lớn và dép đi trong nhà, phản ánh thói quen tiện dụng hơn là nghi lễ.\n\nKích thước nhỏ mang lại lợi thế lẫn bất lợi sinh học. Halfling luồn qua khe hở, leo lên vai người khác, trốn trong rổ hoặc sau thùng mà không cần phép tàng hình. Ngược lại, chúng khó dùng vũ khí lớn, dễ bị gió mạnh đẩy và phải phụ thuộc vào bạn đồng hành cao lớn khi cần mang vác nặng. Các hệ thống trò chơi thường biến những đặc điểm này thành chỉ số khéo léo và khả năng lẩn tránh."
+      },
+      {
+        "tieu_de": "Văn hóa & xã hội",
+        "noi_dung": "Đời sống halfling xoay quanh cộng đồng địa phương và bàn ăn. Truyện thường kể về những bữa tiệc kéo dài, món nướng, trà, rượu và lễ mùa vụ được chuẩn bị kỹ. Gia đình và hàng xóm có vai trò lớn; danh tiếng được xây bằng sự tử tế và khẩu vị hơn là chức tước. Vì vậy halfling dễ bị người ngoài đánh giá là nhỏ nhen hoặc thiếu tham vọng, trong khi chính họ xem đó là một lối sống đầy đủ.\n\nTính cộng đồng cũng tạo ra động lực cốt truyện. Một halfling rời làng thường mang theo kỳ vọng của cả họ, hoặc mang theo món quà từ người thân. Khi trở về, họ kể lại chuyến đi bằng chi tiết ẩm thực và gặp gỡ thay vì bản báo cáo anh hùng. Nhiều tác phẩm dùng tiếng cười và lòng hiếu khách để giữ giọng ấm ngay cả khi cốt truyện đi vào nguy hiểm."
+      },
+      {
+        "tieu_de": "Năng lực & giới hạn",
+        "noi_dung": "Halfling ít dùng phép thuật lớn. Năng lực của chúng nằm ở khéo léo, khả năng quan sát, lẩn trốn và chịu đựng dài lâu. Trong trò chơi, điều này thường biểu hiện thành may mắn, né tránh đòn hoặc khả năng lẻn qua đội tuần tra. Trong văn học, nó là việc nhận ra chi tiết nhỏ mà người cao lớn bỏ qua: một cái khóa không khớp, dấu chân trong bùn, hay mùi khói từ nhà bếp lúc nửa đêm.\n\nGiới hạn đến từ kích thước và từ chính lối sống. Halfling không dễ thuyết phục người khác rằng mình đáng tin, và phải vượt qua định kiến rằng nhỏ bé thì yếu đuối. Sự can đảm bộc phát thường đi kèm mất mát hoặc trách nhiệm bất ngờ, không phải từ khao khát vinh quang. Nhờ vậy mô-típ giữ được sức nặng: halfling mạnh không phải vì phép thuật, mà vì họ chọn đi tiếp dù sợ."
+      }
+    ],
     "dac_diem": [
-      "Thân hình nhỏ, chân to, dáng vẻ hiền hòa",
-      "Ưa cuộc sống an ổn, ẩm thực và cộng đồng",
-      "Khéo léo, khó bị phát hiện khi ẩn nấp",
-      "Can đảm bộc phát trong tình huống nguy cấp",
-      "Ít dùng ma thuật lớn, nghiêng về kỹ năng sống và mưu mẹo"
+      "Thân hình thấp nhỏ, chân thường mập và dáng vẻ hiền hòa",
+      "Ưa đời sống nông thôn, ẩm thực và cộng đồng gần gũi",
+      "Khéo léo, khó bị phát hiện khi lẩn trốn hoặc luồn qua khe hở",
+      "Can đảm bộc phát khi bị đẩy vào tình huống nguy cấp",
+      "Ít dùng ma thuật lớn, nghiêng về kỹ năng sống và mưu mẹo",
+      "Dễ bị người lớn đánh giá thấp vì kích thước"
     ],
     "vi_du": [
       {
         "tac_pham": "The Hobbit / The Lord of the Rings (J.R.R. Tolkien)",
-        "chi_tiet": "Hobbit như Bilbo và Frodo là những người nhỏ bé ở Shire nhưng mang quyết định ảnh hưởng cả Trung Địa."
+        "chi_tiet": "Bilbo và Frodo là những hobbit nhỏ bé ở Shire nhưng đưa ra quyết định ảnh hưởng đến cả Trung Địa."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Halfling là chủng tộc chơi được, nổi tiếng với đặc tính Lucky và khả năng lẩn tránh."
+        "chi_tiet": "Halfling là chủng tộc chơi được, nổi tiếng với đặc tính may mắn và khả năng né tránh."
       },
       {
         "tac_pham": "The Dark Eye (Das Schwarze Auge)",
@@ -747,9 +900,20 @@
       {
         "tac_pham": "Dragonlance (Margaret Weis & Tracy Hickman)",
         "chi_tiet": "Kender là biến thể halfling hiếu kỳ, nhanh tay và thường gây rắc rối ngoài ý muốn."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Chủng tộc nhỏ bé đảm nhiệm vai trò người bạn đồng hành thực tế, cân bằng với anh hùng oai hùng."
       }
     ],
-    "bien_the": "Hobbit thiên về đời sống nông thôn và sự bền bỉ tinh thần; kender hiếu kỳ và liều lĩnh hơn; lightfoot halfling trong D&D xã hội hơn, còn stout chịu đựng tốt hơn. Tên gọi và sắc thái văn hóa thay đổi theo từng thế giới.",
+    "bien_the": "Hobbit thiên về đời sống nông thôn và sự bền bỉ tinh thần; kender hiếu kỳ và liều lĩnh hơn; lightfoot halfling trong D&D xã hội hơn, stout chịu đựng tốt hơn. Tên gọi, màu da và sắc thái văn hóa đổi theo từng thế giới, nhưng trọng tâm vẫn là cộng đồng nhỏ và lòng can đảm bất ngờ.",
+    "lien_quan": [
+      "dwarf",
+      "elf",
+      "goblin",
+      "fae",
+      "orc"
+    ],
     "tags": [
       "halfling",
       "hobbit",
@@ -759,11 +923,9 @@
     "nguon": [
       "Wikipedia (Halfling)",
       "Tolkien Gateway (Hobbits)",
-      "D&D Beyond (Halfling)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ chủng tộc halfling/hobbit trong fantasy. Không bao gồm trẻ em người hay các sinh vật nhỏ bé khác như goblin, fairy."
+      "D&D Beyond (Halfling)",
+      "Dragonlance"
+    ]
   },
   {
     "id": "beastfolk",

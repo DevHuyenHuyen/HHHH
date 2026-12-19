@@ -681,8 +681,8 @@
       "fae",
       "thien_nhien"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "nhan-ngu",
@@ -693,10 +693,12 @@
     "ma_ho_so": "№43CT4",
     "tags": [
       "nhan_ngu",
-      "bien"
+      "bien",
+      "siren",
+      "mermaid"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "elf",
@@ -779,8 +781,8 @@
       "tri_tue_nhan_tao",
       "sci_fi"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "cyborg",
@@ -795,8 +797,8 @@
       "cyberpunk",
       "sci_fi"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "halfling",
@@ -811,8 +813,8 @@
       "nho_be",
       "fantasy"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "beastfolk",
