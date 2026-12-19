@@ -1305,10 +1305,13 @@
     "ma_ho_so": "№60KN4",
     "tags": [
       "thoi_gian",
+      "nhan_qua",
+      "time",
+      "khai_niem",
       "quy_luat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "hu-vo",
@@ -1319,10 +1322,13 @@
     "ma_ho_so": "№61KN5",
     "tags": [
       "hu_vo",
-      "huy_diet"
+      "void",
+      "huy_diet",
+      "khai_niem",
+      "phan_ton_tai"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "hon-mang",
@@ -1333,10 +1339,13 @@
     "ma_ho_so": "№62KN6",
     "tags": [
       "hon_mang",
-      "chaos"
+      "chaos",
+      "bien_doi",
+      "khai_niem",
+      "quy_luat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "trat-tu",
@@ -1347,10 +1356,13 @@
     "ma_ho_so": "№63KN7",
     "tags": [
       "trat_tu",
-      "cong_ly"
+      "order",
+      "cong_ly",
+      "khai_niem",
+      "quy_luat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "linh-hon",
@@ -1377,11 +1389,13 @@
     "ma_ho_so": "№65KN9",
     "tags": [
       "nghiep",
+      "karma",
       "nhan_qua",
-      "luan_hoi"
+      "luan_hoi",
+      "khai_niem"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "luan-hoi",

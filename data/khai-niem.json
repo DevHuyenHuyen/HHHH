@@ -237,7 +237,8 @@
     "ten": "Thời Gian",
     "ten_khac": [
       "Time",
-      "Chronos"
+      "Chronos",
+      "Thời Khắc"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 60,
@@ -247,37 +248,72 @@
       "khoa_huyen",
       "huyen_huyen"
     ],
+    "pham_vi": "Khái niệm thời gian như quy luật hoặc sức mạnh chi phối nhân quả, dòng chảy và sự biến đổi. Bao gồm thao túng thời gian trong hư cấu; không bao gồm thời gian lịch sử thông thường ngoài bối cảnh mô-típ.",
     "mo_ta": "Chiều thứ tư chi phối mọi thứ. Trong fantasy và sci-fi, thời gian là nguồn sức mạnh (dừng, tua, du hành) hoặc một thực thể tối cao.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thời gian là trục vô hình mà mọi câu chuyện phải dựa vào: nhân vật lớn lên, vương quốc sụp đổ, lời hứa được giữ hoặc bị lãng quên. Trong đời thường thời gian chỉ đi một chiều, nhưng trong fantasy và khoa học viễn tưởng nó trở thành thứ có thể chạm tới, đàm phán, thậm chí chiến đấu. Khi thời gian bị biến thành công cụ kể chuyện, mỗi giây đều có giá.\n\nMô-típ này mạnh vì nó gắn trực tiếp với mất mát và hối tiếc. Muốn quay lại sửa sai là khát vọng rất người, nhưng cái giá của việc bẻ cong dòng chảy thường lớn hơn lợi ích. Vì vậy thời gian không chỉ là sức mạnh, mà còn là bài kiểm tra về nhân quả và chấp nhận."
+      },
+      {
+        "tieu_de": "Cách thể hiện trong truyện",
+        "noi_dung": "Thời gian có thể xuất hiện như quy luật tự nhiên, như một vị thần (Chronos), hoặc như một dòng năng lượng mà tu sĩ/người có năng lực lĩnh ngộ. Ở dạng quy luật, nó tạo nền cho già hóa, chết chóc và lịch sử. Ở dạng thần linh, nó có ý chí, phán xét và đôi khi đòi cống nạp. Ở dạng năng lực, nó cho nhân vật dừng, tua, tua ngược hoặc nhìn thấy tương lai.\n\nKhoa học viễn tưởng thường giải thích thời gian bằng cơ chế: cỗ máy, hố sâu, vòng lặp. Huyền huyễn lại xem nó như một đạo luật cao cấp, chỉ ai chạm ngưỡng mới hiểu. Dù dùng ngôn ngữ nào, điểm chung là thời gian hiếm khi được thao túng miễn phí; luôn có giới hạn để giữ căng thẳng."
+      },
+      {
+        "tieu_de": "Thao túng thời gian & cái giá",
+        "noi_dung": "Các dạng thao túng phổ biến gồm dừng thời gian, tua chậm, tua nhanh, quay về quá khứ, nhảy tới tương lai và tạo vòng lặp. Mỗi dạng tạo một kiểu kịch tính khác nhau: dừng thời gian cho lợi thế chiến thuật, quay về quá khứ cho bi kịch sửa sai, vòng lặp cho câu chuyện học hỏi qua lặp lại.\n\nCái giá là thứ giữ mô-típ này đứng vững. Thay đổi quá khứ có thể tạo nghịch lý, xóa mất người thân, hoặc làm dòng thời gian phân nhánh. Ngay cả dừng thời gian vài giây cũng có thể gây kiệt sức, già hóa ngược, hoặc trả nợ bằng tuổi thọ. Khi không có cái giá, thời gian trở thành nút bẻ mọi xung đột và câu chuyện mất sức nặng."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thời gian đại diện cho nhân quả: mọi hành động để lại dấu vết và không phải dấu vết nào cũng xóa được. Nhân vật càng muốn thắng thời gian, càng lộ rõ điều họ sợ mất. Vì vậy những câu chuyện hay về thời gian thường không nói về đồng hồ hay cỗ máy, mà nói về lựa chọn và sự chấp nhận.\n\nRanh giới với các mô-típ liên quan cần rõ: tiên tri/tiên kiến là nhìn trước khả năng, định mệnh là con đường được gắn cho một người, còn thời gian là quy luật bao trùm cho cả hai. Giữ ranh giới này giúp tác phẩm không biến mọi thứ thành một khái niệm mơ hồ duy nhất."
+      }
+    ],
     "dac_diem": [
-      "Dừng, tua hoặc du hành thời gian",
-      "Định hình nhân quả",
-      "Có thể là thực thể hoặc quy luật"
+      "Là quy luật nền chi phối nhân quả và biến đổi",
+      "Có thể bị dừng, tua, lặp hoặc du hành trong hư cấu",
+      "Thường gắn với cái giá: tuổi thọ, nghịch lý, nhánh rẽ",
+      "Xuất hiện như quy luật, thần linh hoặc năng lực",
+      "Tạo xung đột giữa sửa sai và chấp nhận hậu quả",
+      "Khác với tiên tri/định mệnh vì là trục bao trùm chứ không chỉ dự báo"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Chronos là hiện thân của thời gian."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Chronos là hiện thân của thời gian, gắn với sự trôi đi không thể cưỡng lại."
       },
       {
-        "tac_pham": "Doctor Who",
-        "chi_tiet": "Du hành thời gian là chủ đề trung tâm."
+        "tac_pham": "Doctor Who (BBC)",
+        "chi_tiet": "Du hành thời gian mở ra vô số lựa chọn nhưng luôn kéo theo hệ quả cho dòng lịch sử."
       },
       {
-        "tac_pham": "Nhiều huyền huyễn",
-        "chi_tiet": "Tu sĩ lĩnh ngộ quy luật thời gian để mạnh hơn."
+        "tac_pham": "Steins;Gate",
+        "chi_tiet": "Thay đổi quá khứ tạo ra các dòng thế giới khác nhau và buộc nhân vật trả giá bằng mất mát cá nhân."
+      },
+      {
+        "tac_pham": "Interstellar (Christopher Nolan)",
+        "chi_tiet": "Thời gian giãn nở khác nhau theo môi trường, biến thời gian thành lực đe dọa cảm xúc lẫn khoa học."
       }
     ],
-    "bien_the": "Có thể là dòng chảy tuyến tính, vòng lặp hoặc nhiều nhánh song song.",
+    "bien_the": "Dòng thời gian tuyến tính; vòng lặp thời gian; đa dòng thời gian; thời gian như thực thể. Có bản cho phép sửa quá khứ, có bản chỉ cho phép quan sát hoặc trả giá rất đắt.",
+    "lien_quan": [
+      "ngung-dong-thoi-gian",
+      "tien-kien",
+      "tien-tri",
+      "dinh-menh"
+    ],
     "tags": [
       "thoi_gian",
+      "nhan_qua",
+      "time",
+      "khai_niem",
       "quy_luat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Time)",
+      "TV Tropes (Time Travel)",
+      "Chronos (Greek mythology)",
+      "Doctor Who"
+    ]
   },
   {
     "id": "hu-vo",
@@ -295,44 +331,79 @@
       "kinh_di",
       "huyen_huyen"
     ],
+    "pham_vi": "Khái niệm hư vô như khoảng trống xóa sổ hoặc phủ nhận tồn tại; có thể là nền trước sáng thế, chiều không, hoặc thế lực phản tồn tại. Không dùng cho bóng tối thông thường hay cảm giác trống rỗng tâm lý đơn thuần.",
     "mo_ta": "Khoảng trống trước sáng thế hoặc phía sau thực tại. Là lực phản tồn tại có khả năng xóa sổ mọi thứ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hư vô là ý niệm về cái không có — nhưng trong hư cấu, cái \"không có\" lại có thể hành động như một thế lực. Nó không phải bóng tối, không phải cái chết, mà là sự xóa sổ hoàn toàn: không còn vật chất, không còn ký ức, không còn quy luật. Khi hư vô xuất hiện, câu hỏi không còn là sống hay chết, mà là có từng tồn tại hay không.\n\nSức mạnh của mô-típ nằm ở tính tuyệt đối. Lửa có thể tắt, bóng tối có thể bị đèn xua, nhưng hư vô không cần thắng; nó chỉ cần nuốt. Vì vậy hư vô thường được đặt ở bậc đe dọa cao nhất, nơi các quy tắc quen thuộc bắt đầu vô nghĩa."
+      },
+      {
+        "tieu_de": "Hình thái & cách biểu hiện",
+        "noi_dung": "Hư vô có thể được mô tả như khoảng trống nguyên thủy trước khi thế giới được tạo ra, như vực thẳm giữa các chiều, hoặc như một thực thể nuốt chửng ý nghĩa. Có tác phẩm vẽ nó là màu đen tuyệt đối, có tác phẩm lại mô tả là \"không màu, không âm thanh, không cảm giác\" — sự vắng mặt của mọi thứ.\n\nTrong thần thoại, hư vô gần với Chaos nguyên thủy hoặc khoảng không trước sáng thế. Trong fantasy hiện đại, nó thường là chiều lực đối lập với sáng tạo, ánh sáng hoặc trật tự. Hình ảnh phổ biến là vết nứt nuốt vật thể, vùng đất bị xóa sạch lịch sử, hoặc kẻ bị chạm vào thì biến mất khỏi ký ức mọi người."
+      },
+      {
+        "tieu_de": "Sức mạnh & giới hạn",
+        "noi_dung": "Sức mạnh đặc trưng của hư vô là phủ nhận: xóa vật chất, cắt kết nối ma thuật, làm im tiếng gọi, hoặc khiến hồi phục không còn ý nghĩa. Một số hệ thống cho phép nhân vật dùng \"sức mạnh hư vô\" để hủy chiêu, nhưng luôn có rủi ro bị chính nó ăn mòn. Lợi thế của hư vô là không cần đối đầu trực diện; nó chỉ cần bỏ trống chỗ đối thủ từng đứng.\n\nGiới hạn thường đến từ việc hư vô khó kiểm soát. Người dùng nó phải giữ ranh giới, neo bản thân bằng ký ức, tên gọi, hoặc quy ước. Nếu không, họ cũng bị xóa cùng mục tiêu. Nhiều tác phẩm đặt hư vô đối trọng với sáng tạo/cân bằng: không thể có thế giới nếu hư vô thắng hoàn toàn, nhưng cũng không có thay đổi nếu không có khoảng trống."
+      },
+      {
+        "tieu_de": "Ý nghĩa trong truyện",
+        "noi_dung": "Hư vô đại diện cho nỗi sợ bị quên, bị xóa, bị phủ nhận sự tồn tại. Nó còn là phép thử cho giá trị của thế giới: nếu mọi thứ có thể biến mất, điều gì đáng giữ lại? Câu hỏi này khiến hư vô trở thành công cụ triết học mạnh, không chỉ là đòn tấn công mạnh nhất.\n\nRanh giới với các mô-típ gần cần rõ: bóng tối là thiếu ánh sáng, hỗn mang là mất quy luật nhưng còn biến động, còn hư vô là thiếu chính sự tồn tại. Khi tách rõ, hư vô giữ được vị trí độc nhất — thứ đáng sợ nhất không phải kẻ thù lớn tiếng, mà là khoảng trống không để lại gì."
+      }
+    ],
     "dac_diem": [
-      "Xóa sổ vật chất và ý thức",
-      "Không có quy luật",
-      "Thường là nguồn sức mạnh nguy hiểm"
+      "Phủ nhận hoặc xóa sổ tồn tại, vật chất, ký ức",
+      "Có thể là nền trước sáng thế hoặc thế lực phản tồn tại",
+      "Khó đối đầu trực tiếp vì không vận hành theo quy luật thường",
+      "Người sử dụng thường bị chính hư vô ăn mòn",
+      "Đối lập với sáng tạo, trật tự hoặc cân bằng",
+      "Khác bóng tối/hỗn mang ở mức độ \"không còn gì\""
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Chaos là khoảng trống nguyên thủy trước vũ trụ."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Chaos/void nguyên thủy là khoảng trống trước khi vũ trụ và các vị thần hình thành."
       },
       {
         "tac_pham": "Warcraft",
-        "chi_tiet": "Void là thế lực đối lập ánh sáng."
+        "chi_tiet": "Void là thế lực vũ trụ đối lập với Light, tìm cách nuốt chửng thực tại."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Hư vô nuốt chửng thế giới nếu được giải phóng."
+        "tac_pham": "The Neverending Story (Michael Ende)",
+        "chi_tiet": "The Nothing xóa dần Fantastica, tượng trưng cho sự biến mất của tưởng tượng và ý nghĩa."
+      },
+      {
+        "tac_pham": "Berserk (Kentaro Miura)",
+        "chi_tiet": "Abyss/Void gắn với khoảng không sâu thẳm vượt hiểu biết, nơi ranh giới tồn tại bị bào mòn."
       }
     ],
-    "bien_the": "Có thể là sự trống rỗng trung lập hoặc thế lực thù địch chủ động.",
+    "bien_the": "Hư vô nguyên thủy trước sáng thế; chiều không nuốt thực tại; sức mạnh hư vô có thể điều khiển; thực thể hư vô có ý chí. Có bản trung lập, có bản thù địch chủ động.",
+    "lien_quan": [
+      "sang-tao",
+      "huy-diet",
+      "hon-mang",
+      "can-bang"
+    ],
     "tags": [
       "hu_vo",
-      "huy_diet"
+      "void",
+      "huy_diet",
+      "khai_niem",
+      "phan_ton_tai"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Void)",
+      "TV Tropes (The Void)",
+      "Warcraft lore",
+      "The Neverending Story"
+    ]
   },
   {
     "id": "hon-mang",
     "ten": "Hỗn Mang",
     "ten_khac": [
-      "Chaos"
+      "Chaos",
+      "Hỗn Độn"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 62,
@@ -341,43 +412,79 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Khái niệm hỗn mang như trạng thái/lực phá vỡ quy luật, sinh biến đổi khó lường. Không đồng nhất với hư vô (xóa sổ tồn tại) hay cái ác đơn thuần; hỗn mang có thể vừa phá hủy vừa tạo ra.",
     "mo_ta": "Trạng thái nguyên thủy không quy luật, nguồn gốc của biến đổi và hủy diệt. Đối lập với trật tự và cấu trúc.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hỗn mang là trạng thái mà quy luật không còn giữ được hình dạng quen thuộc. Trong đó mọi thứ có thể biến đổi, va chạm, sinh sôi hoặc sụp đổ mà không theo dự đoán. Nhiều thần thoại đặt hỗn mang ở trước trật tự, như chất liệu thô của vũ trụ trước khi bị đặt tên và sắp xếp.\n\nĐiều làm hỗn mang thú vị là nó không chỉ tiêu cực. Không có hỗn mang thì không có thay đổi; nhưng quá nhiều hỗn mang thì không có gì đứng vững. Vì vậy mô-típ này thường đi cùng câu hỏi: thế giới cần bao nhiêu bất định để còn sống, và bao nhiêu quy luật để không tan rã?"
+      },
+      {
+        "tieu_de": "Biểu hiện & sức mạnh",
+        "noi_dung": "Hỗn mang có thể biểu hiện thành bão ma thuật, đất trời đảo lộn, sinh vật đột biến, hoặc những vùng nơi luật vật lý và đạo đức đều không ổn định. Trong các thế giới fantasy, nó thường là nguồn của phép thuật hoang dã, đột biến, và những vị thần/ác thần khó đoán. Kẻ mang sức mạnh hỗn mang thường khó bị khống chế nhưng cũng khó kiểm soát chính mình.\n\nSức mạnh của hỗn mang là phá cấu trúc. Nó làm vỡ đội hình, phá kế hoạch, biến lợi thế thành rủi ro. Trong chiến đấu hay chính trị, một tác nhân hỗn mang có thể khiến mọi dự đoán sai lệch. Nhưng chính vì không có khuôn, nó cũng khó xây dựng thứ gì bền lâu."
+      },
+      {
+        "tieu_de": "Đối trọng với trật tự",
+        "noi_dung": "Hỗn mang và trật tự thường được đặt như hai cực. Trật tự tạo ổn định, luật lệ, công lý và dự đoán được; hỗn mang tạo tự do, biến đổi, đột phá và nguy hiểm. Truyện hay hiếm khi cho một bên thắng tuyệt đối. Trật tự tuyệt đối có thể thành áp bức; hỗn mang tuyệt đối có thể thành hủy diệt.\n\nMối quan hệ này cũng tạo ra các phe phái rõ ràng: kẻ thờ hỗn mang muốn phá xiềng xích, kẻ thờ trật tự muốn khóa thế giới vào khuôn. Nhân vật ở giữa thường phải chọn không phải bên nào \"đúng\", mà là mức độ nào còn chịu được. Đó là nơi mô-típ này có chiều sâu chính trị và triết học."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Hỗn mang đại diện cho khả năng thay đổi và nỗi sợ mất kiểm soát. Nó hấp dẫn những ai bị quy luật bóp nghẹt, nhưng cũng đe dọa những ai cần sự an toàn. Vì vậy nhân vật gắn với hỗn mang thường vừa giải phóng vừa nguy hiểm.\n\nRanh giới cần rõ: hư vô là xóa sạch, còn hỗn mang là còn có thứ tồn tại nhưng không theo trật cũ. Cái ác có thể dùng hỗn mang, nhưng hỗn mang không tự động là ác. Khi giữ ranh giới này, hỗn mang không bị giản lược thành \"phe xấu\", mà trở thành một nguyên lý của thế giới."
+      }
+    ],
     "dac_diem": [
-      "Phá vỡ quy luật",
-      "Biến đổi không ngừng",
-      "Đối lập trật tự"
+      "Phá vỡ quy luật và tạo biến đổi khó lường",
+      "Có thể vừa là nguồn sáng tạo vừa là nguồn hủy diệt",
+      "Thường đối lập trực tiếp với trật tự",
+      "Biểu hiện qua biến dị, bão ma thuật, vùng vô luật",
+      "Khó kiểm soát và khó dự đoán",
+      "Khác hư vô ở chỗ còn tồn tại và biến động"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Chaos là trạng thái đầu tiên của vũ trụ."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Chaos là trạng thái khởi nguyên trước khi các trật tự của vũ trụ hình thành."
       },
       {
         "tac_pham": "Warhammer",
-        "chi_tiet": "Chaos là thế lực hủy diệt thực tại."
+        "chi_tiet": "Chaos là lực lượng đồi trụy và biến đổi, liên tục đe dọa trật tự vật chất."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Phe hỗn mang chống lại phe trật tự."
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Trục Chaos/Law định hình phe phái, giá trị và hành vi của sinh vật trong vũ trụ quan."
+      },
+      {
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Ginnungagap và lực hỗn nguyên trước trật tự Asgard gợi cảm giác thế giới sinh ra từ hỗn loạn."
       }
     ],
-    "bien_the": "Có thể là nguồn sáng tạo hoặc thế lực thuần phá hủy.",
+    "bien_the": "Hỗn mang nguyên thủy; hỗn mang như thần lực; hỗn mang như tự do cực đoan. Có bản sáng tạo, có bản hủy diệt thuần túy, có bản trung lập vô tâm.",
+    "lien_quan": [
+      "trat-tu",
+      "hon-mang-than",
+      "hu-vo",
+      "sang-tao"
+    ],
     "tags": [
       "hon_mang",
-      "chaos"
+      "chaos",
+      "bien_doi",
+      "khai_niem",
+      "quy_luat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Chaos)",
+      "TV Tropes (Chaos Versus Order)",
+      "Warhammer",
+      "D&D cosmology"
+    ]
   },
   {
     "id": "trat-tu",
     "ten": "Trật Tự",
     "ten_khac": [
-      "Order"
+      "Order",
+      "Kỷ Cương"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 63,
@@ -386,37 +493,72 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Khái niệm trật tự như quy luật, cấu trúc, kỷ cương giữ thế giới ổn định. Không đồng nhất với thiện; trật tự có thể bảo vệ hoặc trở thành áp bức khi cực đoan.",
     "mo_ta": "Quy luật, cấu trúc và công lý giữ vũ trụ ổn định. Đối trọng của hỗn mang nhưng có thể trở nên cực đoan.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Trật tự là thứ khiến thế giới đoán được: mặt trời mọc, luật được thi hành, lời thề có nghĩa, hành động có hậu quả. Không có trật tự, xã hội và cả vũ trụ quan giả tưởng sẽ rơi vào hỗn loạn không thể sống nổi. Vì vậy trật tự thường được gắn với an toàn, công lý và sự bền vững.\n\nNhưng trật tự không tự động tốt. Khi được đẩy tới cực đoan, nó có thể trở thành máy móc cứng nhắc, trừng phạt mọi sai lệch và bóp nghẹt tự do. Chính sự lưỡng tính này làm mô-típ trật tự thú vị: nó vừa là thứ cần bảo vệ, vừa là thứ cần bị chất vấn."
+      },
+      {
+        "tieu_de": "Biểu hiện & cơ chế",
+        "noi_dung": "Trật tự có thể hiện thân thành luật thần thánh, hiệp ước cổ, hệ thống cấp bậc, hay một cơ chế vũ trụ tự vận hành. Trong thần thoại, Ma'at của Ai Cập là trật tự, sự thật và công bằng giữ cho vũ trụ không sụp. Trong fantasy, phe trật tự có thể là hội hiệp sĩ, thiên thần, hoặc thiết chế pháp luật.\n\nCơ chế của trật tự là phân loại và ràng buộc: cái gì đúng/cái gì sai, ai thuộc đâu, giới hạn nào không được vượt. Điều này tạo sự ổn định nhưng cũng tạo va chạm với những gì không vừa khuôn. Một nhân vật sinh ra ngoài khuôn — dị chủng, dị năng, kẻ phản loạn — sẽ cảm nhận mặt nặng nề của trật tự rất rõ."
+      },
+      {
+        "tieu_de": "Cái giá của trật tự",
+        "noi_dung": "Trật tự cần được duy trì, và chi phí duy trì có thể rất cao. Nó đòi hỏi tuân thủ, giám sát, trừng phạt và đôi khi hy sinh cá nhân vì cấu trúc lớn hơn. Khi trật tự được đặt lên trên con người, nó dễ sinh ra độc tài: mọi thứ \"đúng quy trình\" nhưng vô nhân.\n\nNgược lại, khi trật tự quá yếu, kẻ mạnh tự đặt luật và người yếu chịu thiệt. Truyện vì thế thường xoay quanh điểm cân bằng: giữ đủ luật để bảo vệ, nhưng chừa đủ khoảng trống để con người còn là con người. Nhân vật đứng giữa xung đột này thường phải quyết định phá luật để cứu người, hay giữ luật để giữ thế giới."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Trật tự đại diện cho niềm tin rằng thế giới có thể hiểu được và sửa được bằng quy tắc. Nó mang lại hy vọng về công lý, nhưng cũng cảnh báo về sự giáo điều. Một hệ trật tự tốt không phải hệ không bao giờ sai, mà là hệ biết tự sửa khi sai.\n\nRanh giới cần rõ: trật tự không đồng nhất với thiện, cũng không đồng nhất với pháp luật của một quốc gia cụ thể. Nó là nguyên lý cấu trúc ở mức lớn. Khi đối chiếu với hỗn mang, tác phẩm nên cho thấy cả hai đều có giá trị và nguy cơ, để lựa chọn của nhân vật có trọng lượng thật."
+      }
+    ],
     "dac_diem": [
-      "Áp đặt quy luật",
-      "Công lý nghiêm khắc",
-      "Đối lập hỗn mang"
+      "Áp đặt quy luật, cấu trúc và khả năng dự đoán",
+      "Gắn với công lý, kỷ cương, hiệp ước hoặc luật vũ trụ",
+      "Có thể bảo vệ sự ổn định hoặc trở thành áp bức cực đoan",
+      "Đối trọng với hỗn mang trong thế giới quan hư cấu",
+      "Cần cái giá duy trì: tuân thủ, trừng phạt, hy sinh",
+      "Không đồng nhất với thiện hay pháp quyền hiện thực"
     ],
     "vi_du": [
       {
-        "tac_pham": "Ai Cập",
-        "chi_tiet": "Ma'at là trật tự và công lý vũ trụ."
+        "tac_pham": "Thần thoại Ai Cập",
+        "chi_tiet": "Ma'at đại diện cho trật tự, sự thật và cân bằng, giữ vũ trụ khỏi rơi vào hỗn loạn."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Phe trật tự chống lại hỗn loạn."
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Trục Law/Chaos mô tả khuynh hướng nhân vật và thế lực theo mức độ gắn với quy tắc."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "AI hoặc đế chế áp đặt trật tự tuyệt đối."
+        "tac_pham": "Warhammer 40,000",
+        "chi_tiet": "Imperium theo đuổi trật tự tuyệt đối bằng kiểm soát cứng, cho thấy trật tự cực đoan có thể tàn bạo."
+      },
+      {
+        "tac_pham": "Nhiều fantasy sử thi",
+        "chi_tiet": "Hiệp sĩ, thiên giới hoặc hội đồng luật pháp thường đại diện cho phe trật tự chống lại hỗn mang."
       }
     ],
-    "bien_the": "Có thể là công lý bảo vệ kẻ yếu hoặc sự kiểm soát độc tài.",
+    "bien_the": "Trật tự thần thánh; trật tự pháp luật; trật tự cơ học/AI; trật tự cực đoan. Có bản bảo vệ công lý, có bản biến thành kiểm soát độc tài.",
+    "lien_quan": [
+      "hon-mang",
+      "trat-tu-than",
+      "can-bang",
+      "thien-dao"
+    ],
     "tags": [
       "trat_tu",
-      "cong_ly"
+      "order",
+      "cong_ly",
+      "khai_niem",
+      "quy_luat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Ma'at)",
+      "TV Tropes (Order Versus Chaos)",
+      "D&D cosmology",
+      "Warhammer 40,000"
+    ]
   },
   {
     "id": "linh-hon",
@@ -507,7 +649,8 @@
     "ten": "Nghiệp",
     "ten_khac": [
       "Karma",
-      "Nhân Quả"
+      "Nhân Quả",
+      "Nghiệp Lực"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 65,
@@ -517,38 +660,72 @@
       "huyen_huyen",
       "than_thoai"
     ],
+    "pham_vi": "Quy luật nhân quả gắn với hành động và hậu quả, đặc biệt qua nhiều kiếp hoặc dài hạn. Không đồng nhất với định mệnh bị an bài sẵn; nghiệp nhấn mạnh hậu quả do hành động tạo ra.",
     "mo_ta": "Quy luật nhân quả trải qua nhiều kiếp, hành động quyết định số phận tương lai. Là nền tảng của luân hồi và công lý vũ trụ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nghiệp là ý niệm rằng hành động không biến mất sau khi xảy ra. Một lựa chọn thiện hay ác để lại dấu vết, và dấu vết ấy sẽ quay lại dưới dạng hậu quả — trong đời này, đời khác, hoặc trong vận mệnh dài hơn của một linh hồn. Khác với trừng phạt tức thì, nghiệp thường chậm, âm thầm và khó trốn.\n\nTrong truyện giả tưởng, nghiệp cho cảm giác công lý vũ trụ: không cần ai chứng kiến, thế giới vẫn \"nhớ\". Nhưng nó cũng tạo bi kịch, vì nhân vật có thể phải trả món nợ từ kiếp trước mà họ không còn nhớ. Đây là nguồn xung đột rất mạnh giữa công bằng và tàn nhẫn."
+      },
+      {
+        "tieu_de": "Cơ chế & biểu hiện",
+        "noi_dung": "Cơ chế nghiệp thường được mô tả như sổ cái vô hình: thiện nghiệp tích phước, ác nghiệp tích nợ. Hậu quả có thể đến dưới dạng tai họa, bệnh tật, lời nguyền, gặp đúng người, hoặc bị mắc kẹt trong vòng luân hồi. Ở huyền huyễn, nghiệp lực còn có thể ảnh hưởng tu vi, khiến tâm ma nặng hơn hoặc thiên kiếp mạnh hơn.\n\nNghiệp không nhất thiết là hình phạt đạo đức đơn giản. Nhiều tác phẩm cho thấy ý tốt nhưng làm sai cách vẫn tạo nghiệp, còn hành động tàn nhẫn vì cứu người có thể để lại nghiệp khác. Sự phức tạp này khiến nghiệp khác với \"thưởng/phạt\" cơ học; nó phản ánh hệ quả thật của hành động trong mạng lưới quan hệ."
+      },
+      {
+        "tieu_de": "Gánh nghiệp & chuyển hóa",
+        "noi_dung": "Nhân vật có thể gánh nghiệp của bản thân, của gia tộc, của sư môn, hoặc của kiếp trước. Gánh nghiệp tạo động lực chuộc lỗi: trả nợ, cứu người, phá lời nguyền, hoặc chấp nhận quả báo để chấm dứt vòng lặp. Đây là kiểu hành trình nội tâm rất hợp với truyện tu luyện và thần thoại.\n\nMột số tác phẩm cho phép chuyển hóa nghiệp bằng sám hối, công đức, hoặc hành động sửa chữa. Số khác coi nghiệp là gần như tuyệt đối. Mức độ \"có thể hóa giải\" sẽ quyết định tông truyện: hy vọng và cứu rỗi, hay bi kịch và tất định. Dù theo hướng nào, nghiệp vẫn giữ vai trò nhắc rằng quá khứ không tự biến mất."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Nghiệp làm cho thế giới có chiều sâu đạo đức mà không cần một vị thần phán xét liên tục. Nó biến câu hỏi \"ta có thoát được không\" thành \"ta sẵn sàng đối mặt với điều mình đã gây ra không\". Vì vậy mô-típ này rất mạnh trong các câu chuyện chuộc tội, luân hồi và báo ứng.\n\nRanh giới với các mô-típ gần: định mệnh là con đường được an bài, còn nghiệp là hậu quả do hành động tạo ra. Lời nguyền có thể là biểu hiện của nghiệp, nhưng không phải mọi nghiệp đều là lời nguyền. Luân hồi là cơ chế tái sinh, còn nghiệp là thứ đi theo qua các lần tái sinh đó."
+      }
+    ],
     "dac_diem": [
-      "Nhân quả tất yếu",
-      "Ảnh hưởng qua nhiều kiếp",
-      "Có thể bị cân bằng hoặc chuyển hóa"
+      "Hành động tạo hậu quả tích tụ theo thời gian hoặc qua nhiều kiếp",
+      "Gắn với công lý vũ trụ, báo ứng và chuộc lỗi",
+      "Có thể biểu hiện thành phước, nợ, tai ương hoặc lời nguyền",
+      "Tạo xung đột giữa công bằng và bi kịch kiếp trước",
+      "Có thể được chuyển hóa hoặc gần như tuyệt đối tùy thế giới",
+      "Khác định mệnh ở chỗ nhấn mạnh hậu quả của hành động"
     ],
     "vi_du": [
       {
         "tac_pham": "Phật giáo / Ấn Độ giáo",
-        "chi_tiet": "Nghiệp quyết định tái sinh và số phận."
+        "chi_tiet": "Karma là quy luật nhân quả quyết định trải nghiệm và điều kiện tái sinh."
       },
       {
-        "tac_pham": "Nhiều huyền huyễn",
-        "chi_tiet": "Nhân vật gánh nghiệp lực từ kiếp trước."
+        "tac_pham": "Nhiều truyện huyền huyễn",
+        "chi_tiet": "Nhân vật mang nghiệp lực từ kiếp trước, ảnh hưởng tâm ma, thiên kiếp hoặc nhân duyên."
       },
       {
-        "tac_pham": "Fantasy",
-        "chi_tiet": "Lời nguyền là hệ quả của nghiệp xấu."
+        "tac_pham": "Journey to the West (Tây Du Ký)",
+        "chi_tiet": "Hành trình thỉnh kinh gắn với chuộc tội, quả báo và tu hành chuyển hóa nghiệp."
+      },
+      {
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Lời nguyền và hậu quả từ cảm xúc/hành động tiêu cực phản ánh cách năng lượng ác tích tụ và quay lại."
       }
     ],
-    "bien_the": "Có thể là quy luật khách quan hoặc một thực thể có ý chí.",
+    "bien_the": "Nghiệp cá nhân; nghiệp gia tộc; nghiệp kiếp trước; nghiệp tập thể. Có bản là quy luật khách quan, có bản được thần linh/cơ chế thế giới thi hành.",
+    "lien_quan": [
+      "luan-hoi",
+      "cai-chet",
+      "loi-nguyen",
+      "dinh-menh"
+    ],
     "tags": [
       "nghiep",
+      "karma",
       "nhan_qua",
-      "luan_hoi"
+      "luan_hoi",
+      "khai_niem"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Karma)",
+      "Buddhist concepts of karma",
+      "Journey to the West",
+      "TV Tropes (Karmic Jackpot)"
+    ]
   },
   {
     "id": "luan-hoi",
