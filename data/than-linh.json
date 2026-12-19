@@ -4,8 +4,8 @@
     "ten": "Đấng Sáng Tạo",
     "ten_khac": [
       "Creator God",
-      "Đức Chúa Trời",
-      "Eru Ilúvatar"
+      "Đấng Tạo Hóa",
+      "Thần Sáng Thế"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 1,
@@ -15,40 +15,72 @@
       "than_thoai",
       "huyen_huyen"
     ],
+    "pham_vi": "Thực thể tối cao tạo ra thế giới, sinh linh hoặc luật vận hành. Bao gồm cả dị bản nhân từ, xa cách hoặc ác thần kiểu Demiurge; không dùng cho thợ rèn/thần nghề tạo vật cụ thể nếu không có vai trò sáng thế.",
     "mo_ta": "Thực thể tối cao tạo ra thế giới, loài người và các quy luật vận hành. Thường đứng trên hoặc ngoài mọi thần linh khác, là nguyên nhân đầu tiên của vũ trụ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Đấng Sáng Tạo là câu trả lời thần thoại cho câu hỏi \"mọi thứ bắt đầu từ đâu\". Trong nhiều thế giới giả tưởng, vị thần này không chỉ tạo ra đất trời mà còn đặt ra luật cho ánh sáng, thời gian, cái chết, và ranh giới giữa thần với người. Vì đứng ở điểm khởi đầu, Đấng Sáng Tạo thường mang quy mô vượt mọi nhân vật khác.\n\nKhông phải lúc nào Đấng Sáng Tạo cũng xuất hiện trực tiếp. Nhiều câu chuyện chỉ để lại dấu vết: một câu thần chú sáng thế, một tòa đền bỏ trống, một quy luật không ai giải thích được. Sự vắng mặt đó có thể tạo cảm giác thiêng liêng, nhưng cũng có thể gợi ra nghi ngờ: người tạo ra thế giới đã đi đâu?"
+      },
+      {
+        "tieu_de": "Hình thức sáng thế",
+        "noi_dung": "Sáng thế có nhiều kiểu. Có đấng tạo ra bằng lời nói hoặc ý chí thuần túy, có đấng tạo ra bằng âm nhạc, giấc mơ, hy sinh thân thể, hoặc sắp xếp lại hỗn mang. Mỗi kiểu nói lên tính cách của thế giới. Một thế giới sinh từ âm nhạc sẽ khác với một thế giới sinh từ xác một sinh thể nguyên thủy bị xẻ ra.\n\nĐấng Sáng Tạo cũng có thể lập ra các thần nhỏ hơn để vận hành thế giới. Khi đó, các thần quản lý mưa gió, chiến tranh hay cái chết chỉ là tầng thứ hai; phía trên họ vẫn có nguồn gốc chung. Cấu trúc này giúp thế giới quan có trật tự rõ ràng và giải thích được vì sao các thần khác vẫn chịu một luật lớn hơn."
+      },
+      {
+        "tieu_de": "Khoảng cách với thế giới",
+        "noi_dung": "Sau khi tạo thế giới, Đấng Sáng Tạo có thể ở lại cai trị, rút lui, ngủ say, hoặc biến mất. Một đấng ở quá xa sẽ tạo cảm giác thế giới bị bỏ mặc; một đấng can thiệp quá nhiều sẽ khiến tự do của sinh linh bị nghiền nát. Truyện thường chọn vị trí này rất cẩn thận vì nó quyết định vai trò của thần thánh trong cốt truyện.\n\nDị bản Demiurge cho thấy mặt tối của mô-típ: kẻ tạo thế không nhất thiết tốt. Hắn có thể tạo ra một thế giới bất toàn, giam linh hồn trong vật chất, hoặc đòi sự phục tùng tuyệt đối. Dị bản này biến câu hỏi tôn thờ thành câu hỏi nổi loạn."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Đấng Sáng Tạo đại diện cho nguồn gốc, quyền lực tối thượng và vấn đề niềm tin. Nhân vật có thể tôn kính, tìm kiếm, hoặc chống lại đấng ấy. Dù theo hướng nào, sự tồn tại của Đấng Sáng Tạo làm mọi xung đột nhỏ hơn mang thêm bóng của câu hỏi lớn: thế giới này được tạo ra có chủ đích hay không?\n\nRanh giới cần rõ: Đấng Sáng Tạo khác thần bảo hộ, thần rèn hay thần trị vì một lĩnh vực. Chỉ khi có vai trò tạo dựng thế giới/luật/sinh linh ở quy mô nền tảng thì mới thuộc mô-típ này. Cũng cần phân biệt với Thiên Đạo: Thiên Đạo thường là quy luật vận hành, còn Đấng Sáng Tạo là chủ thể/nguồn gốc sáng thế."
+      }
+    ],
     "dac_diem": [
-      "Tạo dựng thế giới và sự sống",
-      "Toàn tri, toàn năng (tùy tác phẩm)",
-      "Đặt ra quy luật và số phận",
-      "Thường ẩn mình sau khi sáng thế"
+      "Tạo ra thế giới, sinh linh hoặc quy luật nền tảng",
+      "Thường đứng trên hoặc ngoài các thần khác",
+      "Có thể hiện diện trực tiếp hoặc vắng mặt sau sáng thế",
+      "Ảnh hưởng toàn bộ thế giới quan dù ít xuất hiện",
+      "Có dị bản nhân từ, trung lập hoặc Demiurge độc hại",
+      "Khác thần lĩnh vực và khác Thiên Đạo ở vai trò sáng thế"
     ],
     "vi_du": [
       {
         "tac_pham": "Truyền thống Abrahamic",
-        "chi_tiet": "Đức Chúa Trời tạo dựng vũ trụ và con người."
+        "chi_tiet": "Đức Chúa Trời tạo dựng trời đất và sự sống, là mẫu hình Đấng Sáng Tạo tối cao trong nhiều văn hóa."
       },
       {
-        "tac_pham": "The Silmarillion (Tolkien)",
-        "chi_tiet": "Eru Ilúvatar sáng tạo thế giới qua âm nhạc."
+        "tac_pham": "The Silmarillion (J.R.R. Tolkien)",
+        "chi_tiet": "Eru Ilúvatar sáng tạo Eä và các Ainur qua âm nhạc, đặt nền cho toàn bộ vũ trụ Trung Địa."
+      },
+      {
+        "tac_pham": "Thần thoại Ai Cập (Atum/Ra các dị bản)",
+        "chi_tiet": "Các thần sáng thế khởi đầu trật tự vũ trụ từ hỗn nguyên, cho thấy mô-típ sáng tạo có nhiều biến thể."
       },
       {
         "tac_pham": "Nhiều web novel huyền huyễn",
-        "chi_tiet": "Đấng Sáng Tạo là cảnh giới tối cao hoặc hiện thân của Thiên Đạo."
+        "chi_tiet": "Đấng Sáng Tạo đôi khi xuất hiện như tồn tại tối thượng đặt ra thiên đạo, bí cảnh hoặc quy luật tu luyện."
       }
     ],
-    "bien_the": "Từ đấng nhân từ đến Demiurge độc ác lừa dối nhân loại.",
+    "bien_the": "Đấng sáng tạo nhân từ; đấng sáng tạo rút lui; Demiurge tạo thế bất toàn; cặp/nhóm sáng thế từ hỗn mang. Có bản là nhân cách, có bản là nguyên lý.",
+    "lien_quan": [
+      "than-gia",
+      "huy-diet",
+      "thien-dao",
+      "can-bang"
+    ],
     "tags": [
+      "sang_tao",
+      "creator_god",
       "sang_the",
-      "toi_cao",
-      "than_thoai"
+      "than_linh",
+      "toi_cao"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Creator deity)",
+      "TV Tropes (Top God)",
+      "The Silmarillion",
+      "Abrahamic traditions"
+    ]
   },
   {
     "id": "huy-diet",

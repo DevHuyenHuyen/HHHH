@@ -7,12 +7,14 @@
     "so_trong_nhom": 1,
     "ma_ho_so": "№1TL1",
     "tags": [
+      "sang_tao",
+      "creator_god",
       "sang_the",
-      "toi_cao",
-      "than_thoai"
+      "than_linh",
+      "toi_cao"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "huy-diet",
@@ -1661,10 +1663,13 @@
     "ma_ho_so": "№81KN25",
     "tags": [
       "su_that",
-      "chan_ly"
+      "truth",
+      "chan_ly",
+      "khai_niem",
+      "bi_mat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ao-anh",
@@ -1675,10 +1680,13 @@
     "ma_ho_so": "№82KN26",
     "tags": [
       "ao_anh",
-      "huyen_canh"
+      "illusion",
+      "huyen_canh",
+      "khai_niem",
+      "nhan_thuc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "vinh-cuu",
@@ -1689,10 +1697,13 @@
     "ma_ho_so": "№83KN27",
     "tags": [
       "vinh_cuu",
-      "bat_tu"
+      "eternity",
+      "bat_tu",
+      "khai_niem",
+      "thoi_gian"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "thien-dao",
@@ -1703,11 +1714,13 @@
     "ma_ho_so": "№84KN28",
     "tags": [
       "thien_dao",
+      "heavenly_dao",
       "tu_tien",
+      "khai_niem",
       "quy_luat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "huyet-nguyet",

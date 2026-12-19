@@ -1966,7 +1966,8 @@
     "ten": "Sự Thật",
     "ten_khac": [
       "Truth",
-      "Chân Lý"
+      "Chân Lý",
+      "Sự Thật Tối Hậu"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 81,
@@ -1975,44 +1976,80 @@
       "fantasy",
       "kinh_di"
     ],
+    "pham_vi": "Sự thật như tri thức đúng đắn có sức nặng trong hư cấu: có thể nắm quyền năng, bị che giấu, hoặc gây sụp đổ khi lộ ra. Không dùng cho dữ kiện đời thường không có vai trò mô-típ.",
     "mo_ta": "Tri thức đúng đắn về thực tại. Trong fantasy, sự thật có thể là chân danh nắm quyền năng hoặc bí mật bị che giấu.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Sự thật trong hư cấu thường không chỉ là thông tin đúng. Nó là thứ có trọng lượng: biết đúng sự thật có thể cứu một vương quốc, phá một lời nguyền, hoặc khiến một con người sụp đổ. Vì vậy nhiều thế giới đối xử với sự thật như một loại sức mạnh, thậm chí nguy hiểm hơn vũ khí.\n\nMô-típ này đặt câu hỏi khó: con người thật sự muốn biết sự thật hay chỉ muốn một câu chuyện dễ chịu? Khi sự thật lộ ra, nó có thể giải phóng nạn nhân, nhưng cũng có thể phá vỡ niềm tin, thần tượng và cả bản sắc của người biết nó."
+      },
+      {
+        "tieu_de": "Sự thật như quyền năng",
+        "noi_dung": "Trong fantasy, biết tên thật, nguồn gốc, điểm yếu hay quy luật thật của thế giới có thể mang lại quyền kiểm soát. Chân danh của quỷ, lai lịch của thần, hoặc bí mật của nghi lễ đều là dạng \"sự thật có răng\". Kẻ nắm nó không cần mạnh hơn, chỉ cần biết đúng thứ mà người khác không biết.\n\nVì thế sự thật thường bị giấu sau thần thoại, giáo điều hoặc ký ức bị xóa. Hành trình truy tìm sự thật trở thành hành trình lột lớp: đằng sau truyền thuyết là lịch sử, đằng sau lịch sử là tội lỗi, đằng sau tội lỗi là lựa chọn của ai đó. Mỗi lớp lột ra đều đổi cách nhân vật nhìn thế giới."
+      },
+      {
+        "tieu_de": "Cái giá của việc biết",
+        "noi_dung": "Không phải sự thật nào cũng chữa lành. Trong kinh dị, sự thật có thể vượt quá sức chịu đựng của tâm trí; biết thế giới vận hành ra sao lại khiến nhân vật mất chỗ đứng an toàn. Trong chính trị giả tưởng, sự thật có thể gây bạo loạn, làm sụp đổ một trật tự vốn đang giữ xã hội khỏi hỗn loạn.\n\nCái giá còn nằm ở trách nhiệm. Biết rồi thì không thể giả vờ không biết. Nhân vật phải chọn: nói ra, che giấu, hay dùng sự thật như đòn bẩy. Một sự thật đúng nhưng được nói sai lúc có thể gây hại; một sự thật bị chôn giấu có thể bảo vệ trong ngắn hạn nhưng thối rữa về lâu dài."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Sự thật đại diện cho khát vọng nhìn thẳng vào thực tại, dù thực tại đó không đẹp. Nó đối đầu với ảo ảnh, lời dối trá và huyền thoại tiện lợi. Truyện hay không tôn thờ sự thật một cách ngây thơ; nó hỏi khi nào cần phơi bày và ai chịu hậu quả.\n\nRanh giới cần rõ: sự thật là điều đúng với thực tại, còn niềm tin là điều con người bám vào. Niềm tin có thể dựa trên sự thật hoặc không. Ảo ảnh là lớp che/giả, còn sự thật là thứ còn lại khi lớp đó bị bóc. Giữ ranh giới này giúp mô-típ \"chân lý\" có lực."
+      }
+    ],
     "dac_diem": [
-      "Có thể nắm quyền năng (chân danh)",
-      "Bị che giấu bởi thế lực",
-      "Có thể giải phóng hoặc hủy diệt"
+      "Có sức nặng thay đổi nhận thức, quyền lực hoặc số phận",
+      "Có thể bị che giấu, bóp méo hoặc bị cấm truy cập",
+      "Trong fantasy có thể gắn với chân danh, bí mật, quy luật thế giới",
+      "Biết sự thật có thể giải phóng nhưng cũng gây sụp đổ",
+      "Tạo xung đột giữa phơi bày và che giấu",
+      "Đối lập trực tiếp với ảo ảnh và dối trá"
     ],
     "vi_du": [
       {
-        "tac_pham": "Fantasy",
-        "chi_tiet": "Biết chân danh của quỷ là có thể điều khiển nó."
+        "tac_pham": "The Matrix (Wachowskis)",
+        "chi_tiet": "Viên thuốc đỏ đại diện cho lựa chọn đối mặt sự thật về thực tại, dù sự thật đó tàn khốc hơn ảo giác."
       },
       {
-        "tac_pham": "Kinh dị",
-        "chi_tiet": "Sự thật về thế giới khiến người biết phát điên."
+        "tac_pham": "1984 (George Orwell)",
+        "chi_tiet": "Sự thật bị hệ thống viết lại, cho thấy quyền lực có thể tấn công trực tiếp vào thực tại được công nhận."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "Sự thật bị chính quyền che giấu."
+        "tac_pham": "Fullmetal Alchemist (Hiromu Arakawa)",
+        "chi_tiet": "\"Truth\" là thực thể gắn với tri thức và cái giá của việc vượt giới hạn hiểu biết."
+      },
+      {
+        "tac_pham": "Truyền thống fantasy tên thật",
+        "chi_tiet": "Biết tên thật của quỷ hay tinh linh cho phép gọi, trói hoặc điều khiển chúng, biến sự thật thành quyền năng."
       }
     ],
-    "bien_the": "Có thể là vũ khí, gánh nặng hoặc điều không thể chịu đựng.",
+    "bien_the": "Sự thật bị che giấu; chân danh/chân lý có quyền năng; sự thật gây điên; sự thật bị sửa bởi quyền lực. Có bản giải phóng, có bản hủy diệt.",
+    "lien_quan": [
+      "ao-anh",
+      "ky-uc",
+      "than-gia",
+      "y-thuc"
+    ],
     "tags": [
       "su_that",
-      "chan_ly"
+      "truth",
+      "chan_ly",
+      "khai_niem",
+      "bi_mat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Truth)",
+      "TV Tropes (These Are Things Man Was Not Meant to Know)",
+      "1984",
+      "The Matrix"
+    ]
   },
   {
     "id": "ao-anh",
     "ten": "Ảo Ảnh",
     "ten_khac": [
       "Illusion",
-      "Huyễn Cảnh"
+      "Huyễn Cảnh",
+      "Ảo Giác"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 82,
@@ -2022,45 +2059,80 @@
       "kinh_di",
       "huyen_huyen"
     ],
+    "pham_vi": "Ảo ảnh như thực tại giả do phép thuật, công nghệ, tâm trí hoặc thực thể tạo ra để đánh lừa cảm giác/nhận thức. Không dùng cho mọi hình ảnh minh họa hay trí tưởng tượng thông thường.",
     "mo_ta": "Thực tại giả do phép thuật hoặc tâm trí tạo ra. Đặt câu hỏi về ranh giới giữa cái thật và cái giả.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ảo ảnh là thứ khiến mắt thấy, tai nghe, tim tin — nhưng nền tảng của nó là giả. Trong hư cấu, ảo ảnh có thể đẹp như thiên đường giả, cũng có thể đáng sợ như cơn ác mộng được dựng lên có chủ đích. Sức mạnh của nó không nằm ở việc tạo ra một con quái vật, mà ở việc khiến nạn nhân tự phản ứng với thứ không có thật.\n\nMô-típ này đặc biệt hiệu quả vì nó đánh vào niềm tin vào giác quan. Khi nhân vật không còn tin điều mình thấy, mọi quyết định đều trở nên nguy hiểm. Bước lùi có thể là vực, bước tới có thể là tường, người thân có thể là kẻ địch đội mặt nạ."
+      },
+      {
+        "tieu_de": "Cách tạo và cách vận hành",
+        "noi_dung": "Ảo ảnh có thể đến từ huyễn thuật, thần khí, công nghệ mô phỏng, khí độc, giấc mơ, hoặc thực thể thao túng tâm trí. Có loại chỉ đánh lừa một giác quan, có loại dựng cả một môi trường hoàn chỉnh. Ảo ảnh càng nhất quán càng khó phá, vì não người có xu hướng lấp đầy kẽ hở để câu chuyện phía trước có lý.\n\nMột ảo ảnh giỏi thường không bịa ra thứ quá xa lạ, mà dùng ký ức và mong muốn của nạn nhân. Nó cho họ thấy thứ họ muốn tin. Vì vậy phá ảo ảnh đôi khi không phải nhìn kỹ hơn, mà là dám nghi ngờ điều mình đang khao khát."
+      },
+      {
+        "tieu_de": "Hậu quả & cách phá",
+        "noi_dung": "Dù là giả, ảo ảnh vẫn có thể gây hậu quả thật. Nạn nhân có thể tự nhảy xuống vực, tự tấn công đồng đội, hoặc kiệt sức vì đau đớn tưởng tượng. Một số thế giới còn cho phép ảo ảnh gây sát thương nếu nạn nhân tin nó đủ mạnh. Ranh giới \"giả mà thật\" này làm mô-típ rất nguy hiểm.\n\nCách phá ảo ảnh thường là tìm điểm bất hợp lý, dùng neo thực tại, chạm vào đau thật, hoặc nhận ra quy luật vận hành của nó. Trong truyện hay, manh mối để phá ảo ảnh thường gắn với tính cách nhân vật: người tỉnh táo nhìn chi tiết sai, người nặng tình nhận ra cảm xúc bị giả tạo."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Ảo ảnh đại diện cho sự dễ bị lừa của nhận thức và ham muốn. Nó hỏi: ta đang nhìn thế giới, hay đang nhìn phiên bản ta muốn thấy? Khi gắn với quyền lực, ảo ảnh trở thành công cụ thống trị — khiến người ta sống trong nhà tù mà tưởng là nhà.\n\nRanh giới cần rõ: ảo ảnh là lớp giả che hoặc thay thực tại; giấc mơ gắn trạng thái ngủ/ý thức; sự thật là điều còn đứng vững sau khi lớp giả bị gỡ. Một số tác phẩm làm ranh giới này mờ có chủ ý, nhưng vẫn cần quy tắc nội bộ để người đọc theo dõi được trò chơi."
+      }
+    ],
     "dac_diem": [
-      "Đánh lừa giác quan",
-      "Có thể che giấu sự thật",
-      "Có thể gây tổn thương thật"
+      "Đánh lừa giác quan, cảm xúc hoặc nhận thức",
+      "Có thể được tạo bởi phép thuật, công nghệ, tâm trí hay thực thể",
+      "Gây hậu quả thật thông qua hành động của nạn nhân",
+      "Thường khai thác ký ức, sợ hãi và ham muốn",
+      "Có thể bị phá bằng điểm mâu thuẫn, neo thực tại hoặc ý chí",
+      "Khác sự thật ở chỗ không có nền tảng thực tại như nó trình bày"
     ],
     "vi_du": [
       {
-        "tac_pham": "The Matrix",
-        "chi_tiet": "Thế giới thực tại là mô phỏng do máy tạo ra."
+        "tac_pham": "The Matrix (Wachowskis)",
+        "chi_tiet": "Ma trận là ảo ảnh cấp độ toàn xã hội, khiến con người sống trong thực tại mô phỏng."
       },
       {
-        "tac_pham": "Inception",
-        "chi_tiet": "Giấc mơ được xây dựng như thật."
+        "tac_pham": "Inception (Christopher Nolan)",
+        "chi_tiet": "Các tầng giấc mơ được dựng như thật, buộc nhân vật dùng totem để kiểm tra thực tại."
       },
       {
-        "tac_pham": "Nhiều huyền huyễn",
-        "chi_tiet": "Huyễn thuật tạo ra thế giới giả."
+        "tac_pham": "Doctor Strange (Marvel)",
+        "chi_tiet": "Huyễn thuật tạo ra không gian giả, nhân bản và đánh lừa cảm giác đối thủ."
+      },
+      {
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Genjutsu thao túng chakra để tạo ảo ảnh, cho thấy ảo thuật cũng có quy tắc và cách hóa giải."
       }
     ],
-    "bien_the": "Có thể là trò lừa vô hại hoặc sự thật rằng toàn bộ thực tại là giả.",
+    "bien_the": "Ảo ảnh giác quan; huyễn cảnh quy mô lớn; ảo ảnh tâm linh; mô phỏng công nghệ. Có bản chỉ lừa nhìn, có bản giam nạn nhân hoàn toàn.",
+    "lien_quan": [
+      "su-that",
+      "giac-mo",
+      "ky-uc",
+      "dieu-khien-tam-tri"
+    ],
     "tags": [
       "ao_anh",
-      "huyen_canh"
+      "illusion",
+      "huyen_canh",
+      "khai_niem",
+      "nhan_thuc"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Illusion)",
+      "TV Tropes (Master of Illusion)",
+      "The Matrix",
+      "Inception"
+    ]
   },
   {
     "id": "vinh-cuu",
     "ten": "Vĩnh Cửu",
     "ten_khac": [
       "Eternity",
-      "Bất Tử"
+      "Vĩnh Hằng",
+      "Bất Diệt Thời Gian"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 83,
@@ -2069,45 +2141,80 @@
       "fantasy",
       "khoa_huyen"
     ],
+    "pham_vi": "Khái niệm vĩnh cửu/vĩnh hằng như trạng thái không kết thúc theo thời gian, gắn với bất tử, vòng lặp, lời nguyền hoặc sự tồn tại vượt thời hạn. Không dùng cho cách nói phóng đại đời thường.",
     "mo_ta": "Trạng thái không kết thúc, gắn với bất tử, vòng lặp vô tận và cái giá của nó.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Vĩnh cửu nghe như phần thưởng cuối cùng: không chết, không mất, không kết thúc. Nhưng trong hư cấu, nó hiếm khi được trao mà không có giá. Sống mãi đồng nghĩa chứng kiến mọi người mình yêu già đi, chứng kiến đế chế lặp lại sai lầm, và mang ký ức không có điểm dừng.\n\nMô-típ này biến thời gian thành gánh nặng. Khi mọi thứ hữu hạn đều quý vì nó sẽ hết, thứ vô hạn có thể trở nên trống rỗng. Vì vậy vĩnh cửu vừa hấp dẫn vừa đáng sợ, tùy vào việc nhân vật giữ được ý nghĩa sống hay không."
+      },
+      {
+        "tieu_de": "Các hình thức vĩnh cửu",
+        "noi_dung": "Vĩnh cửu có thể là bất tử sinh học, linh hồn không tan, một vòng lặp thời gian vô tận, hay sự tồn tại như thần linh ngoài dòng thời gian. Mỗi hình thức tạo nỗi kinh dị khác nhau. Bất tử thân xác là sợ già nua/mất mát; vòng lặp là sợ bị nhốt; tồn tại ngoài thời gian là sợ mất kết nối với con người.\n\nCũng có vĩnh cửu của vật thể hay lời nguyền: một vương quốc bị đóng băng trong một khoảnh khắc, một linh hồn bị giam trong gương mãi mãi. Ở đây vĩnh cửu không phải sống lâu hơn, mà là không thể đi tiếp. Đó là hình phạt tinh vi hơn cái chết."
+      },
+      {
+        "tieu_de": "Cái giá & giới hạn",
+        "noi_dung": "Cái giá của vĩnh cửu thường là sự cô đơn, mất cảm giác thời gian, hoặc mất khả năng thay đổi. Nhân vật có thể thấy mình lặp lại cùng tính cách, cùng nỗi đau, cùng lựa chọn. Khi không có kết thúc, hành động có thể mất sức nặng: nếu còn vô hạn lần thử, lần này còn quan trọng không?\n\nNhiều truyện vì vậy đặt giới hạn cho vĩnh cửu: vẫn có thể bị phong ấn, bị xóa khỏi ký ức, hoặc chịu đau mãi mãi. Giới hạn này giữ cho vĩnh cửu không trở thành phần thưởng rẻ. Nó cũng buộc nhân vật tự tìm lý do để tiếp tục, thay vì chỉ \"tồn tại\"."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Vĩnh cửu đại diện cho khát vọng vượt qua cái chết và nỗi sợ bị lãng quên. Nhưng nó cũng làm nổi bật giá trị của điều hữu hạn. Một tình yêu có ngày kết thúc có thể đau, nhưng chính ngày kết thúc khiến từng khoảnh khắc có hình dạng.\n\nRanh giới cần rõ: vĩnh cửu là trạng thái vô hạn theo thời gian, còn luân hồi là lặp lại qua nhiều kiếp. Bất tử thường là tính chất của sinh thể, còn vĩnh cửu là khái niệm rộng hơn, có thể áp cho linh hồn, thời khắc hay lời nguyền. Tách rõ giúp mô-típ này không bị dùng mơ hồ."
+      }
+    ],
     "dac_diem": [
-      "Không kết thúc",
-      "Có thể là phước lành hoặc lời nguyền",
-      "Thường đi kèm mất mát"
+      "Tồn tại không kết thúc theo thời gian",
+      "Có thể là phước lành, mục tiêu hoặc hình phạt",
+      "Gắn với cô đơn, mất mát lặp lại và bào mòn ý nghĩa",
+      "Xuất hiện dưới dạng bất tử, vòng lặp, phong ấn hay thần tính",
+      "Thường đi kèm giới hạn/cái giá để tránh trở thành phần thưởng rẻ",
+      "Khác luân hồi (nhiều kiếp) và bất tử (tính chất sinh thể)"
     ],
     "vi_du": [
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Bất tử khiến nhân vật chứng kiến mọi người ra đi."
+        "tac_pham": "Interview with the Vampire (Anne Rice)",
+        "chi_tiet": "Sự bất tử mang theo cô đơn kéo dài hàng thế kỷ, cho thấy sống mãi không đồng nghĩa với hạnh phúc mãi."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "Vòng lặp thời gian vô tận giam giữ ý thức."
+        "tac_pham": "Frieren: Beyond Journey's End",
+        "chi_tiet": "Tuổi thọ gần như vĩnh cửu của elf khiến Frieren nhìn thời gian khác con người và học cách trân trọng khoảnh khắc ngắn."
       },
       {
-        "tac_pham": "Thần thoại",
-        "chi_tiet": "Thần linh bất tử nhưng không thoát khỏi số phận."
+        "tac_pham": "Groundhog Day / vòng lặp thời gian",
+        "chi_tiet": "Bị mắc trong một ngày lặp lại biến sự vô tận thành nhà tù tinh thần."
+      },
+      {
+        "tac_pham": "Thần thoại Hy Lạp (Prometheus)",
+        "chi_tiet": "Hình phạt bất tử khiến đau đớn lặp lại mãi mãi, cho thấy vĩnh cửu có thể là cực hình."
       }
     ],
-    "bien_the": "Có thể là món quà tối cao hoặc hình phạt tàn nhẫn.",
+    "bien_the": "Vĩnh cửu bất tử; vĩnh cửu bị giam; vĩnh cửu ngoài thời gian; vĩnh cửu của linh hồn. Có bản là thiên phúc, có bản là ngục tù.",
+    "lien_quan": [
+      "cai-chet",
+      "luan-hoi",
+      "thoi-gian",
+      "linh-hon"
+    ],
     "tags": [
       "vinh_cuu",
-      "bat_tu"
+      "eternity",
+      "bat_tu",
+      "khai_niem",
+      "thoi_gian"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Eternity)",
+      "TV Tropes (Who Wants to Live Forever?)",
+      "Frieren",
+      "Interview with the Vampire"
+    ]
   },
   {
     "id": "thien-dao",
     "ten": "Thiên Đạo",
     "ten_khac": [
       "Heavenly Dao",
-      "Ý Chí Thế Giới"
+      "Đạo Trời",
+      "Ý Chí Thiên Địa"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 84,
@@ -2116,37 +2223,71 @@
       "huyen_huyen",
       "fantasy"
     ],
+    "pham_vi": "Thiên Đạo/ý chí trời đất trong tu tiên và huyền huyễn: quy luật tối cao vận hành thế giới, ban thưởng/phạt, thiên kiếp và giới hạn đột phá. Không đồng nhất với một vị thần cụ thể có tính cách đầy đủ như thần linh nhân cách hóa thông thường.",
     "mo_ta": "Ý chí hoặc quy luật của trời đất trong huyền huyễn và tu tiên. Định hình số phận, thử thách tu sĩ và có thể bị nghịch thiên.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thiên Đạo là \"luật của trời\" trong các thế giới tu tiên và huyền huyễn. Nó quyết định điều gì hợp quy tắc, điều gì là vượt mệnh, ai được thuận lợi và ai phải chịu thiên kiếp. Nhân vật có thể không nhìn thấy Thiên Đạo như một người, nhưng họ cảm nhận nó qua vận may, thiên kiếp, bình cảnh và phản phệ.\n\nMô-típ này tạo ra một kiểu xung đột rất đặc trưng: không chỉ đấu với kẻ địch, mà đấu với chính quy luật của thế giới. Khi nhân vật muốn mạnh hơn mức cho phép, họ được gọi là \"nghịch thiên\" — đi ngược trời. Cụm từ ấy gói cả sự ngạo nghễ lẫn cái giá."
+      },
+      {
+        "tieu_de": "Cách vận hành",
+        "noi_dung": "Thiên Đạo có thể được viết như quy luật vô nhân, như ý chí mơ hồ của thế giới, hoặc như một thực thể có phán xét. Ở dạng quy luật, nó giống hệ điều hành vũ trụ: giữ cân bằng, giới hạn tài nguyên, ngăn kẻ quá mạnh phá vỡ trật tự. Ở dạng có ý chí, nó có thể ghen ghét, trừng phạt, hoặc chọn người làm đại diện.\n\nThiên kiếp là biểu hiện phổ biến nhất. Khi tu sĩ đột phá, Thiên Đạo giáng sét, lửa, tâm ma để thử. Vượt qua thì được công nhận; thất bại thì thân tử đạo tiêu. Nhờ cơ chế này, sức mạnh không đến miễn phí và mỗi lần thăng cấp đều là một phán quyết."
+      },
+      {
+        "tieu_de": "Nghịch thiên & hậu quả",
+        "noi_dung": "Nghịch thiên là khoảnh khắc nhân vật từ chối bị trần áp. Họ cướp khí vận, luyện công pháp cấm, sống lại trái luật, hoặc đòi vượt qua giới hạn cảnh giới. Sự hấp dẫn nằm ở tinh thần phản kháng: con người nhỏ bé không chịu quỳ trước luật lớn. Nhưng càng nghịch thiên, phản phệ càng nặng.\n\nHậu quả có thể là thiên kiếp mạnh hơn, thân thể sụp, khí vận cạn, hoặc bị thế giới bài xích. Một số truyện còn cho thấy nghịch thiên quá mức sẽ phá cân bằng tu hành của cả vùng, khiến người khác chịu lây. Điều này tạo câu hỏi đạo đức: một người có quyền phá luật trời nếu cái giá rơi lên người khác?"
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thiên Đạo đại diện cho trật tự tối cao và giới hạn của thế giới. Nó cũng là tấm gương của xã hội tu tiên: ai được phép mạnh, ai bị gọi là tà, ai bị trời phạt. Vì vậy mô-típ này vừa siêu nhiên vừa mang bóng dáng chính trị quyền lực.\n\nRanh giới cần rõ: Thiên Đạo không hẳn là một vị thần có đời sống cá nhân như Đấng Sáng Tạo; nó thường là quy luật/ý chí thế giới. Nó cũng gần với định mệnh nhưng rộng hơn: định mệnh có thể gắn một người, còn Thiên Đạo là luật vận hành cho cả hệ. Khi giữ ranh giới này, \"nghịch thiên\" mới có nghĩa."
+      }
+    ],
     "dac_diem": [
-      "Quy luật tối cao của thế giới",
-      "Thử thách và trừng phạt tu sĩ",
-      "Có thể bị thách thức"
+      "Là quy luật/ý chí tối cao của thế giới tu tiên huyền huyễn",
+      "Thể hiện qua thiên kiếp, bình cảnh, khí vận và phản phệ",
+      "Tạo xung đột \"nghịch thiên\" đặc trưng của tu luyện",
+      "Có thể vô nhân như luật, hoặc có ý chí như thực thể phán xét",
+      "Gắn với cân bằng, giới hạn đột phá và cái giá sức mạnh",
+      "Khác thần linh nhân cách hóa và khác định mệnh cá nhân"
     ],
     "vi_du": [
       {
         "tac_pham": "Nhiều web novel tu tiên",
-        "chi_tiet": "Tu sĩ vượt thiên kiếp để nghịch thiên."
+        "chi_tiet": "Nhân vật vượt thiên kiếp, cướp cơ duyên, chống lại quy luật áp chế để tiến lên cảnh giới cao hơn."
       },
       {
-        "tac_pham": "Huyền huyễn",
-        "chi_tiet": "Thiên đạo cân bằng thế giới và trừng phạt kẻ phá luật."
+        "tac_pham": "I Shall Seal the Heavens (Er Gen)",
+        "chi_tiet": "Tu sĩ đối đầu với quy luật trời đất và các ý chí lớn chi phối con đường tu luyện."
       },
       {
-        "tac_pham": "Fantasy",
-        "chi_tiet": "Ý chí thế giới chọn người thay mặt thi hành luật."
+        "tac_pham": "Stellar Transformations (I Eat Tomatoes)",
+        "chi_tiet": "Thiên đạo/thiên kiếp là thử thách bắt buộc khi nhân vật đột phá, tạo nhịp leo thang sức mạnh."
+      },
+      {
+        "tac_pham": "Các truyện huyền huyễn phổ biến",
+        "chi_tiet": "Khái niệm \"nghịch thiên cải mệnh\" biến Thiên Đạo thành lực đối trọng biểu tượng cho cả thể loại."
       }
     ],
-    "bien_the": "Có thể là quy luật trung lập hoặc thực thể có ý chí đối địch.",
+    "bien_the": "Thiên Đạo vô nhân; Thiên Đạo có ý chí; Thiên Đạo bị thay thế bởi ý chí thế giới khác. Có bản công bằng nghiêm ngặt, có bản thiên vị hoặc mục nát.",
+    "lien_quan": [
+      "nghiep",
+      "can-bang",
+      "trat-tu",
+      "dinh-menh"
+    ],
     "tags": [
       "thien_dao",
+      "heavenly_dao",
       "tu_tien",
+      "khai_niem",
       "quy_luat"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Fantasy Counterpart Culture)",
+      "Chinese xianxia conventions",
+      "Er Gen works",
+      "I Eat Tomatoes works"
+    ]
   }
 ]
