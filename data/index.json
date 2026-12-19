@@ -185,10 +185,12 @@
     "ma_ho_so": "№12TL12",
     "tags": [
       "anh_sang",
-      "thanh_tay"
+      "than_linh",
+      "thanh_tay",
+      "chan_ly"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "lua",
@@ -199,10 +201,12 @@
     "ma_ho_so": "№13TL13",
     "tags": [
       "lua",
-      "ren"
+      "than_linh",
+      "ren",
+      "tai_sinh"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "gio",
@@ -213,10 +217,12 @@
     "ma_ho_so": "№14TL14",
     "tags": [
       "gio",
-      "bao"
+      "than_linh",
+      "bau_troi",
+      "tu_do"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ta-than",
@@ -226,11 +232,13 @@
     "so_trong_nhom": 15,
     "ma_ho_so": "№15TL15",
     "tags": [
-      "ac_than",
-      "hon_loan"
+      "ta_than",
+      "than_linh",
+      "giao_phai",
+      "tha_hoa"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "sa-nga",
@@ -241,10 +249,12 @@
     "ma_ho_so": "№16TL16",
     "tags": [
       "sa_nga",
-      "phan_boi"
+      "than_linh",
+      "phan_boi",
+      "bi_kich"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "co-than",

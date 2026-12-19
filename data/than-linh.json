@@ -909,8 +909,8 @@
     "ten": "Thần Ánh Sáng",
     "ten_khac": [
       "Light God",
-      "Apollo",
-      "Baldr"
+      "Baldr",
+      "Lugh (diện ánh sáng)"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 12,
@@ -919,37 +919,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh nhân cách hóa ánh sáng, sự thanh tẩy, chân lý và hy vọng. Khác thần mặt trời ở chỗ trọng tâm là ánh sáng/đức tính ánh sáng nói chung, không nhất thiết là thiên thể mặt trời.",
     "mo_ta": "Đối trọng của bóng tối, biểu tượng của chân lý, thanh tẩy và sự sống.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Ánh Sáng là hiện thân của thứ khiến thế giới nhìn thấy được: ánh đèn, bình minh, chân lý và sự thanh sạch. Trong fantasy, ánh sáng thường mang nghĩa đạo đức lẫn vật lý — nó xua bóng tối, lộ quái vật, đốt cháy tà khí. Vì vậy thần ánh sáng hay đứng đầu phe bảo hộ, chữa lành và phán xét.\n\nNhưng ánh sáng không tự động hiền. Ánh sáng quá gắt có thể thiêu, soi vào mọi ngóc ngách có thể trở thành cưỡng bức, và thanh tẩy tuyệt đối có thể thành cuồng tín. Mô-típ này hay ở chỗ nó vừa đẹp vừa dễ trượt sang cực đoan."
+      },
+      {
+        "tieu_de": "Quyền năng & biểu tượng",
+        "noi_dung": "Quyền năng thường gồm xua tà, chữa lành, ban phước, tạo kết giới, soi lộ dối trá và thiêu hủy sinh vật bóng tối. Vũ khí biểu tượng là giáo ánh sáng, khiên rực rỡ, ngọn lửa trắng hoặc hào quang. Thần có thể xuất hiện như mặt trời nhân hình, thiên sứ, hoặc một nguồn sáng không thể nhìn thẳng.\n\nTrong lối chơi fantasy, ánh sáng cũng là cơ chế chống lại undead, nguyền rủa và tha hóa. Điều này làm thần ánh sáng trở thành chỗ dựa của tăng lữ, thánh hiệp sĩ và các giáo hội. Nhưng càng được dựa vào, thần càng dễ bị con người mượn danh."
+      },
+      {
+        "tieu_de": "Ánh sáng và cực đoan",
+        "noi_dung": "Một dị bản quan trọng là thần ánh sáng cuồng tín. Khi chỉ coi ánh sáng là tốt duy nhất, mọi vùng xám bị xem là bẩn. Dị chủng, ma thuật lạ, hoặc niềm tin khác có thể bị xem là bóng tối cần xóa. Khi đó thần ánh sáng không còn là cứu rỗi mà là sự áp đặt.\n\nSự căng này tạo chiều sâu: nhân vật đi theo thần ánh sáng phải tự hỏi mình đang bảo vệ người yếu hay đang thiêu rụi khác biệt. Một thánh hiệp sĩ tốt không chỉ mang ánh sáng; anh ta biết ánh sáng soi vào đâu và dừng ở đâu."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Ánh Sáng đại diện cho hy vọng, sự thật được phơi bày và khát vọng chữa lành. Trong thế giới tối, một nguồn sáng nhỏ cũng có thể đổi hướng câu chuyện. Nhưng mô-típ cũng cảnh báo về sự thuần khiết độc hại khi ánh sáng không còn lòng thương.\n\nRanh giới cần rõ: thần ánh sáng khác thần mặt trời ở phạm vi biểu tượng. Thần mặt trời gắn thiên thể và chu kỳ ngày; thần ánh sáng gắn ánh sáng như nguyên lý. Hai mô-típ có thể chồng lên nhau (Apollo, Ra có mặt trời) nhưng không phải lúc nào cũng giống nhau."
+      }
+    ],
     "dac_diem": [
-      "Xua tan bóng tối và tà thuật",
-      "Chữa lành, thanh tẩy",
-      "Ban chân lý"
+      "Nhân cách hóa ánh sáng, thanh tẩy và chân lý",
+      "Khắc chế bóng tối, undead và tà thuật trong nhiều thế giới",
+      "Gắn với chữa lành, bảo hộ và phán xét",
+      "Có dị bản cứu rỗi hoặc cuồng tín thanh trừng",
+      "Biểu tượng: hào quang, lửa trắng, khiên sáng",
+      "Khác thần mặt trời ở chỗ tập trung vào ánh sáng như nguyên lý"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Apollo gắn với ánh sáng, chữa lành và tiên tri."
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Baldr gắn với ánh sáng, vẻ đẹp và sự trong sạch, được các thần yêu mến."
       },
       {
-        "tac_pham": "Bắc Âu",
-        "chi_tiet": "Baldr là thần ánh sáng và sự trong sáng."
+        "tac_pham": "Warcraft",
+        "chi_tiet": "Holy Light là lực lượng ánh sáng vừa chữa lành vừa ban sức mạnh cho paladin, nhưng cũng có mặt giáo điều."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thần ánh sáng dẫn đầu phe thiện."
+        "tac_pham": "Diablo",
+        "chi_tiet": "Archangel và lực lượng High Heavens mang hình ảnh ánh sáng, nhưng đôi khi tàn nhẫn vì trật tự tuyệt đối."
+      },
+      {
+        "tac_pham": "Nhiều fantasy giáo hội thánh quang",
+        "chi_tiet": "Thần ánh sáng bảo trợ tăng lữ/chánh pháp sư chống undead và lời nguyền."
       }
     ],
-    "bien_the": "Có thể là đấng cứu thế hoặc kẻ cuồng tín thanh trừng mọi thứ khác biệt.",
+    "bien_the": "Thần ánh sáng cứu rỗi; thần ánh sáng phán xét; ánh sáng thuần khiết cực đoan; ánh sáng chữa lành. Có bản nhân từ, có bản độc đoán.",
+    "lien_quan": [
+      "bong-toi",
+      "mat-troi",
+      "su-that",
+      "niem-tin"
+    ],
     "tags": [
       "anh_sang",
-      "thanh_tay"
+      "than_linh",
+      "thanh_tay",
+      "chan_ly"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (List of light deities)",
+      "TV Tropes (Light Is Good)",
+      "Baldr",
+      "Warcraft lore"
+    ]
   },
   {
     "id": "lua",
@@ -957,7 +991,7 @@
     "ten_khac": [
       "Fire God",
       "Hephaestus",
-      "Vulcan",
+      "Agni",
       "Kagutsuchi"
     ],
     "loai": "than_linh",
@@ -967,37 +1001,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh cai quản lửa như nguyên tố/lực tự nhiên: gồm lửa hủy diệt, lửa lò rèn, lửa tế lễ và lửa tái sinh. Không bao gồm mọi người dùng phép lửa.",
     "mo_ta": "Cai quản lửa, lò rèn, sự phá hủy và sáng tạo. Thường gắn với nghề rèn và nền văn minh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Lửa đại diện cho một trong những lực mơ hồ nhất: lửa sưởi ấm, nấu chín, rèn kim loại và giữ đêm; nhưng cũng đốt nhà, thiêu rừng và giết người. Vì vậy thần lửa hiếm khi chỉ là thiện hay ác. Họ là năng lượng của biến đổi, và biến đổi luôn có giá.\n\nTrong thần thoại, lửa thường là ranh giới giữa dã man và văn minh. Người biết giữ lửa biết làm bếp, rèn vũ khí và tạo xã hội. Thần lửa vì thế có thể là thần thợ rèn, thần bếp lửa, hoặc thần hủy diệt — đôi khi là cả ba."
+      },
+      {
+        "tieu_de": "Hai mặt: rèn và đốt",
+        "noi_dung": "Mặt sáng tạo của thần lửa nằm ở lò rèn và bếp. Hephaestus rèn vũ khí cho thần, Agni mang lễ vật lên trời qua lửa tế. Lửa biến quặng thành kiếm, đất sét thành gốm, thức ăn sống thành món ăn. Nó là công cụ của kỹ nghệ và nghi lễ.\n\nMặt hủy diệt của thần lửa là cháy rừng, núi lửa, chiến tranh thiêu đốt. Lửa không phân biệt nhà và địch khi đã mất kiểm soát. Sự hai mặt này khiến thần lửa thường được thờ bằng sự tôn trọng cẩn thận: cần lửa, nhưng không được khinh lửa."
+      },
+      {
+        "tieu_de": "Tín ngưỡng & sức mạnh",
+        "noi_dung": "Tín đồ thần lửa có thể là thợ rèn, chiến binh, hoặc cộng đồng sống quanh núi lửa. Họ dâng lễ bằng lửa giữ liên tục, tro, kim loại hoặc nghi thức tôi thép. Sức mạnh thần ban có thể là kháng lửa, ngọn lửa không tắt, hoặc khả năng tái sinh từ tro như phượng hoàng.\n\nTrong truyện, lửa cũng là phép thử. Thứ gì chịu được lửa thì còn lại tinh chất; thứ gì giả tạo sẽ cháy rụi. Vì vậy thần lửa đôi khi giữ vai trò thanh lọc, gần với ánh sáng nhưng thô và vật chất hơn."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Lửa đại diện cho năng lượng, công nghệ sơ khai, đam mê và nguy cơ tự hủy. Lửa là sức mạnh con người có thể dùng nhưng không bao giờ sở hữu hoàn toàn. Câu chuyện về thần lửa thường là câu chuyện về kiểm soát và mất kiểm soát.\n\nRanh giới cần rõ: thần lửa khác thần mặt trời (thiên thể) và khác thần hủy diệt nói chung. Trọng tâm là lửa như lực và biểu tượng. Một thần có thể vừa là lửa vừa là rèn, nhưng phải có lửa ở trung tâm bản sắc."
+      }
+    ],
     "dac_diem": [
-      "Điều khiển lửa",
-      "Bảo trợ nghề rèn",
-      "Thiêu rụi và tái sinh"
+      "Cai quản lửa, nhiệt, tro và biến đổi bằng nhiệt",
+      "Vừa sáng tạo (rèn, bếp, nghi lễ) vừa hủy diệt",
+      "Gắn với văn minh, kỹ nghệ và nguy cơ cháy lan",
+      "Có thể thanh lọc, tái sinh hoặc thiêu rụi",
+      "Biểu tượng: lò rèn, đuốc, núi lửa, tro tàn",
+      "Khác thần mặt trời/ánh sáng ở tính vật chất và hai mặt rõ rệt"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Hephaestus là thần rèn và lửa."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Hephaestus là thần lửa và rèn, tạo vũ khí thần thánh trong lò rèn."
       },
       {
-        "tac_pham": "Nhật Bản",
-        "chi_tiet": "Kagutsuchi là thần lửa."
+        "tac_pham": "Thần thoại Ấn Độ (Veda)",
+        "chi_tiet": "Agni là thần lửa tế lễ, trung gian mang lễ vật giữa người và thần."
       },
       {
-        "tac_pham": "Bắc Âu",
-        "chi_tiet": "Surtr mang lửa hủy diệt thế giới."
+        "tac_pham": "Thần thoại Nhật Bản",
+        "chi_tiet": "Kagutsuchi là thần lửa, sự ra đời của thần gắn với sức mạnh cháy thiêu."
+      },
+      {
+        "tac_pham": "Avatar: The Last Airbender",
+        "chi_tiet": "Fire Nation và triết lý lửa cho thấy lửa vừa là năng lượng sống vừa là công cụ chiến tranh."
       }
     ],
-    "bien_the": "Từ thần thợ thủ công hiền lành đến ngọn lửa tận thế.",
+    "bien_the": "Thần lò rèn; thần lửa thiêng; thần núi lửa; thần lửa hủy diệt. Có bản bảo hộ văn minh, có bản thuần tai họa.",
+    "lien_quan": [
+      "anh-sang",
+      "huy-diet",
+      "sang-tao",
+      "mua-mang"
+    ],
     "tags": [
       "lua",
-      "ren"
+      "than_linh",
+      "ren",
+      "tai_sinh"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (List of fire deities)",
+      "TV Tropes (Playing with Fire)",
+      "Hephaestus",
+      "Agni"
+    ]
   },
   {
     "id": "gio",
@@ -1005,7 +1073,8 @@
     "ten_khac": [
       "Wind God",
       "Aeolus",
-      "Fujin"
+      "Fujin",
+      "Vayu"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 14,
@@ -1014,46 +1083,79 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh cai quản gió, luồng không khí, bão nhẹ và hơi thở/mang thông điệp trong một số truyền thống. Không bao gồm mọi nhân vật bay hay dùng sức mạnh không khí không có địa vị thần thánh.",
     "mo_ta": "Cai quản gió, bão và hơi thở sự sống. Thường tinh nghịch hoặc khó nắm bắt.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Gió là vị thần của thứ không nhìn thấy nhưng chạm vào mọi nơi. Gió mang mùi mưa, đẩy cánh buồm, làm cờ bay, và cũng có thể lật nhà. Vì vô hình và đổi hướng liên tục, thần gió thường được khắc họa như kẻ nhanh nhẹn, tự do, khó đoán, đôi khi tinh nghịch.\n\nMô-típ này nhẹ hơn sấm sét hay hủy diệt, nhưng không kém quan trọng. Gió là hơi thở của thế giới: nó phân tán, kết nối và mang đi. Trong nhiều câu chuyện, thần gió xuất hiện như người đưa tin, kẻ dẫn đường hoặc lực đẩy cuộc phiêu lưu bắt đầu."
+      },
+      {
+        "tieu_de": "Quyền năng & biểu hiện",
+        "noi_dung": "Thần Gió điều khiển luồng gió, lốc xoáy, gió mùa, và đôi khi cả hơi thở sự sống. Họ có thể ban tốc độ, giúp tàu chạy, mang lời nói đi xa, hoặc cắt đường bằng lưỡi gió. Biểu tượng thường là túi gió, cánh chim, sáo, lông vũ, hoặc đám mây đang chạy.\n\nTrong chiến đấu, gió là sức mạnh của tính linh hoạt: né, đẩy, cắt, làm tán mùi và tiếng bước chân. Nó hợp với nhân vật thích tự do, không muốn bị trói vào tường thành hay ngai vàng. Vì thế thần gió thường thân với du khách, cung thủ, và những kẻ sống bằng đường chân trời."
+      },
+      {
+        "tieu_de": "Tính cách & quan hệ với con người",
+        "noi_dung": "Thần Gió hay được viết với tính cách thất thường. Họ có thể giúp một con tàu thoát bão rồi ngay sau đó đẩy con tàu khác lạc hướng. Sự thất thường này không nhất thiết ác; nó phản ánh bản chất của gió. Con người không thể ra lệnh cho gió, chỉ có thể giăng buồm đúng lúc.\n\nQuan hệ với thủy thủ và nông dân rất rõ. Gió đúng mùa là phước; bão là thảm họa. Vì vậy thần gió vừa được yêu vừa bị trách. Những câu chuyện hay thường cho thần gió một tính trẻ: tò mò, dễ chán, nhưng cũng nhanh thương."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Gió đại diện cho tự do, thay đổi và sự kết nối vô hình. Gió nhắc rằng thế giới luôn chuyển động ngay cả khi mắt không thấy. Nó cũng là ẩn dụ cho tin tức, ảnh hưởng và cảm hứng — những thứ lan đi mà không cần cánh cửa.\n\nRanh giới cần rõ: thần gió khác thần bão/sấm sét ở quy mô và sắc thái. Thần gió có thể gây bão, nhưng trọng tâm là gió và không khí. Khi câu chuyện nhấn vào sấm sét và trừng phạt bầu trời, mô-típ sẽ nghiêng về thần sấm sét hơn."
+      }
+    ],
     "dac_diem": [
-      "Điều khiển gió và bão",
-      "Tốc độ, tự do",
-      "Mang thông điệp"
+      "Cai quản gió, luồng không khí và di chuyển",
+      "Gắn với tự do, tốc độ, du hành và thông điệp",
+      "Tính khí thường thất thường, linh hoạt",
+      "Có thể ban gió thuận hoặc gây bão lốc",
+      "Biểu tượng: cánh, lông vũ, túi gió, sáo",
+      "Khác thần sấm sét ở trọng tâm là gió/không khí"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Aeolus giữ các túi gió."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Aeolus được xem là người giữ và điều khiển các luồng gió."
       },
       {
-        "tac_pham": "Nhật Bản",
-        "chi_tiet": "Fujin là thần gió."
+        "tac_pham": "Thần thoại Nhật Bản",
+        "chi_tiet": "Fujin là thần gió, thường xuất hiện với túi gió lớn."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thần gió ban tốc độ và khả năng bay."
+        "tac_pham": "Thần thoại Ấn Độ",
+        "chi_tiet": "Vayu là thần gió/hơi thở, gắn với sự sống và tốc độ."
+      },
+      {
+        "tac_pham": "Nausicaä of the Valley of the Wind",
+        "chi_tiet": "Gió và không khí mang ý nghĩa sống còn, phản ánh mối quan hệ giữa con người và tự nhiên."
       }
     ],
-    "bien_the": "Có thể là thần hộ mệnh của thủy thủ hoặc kẻ gieo bão tố.",
+    "bien_the": "Thần gió hiền mang gió thuận; thần bão lốc; thần hơi thở sự sống; sứ giả gió. Có bản nhẹ nhàng, có bản tàn phá.",
+    "lien_quan": [
+      "sam-set",
+      "bien",
+      "dai-hong-thuy",
+      "mua-mang"
+    ],
     "tags": [
       "gio",
-      "bao"
+      "than_linh",
+      "bau_troi",
+      "tu_do"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (List of wind deities)",
+      "TV Tropes (Blow You Away)",
+      "Aeolus",
+      "Fujin"
+    ]
   },
   {
     "id": "ta-than",
     "ten": "Tà Thần",
     "ten_khac": [
       "Evil God",
-      "Loki",
-      "Set",
-      "Angra Mainyu"
+      "Dark God",
+      "Outer God (một số dị bản)"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 15,
@@ -1063,37 +1165,71 @@
       "than_thoai",
       "kinh_di"
     ],
+    "pham_vi": "Thần linh hoặc thực thể được thờ phụng mang bản chất gây hại, tha hóa, hỗn loạn hoặc đòi hiến tế. Không đồng nhất với mọi thần bóng tối; trọng tâm là sự nguy hại/đồi trụy và quan hệ thờ phụng nguy hiểm.",
     "mo_ta": "Thần linh mang bản chất ác hoặc hỗn loạn, đối lập trật tự. Thường là nguồn gốc tà thuật và tai họa.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tà Thần là đối tượng thờ phụng mang lại điều con người muốn bằng cái giá con người không nên trả. Họ có thể ban sức mạnh, tri thức, bệnh dịch, chiến thắng hoặc sự trả thù, nhưng luôn kéo tín đồ vào vòng xoáy tha hóa. Sự nguy hiểm của tà thần không chỉ nằm ở bản thân họ, mà ở cách họ biến mong muốn bình thường thành cánh cửa sụp đổ.\n\nTrong fantasy và kinh dị, tà thần thường đứng sau giáo phái, dị tượng và lời nguyền. Họ có thể không cần xuất hiện trực tiếp; chỉ cần tên, biểu tượng và một nghi lễ nhỏ cũng đủ làm thế giới rỉ ra sự mục nát."
+      },
+      {
+        "tieu_de": "Tín ngưỡng & hiến tế",
+        "noi_dung": "Tà thần hiếm khi được thờ công khai giữa quảng trường. Họ sống trong giáo phái bí mật, hang động, giấc mơ, hoặc những nơi bị lãng quên. Tín đồ tìm đến khi tuyệt vọng: muốn cứu người thân, muốn trả thù, muốn thoát nghèo, muốn vượt giới hạn con người. Giao kèo ban đầu có vẻ ngọt.\n\nHiến tế là cơ chế quan trọng. Tà thần đòi máu, ký ức, lý trí, số phận, hoặc cả một cộng đồng. Mỗi lần hiến tế khiến ranh giới đạo đức của tín đồ lùi thêm một bước. Đến cuối, không rõ là tín đồ phục vụ tà thần hay chính họ đã trở thành miệng của tà thần."
+      },
+      {
+        "tieu_de": "Biểu hiện & sức mạnh",
+        "noi_dung": "Sức mạnh của tà thần thường đến qua ô nhiễm: biến đất đai thành vùng thối, biến giấc mơ thành cổng, biến người thành quái vật. Họ có thể ban phép mạnh nhưng bẩn, khiến người dùng càng thắng càng mất mình. Đây là kiểu sức mạnh làm nhân vật sợ chính món quà mình nhận.\n\nHình dạng tà thần thường vượt thẩm mỹ con người: quá nhiều mắt, quá nhiều chi, hoặc đơn giản là không nên nhìn lâu. Sự dị dạng này nhấn mạnh rằng họ không vận hành theo lẽ thường. Hiểu họ quá rõ đôi khi cũng là một dạng nguyền."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Tà Thần đại diện cho cám dỗ độc hại và những hệ thống niềm tin nuôi sống bằng tổn hại. Họ cho thấy cái ác có thể đội mặt tôn giáo, cứu rỗi hoặc tri thức. Câu chuyện về tà thần vì vậy thường là câu chuyện về điều kiện của đức tin: ta tin vì hy vọng, hay vì sợ hãi và thèm muốn?\n\nRanh giới cần rõ: tà thần khác thần bóng tối (có thể trung lập) và khác thần sa ngã (có quá khứ từng tốt). Tà thần được định nghĩa bởi bản chất/ảnh hưởng tà hại và sự thờ phụng nguy hiểm quanh họ."
+      }
+    ],
     "dac_diem": [
-      "Gieo rắc tai họa",
-      "Ban sức mạnh với cái giá",
-      "Thù địch thần trật tự"
+      "Ban sức mạnh với cái giá tha hóa hoặc hiến tế",
+      "Thường có giáo phái, nghi lễ bí mật và dấu hiệu ô nhiễm",
+      "Gây hại cho tâm trí, cơ thể, cộng đồng hoặc thế giới",
+      "Hình ảnh thường dị dạng, khó hiểu, khó nhìn",
+      "Khác thần bóng tối ở bản chất nguy hại/đồi trụy",
+      "Khác thần sa ngã ở chỗ không cần có quá khứ tốt đẹp"
     ],
     "vi_du": [
       {
-        "tac_pham": "Bắc Âu",
-        "chi_tiet": "Loki gây loạn và dẫn tới Ragnarök."
+        "tac_pham": "H.P. Lovecraft Mythos",
+        "chi_tiet": "Các Outer Gods/Great Old Ones được giáo phái thờ phụng, mang lại điên loạn và đổ vỡ nhận thức."
       },
       {
-        "tac_pham": "Ba Tư",
-        "chi_tiet": "Angra Mainyu là thần hủy diệt và ác."
+        "tac_pham": "Warhammer 40,000",
+        "chi_tiet": "Chaos Gods ban sức mạnh cho tín đồ nhưng đổi lại là tha hóa thể xác và tinh thần."
       },
       {
-        "tac_pham": "Warhammer",
-        "chi_tiet": "Các Chaos Gods là hiện thân của hỗn loạn."
+        "tac_pham": "Berserk (Kentaro Miura)",
+        "chi_tiet": "God Hand và hệ thống hiến tế cho thấy thần tính tà dị vận hành bằng đánh đổi tàn nhẫn."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Nhiều tà thần/cult cho tín đồ phép thuật cấm, kéo theo xâm thực vào thế giới."
       }
     ],
-    "bien_the": "Từ kẻ lừa đảo tinh quái đến thế lực thuần ác.",
+    "bien_the": "Tà thần cổ đại bị phong ấn; tà thần được giáo phái đánh thức; tà thần sinh ra từ ham muốn tập thể; tà thần đội vỏ cứu thế. Có bản vô tâm, có bản ác ý chủ động.",
+    "lien_quan": [
+      "sa-nga",
+      "loi-nguyen",
+      "tha-hoa",
+      "dai-hong-thuy"
+    ],
     "tags": [
-      "ac_than",
-      "hon_loan"
+      "ta_than",
+      "than_linh",
+      "giao_phai",
+      "tha_hoa"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Evil god)",
+      "TV Tropes (Dark Is Evil)",
+      "Lovecraft Mythos",
+      "Warhammer 40k Chaos Gods"
+    ]
   },
   {
     "id": "sa-nga",
@@ -1101,7 +1237,7 @@
     "ten_khac": [
       "Fallen God",
       "Lucifer",
-      "Morgoth"
+      "Melkor/Morgoth"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 16,
@@ -1111,37 +1247,71 @@
       "than_thoai",
       "kinh_di"
     ],
+    "pham_vi": "Thần linh từng thuộc trật tự/cao quý nhưng phản bội, tha hóa hoặc bị truất ngã. Trọng tâm là sự sa ngã từ vị trí cao và hậu quả của nó; khác tà thần thuần túy không có quá khứ tốt.",
     "mo_ta": "Thần từng tốt lành nhưng sa ngã vì kiêu ngạo, tham vọng hoặc bị phản bội. Vừa bi kịch vừa đáng sợ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Sa Ngã là câu chuyện về một đấng từng đứng trong ánh sáng rồi quay lưng với nó. Họ không đáng sợ chỉ vì mạnh, mà vì họ từng biết điều tốt là gì. Sự sa ngã tạo ra loại phản diện có ký ức về thiên đường, hiểu cơ chế của trật tự, và biết chính xác phải phá nó ở đâu.\n\nMô-típ này luôn mang màu bi kịch. Có người tự chọn sa ngã vì kiêu ngạo hay ghen tị; có người bị đẩy tới bờ vực bởi phản bội, bất công hoặc tuyệt vọng. Dù lý do nào, kết quả là một vết nứt trong thần hệ và trong niềm tin của tín đồ."
+      },
+      {
+        "tieu_de": "Nguyên nhân sa ngã",
+        "noi_dung": "Nguyên nhân phổ biến là kiêu ngạo: muốn vượt Đấng Sáng Tạo, muốn tự định nghĩa thiện ác, muốn được tự do tuyệt đối. Cũng có nguyên nhân là tình yêu bị cấm, nỗi đau bị bỏ mặc, hoặc lý tưởng cực đoan. Một vị thần muốn cứu thế giới bằng cách kiểm soát hoàn toàn nó cũng có thể trượt thành sa ngã.\n\nĐiểm quan trọng là khoảnh khắc vượt ngưỡng. Trước đó, họ có thể còn tranh luận được; sau đó, hành động và hậu quả biến họ thành kẻ thù của trật tự cũ. Truyện hay thường cho người đọc thấy cả hai mặt để sự sa ngã có trọng lượng."
+      },
+      {
+        "tieu_de": "Hậu quả & sức mạnh",
+        "noi_dung": "Sau khi sa ngã, thần có thể bị trục xuất, phong ấn, tước tên, hoặc biến thành chúa tể của địa ngục/vực thẳm. Nhưng mất vị trí không có nghĩa mất sức mạnh. Ngược lại, họ thường có thêm sức mạnh của sự thù hận, bí mật và những tín đồ bị lôi kéo bởi lời hứa tự do.\n\nThần sa ngã cũng là mối nguy nội bộ: họ biết điểm yếu của thiên giới, biết tên các đồng minh cũ, biết nghi lễ vận hành ra sao. Vì vậy họ thường gây tổn hại sâu hơn kẻ thù bên ngoài. Cuộc chiến với thần sa ngã thường là cuộc nội chiến của vũ trụ quan."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Sa Ngã đại diện cho câu hỏi về tự do, kiêu ngạo và khả năng hư hỏng của cả những gì cao quý nhất. Mô-típ này khiến thiện và ác không tĩnh: điều tốt có thể sụp, điều xấu có thể từng là tốt. Nó cũng tạo cơ hội cho chuộc tội, dù không phải tác phẩm nào cho phép.\n\nRanh giới cần rõ: thần sa ngã phải có quá khứ/vị trí trước khi ngã. Nếu sinh ra đã là ác thần hoặc là thực thể tà dị cổ đại, dùng mô-típ tà thần sẽ đúng hơn. Sự khác biệt nằm ở cú rơi."
+      }
+    ],
     "dac_diem": [
-      "Từng cao quý, nay tha hóa",
-      "Tham vọng quyền lực",
-      "Thường dẫn đầu quân đoàn bóng tối"
+      "Từng cao quý/thuộc trật tự trước khi sa ngã",
+      "Nguyên nhân thường là kiêu ngạo, phản bội, tham vọng hoặc cực đoan",
+      "Hiểu rõ trật tự cũ nên gây tổn hại đặc biệt sâu",
+      "Có thể bị truất ngã, phong ấn, lưu đày",
+      "Mang màu bi kịch và nguy hiểm cùng lúc",
+      "Khác tà thần ở chỗ có quá khứ và cú rơi rõ ràng"
     ],
     "vi_du": [
       {
         "tac_pham": "Truyền thống Abrahamic",
-        "chi_tiet": "Lucifer nổi loạn và bị đày xuống địa ngục."
+        "chi_tiet": "Lucifer là hình mẫu nổi bật của thiên sứ sa ngã vì kiêu ngạo và phản loạn."
       },
       {
-        "tac_pham": "Tolkien",
-        "chi_tiet": "Melkor/Morgoth sa ngã vì tham vọng sáng tạo."
+        "tac_pham": "The Silmarillion (Tolkien)",
+        "chi_tiet": "Melkor/Morgoth từ Valar quyền năng nhất trở thành nguồn gốc của sự tha hóa trong Arda."
       },
       {
         "tac_pham": "Warcraft",
-        "chi_tiet": "Sargeras sa ngã để chống lại hư vô."
+        "chi_tiet": "Sargeras sa ngã khi tin rằng vũ trụ bị hư vô làm hỏng và chọn cách đốt sạch để ngăn hỗn mang."
+      },
+      {
+        "tac_pham": "Diablo / nhiều fantasy",
+        "chi_tiet": "Thiên thần sa ngã thường trở thành lãnh chúa địa ngục, mang cả sức mạnh thánh lẫn sự căm hận."
       }
     ],
-    "bien_the": "Có thể đáng thương hoặc hoàn toàn đáng ghét tùy cách kể.",
+    "bien_the": "Thiên sứ sa ngã; thần bị phản bội rồi nổi loạn; thần sa ngã vì cứu thế cực đoan; thần sa ngã có khả năng chuộc tội. Có bản bi kịch, có bản hoàn toàn đen tối.",
+    "lien_quan": [
+      "ta-than",
+      "than-sup-do",
+      "tu-do-y-chi",
+      "sang-tao"
+    ],
     "tags": [
       "sa_nga",
-      "phan_boi"
+      "than_linh",
+      "phan_boi",
+      "bi_kich"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Fallen angel)",
+      "TV Tropes (Fallen Angel)",
+      "Lucifer",
+      "Melkor (Tolkien)"
+    ]
   },
   {
     "id": "co-than",
