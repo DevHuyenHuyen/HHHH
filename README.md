@@ -55,7 +55,7 @@ Cấp số cho hồ sơ mới: `python3 data/assign_numbers.py` (chỉ điền s
 ## Dữ liệu
 
 - `data/all.json` là nguồn chính để build.
-- Hiện có 199 hồ sơ; 75 hồ sơ đã có `bai_viet` chi tiết đầy đủ, các hồ sơ còn lại dùng tóm tắt và sẽ được bổ sung dần.
+- Hiện có 199 hồ sơ; 80 hồ sơ đã có `bai_viet` chi tiết đầy đủ, các hồ sơ còn lại dùng tóm tắt và sẽ được bổ sung dần.
 - `data/taxonomy.json` quy định 8 loại, mã nhóm, màu, glyph và thứ tự.
 - `data/STYLE.md` là quy chuẩn biên soạn.
 - `python3 data/validate.py` kiểm tra schema, số hiệu và liên kết.

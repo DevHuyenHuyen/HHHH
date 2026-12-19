@@ -1576,10 +1576,13 @@
     "ma_ho_so": "№76KN20",
     "tags": [
       "hy_vong",
-      "tinh_than"
+      "hope",
+      "tinh_than",
+      "khai_niem",
+      "anh_sang"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tuyet-vong",
@@ -1590,10 +1593,13 @@
     "ma_ho_so": "№77KN21",
     "tags": [
       "tuyet_vong",
-      "tinh_than"
+      "despair",
+      "tinh_than",
+      "khai_niem",
+      "kinh_di"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "toi-loi",
@@ -1604,10 +1610,13 @@
     "ma_ho_so": "№78KN22",
     "tags": [
       "toi_loi",
-      "sa_nga"
+      "sin",
+      "sa_nga",
+      "khai_niem",
+      "dao_duc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tha-hoa",
@@ -1618,10 +1627,13 @@
     "ma_ho_so": "№79KN23",
     "tags": [
       "tha_hoa",
-      "bien_chat"
+      "corruption",
+      "bien_chat",
+      "khai_niem",
+      "sa_nga"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "can-bang",
@@ -1632,10 +1644,13 @@
     "ma_ho_so": "№80KN24",
     "tags": [
       "can_bang",
-      "hai_hoa"
+      "balance",
+      "hai_hoa",
+      "khai_niem",
+      "doi_lap"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "su-that",

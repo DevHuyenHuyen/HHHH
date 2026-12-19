@@ -6703,7 +6703,8 @@
     "id": "hy-vong",
     "ten": "Hy Vọng",
     "ten_khac": [
-      "Hope"
+      "Hope",
+      "Tia Hy Vọng"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 76,
@@ -6711,43 +6712,79 @@
     "the_loai": [
       "fantasy"
     ],
+    "pham_vi": "Hy vọng như lực tinh thần/cơ chế mô-típ chống lại tuyệt vọng và bóng tối trong hư cấu. Không dùng cho niềm lạc quan thông thường không có vai trò trong xung đột hoặc thế giới quan.",
     "mo_ta": "Đối trọng của tuyệt vọng. Trong fantasy thường là ánh sáng cuối cùng hoặc sức mạnh thực sự đánh bại bóng tối.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hy vọng là thứ nhỏ nhưng khó giết. Khi mọi tính toán đều nói \"hết đường\", hy vọng vẫn có thể giữ một nhân vật đứng dậy thêm lần nữa. Trong fantasy, nó thường không ồn ào như phép thuật hay kiếm thánh; nó là lý do nhân vật tiếp tục cầm kiếm, tiếp tục bảo vệ người khác, tiếp tục tin rằng kết cục chưa bị khóa.\n\nMô-típ này mạnh vì nó đối diện trực tiếp với tuyệt vọng. Bóng tối trong truyện có thể là quái vật, đế chế hay tai họa, nhưng thứ khiến nó thắng là khi mọi người ngừng tin vào khả năng thay đổi. Vì vậy hy vọng thường được viết như ánh sáng cuối cùng: không đảm bảo chiến thắng, nhưng là điều kiện để chiến thắng còn có thể xảy ra."
+      },
+      {
+        "tieu_de": "Cách thể hiện trong truyện",
+        "noi_dung": "Hy vọng có thể hiện qua một lời hứa, một đứa trẻ được cứu, một ngọn lửa chưa tắt, hoặc một tin đồn về ngày mai. Nó cũng có thể được nhân cách hóa hoặc gắn với vật phẩm/địa điểm linh thiêng. Trong nhiều thế giới, hy vọng là nguồn sức mạnh tinh thần giúp anh hùng chống lại sự tha hóa, sợ hãi hoặc áp lực của kẻ thù.\n\nKhông phải lúc nào hy vọng cũng sáng đẹp. Đôi khi nó chỉ là sự bướng bỉnh: \"ta chưa biết cách thắng, nhưng ta chưa chịu thua\". Kiểu hy vọng này thực tế hơn vì nó tồn tại cùng sợ hãi và mệt mỏi. Nhân vật không cần hết sợ; họ chỉ cần không để sợ hãi quyết định thay mình."
+      },
+      {
+        "tieu_de": "Sức mạnh & mặt nguy hiểm",
+        "noi_dung": "Ở mức mô-típ, hy vọng có thể làm suy yếu thế lực ăn tuyệt vọng, kết nối cộng đồng, và biến hành động nhỏ thành bước ngoặt. Một người giữ hy vọng có thể kéo người khác khỏi buông xuôi. Trong những câu chuyện đen tối, chính sự lây lan này là mối đe dọa lớn nhất với bạo chúa hoặc ác thần.\n\nNhưng hy vọng cũng có mặt nguy hiểm. Hy vọng sai có thể khiến nhân vật chờ đợi điều không đến, tin vào kẻ lừa đảo, hoặc hy sinh vô ích. Vì vậy truyện hay thường phân biệt hy vọng với ảo tưởng: hy vọng không phủ nhận thực tế tệ, nó nhìn thẳng vào thực tế và vẫn chọn hành động."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Hy vọng đại diện cho khả năng tương lai chưa đóng lại. Nó gắn với tự do ý chí vì người có hy vọng vẫn tin lựa chọn của mình có ý nghĩa. Nó cũng gắn với niềm tin, nhưng niềm tin có thể hướng vào một giáo điều hay thần linh, còn hy vọng hướng vào khả năng điều tốt hơn có thể xảy ra.\n\nRanh giới với các mô-típ gần: hy vọng đối trọng trực tiếp với tuyệt vọng; nó không phải hạnh phúc có sẵn mà là động lực trong thiếu thốn. Khi viết rõ điều nhân vật đang hy vọng và cái giá họ trả để giữ nó, hy vọng sẽ có trọng lượng thay vì chỉ là câu nói đẹp."
+      }
+    ],
     "dac_diem": [
-      "Đối trọng tuyệt vọng",
-      "Nguồn sức mạnh tinh thần",
-      "Có thể bị dập tắt hoặc thắp lại"
+      "Đối trọng với tuyệt vọng và sự buông xuôi",
+      "Tạo động lực hành động khi tình thế gần như bế tắc",
+      "Có thể lây lan và kết nối cộng đồng",
+      "Đôi khi là năng lượng tinh thần hoặc biểu tượng siêu nhiên",
+      "Có mặt nguy hiểm khi trở thành ảo tưởng mù quáng",
+      "Khác niềm tin ở chỗ hướng tới khả năng thay đổi của tương lai"
     ],
     "vi_du": [
       {
-        "tac_pham": "The Lord of the Rings",
-        "chi_tiet": "Hy vọng là động lực cuối cùng chống Sauron."
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Giữa thế lực áp đảo của Sauron, hy vọng nhỏ nhoi của những nhân vật như Sam giữ hành trình không sụp đổ."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Anh hùng chiến thắng nhờ không từ bỏ hy vọng."
+        "tac_pham": "Thần thoại Hy Lạp (Hộp Pandora)",
+        "chi_tiet": "Sau khi mọi tai họa thoát ra, hy vọng còn lại trong hộp như thứ cuối cùng con người giữ được."
       },
       {
-        "tac_pham": "Pandora",
-        "chi_tiet": "Hy vọng còn lại trong hộp sau mọi tai họa."
+        "tac_pham": "Madoka Magica",
+        "chi_tiet": "Dù xoay quanh tuyệt vọng, giá trị của hy vọng được làm nổi bật qua cái giá phải trả để giữ nó."
+      },
+      {
+        "tac_pham": "Star Wars",
+        "chi_tiet": "\"Rebellions are built on hope\" biến hy vọng thành nhiên liệu chính trị và tinh thần của cuộc nổi dậy."
       }
     ],
-    "bien_the": "Có thể là sức mạnh thực sự hoặc ảo tưởng nguy hiểm.",
+    "bien_the": "Hy vọng cá nhân; hy vọng tập thể; hy vọng như ánh sáng thánh; hy vọng giả tạo bị thao túng. Có bản là sức mạnh thật, có bản là lựa chọn mong manh.",
+    "lien_quan": [
+      "tuyet-vong",
+      "niem-tin",
+      "so-hai",
+      "anh-sang"
+    ],
     "tags": [
       "hy_vong",
-      "tinh_than"
+      "hope",
+      "tinh_than",
+      "khai_niem",
+      "anh_sang"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Hope)",
+      "TV Tropes (Hope Springs Eternal)",
+      "The Lord of the Rings",
+      "Pandora myth"
+    ]
   },
   {
     "id": "tuyet-vong",
     "ten": "Tuyệt Vọng",
     "ten_khac": [
-      "Despair"
+      "Despair",
+      "Vô Vọng"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 77,
@@ -6756,45 +6793,80 @@
       "fantasy",
       "kinh_di"
     ],
+    "pham_vi": "Tuyệt vọng như trạng thái/cảm xúc bị khai thác trong hư cấu, có thể thành nguồn năng lượng, bẫy tâm lý hoặc cơ chế tha hóa. Không dùng cho nỗi buồn thông thường không có vai trò mô-típ.",
     "mo_ta": "Trạng thái mất hết hy vọng. Có thể bị khai thác như nguồn năng lượng hoặc vũ khí tâm lý.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tuyệt vọng là khoảnh khắc nhân vật không còn thấy lối ra nào đáng tin. Không phải chỉ buồn hay sợ, mà là niềm tin rằng mọi hành động đều vô ích. Trong hư cấu, trạng thái này nguy hiểm vì nó tắt động cơ sống trước cả khi kẻ thù ra đòn cuối.\n\nVì thế tuyệt vọng thường được các thế lực hắc ám khai thác. Một ác thần không cần giết nhanh; nó chỉ cần khiến nạn nhân tin rằng không còn gì để cứu. Khi tuyệt vọng được viết như năng lượng hoặc vũ khí, nó trở thành đối thủ khó đánh hơn cả quái vật có hình dạng."
+      },
+      {
+        "tieu_de": "Cơ chế & biểu hiện",
+        "noi_dung": "Tuyệt vọng có thể sinh ra từ mất mát liên tiếp, thất bại lặp lại, cô lập, hoặc chứng kiến điều mình tin sụp đổ. Trong truyện, nó biểu hiện bằng sự tê liệt: nhân vật bỏ chạy không phải vì sợ mà vì không còn lý do. Cộng đồng rơi vào tuyệt vọng sẽ dễ đầu hàng, quay sang tàn nhẫn, hoặc hiến mình cho kẻ hứa hẹn cứu rỗi giả.\n\nỞ mức siêu nhiên, tuyệt vọng có thể được hút làm năng lượng, biến người thành quái vật, hoặc mở cửa cho thực thể bóng tối. Cơ chế này làm cảm xúc cá nhân thành mối nguy tập thể. Một người gục ngã có thể là khởi đầu cho sự lây nhiễm tinh thần."
+      },
+      {
+        "tieu_de": "Khai thác & đối kháng",
+        "noi_dung": "Kẻ thù thường nuôi tuyệt vọng bằng cách cắt hy vọng nhỏ nhất: phá vỡ liên minh, làm mất niềm tin, cho nạn nhân thấy viễn cảnh tương lai tồi tệ nhất. Đây là kiểu tấn công chậm nhưng hiệu quả. Nó khiến nạn nhân tự làm phần việc của kẻ thù: ngừng cố gắng.\n\nĐối kháng tuyệt vọng hiếm khi bằng một bài diễn thuyết lớn. Thường nó bắt đầu từ thứ rất nhỏ: một bữa ăn, một người còn sống, một lời hứa chưa phá. Truyện hay dùng những chi tiết nhỏ này để cho thấy hy vọng không quay lại như phép màu, mà được ghép lại từng mảnh."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Tuyệt vọng đại diện cho giới hạn chịu đựng của ý chí. Nó khiến câu chuyện trung thực hơn với đau khổ: không phải ai cũng đứng dậy đẹp đẽ. Nhưng nếu truyện chỉ có tuyệt vọng, nó sẽ đóng kín. Vì vậy tuyệt vọng thường tồn tại để làm rõ giá trị của hy vọng, kết nối và lựa chọn.\n\nRanh giới với sợ hãi: sợ hãi còn phản ứng với nguy hiểm, tuyệt vọng là khi ngay cả phản ứng cũng thấy vô nghĩa. Ranh giới với bi quan: bi quan là xu hướng nhìn, tuyệt vọng là trạng thái sụp đổ động lực. Tách rõ giúp mô-típ này sắc và không bị dùng quá chung."
+      }
+    ],
     "dac_diem": [
-      "Mất hy vọng",
-      "Có thể bị hấp thụ làm năng lượng",
-      "Làm tê liệt ý chí"
+      "Mất niềm tin rằng hành động còn ý nghĩa",
+      "Làm tê liệt ý chí và kéo theo buông xuôi",
+      "Có thể bị khai thác như năng lượng hoặc vũ khí tâm lý",
+      "Dễ lây lan trong cộng đồng bị cô lập hoặc bạo lực",
+      "Thường đối lập trực tiếp với hy vọng",
+      "Khác sợ hãi ở chỗ không còn kỳ vọng vào lối thoát"
     ],
     "vi_du": [
       {
-        "tac_pham": "Madoka Magica",
-        "chi_tiet": "Tuyệt vọng của các cô gái biến thành quái vật."
+        "tac_pham": "Puella Magi Madoka Magica",
+        "chi_tiet": "Khi hy vọng sụp đổ, các ma pháp thiếu nữ rơi vào tuyệt vọng và biến thành witch, biến cảm xúc thành cơ chế thế giới."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Ác thần hấp thụ tuyệt vọng để mạnh lên."
+        "tac_pham": "Berserk (Kentaro Miura)",
+        "chi_tiet": "Eclipse đẩy nhân vật vào cực điểm của mất mát và bất lực, cho thấy tuyệt vọng có sức hủy hoại còn sâu hơn vết thương thể xác."
       },
       {
-        "tac_pham": "Kinh dị",
-        "chi_tiet": "Nỗi tuyệt vọng là món ăn của thực thể bóng tối."
+        "tac_pham": "Dark Souls (FromSoftware)",
+        "chi_tiet": "Thế giới tàn lụi và chu kỳ lặp lại bào mòn ý chí nhân vật, tạo cảm giác tuyệt vọng nền."
+      },
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Ảnh hưởng của Mordor và Nazgûl làm mục rữa tinh thần, cho thấy tuyệt vọng là vũ khí song song với quân đội."
       }
     ],
-    "bien_the": "Có thể là cảm xúc tự nhiên hoặc thế lực hủy diệt.",
+    "bien_the": "Tuyệt vọng cá nhân; tuyệt vọng tập thể; tuyệt vọng bị hấp thụ làm năng lượng; tuyệt vọng dẫn tới tha hóa. Có bản hồi phục được, có bản là điểm rơi không quay lại.",
+    "lien_quan": [
+      "hy-vong",
+      "so-hai",
+      "tha-hoa",
+      "cai-chet"
+    ],
     "tags": [
       "tuyet_vong",
-      "tinh_than"
+      "despair",
+      "tinh_than",
+      "khai_niem",
+      "kinh_di"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Despair)",
+      "TV Tropes (Despair Event Horizon)",
+      "Madoka Magica",
+      "Berserk"
+    ]
   },
   {
     "id": "toi-loi",
     "ten": "Tội Lỗi",
     "ten_khac": [
       "Sin",
-      "Tội Ác"
+      "Tội Ác",
+      "Nguyên Tội"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 78,
@@ -6804,45 +6876,80 @@
       "kinh_di",
       "than_thoai"
     ],
+    "pham_vi": "Tội lỗi như trạng thái đạo đức/tôn giáo/siêu nhiên gắn với hậu quả, trừng phạt, chuộc tội hoặc sức mạnh hắc ám. Không dùng cho mọi hành vi phạm luật đời thường không có vai trò mô-típ.",
     "mo_ta": "Cảm giác hoặc trạng thái phạm lỗi. Trong fantasy gắn với sa ngã, lời nguyền và sức mạnh hắc ám.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tội lỗi là vết nhơ không chỉ nằm ở hành động mà còn bám vào con người sau hành động đó. Trong thần thoại và fantasy, tội lỗi có thể nặng đến mức làm biến dạng linh hồn, gọi quỷ, kích hoạt nguyền rủa hoặc đóng cánh cửa thiên giới. Nó biến đạo đức thành thứ có sức nặng thực tế.\n\nMô-típ này hấp dẫn vì nó tạo xung đột nội tâm. Một nhân vật có thể thắng trận chiến nhưng thua trước điều mình đã làm để thắng. Khi đó câu chuyện không hỏi \"ai mạnh hơn\" mà hỏi \"ai còn có thể nhìn lại mình\"."
+      },
+      {
+        "tieu_de": "Tội lỗi, trừng phạt & chuộc tội",
+        "noi_dung": "Tội lỗi thường đi cùng ba hướng: che giấu, chịu phạt, hoặc chuộc tội. Che giấu tạo căng thẳng vì sự thật có xu hướng rò rỉ. Chịu phạt tạo cảm giác công lý nhưng có thể tàn nhẫn. Chuộc tội tạo hành trình sửa chữa, nhưng không phải lỗi nào cũng sửa được bằng hành động sau đó.\n\nTrong nhiều thế giới, tội lỗi được đo bằng quy tắc thần linh hoặc luật vũ trụ; ở nơi khác, nó là gánh nặng chủ quan mà nhân vật tự mang. Sự khác nhau này quyết định tông truyện. Một thế giới có \"sổ tội\" siêu nhiên sẽ khác với một thế giới nơi chỉ có lương tâm là thẩm phán."
+      },
+      {
+        "tieu_de": "Biến thành sức mạnh hoặc lời nguyền",
+        "noi_dung": "Fantasy thường biến tội lỗi thành năng lượng. Tội có thể nuôi quỷ, mở cánh cổng hắc ám, hoặc làm vũ khí mạnh lên khi người dùng phạm điều cấm. Cách viết này làm nổi bật sự cám dỗ: càng phạm lỗi càng mạnh, càng mạnh càng dễ phạm lỗi tiếp. Đó là vòng xoáy rất giống tha hóa.\n\nNgược lại, tội lỗi cũng có thể là lời nguyền bị áp lên người khác. Dòng máu mang tội tổ tiên, thành phố mang tội tập thể, hay một anh hùng bị gán tội để lập trật tự mới. Khi đó câu chuyện đặt câu hỏi về công bằng: ai có quyền định nghĩa tội, và ai phải trả giá."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Tội lỗi đại diện cho giới hạn đạo đức và khả năng tự phán xét. Nó buộc nhân vật nhận ra hành động có hậu quả vượt khỏi lợi ích trước mắt. Một câu chuyện chuộc tội hay không cần xóa tội lỗi; nó cần cho thấy nhân vật dám sống tiếp trong trách nhiệm.\n\nRanh giới với mô-típ gần: tội lỗi là lỗi/hậu quả đạo đức, tha hóa là quá trình biến chất, còn nghiệp là cơ chế nhân quả rộng có thể vượt nhiều kiếp. Chúng chồng lên nhau nhưng không đồng nhất. Tội lỗi có thể tạo nghiệp, thúc đẩy tha hóa, hoặc dẫn tới lời nguyền, nhưng vẫn là một khái niệm riêng."
+      }
+    ],
     "dac_diem": [
-      "Gắn với sa ngã",
-      "Có thể là nguồn sức mạnh hắc ám",
-      "Có thể được tha thứ hoặc trừng phạt"
+      "Gắn với hành vi vượt giới hạn đạo đức/tôn giáo",
+      "Có thể dẫn tới trừng phạt, nguyền rủa hoặc chuộc tội",
+      "Tạo xung đột nội tâm và gánh nặng bản sắc",
+      "Có thể bị biến thành nguồn sức mạnh hắc ám trong fantasy",
+      "Đặt câu hỏi ai có quyền định nghĩa và xét tội",
+      "Khác tha hóa (quá trình) và nghiệp (nhân quả dài hạn)"
     ],
     "vi_du": [
       {
         "tac_pham": "Truyền thống Abrahamic",
-        "chi_tiet": "Tội nguyên tổ và sự sa ngã của con người."
+        "chi_tiet": "Tội nguyên tổ gắn với sa ngã và ý niệm nhân loại mang hậu quả đạo đức vượt qua một hành động ban đầu."
       },
       {
-        "tac_pham": "Fullmetal Alchemist",
-        "chi_tiet": "Tội lỗi của con người được nhân cách hóa thành Homunculus."
+        "tac_pham": "Fullmetal Alchemist (Hiromu Arakawa)",
+        "chi_tiet": "Các Homunculus mang tên bảy tội lỗi, nhân cách hóa khía cạnh tối của con người."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Tội lỗi nuôi dưỡng quỷ dữ và lời nguyền."
+        "tac_pham": "The Scarlet Letter (Nathaniel Hawthorne)",
+        "chi_tiet": "Tội lỗi và sự phán xét xã hội trở thành gánh nặng công khai lẫn bí mật của nhân vật."
+      },
+      {
+        "tac_pham": "Silent Hill 2",
+        "chi_tiet": "Thế giới kinh dị phản chiếu tội lỗi và mặc cảm, khiến hình phạt đến từ chính nội tâm nhân vật."
       }
     ],
-    "bien_the": "Có thể là gánh nặng đạo đức hoặc năng lượng có thể đo đạc.",
+    "bien_the": "Tội cá nhân; tội tập thể; tội tổ tiên; nguyên tội. Có bản đo bằng thần luật, có bản đo bằng lương tâm, có bản bị chính quyền thao túng.",
+    "lien_quan": [
+      "tha-hoa",
+      "nghiep",
+      "loi-nguyen",
+      "sa-nga"
+    ],
     "tags": [
       "toi_loi",
-      "sa_nga"
+      "sin",
+      "sa_nga",
+      "khai_niem",
+      "dao_duc"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Sin)",
+      "TV Tropes (Seven Deadly Sins)",
+      "Fullmetal Alchemist",
+      "The Scarlet Letter"
+    ]
   },
   {
     "id": "tha-hoa",
     "ten": "Tha Hóa",
     "ten_khac": [
       "Corruption",
-      "Biến Chất"
+      "Biến Chất",
+      "Sa Đọa"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 79,
@@ -6852,45 +6959,80 @@
       "kinh_di",
       "huyen_huyen"
     ],
+    "pham_vi": "Quá trình biến đổi con người/thực thể/vùng đất theo hướng xấu do ma thuật, quyền lực, lời nguyền hoặc ảnh hưởng tà dị. Không dùng cho mọi thay đổi tính cách thông thường không có cơ chế hoặc diễn tiến rõ.",
     "mo_ta": "Quá trình biến đổi thường theo hướng xấu do ma thuật hoặc lời nguyền. Mất nhân tính để đổi lấy sức mạnh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tha hóa là sự hỏng đi từ từ. Khác với biến hình tức thì, tha hóa có diễn tiến: một chút thỏa hiệp, một chút cớ bào chữa, một chút sức mạnh ngọt hơn lương tâm. Đến khi nhân vật nhận ra, thứ đã đổi không chỉ là cơ thể mà là cách họ định nghĩa đúng sai.\n\nVì có diễn tiến, tha hóa rất hợp để kể bi kịch. Người bị tha hóa không nhất thiết xấu từ đầu. Họ có thể bắt đầu bằng mong muốn tốt: cứu người thân, bảo vệ quê hương, thắng cuộc chiến. Chính mong muốn đó tạo cớ cho lần vượt giới hạn đầu tiên."
+      },
+      {
+        "tieu_de": "Nguồn gốc & dấu hiệu",
+        "noi_dung": "Nguồn tha hóa có thể là ma thuật cấm, lời nguyền, thần tà, chất ô nhiễm siêu nhiên, hoặc quyền lực tuyệt đối. Dấu hiệu ban đầu thường nhỏ: tính khí thay đổi, ám ảnh sức mạnh, mất đồng cảm, cơ thể xuất hiện dị tướng. Sau đó nó lan ra hành vi và quan hệ, khiến nhân vật cắt đứt với những người từng neo họ lại.\n\nTha hóa cũng có thể lan như bệnh. Một vùng đất bị ô nhiễm, một giáo phái bị nhiễm tư tưởng, một đội quân bị cùng một lời nguyền. Khi đó mô-típ không chỉ nói về cá nhân mà về hệ thống. Môi trường xấu không bào chữa cho lựa chọn cá nhân, nhưng giải thích vì sao tha hóa dễ xảy ra."
+      },
+      {
+        "tieu_de": "Đánh đổi & điểm không quay lại",
+        "noi_dung": "Cốt lõi của tha hóa là đánh đổi. Nhân vật nhận được sức mạnh, sự sống, chiến thắng hoặc tri thức, đổi lại bằng nhân tính, ký ức, hoặc ranh giới đạo đức. Càng trả giá, họ càng khó quay lại vì đã đầu tư quá nhiều vào con đường xấu. Đây là cái bẫy \"mình đã đi xa tới mức này rồi\".\n\nNhiều tác phẩm đặt câu hỏi về điểm không quay lại. Có người có thể được cứu nếu được kéo ra sớm; có người đã hòa làm một với thứ tha hóa họ. Việc có hay không có lối quay lại quyết định câu chuyện là bi kịch cứu rỗi hay cảnh báo lạnh lùng."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Tha hóa đại diện cho nỗi sợ trở thành thứ mình từng chống lại. Nó cũng phê phán ý nghĩ \"cứ đạt mục tiêu bằng mọi giá\". Một chiến thắng cứu thế giới nhưng đổi bằng việc mất hết người mình yêu thương, mất khả năng thương cảm, thì rốt cuộc đã cứu cái gì?\n\nRanh giới với mô-típ gần: tội lỗi là hành vi/lỗi cụ thể, tha hóa là quá trình biến chất kéo dài. Lời nguyền có thể gây tha hóa nhưng không phải mọi tha hóa đều do nguyền. Giữ ranh giới này giúp viết rõ diễn tiến: nhân vật không \"bỗng dưng ác\", họ trượt dần."
+      }
+    ],
     "dac_diem": [
-      "Biến đổi thể chất hoặc tinh thần",
-      "Đánh đổi sức mạnh lấy nhân tính",
-      "Có thể lan truyền"
+      "Là quá trình biến đổi dần, không chỉ là cú bẻ tức thì",
+      "Đổi sức mạnh/lợi ích lấy nhân tính hoặc đạo đức",
+      "Có dấu hiệu sớm ở hành vi, tâm lý, cơ thể hoặc môi trường",
+      "Có thể lây lan từ cá nhân sang cộng đồng/vùng đất",
+      "Đặt câu hỏi về điểm không quay lại",
+      "Khác tội lỗi (hành vi) ở chỗ nhấn mạnh diễn tiến biến chất"
     ],
     "vi_du": [
       {
-        "tac_pham": "Dark Souls",
-        "chi_tiet": "Ngọn lửa và vực thẳm tha hóa con người."
+        "tac_pham": "Dark Souls (FromSoftware)",
+        "chi_tiet": "Hollowing và ảnh hưởng của Abyss cho thấy con người dần mất bản ngã trong vòng lặp mục ruỗng."
       },
       {
-        "tac_pham": "Warhammer",
-        "chi_tiet": "Chaos tha hóa tâm trí và cơ thể."
+        "tac_pham": "Warhammer 40,000",
+        "chi_tiet": "Chaos không chỉ tấn công thể xác mà bào mòn ý chí, biến cá nhân và phe phái thành phiên bản méo mó."
       },
       {
-        "tac_pham": "Nhiều huyền huyễn",
-        "chi_tiet": "Tu luyện tà đạo khiến tu sĩ tha hóa."
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "One Ring tha hóa người giữ nó qua sự ám ảnh quyền lực, dù ban đầu họ có ý tốt."
+      },
+      {
+        "tac_pham": "Breaking Bad / các truyện tội lỗi hiện đại (mô-típ gần)",
+        "chi_tiet": "Dù không siêu nhiên, quá trình tự bào chữa để vượt giới hạn là cấu trúc tha hóa rất rõ."
       }
     ],
-    "bien_the": "Có thể là lời nguyền không thể tránh hoặc lựa chọn có ý thức.",
+    "bien_the": "Tha hóa cơ thể; tha hóa tâm trí; tha hóa đạo đức; tha hóa đất đai/lãnh địa. Có bản do nguyền rủa bị động, có bản do lựa chọn chủ động.",
+    "lien_quan": [
+      "toi-loi",
+      "loi-nguyen",
+      "sa-nga",
+      "tan-the"
+    ],
     "tags": [
       "tha_hoa",
-      "bien_chat"
+      "corruption",
+      "bien_chat",
+      "khai_niem",
+      "sa_nga"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Corruption)",
+      "TV Tropes (The Corruption)",
+      "Dark Souls",
+      "Warhammer 40,000"
+    ]
   },
   {
     "id": "can-bang",
     "ten": "Cân Bằng",
     "ten_khac": [
       "Balance",
-      "Thế Cân"
+      "Thế Cân Bằng",
+      "Quân Bình"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 80,
@@ -6898,38 +7040,72 @@
     "the_loai": [
       "fantasy"
     ],
+    "pham_vi": "Cân bằng như trạng thái/khái niệm điều hòa giữa các lực đối lập trong thế giới giả tưởng. Không dùng cho cân bằng cơ học hay tài chính đời thường.",
     "mo_ta": "Trạng thái hài hòa giữa các thế lực đối lập như sáng và tối, sống và chết. Phá vỡ cân bằng thường gây tai họa.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cân bằng là ý niệm rằng thế giới đứng vững nhờ các lực đối lập giữ nhau lại. Sáng và tối, sống và chết, trật tự và hỗn mang, tạo hóa và hủy diệt — nếu một bên nuốt trọn bên kia, hệ quả thường là sụp đổ. Trong fantasy, cân bằng vì vậy không phải sự nhàm chán, mà là điều kiện để tồn tại.\n\nMô-típ này tạo vai trò rất rõ cho anh hùng hoặc người giữ cân bằng: không nhất thiết tiêu diệt cái xấu tuyệt đối, mà ngăn một lực nào đó vượt ngưỡng. Điều này khiến xung đột bớt đơn giản hơn kiểu thiện ác thuần túy."
+      },
+      {
+        "tieu_de": "Các dạng cân bằng",
+        "noi_dung": "Cân bằng có thể là vũ trụ (giữa các nguyên tố), đạo đức (giữa công lý và lòng thương), chính trị (giữa các phe), hoặc sinh thái (giữa săn và được săn). Một số thế giới có cơ chế tự cân bằng; số khác cần một cá nhân hoặc tổ chức đứng giữa, như Avatar giữ bốn nguyên tố hay người gác giữ phong ấn.\n\nCũng có cân bằng động. Nó không phải chia đều 50/50 mãi mãi, mà là điều chỉnh liên tục. Khi một bên yếu đi, bên kia phải bị kiềm. Cách nhìn này khiến cân bằng giống việc giữ thăng bằng khi đi trên dây, không phải đặt hai quả cân bất động."
+      },
+      {
+        "tieu_de": "Phá vỡ & phục hồi",
+        "noi_dung": "Phá vỡ cân bằng thường là khởi đầu thảm họa: một nguyên tố lấn át, bóng tối tràn ra, thần chết bị nhốt, hay công nghệ vượt khỏi giới hạn tự nhiên. Hậu quả cho thấy mọi lực mạnh đều có giá nếu không bị giới hạn. Truyện thường dùng khoảnh khắc mất cân bằng để mở ra kỷ nguyên mới hoặc tận thế.\n\nPhục hồi cân bằng không có nghĩa quay về quá khứ y hệt. Sau biến cố, thế giới có thể đạt cân bằng mới với vết sẹo. Điều này làm câu chuyện trưởng thành hơn: mục tiêu không phải xóa mọi xung đột, mà là tìm thế đứng mà sự sống còn tiếp tục được."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Cân bằng đại diện cho sự tiết chế. Nó cảnh báo rằng sức mạnh, lý tưởng hay công lý khi tuyệt đối hóa đều có thể thành tai họa. Nhưng mô-típ này cũng có bẫy: kẻ xấu có thể dùng \"cân bằng\" làm cớ để không hành động trước cái ác rõ ràng.\n\nRanh giới với trật tự: trật tự thiên về quy tắc và cấu trúc, cân bằng thiên về quan hệ giữa các lực đối lập. Một hệ thống rất trật tự vẫn có thể mất cân bằng nếu một lực bị đè nén quá mức. Khi viết rõ lực nào đang lệch, mô-típ cân bằng sẽ có xung đột thật chứ không chỉ là khẩu hiệu."
+      }
+    ],
     "dac_diem": [
-      "Hài hòa các thế lực đối lập",
-      "Phá vỡ gây tai họa",
-      "Có thể là mục tiêu của anh hùng"
+      "Giữ thế giới đứng vững bằng quan hệ giữa các lực đối lập",
+      "Phá vỡ cân bằng thường dẫn tới thảm họa hoặc biến cố lớn",
+      "Có thể là cân bằng vũ trụ, đạo đức, chính trị hoặc sinh thái",
+      "Đòi điều chỉnh liên tục, không nhất thiết bất động",
+      "Có thể bị lợi dụng làm cớ cho thụ động đạo đức",
+      "Khác trật tự ở chỗ nhấn mạnh tương quan lực hơn là quy tắc"
     ],
     "vi_du": [
       {
         "tac_pham": "Avatar: The Last Airbender",
-        "chi_tiet": "Avatar giữ cân bằng giữa bốn nguyên tố."
+        "chi_tiet": "Avatar có nhiệm vụ giữ cân bằng giữa bốn quốc gia và thế giới vật chất với linh giới."
       },
       {
         "tac_pham": "Star Wars",
-        "chi_tiet": "Cân bằng Thần lực giữa Jedi và Sith."
+        "chi_tiet": "Lời tiên tri về việc mang lại cân bằng cho Thần lực đặt câu hỏi liệu cân bằng nghĩa là xóa một phe hay điều hòa cả hai."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Phá vỡ cân bằng giải phóng thế lực cổ đại."
+        "tac_pham": "Thần thoại Âm Dương",
+        "chi_tiet": "Âm và Dương không phải thiện/ác đơn giản mà là hai lực bổ sung cần hòa hợp để vạn vật vận hành."
+      },
+      {
+        "tac_pham": "Princess Mononoke (Hayao Miyazaki)",
+        "chi_tiet": "Xung đột giữa thiên nhiên và con người cho thấy mất cân bằng sinh thái tạo ra thảm họa cho cả hai bên."
       }
     ],
-    "bien_the": "Có thể là mục tiêu cao cả hoặc cái cớ cho sự tê liệt đạo đức.",
+    "bien_the": "Cân bằng nguyên tố; cân bằng sáng-tối; cân bằng sống-chết; cân bằng động. Có bản xem cân bằng là tốt tuyệt đối, có bản phê phán sự thụ động nhân danh cân bằng.",
+    "lien_quan": [
+      "trat-tu",
+      "hon-mang",
+      "sang-tao",
+      "huy-diet"
+    ],
     "tags": [
       "can_bang",
-      "hai_hoa"
+      "balance",
+      "hai_hoa",
+      "khai_niem",
+      "doi_lap"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Balance)",
+      "TV Tropes (Balance Between Good and Evil)",
+      "Avatar: The Last Airbender",
+      "Star Wars"
+    ]
   },
   {
     "id": "su-that",
