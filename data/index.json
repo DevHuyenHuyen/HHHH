@@ -265,11 +265,12 @@
     "ma_ho_so": "№17TL17",
     "tags": [
       "co_than",
+      "elder_god",
       "eldritch",
       "phong_an"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ngoai-than",
@@ -297,10 +298,12 @@
     "ma_ho_so": "№19TL19",
     "tags": [
       "than_gia",
-      "thao_tung"
+      "false_god",
+      "thao_tung",
+      "niem_tin"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ban-than",
@@ -328,11 +331,12 @@
     "ma_ho_so": "№21TL21",
     "tags": [
       "bao_ho",
-      "thanh_hoang",
-      "lanh_tho"
+      "than_linh",
+      "lanh_tho",
+      "cong_dong"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tri-thuc-cam",
@@ -343,10 +347,12 @@
     "ma_ho_so": "№22TL22",
     "tags": [
       "tri_thuc_cam",
+      "than_linh",
+      "bi_mat",
       "cam_do"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "san-ban",
@@ -357,10 +363,12 @@
     "ma_ho_so": "№23TL23",
     "tags": [
       "san_ban",
-      "rung"
+      "than_linh",
+      "rung",
+      "cung_ten"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ren",

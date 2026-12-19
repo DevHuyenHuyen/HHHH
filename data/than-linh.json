@@ -1319,7 +1319,8 @@
     "ten_khac": [
       "Elder God",
       "Great Old One",
-      "Titan"
+      "Titan",
+      "Cổ Thần Tối Thượng"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 17,
@@ -1329,40 +1330,71 @@
       "kinh_di",
       "huyen_huyen"
     ],
+    "pham_vi": "Thực thể thần thánh/nguyên thủy có trước thần hệ hiện tại hoặc trước loài người, mang logic và quyền năng vượt hiểu biết. Không đồng nhất với mọi thần già; trọng tâm là tính cổ xưa, xa lạ và quy mô vũ trụ.",
     "mo_ta": "Những thực thể có trước cả thần linh và loài người, sức mạnh và logic vượt ngoài hiểu biết. Thường đang ngủ hoặc bị phong ấn.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cổ Thần là những tồn tại thuộc về lớp lịch sử sâu nhất của vũ trụ. Khi thần linh hiện tại còn chưa có tên, Cổ Thần đã ở đó — hoặc đã ngủ từ sau một cuộc chiến nguyên thủy. Sự cổ xưa của họ không chỉ là tuổi tác; nó là khác biệt căn bản về bản chất, khiến loài người và cả thần trẻ khó hiểu nổi họ muốn gì.\n\nMô-típ này tạo cảm giác thế giới rộng hơn câu chuyện chính. Nhân vật có thể đánh bại một vua ác, nhưng phía dưới lịch sử vẫn có những thứ từng được gọi là thần trước khi chữ \"thần\" có nghĩa như bây giờ. Cổ Thần vì vậy mang lại cảm giác nhỏ bé và kinh dị vũ trụ."
+      },
+      {
+        "tieu_de": "Ngủ, phong ấn & thức tỉnh",
+        "noi_dung": "Cổ Thần thường không đi lại giữa thế gian như thần bảo hộ. Họ ngủ dưới đáy biển, bị nhốt trong lòng đất, phong ấn ngoài bầu trời, hoặc nằm trong khe giữa các chiều. Việc họ vắng mặt giữ cho thế giới hiện tại tồn tại. Chính vì vậy, âm mưu đánh thức hoặc phá phong ấn Cổ Thần luôn là mối đe dọa cấp tận thế.\n\nPhong ấn thường do thần hệ mới, liên minh cổ xưa hoặc chính luật vũ trụ tạo ra. Nhưng phong ấn hiếm khi hoàn hảo: nó rò rỉ qua giấc mơ, giáo phái, dị tượng và vùng đất bị biến dạng. Một Cổ Thần chưa thức tỉnh vẫn có thể làm thế giới méo đi."
+      },
+      {
+        "tieu_de": "Sức mạnh & sự xa lạ",
+        "noi_dung": "Sức mạnh của Cổ Thần thường không vận hành theo phép thuật thông thường. Họ không ném lửa như pháp sư; họ làm thực tại đổi quy tắc. Sự hiện diện của họ có thể gây điên loạn, biến hình sinh vật, bẻ cong không gian hoặc khiến thời gian trôi sai. Kẻ nhìn thấy họ không chỉ sợ, mà còn mất chỗ đứng nhận thức.\n\nSự xa lạ là điểm cốt lõi. Cổ Thần có thể không ác theo nghĩa con người; họ chỉ quá khác. Nhưng với người phàm, bị nghiền nát bởi thứ vô tâm cũng chẳng khác bị nghiền nát bởi ác ý. Truyện vì thế thường đặt nhân vật trước lựa chọn: hiểu, thờ phụng, phong ấn hay trốn chạy."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Cổ Thần đại diện cho lớp lịch sử bị chôn và giới hạn của hiểu biết. Họ nhắc rằng thế giới hiện tại chỉ là một lớp mỏng trên thứ cổ hơn. Mô-típ này cũng hữu ích để giải thích di tích, lời nguyền, thần thoại mâu thuẫn và những quái vật không có nguồn gốc rõ.\n\nRanh giới cần rõ: Cổ Thần khác thần linh bình thường ở tính tiền sử và tính xa lạ; khác eldritch thuần kinh dị ở chỗ Cổ Thần thường có địa vị thần thánh/thần thoại và quan hệ với thần hệ/cosmogony. Nhiều tác phẩm cho hai mô-típ chồng nhau."
+      }
+    ],
     "dac_diem": [
-      "Cổ xưa, khó hiểu",
-      "Sức mạnh áp đảo",
-      "Sự hiện diện gây điên loạn",
-      "Thường bị phong ấn"
+      "Tồn tại trước thần hệ hiện tại hoặc trước trật tự hiện thời",
+      "Sức mạnh vượt quy luật thông thường, khó hiểu bằng logic người",
+      "Thường bị phong ấn, ngủ say hoặc bị đẩy ra ngoài thế giới",
+      "Sự rò rỉ ảnh hưởng vẫn gây dị tượng, giáo phái, điên loạn",
+      "Tạo cảm giác lịch sử vũ trụ sâu và kinh dị quy mô lớn",
+      "Chồng lấp với eldritch nhưng nhấn mạnh vai trò thần thánh tiền sử"
     ],
     "vi_du": [
       {
-        "tac_pham": "Lovecraft",
-        "chi_tiet": "Great Old Ones như Cthulhu ngủ dưới đáy biển."
+        "tac_pham": "H.P. Lovecraft Mythos",
+        "chi_tiet": "Great Old Ones như Cthulhu là những tồn tại cổ xưa vượt hiểu biết, ảnh hưởng con người qua giấc mơ và giáo phái."
       },
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Các Titan bị các thần Olympus lật đổ."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Titan là thế hệ thần cổ bị thế hệ Olympian lật đổ, đại diện cho trật tự thần thánh tiền sử."
       },
       {
         "tac_pham": "Warcraft",
-        "chi_tiet": "Old Gods bị phong ấn trong lòng đất."
+        "chi_tiet": "Old Gods bị phong ấn dưới Azeroth nhưng vẫn thì thầm và tha hóa thế giới."
+      },
+      {
+        "tac_pham": "Elden Ring",
+        "chi_tiet": "Các Outer God và thần tính cổ đại tạo lớp vũ trụ xa lạ đứng sau xung đột bề mặt."
       }
     ],
-    "bien_the": "Từ thần cổ đại bị lãng quên đến nỗi kinh hoàng vũ trụ.",
+    "bien_the": "Cổ thần bị phong ấn; cổ thần ngủ say; titan bị lật đổ; cổ thần vô tâm ngoài vũ trụ. Có bản là thần thật, có bản gần quái vật vũ trụ.",
+    "lien_quan": [
+      "eldritch",
+      "pha-phong-an",
+      "ta-than",
+      "than-sup-do"
+    ],
     "tags": [
       "co_than",
+      "elder_god",
       "eldritch",
       "phong_an"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Elder God)",
+      "TV Tropes (Elder Gods)",
+      "Lovecraft Mythos",
+      "Greek Titans"
+    ]
   },
   {
     "id": "ngoai-than",
@@ -1448,7 +1480,8 @@
     "ten": "Thần Giả",
     "ten_khac": [
       "False God",
-      "Demiurge"
+      "Demiurge",
+      "Thần Giả Mạo"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 19,
@@ -1458,38 +1491,71 @@
       "khoa_huyen",
       "kinh_di"
     ],
+    "pham_vi": "Kẻ hoặc thực thể giả danh thần linh để được thờ phụng, thao túng hoặc cai trị; cũng gồm dị bản Demiurge tạo thế giới giả nhưng bị đặt câu hỏi về tính 'thần thật'. Không phải mọi vị thần xấu đều là thần giả.",
     "mo_ta": "Kẻ giả danh thần linh để thao túng, hoặc Demiurge tạo ra thế giới giả. Thường mang hàm ý phê phán tôn giáo và uy quyền.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Giả là kẻ đứng ở vị trí đáng được quỳ lạy nhưng không xứng với vị trí đó. Họ có thể là con người dùng công nghệ, pháp sư dùng ảo ảnh, AI dùng dữ liệu, hoặc một thực thể siêu nhiên thật sự mạnh nhưng vẫn không phải nguồn gốc tối hậu như họ tuyên bố. Điểm chung là khoảng cách giữa hình ảnh thần thánh và bản chất thật.\n\nMô-típ này rất sắc vì nó chạm vào niềm tin. Tín đồ dâng lòng tin, còn thần giả dâng lại một vở kịch. Khi lớp mặt nạ rơi xuống, câu chuyện không chỉ lật tẩy một kẻ lừa đảo; nó làm rung cả cộng đồng đã dựng đời sống quanh lời nói dối đó."
+      },
+      {
+        "tieu_de": "Các dạng thần giả",
+        "noi_dung": "Dạng phổ biến nhất là kẻ lừa đảo: dùng mánh khóe, công nghệ hoặc phép thuật để làm phép màu giả. Dạng thứ hai là thực thể mạnh nhưng giả danh đấng sáng tạo, biến sức mạnh thành tư cách thần thánh. Dạng thứ ba là Demiurge — kẻ tạo ra thế giới vật chất nhưng trong một số hệ tư tưởng bị xem là thần giả hoặc thần thấp, vì thế giới hắn tạo ra là bẫy.\n\nMỗi dạng tạo một kiểu truyện khác. Lừa đảo hợp với trinh thám-lật tẩy. Demiurge hợp với triết học và kinh dị tồn tại. Thực thể mạnh giả danh hợp với fantasy chính trị, nơi quyền lực thật và quyền lực được tin tưởng là hai thứ khác nhau."
+      },
+      {
+        "tieu_de": "Thao túng & sụp đổ",
+        "noi_dung": "Thần giả sống nhờ khoảng cách thông tin. Họ kiểm soát giáo lý, giấu công nghệ, diễn phép màu đúng lúc, và trừng phạt kẻ đặt câu hỏi. Tín đồ càng sợ hãi, càng ít kiểm chứng. Vì vậy thần giả thường đi cùng giáo hội mục nát, tiên tri giả, hoặc hệ thống giám sát.\n\nSự sụp đổ thường bắt đầu từ một bằng chứng nhỏ: một dây cáp lộ ra, một phép màu bị tái hiện, một lời tiên tri sai. Nhưng lật đổ thần giả không đơn giản là vạch trần. Cần trả lời câu hỏi sau đó: cộng đồng sẽ đặt niềm tin vào đâu khi thần cũ là giả?"
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Giả đại diện cho sự thao túng bằng niềm tin và nguy cơ thần thánh hóa quyền lực. Mô-típ này không nhất thiết chống tôn giáo; nó chống việc biến niềm tin thành công cụ cai trị không thể chất vấn. Nó cũng hỏi: điều gì làm một thực thể xứng đáng được gọi là thần?\n\nRanh giới cần rõ: thần giả là mô-típ về tính chân thật của tư cách thần thánh. Một vị thần thật nhưng tàn bạo vẫn là thần (có thể là tà thần), không phải thần giả. Ngược lại, kẻ yếu hơn thần thật nhưng dựng được vở kịch thần thánh có thể là thần giả."
+      }
+    ],
     "dac_diem": [
-      "Giả danh quyền năng thần thánh",
-      "Thao túng tín đồ",
-      "Tạo thế giới hoặc ảo ảnh giả tạo"
+      "Khoảng cách lớn giữa hình ảnh thần thánh và bản chất thật",
+      "Dựa vào niềm tin, nghi lễ, bí mật hoặc công nghệ để thao túng",
+      "Có thể là kẻ lừa đảo, AI, thực thể siêu nhiên hoặc Demiurge",
+      "Sụp đổ khi cơ chế \"phép màu\" bị lật tẩy",
+      "Đặt câu hỏi về niềm tin, quyền lực và tính chính danh",
+      "Khác tà thần/thần thật xấu ở tiêu chí là giả mạo/chân thật"
     ],
     "vi_du": [
       {
         "tac_pham": "Thuyết Ngộ đạo",
-        "chi_tiet": "Demiurge tạo ra thế giới vật chất giả tạo."
+        "chi_tiet": "Demiurge được mô tả như đấng tạo thế vật chất thấp kém, bị đặt câu hỏi so với thần tính tối hậu."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Kẻ phàm giả làm thần để cai trị giáo phái."
+        "tac_pham": "The Wizard of Oz (L. Frank Baum)",
+        "chi_tiet": "Wizard cai trị bằng hình ảnh vĩ đại nhưng thực ra là người thường đứng sau màn khói."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "AI hoặc nền văn minh tiên tiến giả làm thần."
+        "tac_pham": "Star Trek / sci-fi",
+        "chi_tiet": "Nhiều nền văn minh dùng công nghệ để giả làm thần trước xã hội kém phát triển."
+      },
+      {
+        "tac_pham": "Nhiều fantasy giáo phái",
+        "chi_tiet": "Kẻ đứng đầu giáo phái dùng phép giả để thu phục tín đồ và gom quyền lực."
       }
     ],
-    "bien_the": "Có thể là kẻ lừa đảo tầm thường hoặc thực thể siêu việt nhưng không phải thần thật.",
+    "bien_the": "Kẻ lừa đảo thần thánh; AI giả thần; thực thể mạnh giả danh; Demiurge tạo thế giả. Có bản bị lật tẩy, có bản tự tin mình là thần thật.",
+    "lien_quan": [
+      "niem-tin",
+      "ao-anh",
+      "sang-tao",
+      "ta-than"
+    ],
     "tags": [
       "than_gia",
-      "thao_tung"
+      "false_god",
+      "thao_tung",
+      "niem_tin"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (False god)",
+      "TV Tropes (God Guise)",
+      "Demiurge (Gnosticism)",
+      "The Wizard of Oz"
+    ]
   },
   {
     "id": "ban-than",
@@ -1574,8 +1640,8 @@
     "ten": "Thần Bảo Hộ",
     "ten_khac": [
       "Tutelary God",
-      "Thành Hoàng",
-      "Patron God"
+      "Patron Deity",
+      "Thành Hoàng"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 21,
@@ -1584,45 +1650,79 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh bảo hộ một nơi chốn, cộng đồng, nghề nghiệp, dòng họ hoặc cá nhân. Quyền năng gắn với phạm vi được bảo hộ; không phải thần tối cao phổ quát.",
     "mo_ta": "Vị thần gắn với một vùng đất, thành phố hoặc dòng họ, che chở cư dân và trừng phạt kẻ xâm phạm.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Bảo Hộ là vị thần ở gần đời sống nhất. Họ không nhất thiết cai quản vũ trụ, nhưng cai quản một cánh cổng làng, một con sông, một thành phố, một đoàn thủy thủ hoặc một dòng họ. Người dân không bàn về họ như triết lý xa; họ thắp hương, gọi tên và mong được che chở khỏi tai ương cụ thể.\n\nMô-típ này làm thế giới giả tưởng có cảm giác địa phương. Mỗi vùng có thần riêng, luật riêng, lễ riêng. Nhờ vậy bản đồ không chỉ là địa lý mà còn là bản đồ niềm tin."
+      },
+      {
+        "tieu_de": "Phạm vi & quan hệ với cộng đồng",
+        "noi_dung": "Sức mạnh của thần bảo hộ thường mạnh nhất trong phạm vi của họ. Một thành hoàng có thể linh thiêng trong làng nhưng yếu đi ngoài ranh giới. Điều này tạo ra lưới thần linh rất \"đời\": ai cũng có lãnh thổ, ai cũng có giới hạn. Cộng đồng đổi lại bằng lễ vật, kể chuyện, giữ đền và duy trì đạo đức.\n\nQuan hệ này giống một khế ước xã hội. Thần bảo hộ che mùa màng, giữ trẻ con, chặn dịch; dân phải giữ lễ, không phá ranh thiêng, không phản bội cộng đồng. Khi lời thề bị quên, thần có thể yếu đi hoặc rời bỏ."
+      },
+      {
+        "tieu_de": "Ban phước & trừng phạt",
+        "noi_dung": "Thần bảo hộ ban phước rất cụ thể: mưa đúng lúc, tàu về bến, trẻ khỏe, tường thành đứng vững. Trừng phạt cũng cụ thể: mất mùa, lạc đường, bệnh trong nhà, vận xui kéo dài. Sự cụ thể này khiến thần gắn với cuộc sống thường ngày, không chỉ xuất hiện ở tận thế.\n\nKhi lãnh thổ bị xâm lược hoặc bị ô uế, thần bảo hộ có thể nổi giận. Trong fantasy, họ có thể hiện hình thành thú khổng lồ, bức tường ánh sáng, hoặc lời nguyền đẩy quân xâm phạm đi. Nhưng cũng có truyện bi thương: thần yếu dần khi dân làng bị di dời, bị giết, hoặc quên tên họ."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Bảo Hộ đại diện cho cảm giác thuộc về và nhu cầu được che chở ở quy mô con người. Họ cho thấy niềm tin không chỉ hướng lên trời cao mà còn bám vào đất dưới chân. Một vị thần nhỏ nhưng được nhớ có thể quan trọng hơn một vị thần lớn bị lãng quên.\n\nRanh giới cần rõ: thần bảo hộ được định nghĩa bằng phạm vi bảo hộ, không phải bằng cấp bậc quyền năng. Một thần yếu nhưng gắn với một làng vẫn là thần bảo hộ; một thần mạnh cai quản chiến tranh toàn thế giới thì không phải, trừ khi câu chuyện gắn họ với một lãnh thổ/cộng đồng cụ thể."
+      }
+    ],
     "dac_diem": [
-      "Bảo hộ lãnh thổ và dân cư",
-      "Gắn với địa điểm cụ thể",
-      "Ban phước hoặc trừng phạt"
+      "Gắn với một nơi chốn, cộng đồng, dòng họ hoặc nghề",
+      "Quyền năng mạnh nhất trong phạm vi bảo hộ",
+      "Ban phước/trừng phạt gắn trực tiếp đời sống thường ngày",
+      "Phụ thuộc vào ký ức, lễ thờ và quan hệ với cộng đồng",
+      "Tạo cảm giác địa phương và bản sắc cho thế giới giả tưởng",
+      "Khác thần tối cao ở quy mô và tính gắn địa điểm"
     ],
     "vi_du": [
       {
-        "tac_pham": "Việt Nam",
-        "chi_tiet": "Thành hoàng làng bảo hộ cộng đồng dân cư."
+        "tac_pham": "Văn hóa Việt Nam",
+        "chi_tiet": "Thành hoàng làng bảo hộ cộng đồng, gắn với đình làng, lễ tục và ký ức địa phương."
       },
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Athena là thần bảo hộ Athens."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Athena là thần bảo hộ của Athens, gắn quyền thần thánh với bản sắc thành bang."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Các vị thần bảo trợ thành bang hoặc dòng họ."
+        "chi_tiet": "Nhiều khu định cư có patron deity bảo trợ lãnh thổ hoặc dòng tộc."
+      },
+      {
+        "tac_pham": "Spirited Away (Ghibli)",
+        "chi_tiet": "Tinh thần sông và các thần địa phương gợi cảm giác thần linh gắn chặt với nơi chốn cụ thể."
       }
     ],
-    "bien_the": "Có thể là thần nhỏ địa phương hoặc vị thần hộ quốc.",
+    "bien_the": "Thành hoàng làng; thần hộ quốc; thần nghề nghiệp; thần tổ dòng họ. Có bản hiền, có bản đòi lễ nghi nghiêm ngặt.",
+    "lien_quan": [
+      "me-thien-nhien",
+      "niem-tin",
+      "than-gia",
+      "sang-tao"
+    ],
     "tags": [
       "bao_ho",
-      "thanh_hoang",
-      "lanh_tho"
+      "than_linh",
+      "lanh_tho",
+      "cong_dong"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Tutelary deity)",
+      "TV Tropes (Patron God)",
+      "Thành hoàng",
+      "Athena (Athens)"
+    ]
   },
   {
     "id": "tri-thuc-cam",
     "ten": "Thần Tri Thức Cấm",
     "ten_khac": [
-      "Forbidden Knowledge",
-      "Prometheus"
+      "Forbidden Knowledge Deity",
+      "Prometheus",
+      "Thần Bí Ẩn Cấm Kỵ"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 22,
@@ -1632,37 +1732,71 @@
       "kinh_di",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh hoặc thực thể thần thánh ban/canh giữ tri thức bị cấm, vượt giới hạn cho phép của con người hoặc trật tự thần linh. Không đồng nhất với mọi thần trí tuệ; trọng tâm là tri thức nguy hiểm và sự vi phạm giới hạn.",
     "mo_ta": "Kẻ canh giữ hoặc ban phát tri thức nguy hiểm, cám dỗ nhân loại vượt giới hạn và dẫn tới sa ngã.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Tri Thức Cấm đứng ở ranh giới giữa khai sáng và tai họa. Họ nắm những điều mà thần khác, nhà vua, hoặc chính vũ trụ muốn giấu: tên thật của sự chết, cách tạo sự sống, công thức gọi thần, hay sự thật về cấu trúc thế giới. Ai nhận được tri thức ấy có thể đổi lịch sử — hoặc tự hủy.\n\nMô-típ này vừa hấp dẫn vừa đáng sợ vì nó chạm vào bản năng tò mò. Câu cấm càng lớn, câu hỏi càng mạnh. Thần Tri Thức Cấm không cần ép ai học; họ chỉ cần mở cánh cửa và để khao khát làm phần còn lại."
+      },
+      {
+        "tieu_de": "Ban phát & hình phạt",
+        "noi_dung": "Có thần chủ động ban tri thức như món quà: Prometheus trao lửa/kỹ nghệ cho loài người. Có thần chỉ để tri thức ở đó như cái bẫy cho kẻ đủ liều lĩnh tìm tới. Dù hình thức nào, việc trao tri thức thường đi kèm hình phạt từ trật tự cao hơn, hoặc hậu quả từ chính tri thức.\n\nTrong kinh dị, tri thức cấm có thể tự ăn mòn người biết nó. Chỉ cần hiểu, tâm trí đã đổi dạng. Trong fantasy, tri thức cấm có thể là phép thuật bị cấm, bản đồ vũ trụ, hoặc nghi thức gọi Cổ Thần. Nó mạnh vì nó đúng — và đúng theo cách con người chưa sẵn sàng chịu."
+      },
+      {
+        "tieu_de": "Cám dỗ & ranh giới",
+        "noi_dung": "Thần Tri Thức Cấm thường không nói \"hãy làm điều ác\"; họ nói \"hãy nhìn sự thật\". Lời mời này khó từ chối hơn. Nhân vật có thể tự biện minh rằng họ tìm tri thức để cứu người, để thoát ngu muội, để không còn bị thần khác dối. Động cơ tốt không bảo đảm kết quả tốt.\n\nRanh giới của mô-típ nằm ở câu hỏi: ai có quyền cấm tri thức, và cấm để bảo vệ hay để thống trị? Đôi khi kẻ cấm là bạo chúa; đôi khi kẻ ban phát là kẻ phá đổ trật tự sinh tồn. Sự mập mờ này làm câu chuyện giàu lực."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Tri Thức Cấm đại diện cho khát vọng vượt giới hạn hiểu biết và cái giá của sự vượt đó. Họ biến tri thức thành đạo đức kịch: biết thêm là tiến bộ hay là tội? Truyện dùng mô-típ này để bàn về khoa học, thần quyền, và quyền được biết.\n\nRanh giới cần rõ: khác thần trí tuệ ở tính \"cấm/đáng sợ/vượt giới hạn\". Thần trí tuệ có thể dạy kiến thức lành mạnh; thần tri thức cấm gắn với thứ bị khóa lại vì nguy hiểm, đồi trụy hoặc phá vỡ trật tự."
+      }
+    ],
     "dac_diem": [
-      "Ban tri thức cấm",
-      "Cám dỗ và thử thách",
-      "Gắn với sa ngã và tai họa"
+      "Nắm giữ hoặc ban phát tri thức bị cấm/không an toàn",
+      "Gắn với cám dỗ, tò mò và vượt giới hạn",
+      "Tri thức có thể đem sức mạnh lẫn tai họa/điên loạn",
+      "Thường xung đột với trật tự thần linh hoặc luật thế giới",
+      "Đặt câu hỏi về quyền được biết và quyền được cấm",
+      "Khác thần trí tuệ ở trọng tâm tri thức nguy hiểm/cấm kỵ"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Prometheus ban lửa cho loài người và bị trừng phạt."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Prometheus mang lửa/tri thức cho loài người và bị trừng phạt, biểu tượng của khai sáng bị cấm."
       },
       {
-        "tac_pham": "Ai Cập",
-        "chi_tiet": "Thoth ghi chép tri thức bí mật của các thần."
+        "tac_pham": "Lovecraft Mythos",
+        "chi_tiet": "Những quyển sách và thực thể tiết lộ chân lý vũ trụ khiến người biết trả giá bằng lý trí."
       },
       {
-        "tac_pham": "Cosmic horror",
-        "chi_tiet": "Thực thể ban bí mật vũ trụ khiến kẻ nhận phát điên."
+        "tac_pham": "Elden Ring",
+        "chi_tiet": "Tri thức bị cấm, Frenzied Flame và các bí mật vũ trụ cho thấy hiểu biết có thể là con đường hủy diệt."
+      },
+      {
+        "tac_pham": "Fullmetal Alchemist",
+        "chi_tiet": "Sự thật và cấm kỵ giả kim thuật đặt ra ranh giới giữa tri thức cứu người và tri thức vượt giới hạn."
       }
     ],
-    "bien_the": "Có thể là ân nhân của nhân loại hoặc kẻ cám dỗ độc ác.",
+    "bien_the": "Thần khai sáng bị trừng phạt; thần giữ kho bí mật; kẻ dụ dỗ bằng tri thức; thư viện/giếng tri thức cấm. Có bản anh hùng, có bản ác độc.",
+    "lien_quan": [
+      "tri-tue",
+      "su-that",
+      "tha-hoa",
+      "sa-nga"
+    ],
     "tags": [
       "tri_thuc_cam",
+      "than_linh",
+      "bi_mat",
       "cam_do"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Forbidden knowledge)",
+      "TV Tropes (These Are Things Man Was Not Meant to Know)",
+      "Prometheus",
+      "Lovecraft Mythos"
+    ]
   },
   {
     "id": "san-ban",
@@ -1670,7 +1804,8 @@
     "ten_khac": [
       "Hunt God",
       "Artemis",
-      "Skadi"
+      "Skadi",
+      "Cernunnos (diện săn)"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 23,
@@ -1679,37 +1814,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh bảo trợ săn bắn, thú rừng, cung tên, rừng hoang và đôi khi sự hoang dã không thuần hóa. Không bao gồm mọi thợ săn phàm hay cung thủ; cần địa vị thần thánh và vai trò biểu tượng.",
     "mo_ta": "Bảo trợ săn bắn, rừng hoang và chiến tranh du kích. Thường là nữ thần hoặc thần rừng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Săn Bắn cai quản khoảnh khắc sinh tử giữa thợ săn và con mồi. Họ thuộc về rừng, núi, tuyết và những nơi con người chưa thuần hóa hết. Với xã hội săn hái hoặc chiến binh biên cương, thần săn bắn vừa ban thức ăn vừa dạy sự tôn trọng với thú rừng.\n\nMô-típ này không chỉ nói về giết chóc. Săn bắn là đọc dấu chân, hiểu gió, biết chờ, biết lúc nào nên buông dây cung. Vì vậy thần săn bắn thường gắn với kỷ luật hoang dã, bản năng sắc và sự tự do ngoài tường thành."
+      },
+      {
+        "tieu_de": "Quyền năng & biểu tượng",
+        "noi_dung": "Thần săn bắn thường mang cung, lao, chó săn, chim ưng hoặc đàn thú đi theo. Họ ban khả năng lần dấu, bắn trúng, ẩn mình trong rừng và sống sót nơi hoang dã. Một số thần cũng gắn với mặt trăng, đêm săn, hoặc các nghi lễ tuổi trưởng thành của thợ săn.\n\nSức mạnh của họ có thể mở rộng sang chiến tranh du kích. Cung thủ, trinh sát, dân rừng và quân du kích thường cầu xin thần săn bắn trước khi phục kích. Từ săn thú sang săn người là ranh giới đen tối mà mô-típ này hay khai thác."
+      },
+      {
+        "tieu_de": "Luật rừng & sự cân bằng",
+        "noi_dung": "Nhiều thần săn bắn đặt ra luật: không săn quá mức, không giết con non vô cớ, không làm ô uế rừng. Kẻ vi phạm có thể bị lạc trong rừng, bị thú săn lại, hoặc trở thành con mồi. Luật này khiến thần săn bắn không đơn thuần là thần của bạo lực, mà là thần của sự cân bằng giữa sống còn và tham lam.\n\nMặt khác, có bản thần săn bắn tàn nhẫn hơn, xem cuộc săn là niềm vui thuần túy. Con người lọt vào lãnh địa cũng chỉ là thú. Sự đáng sợ này giữ cho rừng trong truyện không thành công viên an toàn."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Săn Bắn đại diện cho bản năng, kỹ năng sinh tồn và mối quan hệ trực diện với tự nhiên. Họ nhắc rằng sự sống đôi khi được duy trì bằng cái chết, nhưng cái chết đó cần luật và sự tiết chế. Mô-típ này cũng gắn với tự do cá nhân, đặc biệt ở các nữ thần săn bắn độc lập.\n\nRanh giới cần rõ: thần săn bắn hẹp hơn Mẹ Thiên Nhiên và khác thần chiến tranh. Họ tập trung vào săn, rừng, con mồi, cung tên và hoang dã. Có thể giao với thần mặt trăng/rừng, nhưng trung tâm phải là cuộc săn."
+      }
+    ],
     "dac_diem": [
-      "Thiện xạ và săn bắt",
-      "Gắn với rừng và động vật",
-      "Tính độc lập, hoang dã"
+      "Bảo trợ săn bắn, cung tên, rừng hoang và lần dấu",
+      "Gắn với luật săn, sinh tồn và sự tôn trọng thú rừng",
+      "Có thể bảo vệ hoang dã hoặc xem mọi kẻ xâm nhập là con mồi",
+      "Biểu tượng: cung, lao, chó săn, hươu, rừng núi",
+      "Dễ giao với thần chiến tranh du kích và thần mặt trăng",
+      "Khác thần thiên nhiên rộng ở trọng tâm cuộc săn"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Artemis là nữ thần săn bắn và mặt trăng."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Artemis là nữ thần săn bắn, hoang dã và mặt trăng, bảo hộ thú rừng lẫn thợ săn."
       },
       {
-        "tac_pham": "Bắc Âu",
-        "chi_tiet": "Skadi gắn với núi tuyết và săn bắn."
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Skadi gắn với núi tuyết, săn bắn và cuộc sống khắc nghiệt nơi hoang dã."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thần rừng bảo trợ các lạc dân."
+        "tac_pham": "Thần thoại Celtic",
+        "chi_tiet": "Cernunnos mang hình tượng gắn với thú rừng và tự nhiên hoang dã, thường được liên hệ tới săn bắn/sinh lực."
+      },
+      {
+        "tac_pham": "Monster Hunter / fantasy săn quái",
+        "chi_tiet": "Các nghi thức cầu thần săn trước cuộc săn phản ánh mô-típ thần bảo hộ thợ săn."
       }
     ],
-    "bien_the": "Từ người bảo vệ thiên nhiên đến thợ săn tàn nhẫn.",
+    "bien_the": "Nữ thần săn bắn độc lập; thần rừng săn mồi; thần săn của chiến tranh du kích; thần thú rừng. Có bản bảo hộ, có bản tàn nhẫn.",
+    "lien_quan": [
+      "mat-trang",
+      "me-thien-nhien",
+      "chien-tranh",
+      "mua-mang"
+    ],
     "tags": [
       "san_ban",
-      "rung"
+      "than_linh",
+      "rung",
+      "cung_ten"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (List of hunting deities)",
+      "TV Tropes (Hunting Deity)",
+      "Artemis",
+      "Skadi"
+    ]
   },
   {
     "id": "ren",
