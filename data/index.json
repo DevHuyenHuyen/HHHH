@@ -25,11 +25,12 @@
     "ma_ho_so": "№2TL2",
     "tags": [
       "huy_diet",
+      "than_linh",
       "can_bang",
       "tan_the"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "chien-tranh",
@@ -40,10 +41,12 @@
     "ma_ho_so": "№3TL3",
     "tags": [
       "chien_tranh",
-      "xung_dot"
+      "than_linh",
+      "xung_dot",
+      "vu_khi"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tri-tue",
@@ -54,10 +57,12 @@
     "ma_ho_so": "№4TL4",
     "tags": [
       "tri_tue",
-      "tri_thuc"
+      "than_linh",
+      "tri_thuc",
+      "chien_luoc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "sam-set",
@@ -68,10 +73,12 @@
     "ma_ho_so": "№5TL5",
     "tags": [
       "sam_set",
-      "bau_troi"
+      "than_linh",
+      "bau_troi",
+      "bao_to"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "bien",
@@ -82,10 +89,12 @@
     "ma_ho_so": "№6TL6",
     "tags": [
       "bien",
-      "nuoc"
+      "than_linh",
+      "nuoc",
+      "dai_duong"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "mat-troi",

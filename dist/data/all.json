@@ -88,7 +88,7 @@
     "ten_khac": [
       "Destroyer",
       "Surtr",
-      "Shiva"
+      "Shiva (diện hủy diệt)"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 2,
@@ -98,40 +98,71 @@
       "than_thoai",
       "mat_the"
     ],
+    "pham_vi": "Thần linh/tồn tại thần thánh mang chức năng phá hủy thế giới, chu kỳ hoặc trật tự cũ. Không đồng nhất với mọi phản diện hủy diệt; trọng tâm là vai trò thần học/vũ trụ của sự hủy diệt.",
     "mo_ta": "Đối trọng của Đấng Sáng Tạo, mang chức năng phá hủy và kết thúc chu kỳ để mở ra chu kỳ mới. Không nhất thiết là ác, hủy diệt có thể là một phần của cân bằng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Hủy Diệt là vị thần đại diện cho kết thúc. Khi thế giới già cỗi, trật tự mục nát, hoặc một chu kỳ đã đi tới giới hạn, thần hủy diệt xuất hiện như lưỡi dao chặt bỏ phần cũ. Trong nhiều thần thoại, hủy diệt không chỉ là phá hoại; nó là điều kiện để thứ mới có chỗ tồn tại.\n\nVì vậy thần hủy diệt không nhất thiết là ác thần. Có truyền thống xem họ đáng sợ nhưng cần thiết, giống lửa dọn rừng khô để mầm mới mọc. Điều làm mô-típ này căng là ranh giới mong manh giữa hủy diệt như tái tạo và hủy diệt như thù hận thuần túy."
+      },
+      {
+        "tieu_de": "Vai trò trong vũ trụ quan",
+        "noi_dung": "Trong vũ trụ quan đa thần, Thần Hủy Diệt thường đứng đối trọng với Đấng Sáng Tạo hoặc lực tạo hóa. Một bên dựng nên, một bên tháo dỡ; cả hai giữ cho bánh xe chu kỳ tiếp tục quay. Khi vai trò này mất cân bằng, thế giới có thể bị đóng băng trong mục nát hoặc bị đốt sạch quá sớm.\n\nThần Hủy Diệt cũng có thể là cơ chế tự vệ của vũ trụ. Khi trật tự bị bóp méo, thần xuất hiện để xóa bỏ phần sai lệch. Kiểu vai trò này khiến thần giống một thẩm phán lạnh lùng hơn là một kẻ điên cuồng. Họ không hận thế giới; họ chỉ không cho phép nó tiếp tục sai."
+      },
+      {
+        "tieu_de": "Biểu hiện & sức mạnh",
+        "noi_dung": "Biểu hiện quen thuộc gồm lửa tận thế, bóng tối nuốt vật chất, bão hủy diệt, hoặc vũ khí có thể chém đứt cả luật thế giới. Thần Hủy Diệt thường đi cùng dấu hiệu khí hậu/vũ trụ: nhật thực, núi lửa, sao rơi, đất nứt. Sự hiện diện của họ làm mọi thứ hiểu rằng thời đại cũ sắp hết.\n\nSức mạnh của thần không chỉ là sát thương. Thần hủy diệt có thể xóa khế ước, phá thần điện, làm tan nghi lễ và kết thúc cả những thứ tưởng là bất tử. Vì vậy họ là mối đe dọa với cả anh hùng lẫn thần linh khác. Không ai đứng ngoài phạm vi \"kết thúc\"."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Hủy Diệt đại diện cho nỗi sợ mất mát quy mô lớn, nhưng cũng cho thấy sự lãng quên và kết thúc là một phần của tồn tại. Một thế giới không thể kết thúc cũng không thể đổi mới. Truyện dùng mô-típ này để hỏi: cái gì đáng giữ, cái gì phải buông, và ai có quyền quyết định?\n\nRanh giới cần rõ: Thần Hủy Diệt là vai trò thần thánh/vũ trụ, khác với tai họa tự nhiên vô chủ hay phản diện muốn phá hủy vì tham vọng cá nhân. Họ cũng khác khái niệm hủy diệt thuần túy ở chỗ có ý chí/tính cách và vị trí trong thần hệ."
+      }
+    ],
     "dac_diem": [
-      "Phá hủy thế giới và vật chất",
-      "Kết thúc chu kỳ, dọn đường tái sinh",
-      "Sức mạnh áp đảo",
-      "Gắn với lửa, bóng tối hoặc hư vô"
+      "Đại diện cho kết thúc chu kỳ, trật tự hoặc thế giới",
+      "Có thể là ác thần hoặc lực tái tạo cần thiết",
+      "Đối trọng với sáng tạo/cân bằng trong vũ trụ quan",
+      "Sức mạnh vượt mức phá hủy vật chất thông thường",
+      "Thường gắn với lửa tận thế, bóng tối, hư vô",
+      "Khác phản diện phá hoại đơn thuần ở vai trò thần học"
     ],
     "vi_du": [
       {
         "tac_pham": "Ấn Độ giáo",
-        "chi_tiet": "Shiva vừa hủy diệt vừa tái tạo vũ trụ."
+        "chi_tiet": "Shiva trong vai trò Rudra/hủy diệt là một phần của chu kỳ sáng tạo-bảo tồn-hủy diệt."
       },
       {
         "tac_pham": "Thần thoại Bắc Âu",
-        "chi_tiet": "Surtr thiêu rụi thế giới trong Ragnarök."
+        "chi_tiet": "Surtr mang lửa hủy diệt trong Ragnarök, chấm dứt một chu kỳ của thế giới."
       },
       {
         "tac_pham": "Final Fantasy",
-        "chi_tiet": "Nhiều boss cuối mang vai trò hủy diệt thế giới."
+        "chi_tiet": "Nhiều thực thể/boss mang chức năng xóa bỏ thế giới để tái lập chu trình."
+      },
+      {
+        "tac_pham": "Dragon Ball Super",
+        "chi_tiet": "Beerus là Hakaishin (Thần Hủy Diệt), cho thấy hủy diệt như chức vụ cân bằng vũ trụ."
       }
     ],
-    "bien_the": "Có thể là thế lực thuần ác hoặc một phần tất yếu của tự nhiên.",
+    "bien_the": "Thần hủy diệt ác ý; thần hủy diệt trung lập; hủy diệt để tái tạo; chức danh thần hủy diệt theo vũ trụ. Có bản là cá thể, có bản là vai trò được kế nhiệm.",
+    "lien_quan": [
+      "sang-tao",
+      "can-bang",
+      "tan-the",
+      "than-sup-do"
+    ],
     "tags": [
       "huy_diet",
+      "than_linh",
       "can_bang",
       "tan_the"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (List of destruction deities)",
+      "TV Tropes (Destroyer Deity)",
+      "Shiva",
+      "Ragnarök"
+    ]
   },
   {
     "id": "chien-tranh",
@@ -140,7 +171,7 @@
       "War God",
       "Ares",
       "Mars",
-      "Odin"
+      "Athena (chiến lược)"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 3,
@@ -149,37 +180,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh cai quản chiến tranh, xung đột, bạo lực hoặc chiến lược quân sự. Không bao gồm mọi tướng lĩnh hay chiến binh; cần vị trí thần thánh hoặc mang tính thần thoại rõ rệt.",
     "mo_ta": "Nhân cách hóa chiến tranh, xung đột và bạo lực. Thường được hiến tế trước trận đánh và ban sức mạnh cho chiến binh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Chiến Tranh là hiện thân của xung đột có tổ chức: tiếng trống trận, kỷ luật quân đội, cơn cuồng nộ trên chiến trường và cả vinh quang lẫn tàn phá. Con người gọi đến thần chiến tranh khi cần dũng khí, nhưng cũng sợ thần vì chiến tranh hiếm khi chỉ lấy đi sinh mạng của kẻ địch.\n\nMô-típ này phản chiếu cách một xã hội nhìn chiến tranh. Có nền văn hóa tôn vinh chiến tranh như con đường danh dự, có nền văn hóa sợ nó như cơn dịch. Vì vậy thần chiến tranh có thể là người bảo hộ oai nghiêm hoặc kẻ khát máu không phân biệt."
+      },
+      {
+        "tieu_de": "Các mặt của chiến tranh",
+        "noi_dung": "Không phải thần chiến tranh nào cũng giống nhau. Ares thường gắn với bạo lực và sự hỗn loạn của giao tranh; Athena lại gắn với chiến lược, kỷ luật và lý trí. Sự khác nhau này cho thấy chiến tranh có hai mặt: bản năng đổ máu và nghệ thuật chỉ huy.\n\nTrong fantasy, thần chiến tranh có thể bảo trợ kỵ sĩ, man tộc, đế chế hoặc du kích. Họ ban phước cho vũ khí, làm dấy lên cuồng chiến, hoặc thử thách chiến binh bằng những trận đấu sống còn. Tín đồ của họ thường tin rằng chết trên chiến trường là con đường đẹp nhất, nhưng truyện hay sẽ hỏi: đẹp cho ai?"
+      },
+      {
+        "tieu_de": "Tín ngưỡng & cái giá",
+        "noi_dung": "Trước trận đánh, quân đội có thể cúng tế, khấn xin, dâng chiến lợi phẩm hoặc thề bằng máu. Lời ban phước của thần chiến tranh có thể là sức mạnh, không sợ hãi, hay chiến thắng. Nhưng cái giá thường là sự tàn bạo leo thang: càng muốn được thần nhìn tới, càng phải chứng minh bằng máu.\n\nKhi tín ngưỡng chiến tranh bị đẩy quá xa, cộng đồng có thể rơi vào bạo lực tự nuôi chính nó. Hòa bình trở thành yếu đuối, thương lượng trở thành phản bội. Thần chiến tranh vì thế cũng là phép thử cho ranh giới giữa dũng cảm và cuồng sát."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Chiến Tranh đại diện cho năng lượng xung đột của con người: nhu cầu bảo vệ, khát vọng chinh phục, nỗi sợ bị áp bức và cơn say quyền lực. Thần có thể đứng về phe chính nghĩa hoặc phe hủy diệt, nhưng bản chất mô-típ luôn xoay quanh việc chiến tranh biến con người thành gì.\n\nRanh giới cần rõ: thần chiến tranh không phải mọi thực thể mạnh trong chiến đấu. Cần có gắn kết với chiến tranh như khái niệm/lĩnh vực. Một vị thần trí tuệ có thể hỗ trợ chiến lược, nhưng chỉ khi chiến tranh là lĩnh vực trung tâm mới là thần chiến tranh theo mô-típ này."
+      }
+    ],
     "dac_diem": [
-      "Ban sức mạnh và chiến thắng",
-      "Kích thích xung đột",
-      "Gắn với máu, vũ khí, chiến trường"
+      "Nhân cách hóa chiến tranh, bạo lực hoặc chiến lược",
+      "Ban phước/ảnh hưởng tới chiến binh và chiến trường",
+      "Có thể tôn vinh danh dự hoặc cuồng sát",
+      "Gắn với vũ khí, máu, cờ hiệu, trống trận",
+      "Phản ánh thái độ văn hóa với chiến tranh",
+      "Khác chiến binh/phản diện thường ở quy mô thần thánh"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp / La Mã",
-        "chi_tiet": "Ares và Mars là hiện thân của chiến tranh."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Ares hiện thân cho bạo lực chiến tranh, trong khi Athena đại diện cho chiến tranh có chiến lược."
       },
       {
-        "tac_pham": "Warhammer 40k",
-        "chi_tiet": "Khorne là thần chiến tranh và máu."
+        "tac_pham": "Thần thoại La Mã",
+        "chi_tiet": "Mars vừa là thần chiến tranh vừa gắn với sức mạnh và bảo hộ của Roma."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thần chiến tranh bảo trợ các hiệp sĩ và đế chế."
+        "tac_pham": "Warhammer 40,000",
+        "chi_tiet": "Khorne là thần của chiến tranh và đổ máu, thưởng cho bạo lực không ngừng."
+      },
+      {
+        "tac_pham": "God of War",
+        "chi_tiet": "Các vị thần chiến tranh được khắc họa như quyền lực vĩ đại nhưng cũng bị trói bởi bạo lực."
       }
     ],
-    "bien_the": "Từ vị thần danh dự đến kẻ khát máu thuần túy.",
+    "bien_the": "Thần chiến tranh danh dự; thần cuồng sát; thần chiến lược; thần bảo hộ quân đội. Có bản đứng về trật tự, có bản nuôi hỗn loạn.",
+    "lien_quan": [
+      "huy-diet",
+      "than-gia",
+      "can-bang",
+      "linh-hon"
+    ],
     "tags": [
       "chien_tranh",
-      "xung_dot"
+      "than_linh",
+      "xung_dot",
+      "vu_khi"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (List of war deities)",
+      "TV Tropes (War God)",
+      "Ares/Mars",
+      "Warhammer 40k (Khorne)"
+    ]
   },
   {
     "id": "tri-tue",
@@ -188,7 +253,7 @@
       "Wisdom God",
       "Athena",
       "Thoth",
-      "Odin"
+      "Odin (mặt tri thức)"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 4,
@@ -197,38 +262,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh bảo trợ tri thức, trí tuệ, chữ viết, chiến lược, phát minh hoặc sự thật. Không bao gồm mọi nhân vật thông minh; cần vai trò thần thánh và phạm vi ảnh hưởng vượt cá nhân.",
     "mo_ta": "Đấng bảo trợ tri thức, chiến lược, nghệ thuật và sự thật. Thường ban lời khuyên, phát minh hoặc thử thách bằng câu đố.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Trí Tuệ đại diện cho khả năng hiểu, đặt tên và sắp xếp thế giới. Nếu thần chiến tranh thắng bằng lực, thần trí tuệ thắng bằng nhìn ra quy luật. Họ gắn với chữ viết, phép thuật học thuật, phát minh, chiến lược và những câu hỏi khiến con người lớn lên.\n\nTrong truyện giả tưởng, thần trí tuệ thường vừa đáng tin vừa đáng sợ. Tri thức có thể cứu người, nhưng cũng có thể lật đổ đức tin cũ. Vì vậy vị thần này không chỉ ban câu trả lời; họ còn quyết định ai được phép biết."
+      },
+      {
+        "tieu_de": "Ban tri thức & thử thách",
+        "noi_dung": "Tín đồ tìm đến thần trí tuệ để xin lời giải cho câu đố, bí thuật, hoặc cách thắng một cuộc chiến không cần đổ máu. Nhưng sự ban cho hiếm khi miễn phí. Thần có thể đòi sự hy sinh, một câu đố đáp lại, hoặc một lời thề dùng tri thức đúng cách. Những thử thách này nhấn mạnh rằng hiểu biết phải đi cùng trách nhiệm.\n\nMột mô-típ hay gặp là thư viện thần thánh, giếng tri thức, hay chiếc mắt đánh đổi. Người muốn biết phải trả giá bằng ký ức, tuổi thọ hoặc sự bình yên. Nhờ đó, tri thức được mô tả như lửa: soi sáng nhưng có thể bỏng."
+      },
+      {
+        "tieu_de": "Tri thức và quyền lực",
+        "noi_dung": "Thần Trí Tuệ thường đứng gần quyền lực. Người nắm bản đồ, chữ viết, luật lệ, hoặc thiên văn có thể trị vì những người không biết. Vì vậy thần trí tuệ có thể là người bảo hộ học giả, cũng có thể là người bảo hộ tầng lớp tinh hoa giữ tri thức cho riêng mình.\n\nTrong một số câu chuyện, thần trí tuệ cũng tham gia chiến tranh theo kiểu khác: không cầm búa, mà cầm kế hoạch. Họ tượng trưng cho niềm tin rằng hiểu đúng kẻ địch và hiểu đúng mình là lợi thế lớn nhất."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Trí Tuệ đại diện cho khát vọng hiểu thế giới và nguy cơ của hiểu biết thái quá. Họ khiến câu chuyện đặt ra giới hạn: có tri thức nào không nên chạm tới? Ai đủ chín chắn để giữ nó? Khi trả lời, mô-típ này chạm vào sự thật, tự do và cả tha hóa.\n\nRanh giới cần rõ: thần trí tuệ không đồng nhất với mọi pháp sư hay học giả mạnh. Cần yếu tố thần thánh và vai trò bảo trợ/nhân cách hóa tri thức. Cũng khác thần dối trá: có thể dùng mưu kế, nhưng lĩnh vực cốt lõi là hiểu biết."
+      }
+    ],
     "dac_diem": [
-      "Thông thái, am hiểu",
-      "Ban tri thức và phát minh",
-      "Thử thách bằng câu đố",
-      "Đôi khi cấm tri thức nguy hiểm"
+      "Bảo trợ tri thức, chữ viết, chiến lược, phát minh",
+      "Ban hiểu biết nhưng thường đòi cái giá hoặc thử thách",
+      "Gắn với biểu tượng như sách, mắt, cú, cây bút, bàn cờ",
+      "Có thể vừa khai sáng vừa nguy hiểm",
+      "Đại diện cho quyền lực của hiểu biết",
+      "Khác học giả/pháp sư thường ở vị trí thần thánh"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Athena là nữ thần trí tuệ và chiến lược."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Athena gắn với trí tuệ, chiến lược và nghề thủ công, bảo trợ những ai thắng bằng lý trí."
       },
       {
-        "tac_pham": "Ai Cập",
-        "chi_tiet": "Thoth là thần chữ viết và tri thức."
+        "tac_pham": "Thần thoại Ai Cập",
+        "chi_tiet": "Thoth là thần chữ viết, tri thức và phép thuật, người ghi chép trật tự thế giới."
+      },
+      {
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Odin đánh đổi mắt để uống nước giếng trí tuệ, cho thấy hiểu biết đòi hiến tế."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Nhiều vị thần tri thức bảo trợ pháp sư."
+        "chi_tiet": "Nhiều thần tri thức bảo trợ pháp sư, tu viện và kho lưu trữ bí mật."
       }
     ],
-    "bien_the": "Có thể là người thầy hiền triết hoặc kẻ kiêu ngạo coi thường kẻ kém cỏi.",
+    "bien_the": "Thần học thuật hiền triết; thần chiến lược; thần tri thức cấm; thần của chữ viết và luật. Có bản nhân từ, có bản lạnh lùng giữ bí mật.",
+    "lien_quan": [
+      "su-that",
+      "sang-tao",
+      "dinh-menh",
+      "than-gia"
+    ],
     "tags": [
       "tri_tue",
-      "tri_thuc"
+      "than_linh",
+      "tri_thuc",
+      "chien_luoc"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (List of knowledge deities)",
+      "TV Tropes (God of Knowledge)",
+      "Athena",
+      "Thoth"
+    ]
   },
   {
     "id": "sam-set",
@@ -246,37 +344,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh cai quản sấm sét, bão tố và bầu trời, thường gắn với quyền uy, trừng phạt và bảo hộ. Không bao gồm mọi nhân vật dùng điện/sét nếu không có vai trò thần thánh.",
     "mo_ta": "Vị thần cai quản bão tố, sấm sét và quyền uy bầu trời, biểu tượng của sức mạnh trừng phạt.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Sấm Sét là hình ảnh của quyền lực nhìn thấy được. Sấm nổ khiến con người cúi đầu, tia sét xé trời như lời phán xét từ trên cao. Vì vậy nhiều nền văn hóa đặt thần sấm sét ở vị trí vua các thần, người giữ luật, hoặc kẻ trừng phạt những ai xúc phạm trật tự.\n\nMô-típ này mạnh vì nó gắn một hiện tượng tự nhiên đáng sợ với ý chí. Khi sét đánh xuống, nhân vật có thể tin đó là tai nạn thời tiết, hoặc tin đó là cơn giận của trời. Từ tin tưởng ấy nảy ra cả tôn kính lẫn nổi loạn."
+      },
+      {
+        "tieu_de": "Biểu tượng quyền uy",
+        "noi_dung": "Thần sấm sét thường cầm búa, rìu, giáo hoặc tia sét. Vũ khí của họ không chỉ để đánh; nó là dấu hiệu quyền được phán xét. Zeus ném tia sét như án lệnh, Thor dùng Mjölnir bảo vệ trật tự thần và người. Tiếng sấm cũng là một dạng ngôn ngữ: cảnh báo, đe dọa, khẳng định uy quyền.\n\nVị trí bầu trời làm thần này có tầm nhìn bao quát. Họ đứng trên thành trì, chiến trường, biển cả. Vì vậy họ dễ trở thành biểu tượng của nhà vua, luật pháp, hoặc trật tự cao nhất. Nhưng quyền lực càng cao càng dễ bị truyện đặt câu hỏi: thần có công bằng không, hay chỉ mạnh?"
+      },
+      {
+        "tieu_de": "Bảo hộ & trừng phạt",
+        "noi_dung": "Thần Sấm Sét có thể vừa bảo hộ vừa trừng phạt. Họ mang mưa cho mùa màng, nhưng cũng mang bão phá mùa màng. Họ đánh lui quái vật, nhưng cũng có thể nổi giận với con người. Tính hai mặt này giữ thần ở vị trí đáng cầu khẩn chứ không dễ thân.\n\nTrong fantasy, sức mạnh sét thường được dùng để thể hiện đòn phán quyết nhanh, sạch, khó chống. Nó cũng hợp với các nhân vật có khí chất thẳng, nóng và không thích mập mờ. Nhưng nhiều tác phẩm hiện đại làm mềm mô-típ bằng cách cho thần sấm sét tính người: hài hước, mệt mỏi, hoặc phải học cách chịu trách nhiệm cho sức mạnh mình có."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Sấm Sét đại diện cho quyền lực, cơn giận của tự nhiên và nỗi sợ bị phán xét từ trên cao. Họ giúp truyện nói về luật, uy quyền và giới hạn của kẻ thống trị. Một tia sét rơi đúng lúc có thể là phép màu, cũng có thể là lời cảnh cáo.\n\nRanh giới cần rõ: thần sấm sét khác nhân vật mang năng lực điện. Điểm cốt lõi là địa vị thần linh và sự gắn với bầu trời/bão tố/trừng phạt. Một pháp sư sét mạnh không tự thành thần sấm sét nếu không mang vai trò biểu tượng và thần thoại đó."
+      }
+    ],
     "dac_diem": [
-      "Điều khiển sấm sét và bão",
-      "Vũ khí đặc trưng (búa, giáo, tia)",
-      "Biểu tượng quyền lực tối cao"
+      "Cai quản sấm sét, bão tố và bầu trời",
+      "Thường gắn với quyền uy, trừng phạt và luật lệ",
+      "Vũ khí/biểu tượng là tia sét, búa, trống, rìu",
+      "Có thể vừa bảo hộ mùa màng vừa giáng tai họa",
+      "Dễ đứng ở vị trí vua thần hoặc người giữ trật tự",
+      "Khác người dùng điện ở quy mô thần thánh"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Zeus dùng tia sét trừng phạt thần và người."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Zeus dùng tia sét để khẳng định quyền lực tối cao và trừng phạt thần lẫn người."
       },
       {
-        "tac_pham": "Bắc Âu",
-        "chi_tiet": "Thor mang búa Mjölnir gây sấm sét."
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Thor cầm Mjölnir, gọi sấm sét và bảo vệ Asgard cùng Midgard."
       },
       {
-        "tac_pham": "Nhật Bản",
-        "chi_tiet": "Raijin là thần sấm với trống."
+        "tac_pham": "Thần thoại Nhật Bản",
+        "chi_tiet": "Raijin là thần sấm, thường được khắc họa cùng trống tạo ra tiếng sấm."
+      },
+      {
+        "tac_pham": "Marvel (Thor)",
+        "chi_tiet": "Thor hiện đại hóa mô-típ thần sấm sét, kết hợp thần thoại với siêu anh hùng."
       }
     ],
-    "bien_the": "Từ vua các thần đến chiến binh bảo vệ nhân gian.",
+    "bien_the": "Vua thần sấm sét; chiến thần bão tố; thần sấm sét bảo hộ nông nghiệp; phiên bản hài hùng hiện đại. Có bản nghiêm khắc, có bản gần gũi.",
+    "lien_quan": [
+      "chien-tranh",
+      "mat-troi",
+      "mua-mang",
+      "than-gia"
+    ],
     "tags": [
       "sam_set",
-      "bau_troi"
+      "than_linh",
+      "bau_troi",
+      "bao_to"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (List of thunder gods)",
+      "TV Tropes (Shock and Awe)",
+      "Zeus",
+      "Thor"
+    ]
   },
   {
     "id": "bien",
@@ -294,37 +426,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh cai quản biển, đại dương, thủy triều, bão biển và sinh vật biển. Không bao gồm mọi thủy thần sông hồ nhỏ hay sinh vật biển không có địa vị thần thánh.",
     "mo_ta": "Cai quản đại dương, thủy triều và sinh vật biển. Thường thất thường, đòi hiến tế và trừng phạt tàu bè xúc phạm.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Biển là hiện thân của đại dương: nuôi sống, mở đường thương mại, nhưng cũng có thể nuốt chửng cả một hạm đội trong một cơn giận. Với những xã hội ven biển, thần biển vừa là đối tượng cầu xin vừa là thứ phải sợ. Biển cho cá, cho muối, cho con đường; biển cũng lấy đi mạng người không báo trước.\n\nMô-típ này mang cảm giác rộng và sâu không đáy. Thần Biển thường không được viết như vị thần ngồi yên trên ngai. Họ giống chính mặt nước: thay đổi theo thủy triều, khó đoán, và luôn lớn hơn con người đứng trước nó."
+      },
+      {
+        "tieu_de": "Quyền năng & biểu hiện",
+        "noi_dung": "Thần Biển có thể dấy sóng, gọi bão, tạo xoáy nước, điều khiển thủy triều và sai khiến sinh vật biển. Ở nhiều truyền thống, họ cũng liên quan tới động đất, sông ngầm hoặc ranh giới giữa sự sống và cái chết dưới nước. Biểu tượng thường là đinh ba, vỏ sò, rồng biển, cá voi hay dòng nước xoáy.\n\nSự hiện diện của thần có thể đẹp và nguy hiểm cùng lúc. Một vùng biển lặng bất thường có thể là dấu hiệu được che chở, hoặc là khoảng lặng trước bão. Vì biển che giấu mọi thứ dưới bề mặt, thần biển cũng gắn với bí mật, kho báu chìm và những lời thề bị nuốt sâu."
+      },
+      {
+        "tieu_de": "Tín ngưỡng & hiến tế",
+        "noi_dung": "Ngư dân và thủy thủ thường dâng lễ trước khi ra khơi: rượu, vàng, hoa, hoặc trong truyện cổ là hiến tế lớn hơn. Họ làm vậy để mua một chuyến đi bình an. Mô-típ hiến tế cho thần biển cho thấy con người hiểu mình nhỏ trước tự nhiên và cố đàm phán với nó bằng nghi lễ.\n\nKhi bị xúc phạm, thần biển có thể trả thù bằng bão, quái vật, hoặc làm tàu lạc hướng mãi mãi. Nhưng cũng có dị bản nhân từ, nơi thần biển bảo hộ người nghèo, thương nhân và những ai tôn trọng biển. Sự thất thường là điểm làm thần biển vừa thật vừa thần thoại."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Biển đại diện cho sự rộng lớn, giàu có và nguy hiểm của tự nhiên. Họ nhắc rằng con người có thể đi xa, nhưng không sở hữu biển. Mỗi chuyến vượt đại dương là một cuộc thương lượng với thứ lớn hơn mình.\n\nRanh giới cần rõ: thần biển khác thủy thần địa phương ở quy mô và phạm vi. Thần biển thường gắn với đại dương/biển cả và lực lượng thủy triều-bão tố. Một linh hồn sông hay hồ có thể mạnh, nhưng không nhất thiết là thần biển theo mô-típ này."
+      }
+    ],
     "dac_diem": [
-      "Điều khiển nước và biển",
-      "Triệu hồi sinh vật biển",
-      "Tính khí thất thường"
+      "Cai quản biển cả, thủy triều, bão và sinh vật biển",
+      "Tính khí thất thường như chính đại dương",
+      "Có thể bảo hộ thủy thủ hoặc đòi hiến tế",
+      "Gắn với đinh ba, rồng biển, xoáy nước, kho báu chìm",
+      "Biểu tượng cho sức mạnh tự nhiên vượt kiểm soát",
+      "Khác thủy thần sông/hồ ở quy mô đại dương"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Poseidon cai quản biển cả và động đất."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Poseidon cai quản biển và động đất, nổi tiếng với tính khí dữ dội và quyền năng rung chuyển."
       },
       {
-        "tac_pham": "Bắc Âu",
-        "chi_tiet": "Njord bảo trợ biển và thương nhân."
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Njord gắn với biển, gió thuận và sự thịnh vượng của người đi biển."
       },
       {
-        "tac_pham": "Nhật Bản",
-        "chi_tiet": "Ryujin là long vương dưới biển."
+        "tac_pham": "Thần thoại Nhật Bản",
+        "chi_tiet": "Ryujin là long thần biển, điều khiển thủy triều và cư ngụ dưới đại dương."
+      },
+      {
+        "tac_pham": "Moana (Disney)",
+        "chi_tiet": "Biển được nhân cách hóa như một lực có ý chí, phản ánh cảm giác đại dương vừa nuôi dưỡng vừa thử thách."
       }
     ],
-    "bien_the": "Có thể là vị thần bảo hộ thủy thủ hoặc thế lực đòi hiến tế.",
+    "bien_the": "Thần biển nhân từ bảo hộ thủy thủ; thần biển giận dữ đòi hiến tế; long vương biển; thần bão tố hải dương. Có bản gắn thương mại, có bản gắn hủy diệt.",
+    "lien_quan": [
+      "dai-hong-thuy",
+      "sam-set",
+      "lua",
+      "anh-sang"
+    ],
     "tags": [
       "bien",
-      "nuoc"
+      "than_linh",
+      "nuoc",
+      "dai_duong"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (List of water deities)",
+      "TV Tropes (Lord of the Ocean)",
+      "Poseidon",
+      "Ryujin"
+    ]
   },
   {
     "id": "mat-troi",
