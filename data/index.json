@@ -1491,10 +1491,13 @@
     "ma_ho_so": "№71KN15",
     "tags": [
       "ky_uc",
-      "ban_sac"
+      "memory",
+      "ban_sac",
+      "qua_khu",
+      "khai_niem"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "y-thuc",
@@ -1505,10 +1508,13 @@
     "ma_ho_so": "№72KN16",
     "tags": [
       "y_thuc",
-      "ban_nga"
+      "consciousness",
+      "ban_nga",
+      "khai_niem",
+      "tam_thuc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tu-do-y-chi",
@@ -1518,11 +1524,14 @@
     "so_trong_nhom": 17,
     "ma_ho_so": "№73KN17",
     "tags": [
-      "tu_do",
-      "y_chi"
+      "tu_do_y_chi",
+      "free_will",
+      "lua_chon",
+      "khai_niem",
+      "dinh_menh"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "niem-tin",
@@ -1533,10 +1542,13 @@
     "ma_ho_so": "№74KN18",
     "tags": [
       "niem_tin",
-      "tin_nguong"
+      "faith",
+      "tin_nguong",
+      "than_linh",
+      "khai_niem"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "so-hai",
@@ -1547,10 +1559,13 @@
     "ma_ho_so": "№75KN19",
     "tags": [
       "so_hai",
-      "kinh_di"
+      "fear",
+      "kinh_di",
+      "khai_niem",
+      "tam_ly"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "hy-vong",

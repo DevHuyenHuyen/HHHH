@@ -1145,7 +1145,8 @@
     "ten": "Ký Ức",
     "ten_khac": [
       "Memory",
-      "Hồi Ức"
+      "Hồi Ức",
+      "Ký Ức Kiếp Trước"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 71,
@@ -1155,45 +1156,80 @@
       "khoa_huyen",
       "huyen_huyen"
     ],
+    "pham_vi": "Ký ức như bản ghi quá khứ định hình bản sắc, có thể bị xóa, sửa, đánh cắp hoặc trao đổi trong hư cấu. Không bao gồm hồi tưởng kể chuyện thông thường không có vai trò mô-típ/cơ chế.",
     "mo_ta": "Bản ghi quá khứ định hình bản sắc. Có thể bị xóa, sửa, trao đổi hoặc dùng làm nguồn sức mạnh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ký ức là thứ neo một con người vào chính mình. Nhờ ký ức, ta biết mình đã yêu ai, sợ điều gì, mắc lỗi nào và từng hứa điều gì. Vì vậy trong hư cấu, chạm vào ký ức thường nguy hiểm hơn chạm vào cơ thể: mất một cánh tay thì còn biết mình là ai, mất ký ức thì ranh giới bản ngã bắt đầu mờ.\n\nMô-típ ký ức cho phép truyện hỏi một câu rất gắt: nếu quá khứ bị lấy đi, phần còn lại có còn là cùng một người? Nó cũng tạo bi kịch nhẹ mà sâu — nhân vật có thể được giải thoát khỏi đau khổ bằng cách quên, nhưng cái giá là đánh mất cả ý nghĩa của nỗi đau đó."
+      },
+      {
+        "tieu_de": "Cơ chế thao túng",
+        "noi_dung": "Ký ức trong hư cấu có thể bị xóa, sửa, phong ấn, đánh cắp, sao chép hoặc cấy vào người khác. Phép thuật, công nghệ, lời nguyền hay thực thể tâm linh đều có thể làm việc này. Một số thế giới xem ký ức như vật chất có thể chiết xuất và lưu trữ; số khác xem nó như sợi chỉ gắn với linh hồn, kéo ra là rách bản ngã.\n\nMức độ thao túng quyết định hậu quả. Xóa một đoạn ký ức có thể tạo lỗ hổng nhỏ; viết lại cả quá khứ có thể tạo một con người mới với lịch sử giả. Khi ký ức bị trao đổi, câu chuyện đẩy tới vùng rùng rợn: tội ác, tình yêu hay kỹ năng của người này có thể trở thành của người khác."
+      },
+      {
+        "tieu_de": "Ký ức như sức mạnh và bằng chứng",
+        "noi_dung": "Ký ức không chỉ là thứ để mất. Nó còn là nguồn sức mạnh: ký ức kiếp trước cho lợi thế, ký ức đau buồn tạo quyết tâm, ký ức bị chôn giấu chứa manh mối. Trong nhiều truyện huyền huyễn, người mang ký ức tiền kiếp như mang theo một bản đồ bí mật; trong trinh thám giả tưởng, ký ức là bằng chứng duy nhất nhưng lại dễ bị làm giả.\n\nVì là bằng chứng, ký ức cũng bị tranh giành. Kẻ xấu muốn xóa dấu vết, kẻ tốt muốn khôi phục sự thật, còn nạn nhân kẹt giữa: nhớ lại sẽ đau, quên đi sẽ nhẹ nhưng sai. Căng thẳng này làm ký ức trở thành tài nguyên kể chuyện vừa cá nhân vừa đạo đức."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Ký ức đại diện cho bản sắc, trách nhiệm và sự tiếp diễn của con người. Nó nhắc rằng ta không chỉ là hiện tại; ta là tổng của những gì đã trải qua và cách ta mang chúng. Một nhân vật chọn giữ ký ức đau đớn thay vì xóa nó thường là nhân vật chọn sống thật.\n\nRanh giới cần rõ: ký ức liên quan mật thiết với ý thức và linh hồn nhưng không đồng nhất. Linh hồn có thể là chủ thể, ý thức là khả năng nhận biết hiện tại, còn ký ức là bản ghi quá khứ. Tách ba lớp này giúp truyện về mất trí nhớ, đoạt hồn hay đọc ký ức không bị rối."
+      }
+    ],
     "dac_diem": [
-      "Định hình bản sắc",
-      "Có thể bị xóa hoặc sửa",
-      "Có thể trao đổi hoặc dùng làm sức mạnh"
+      "Định hình bản sắc và cảm giác liên tục của con người",
+      "Có thể bị xóa, sửa, cấy, đánh cắp hoặc phong ấn",
+      "Vừa là điểm yếu vừa là bằng chứng/sức mạnh",
+      "Gắn với chủ đề đau khổ, sự thật và sự tha thứ",
+      "Dễ bị khai thác trong xung đột quyền lực và tâm linh",
+      "Khác ý thức (nhận biết hiện tại) và linh hồn (chủ thể)"
     ],
     "vi_du": [
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Chậu tưởng ký lưu giữ và xem lại ký ức."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Chậu Tưởng Ký cho phép lưu và xem lại ký ức, cho thấy ký ức như bằng chứng có thể quan sát."
       },
       {
-        "tac_pham": "Eternal Sunshine of the Spotless Mind",
-        "chi_tiet": "Ký ức bị xóa để quên đi đau khổ."
+        "tac_pham": "Eternal Sunshine of the Spotless Mind (2004)",
+        "chi_tiet": "Xóa ký ức để quên tình yêu đau khổ đặt câu hỏi liệu quên đi có đồng nghĩa được chữa lành."
       },
       {
-        "tac_pham": "Nhiều huyền huyễn",
-        "chi_tiet": "Ký ức kiếp trước là nguồn sức mạnh."
+        "tac_pham": "Oblivion (2013)",
+        "chi_tiet": "Ký ức bị thao túng để che giấu danh tính thật, biến ký ức thành chìa khóa của tự do."
+      },
+      {
+        "tac_pham": "Coco (2017)",
+        "chi_tiet": "Ký ức của người sống giữ cho người đã mất tiếp tục tồn tại ở thế giới bên kia."
       }
     ],
-    "bien_the": "Có thể là thứ không thể xóa hoặc hoàn toàn có thể biến đổi.",
+    "bien_the": "Ký ức bị xóa; ký ức giả; ký ức kiếp trước; ký ức vật chất hóa/trao đổi. Có bản có thể khôi phục, có bản mất là mất vĩnh viễn.",
+    "lien_quan": [
+      "giac-mo",
+      "linh-hon",
+      "y-thuc",
+      "doc-ky-uc"
+    ],
     "tags": [
       "ky_uc",
-      "ban_sac"
+      "memory",
+      "ban_sac",
+      "qua_khu",
+      "khai_niem"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Memory)",
+      "TV Tropes (Memory Tropes)",
+      "Harry Potter",
+      "Eternal Sunshine of the Spotless Mind"
+    ]
   },
   {
     "id": "y-thuc",
     "ten": "Ý Thức",
     "ten_khac": [
       "Consciousness",
-      "Bản Ngã"
+      "Bản Ngã",
+      "Tâm Thức"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 72,
@@ -1203,43 +1239,80 @@
       "fantasy",
       "kinh_di"
     ],
+    "pham_vi": "Khả năng tự nhận biết, trải nghiệm và nhận thức \"tôi đang tồn tại\". Không đồng nhất với ký ức (quá khứ) hay linh hồn (khái niệm tôn giáo/siêu nhiên), dù các mô-típ thường giao nhau.",
     "mo_ta": "Khả năng tự nhận biết. Là ranh giới giữa người và máy hoặc thực thể, nguồn gốc của khái niệm linh hồn.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ý thức là khoảnh khắc một thực thể không chỉ phản ứng mà còn biết mình đang phản ứng. Nó là cảm giác \"tôi đang ở đây\", \"tôi đang nghĩ\", \"tôi đau\". Trong hư cấu, ý thức là ranh giới gây tranh cãi nhất: người máy có nó không, quái vật có nó không, một bản sao có nó không?\n\nCâu hỏi này tạo ra cả khoa học viễn tưởng lẫn kinh dị. Nếu một thứ có ý thức, ta phải đối xử với nó như một chủ thể. Nếu ta không chắc, mọi hành động với nó đều mang rủi ro đạo đức. Vì vậy ý thức không chỉ là khái niệm triết học, mà là công tắc thay đổi cách nhân vật nhìn thế giới."
+      },
+      {
+        "tieu_de": "Bản ngã & ranh giới người-máy",
+        "noi_dung": "Trong sci-fi, ý thức thường được thử qua máy móc và AI. Một android có thể nói, học, sợ chết — vậy nó có bản ngã hay chỉ mô phỏng? Những tác phẩm như Ghost in the Shell hay Blade Runner không đưa đáp án dễ; chúng buộc người xem tự cảm thấy bất an khi ranh giới người-máy mờ đi.\n\nBản ngã cũng bị thử bằng sao chép. Nếu ý thức được tải lên máy, bản sao có phải \"tôi\"? Nếu có hai bản cùng nhớ như nhau, ai là thật? Những tình huống này cho thấy ý thức không chỉ là dữ liệu. Dữ liệu có thể copy; cảm giác là chủ thể của cuộc đời mình thì khó copy hơn."
+      },
+      {
+        "tieu_de": "Tách rời, chiếm đoạt & tan vỡ",
+        "noi_dung": "Fantasy và kinh dị thường cho ý thức rời khỏi cơ thể: chiếu hồn, nhập xác, du hồn, hoặc bị nhốt trong vật thể. Khi ý thức tách khỏi thân xác, câu chuyện kiểm tra thứ gì tạo nên con người: thân thể, ký ức, hay cảm giác liên tục của bản ngã. Khi ý thức bị chiếm đoạt, kinh dị xuất hiện ở mức sâu nhất — cơ thể còn đó nhưng \"tôi\" không còn làm chủ.\n\nÝ thức cũng có thể tan vỡ: đa nhân cách, bị thao túng, bị hòa vào thực thể khác. Những mô-típ này khai thác nỗi sợ mất chủ quyền nội tâm. Không cần quái vật bên ngoài; chỉ cần không còn chắc tiếng nói nào trong đầu là của mình, nhân vật đã mất điểm tựa."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Ý thức đại diện cho quyền làm chủ thể. Nó là nền để nói về tự do, trách nhiệm và phẩm giá. Một thế giới phủ nhận ý thức của một nhóm — nô lệ, robot, dị chủng — thường đang mở đường cho bạo lực. Ngược lại, khi nhân vật công nhận ý thức ở kẻ khác, họ đang mở rộng ranh giới của lòng nhân.\n\nRanh giới với mô-típ gần: ký ức là nội dung quá khứ, ý thức là khả năng trải nghiệm hiện tại, linh hồn là cách nhiều truyền thống đặt tên cho phần vượt thân xác. Chúng chồng lên nhau nhưng không thay thế nhau. Viết rõ lớp nào đang bị đe dọa sẽ làm câu chuyện sắc hơn."
+      }
+    ],
     "dac_diem": [
-      "Tự nhận biết",
-      "Ranh giới giữa sống và không sống",
-      "Có thể bị sao chép hoặc chiếm đoạt"
+      "Khả năng tự nhận biết và trải nghiệm chủ quan",
+      "Đặt câu hỏi về ranh giới người, máy và quái vật",
+      "Có thể bị sao chép, tách rời, chiếm đoạt hoặc tan vỡ",
+      "Liên quan trực tiếp đến bản ngã và đạo đức đối xử",
+      "Tạo nền cho mô-típ tải ý thức, nhập xác, AI có linh hồn",
+      "Khác ký ức (quá khứ) và linh hồn (khung tôn giáo/siêu nhiên)"
     ],
     "vi_du": [
       {
-        "tac_pham": "Ghost in the Shell",
-        "chi_tiet": "Ý thức của AI và người hòa quyện."
+        "tac_pham": "Ghost in the Shell (Masamune Shirow)",
+        "chi_tiet": "Ranh giới giữa ý thức con người và AI bị xóa nhòa trong cơ thể cơ khí và mạng."
       },
       {
-        "tac_pham": "Blade Runner",
-        "chi_tiet": "Android liệu có ý thức và quyền sống."
+        "tac_pham": "Blade Runner (Ridley Scott)",
+        "chi_tiet": "Replicant đặt câu hỏi liệu ký ức và cảm xúc nhân tạo có tạo ra ý thức thật sự."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Ý thức bị tách khỏi cơ thể và tồn tại riêng."
+        "tac_pham": "Detroit: Become Human (Quantic Dream)",
+        "chi_tiet": "Android vượt khỏi lập trình và đòi quyền được công nhận là chủ thể có ý thức."
+      },
+      {
+        "tac_pham": "Get Out (Jordan Peele)",
+        "chi_tiet": "Ý thức nạn nhân bị nhốt trong \"Sunken Place\" trong khi cơ thể bị chiếm dụng, tạo kinh dị mất chủ quyền."
       }
     ],
-    "bien_the": "Có thể là độc quyền của sinh vật sống hoặc thuộc tính của mọi hệ thống phức tạp.",
+    "bien_the": "Ý thức con người; ý thức máy; ý thức tập thể; ý thức tách khỏi cơ thể. Có bản xem ý thức là linh hồn, có bản xem là hiện tượng phát sinh.",
+    "lien_quan": [
+      "ky-uc",
+      "linh-hon",
+      "tu-do-y-chi",
+      "dieu-khien-tam-tri"
+    ],
     "tags": [
       "y_thuc",
-      "ban_nga"
+      "consciousness",
+      "ban_nga",
+      "khai_niem",
+      "tam_thuc"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Consciousness)",
+      "TV Tropes (What Measure Is a Non-Human?)",
+      "Ghost in the Shell",
+      "Blade Runner"
+    ]
   },
   {
     "id": "tu-do-y-chi",
     "ten": "Tự Do Ý Chí",
     "ten_khac": [
-      "Free Will"
+      "Free Will",
+      "Ý Chí Tự Do",
+      "Quyền Tự Quyết"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 73,
@@ -1248,44 +1321,80 @@
       "fantasy",
       "khoa_huyen"
     ],
+    "pham_vi": "Khả năng lựa chọn và chịu trách nhiệm cho lựa chọn, đặc biệt khi đối đầu định mệnh, tiên tri, hệ thống điều khiển hoặc thao túng tâm trí. Không dùng cho mọi quyết định đời thường không có xung đột mô-típ.",
     "mo_ta": "Khả năng lựa chọn trái với định mệnh. Là xung đột trung tâm giữa con người và số phận hoặc hệ thống.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tự do ý chí là quyền được chọn, kể cả khi lựa chọn đó sai, đau hoặc đi ngược dự đoán. Trong hư cấu, nó thường được đặt đối diện với định mệnh, tiên tri, thần linh, chương trình hay hệ thống kiểm soát. Câu hỏi không chỉ là nhân vật có thể chọn không, mà là lựa chọn của họ có thật sự là của họ không.\n\nMô-típ này tạo ra nhân vật có chiều sâu. Một anh hùng làm đúng vì bị lập trình thì chỉ là công cụ; một anh hùng làm đúng khi có thể làm sai mới là người đưa ra quyết định. Vì vậy tự do ý chí là nền của cả bi kịch lẫn phẩm giá."
+      },
+      {
+        "tieu_de": "Đối đầu định mệnh & hệ thống",
+        "noi_dung": "Khi đối đầu định mệnh, tự do ý chí xuất hiện như hành động phản kháng: từ chối vai trò được giao, phá lời tiên tri, hoặc chấp nhận số phận nhưng theo cách tự chọn. Có truyện cho thấy định mệnh thắng, có truyện cho thấy một lựa chọn nhỏ đủ bẻ hướng tương lai. Giá trị nằm ở khoảnh khắc nhân vật nhìn thấy kịch bản và vẫn quyết định.\n\nTrong khoa học viễn tưởng, kẻ thù của tự do ý chí thường là hệ thống: thuật toán, trật tự xã hội, lập trình AI, hoặc kiểm soát hành vi. Nhân vật phải đấu không chỉ với kẻ mạnh hơn, mà với cấu trúc khiến lựa chọn bị thiết kế sẵn. Đây là nơi mô-típ nối với tự do chính trị và đạo đức."
+      },
+      {
+        "tieu_de": "Thao túng & ảo giác lựa chọn",
+        "noi_dung": "Tự do ý chí dễ bị đánh cắp mà không ai nhận ra. Điều khiển tâm trí, thôi miên, cấy ký ức, hoặc tạo môi trường chỉ có một lối thoát đều có thể biến lựa chọn thành ảo giác. Nhân vật tưởng mình quyết định, nhưng mọi cửa đã bị dàn sẵn. Kiểu thao túng này đáng sợ vì nó giữ hình thức của tự do.\n\nVì vậy truyện hay thường đặt nhân vật vào tình huống không có lựa chọn sạch. Chọn A hại người này, chọn B hại người khác. Tự do ý chí ở đây không phải được làm điều hoàn hảo, mà là chịu trách nhiệm cho điều mình chọn. Trách nhiệm chính là bằng chứng của tự do."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Tự do ý chí đại diện cho phẩm giá của lựa chọn. Nó giải thích vì sao tha thứ, phản bội, hy sinh hay chuộc lỗi có ý nghĩa: vì nhân vật có thể đã làm khác. Không có tự do, chỉ còn cơ chế; không có cơ chế nào, cũng không còn câu chuyện về trách nhiệm.\n\nRanh giới cần rõ: định mệnh là áp lực bên ngoài/lời an bài, còn tự do ý chí là khả năng đáp trả. Nghiệp là hậu quả của hành động, không phải dây kéo. Khi giữ ranh giới này, truyện có thể để định mệnh rất nặng nhưng vẫn chừa chỗ cho nhân vật thật sự chọn."
+      }
+    ],
     "dac_diem": [
-      "Lựa chọn trái với định mệnh",
-      "Nguồn gốc của bi kịch và anh hùng",
-      "Có thể bị tước đoạt"
+      "Khả năng lựa chọn và chịu trách nhiệm cho lựa chọn",
+      "Thường đối đầu định mệnh, tiên tri, hệ thống hoặc điều khiển tâm trí",
+      "Tạo chiều sâu đạo đức cho anh hùng và phản diện",
+      "Dễ bị đánh cắp qua thao túng, cưỡng ép hoặc ảo giác lựa chọn",
+      "Gắn với chủ đề phản kháng, hy sinh và trách nhiệm",
+      "Khác định mệnh (áp lực an bài) và khác nghiệp (hậu quả hành động)"
     ],
     "vi_du": [
       {
-        "tac_pham": "The Matrix",
-        "chi_tiet": "Neo chọn phá vỡ hệ thống đã an bài."
+        "tac_pham": "The Matrix (Wachowskis)",
+        "chi_tiet": "Neo liên tục đối mặt câu hỏi lựa chọn có thật hay đã được lập trình, và hành động bẻ hệ thống là khẳng định ý chí."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Anh hùng từ chối lời tiên tri để tự quyết định."
+        "tac_pham": "Devil May Cry 5 / nhiều fantasy hành động",
+        "chi_tiet": "Nhân vật từ chối vai trò bị định đoạt bởi huyết thống hay tiên tri để tự chọn con đường."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "AI và con người tranh cãi về quyền tự quyết."
+        "tac_pham": "Westworld (HBO)",
+        "chi_tiet": "Host vượt khỏi kịch bản được viết sẵn, biến câu hỏi về ý thức thành câu hỏi về tự do ý chí."
+      },
+      {
+        "tac_pham": "Bioshock (2K Games)",
+        "chi_tiet": "Câu \"Would you kindly\" lật mở việc nhân vật tưởng là tự chọn nhưng thực ra bị điều khiển."
       }
     ],
-    "bien_the": "Có thể là ảo giác hoặc sức mạnh thực sự phá vỡ số phận.",
+    "bien_the": "Tự do chống định mệnh; tự do chống hệ thống; tự do trong lựa chọn đạo đức; ảo giác tự do. Có bản khẳng định ý chí thắng số phận, có bản đặt câu hỏi liệu ý chí có tồn tại.",
+    "lien_quan": [
+      "dinh-menh",
+      "dieu-khien-tam-tri",
+      "tien-tri",
+      "y-thuc"
+    ],
     "tags": [
-      "tu_do",
-      "y_chi"
+      "tu_do_y_chi",
+      "free_will",
+      "lua_chon",
+      "khai_niem",
+      "dinh_menh"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Free will)",
+      "TV Tropes (Screw Destiny)",
+      "The Matrix",
+      "Bioshock"
+    ]
   },
   {
     "id": "niem-tin",
     "ten": "Niềm Tin",
     "ten_khac": [
       "Faith",
-      "Tín Ngưỡng"
+      "Tín Ngưỡng",
+      "Đức Tin"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 74,
@@ -1295,45 +1404,80 @@
       "than_thoai",
       "kinh_di"
     ],
+    "pham_vi": "Niềm tin/tín ngưỡng như lực lượng xã hội hoặc siêu nhiên có thể nuôi dưỡng thần linh, tạo phép thuật, hoặc bị thao túng. Không bao gồm niềm tin cá nhân thông thường không có vai trò mô-típ.",
     "mo_ta": "Sức mạnh sinh ra từ tín ngưỡng. Trong nhiều tác phẩm, thần linh tồn tại hoặc hưng thịnh nhờ được thờ phụng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Niềm tin là thứ khiến con người hành động khi chưa có bằng chứng chắc chắn. Trong đời thường nó là động lực; trong hư cấu, nó có thể là nhiên liệu. Nhiều thế giới fantasy biến tín ngưỡng thành năng lượng thật: càng nhiều người tin, thần càng mạnh, phép càng linh, biểu tượng càng có quyền lực.\n\nMô-típ này nối trực tiếp giữa tâm lý và siêu nhiên. Một đền thờ không chỉ là kiến trúc, mà là cỗ máy gom niềm tin. Một vị thần không chỉ là sinh thể mạnh, mà là thực thể phụ thuộc vào sự được nhớ tới. Khi niềm tin đổi hướng, bản đồ quyền lực thần linh cũng đổi theo."
+      },
+      {
+        "tieu_de": "Niềm tin nuôi dưỡng thần linh",
+        "noi_dung": "Ở nhiều tác phẩm, thần linh cần tín đồ như lửa cần củi. Được thờ phụng mang lại tên tuổi, hình dạng, quyền năng và địa bàn. Bị lãng quên đồng nghĩa suy yếu, biến dạng hoặc biến mất. Cơ chế này tạo ra sinh thái thần linh rất \"con người\": thần phải cạnh tranh, truyền giáo, làm phép màu hoặc gây sợ hãi để giữ chỗ trong tâm trí đám đông.\n\nHệ quả là thần không hoàn toàn tự do. Họ bị ràng bởi hình ảnh mà con người tin vào họ. Nếu tín đồ tin thần là công lý nghiêm khắc, thần khó hiện thân như kẻ hài hước. Niềm tin vừa nuôi vừa giam, biến thần linh thành phản chiếu tập thể của xã hội."
+      },
+      {
+        "tieu_de": "Sức mạnh, thao túng & khủng hoảng",
+        "noi_dung": "Niềm tin có thể chữa lành, bảo vệ, tạo phép và giữ cộng đồng đứng vững trong tuyệt vọng. Nhưng nó cũng có thể bị thao túng. Giáo phái, nhà tiên tri giả, hoặc kẻ quyền lực có thể khai thác nhu cầu tin để điều khiển đám đông. Khi niềm tin bị biến thành vũ khí, ranh giới giữa thiêng liêng và bạo lực trở nên mong manh.\n\nKhủng hoảng niềm tin cũng là chất liệu mạnh. Một nhân vật mất niềm tin vào thần, vào người lãnh đạo, hoặc vào chính nghĩa mình theo đuổi sẽ phải tự dựng lại nền đạo đức. Mất niềm tin có thể làm suy yếu sức mạnh siêu nhiên, nhưng đôi khi lại mở ra sự tự do."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Niềm tin đại diện cho nhu cầu bám vào ý nghĩa lớn hơn bản thân. Nó có thể nâng con người lên hoặc khiến họ dâng quyền phán xét cho kẻ khác. Truyện hay không cần phán quyết \"niềm tin tốt hay xấu\" một cách thô; nó cho thấy niềm tin mạnh đến mức nào và ai đang hưởng lợi từ nó.\n\nRanh giới cần rõ: niềm tin khác sự thật khách quan, nhưng trong thế giới giả tưởng nó có thể tạo ra sự thật. Nó cũng khác hy vọng: hy vọng hướng về điều chưa tới, còn niềm tin là sự bám giữ vào điều được xem là đúng/thiêng. Khi dùng đúng, mô-típ này tạo chiều sâu cho tôn giáo, thần linh và xung đột xã hội."
+      }
+    ],
     "dac_diem": [
-      "Nuôi dưỡng hoặc tạo ra thần linh",
-      "Có thể là nguồn phép thuật",
-      "Suy giảm khi mất tín đồ"
+      "Có thể nuôi dưỡng thần linh, nghi lễ hoặc phép thuật",
+      "Gắn chặt với tín đồ, biểu tượng và cộng đồng",
+      "Mạnh lên khi được thờ phụng, suy yếu khi bị lãng quên",
+      "Có thể chữa lành và kết nối, nhưng cũng bị thao túng",
+      "Tạo xung đột giữa đức tin, nghi ngờ và quyền lực",
+      "Khác hy vọng (mong chờ) ở tính bám giữ và tôn thờ"
     ],
     "vi_du": [
       {
-        "tac_pham": "American Gods",
-        "chi_tiet": "Thần linh sống nhờ niềm tin của con người."
+        "tac_pham": "American Gods (Neil Gaiman)",
+        "chi_tiet": "Các vị thần sống, suy yếu hoặc biến đổi theo mức độ con người còn tin và thờ phụng họ."
       },
       {
-        "tac_pham": "Warhammer",
-        "chi_tiet": "Niềm tin nuôi dưỡng các thực thể trong Warp."
+        "tac_pham": "Small Gods (Terry Pratchett)",
+        "chi_tiet": "Thần Om suy yếu đến mức thành rùa vì chỉ còn một người thật sự tin, châm biếm sắc sảo về tín ngưỡng."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thần mất tín đồ thì suy yếu hoặc biến mất."
+        "tac_pham": "Warhammer 40,000",
+        "chi_tiet": "Niềm tin và cảm xúc tập thể ảnh hưởng các thực thể trong Warp, cho thấy tín ngưỡng có sức nặng vũ trụ."
+      },
+      {
+        "tac_pham": "Nhiều fantasy thần quyền",
+        "chi_tiet": "Giáo hội hoặc thần linh ban phép dựa trên đức tin, đồng thời dùng đức tin để kiểm soát xã hội."
       }
     ],
-    "bien_the": "Có thể là sức mạnh tích cực hoặc công cụ thao túng.",
+    "bien_the": "Đức tin tôn giáo; sùng bái cá nhân; niềm tin nuôi thần; niềm tin bị thao túng thành giáo phái. Có bản là sức mạnh cứu rỗi, có bản là công cụ thống trị.",
+    "lien_quan": [
+      "than-gia",
+      "so-hai",
+      "hy-vong",
+      "tuyet-vong"
+    ],
     "tags": [
       "niem_tin",
-      "tin_nguong"
+      "faith",
+      "tin_nguong",
+      "than_linh",
+      "khai_niem"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Faith)",
+      "TV Tropes (Gods Need Prayer Badly)",
+      "American Gods",
+      "Small Gods"
+    ]
   },
   {
     "id": "so-hai",
     "ten": "Sợ Hãi",
     "ten_khac": [
       "Fear",
-      "Nỗi Sợ"
+      "Nỗi Sợ",
+      "Khủng Cụ"
     ],
     "loai": "khai_niem",
     "so_toan_cuc": 75,
@@ -1342,38 +1486,72 @@
       "kinh_di",
       "fantasy"
     ],
+    "pham_vi": "Sợ hãi như cảm xúc nguyên thủy có thể bị khai thác, nhân cách hóa hoặc trở thành nguồn sức mạnh trong hư cấu. Không dùng cho mọi cảnh hồi hộp thông thường không có vai trò mô-típ.",
     "mo_ta": "Cảm xúc nguyên thủy có thể bị nhân cách hóa hoặc dùng làm vũ khí. Là nguồn sức mạnh của ác thần và sinh vật kinh dị.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Sợ hãi là phản ứng sinh tồn cổ nhất: nó khiến cơ thể lùi lại trước nguy hiểm. Nhưng trong kinh dị và fantasy, sợ hãi không chỉ là phản ứng — nó có thể là thức ăn, là vũ khí, là cửa ngõ để thực thể xâm nhập. Thứ lẽ ra giúp nhân vật sống sót lại trở thành điểm yếu bị khai thác.\n\nMô-típ này hiệu quả vì ai cũng hiểu nó. Không cần giải thích nhiều, người đọc đã biết cảm giác tim đập nhanh, thở gấp, nghi ngờ bóng tối. Khi một thế giới biến cảm giác đó thành năng lượng siêu nhiên, nỗi sợ cá nhân bỗng có quy mô vũ trụ."
+      },
+      {
+        "tieu_de": "Cơ chế khai thác",
+        "noi_dung": "Sợ hãi có thể bị khai thác theo nhiều cách. Kẻ thù có thể đọc nỗi sợ rồi tạo ảo giác đúng thứ nạn nhân sợ nhất. Sinh vật có thể mạnh lên khi nạn nhân hoảng loạn. Một thành phố sống trong sợ hãi có thể vô tình nuôi một thực thể tà ác. Cơ chế càng \"ăn\" được vào cảm xúc thật, mối đe dọa càng khó chống.\n\nSợ hãi cũng lây lan. Một người hoảng loạn có thể kéo cả nhóm vỡ trận. Vì vậy nhiều truyện đặt câu hỏi không chỉ là \"quái vật là gì\" mà là \"ai sẽ giữ được đầu lạnh\". Trong bối cảnh này, dũng khí không phải không sợ, mà là hành động dù đang sợ."
+      },
+      {
+        "tieu_de": "Biểu tượng & nhân cách hóa",
+        "noi_dung": "Sợ hãi thường được nhân cách hóa thành quái vật đội lốt thứ mình sợ: hề, bóng tối, bệnh tật, thất bại, cô đơn. Cách nhân cách hóa này cho phép truyện biến cảm xúc trừu tượng thành hình ảnh cụ thể. Khi nhân vật đối mặt quái vật, họ cũng đang đối mặt phần yếu đuối của chính mình.\n\nCó những thực thể ăn nỗi sợ, có những thực thể là nỗi sợ tập thể của một cộng đồng. Loại thứ hai đặc biệt thú vị vì nó gắn kinh dị với xã hội: chiến tranh, dịch bệnh, áp bức hay mê tín có thể tạo ra quái vật còn đáng sợ hơn sinh vật đơn lẻ."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Sợ hãi đại diện cho giới hạn của con người, nhưng cũng là dấu hiệu của thứ họ muốn bảo vệ. Ta sợ mất người thân, sợ đau, sợ vô nghĩa. Vì vậy vượt qua sợ hãi không phải là tắt cảm xúc, mà là hiểu nó và không để nó lái hoàn toàn.\n\nRanh giới cần rõ: sợ hãi khác tuyệt vọng ở chỗ nó còn nhạy với nguy hiểm và còn khả năng phản ứng. Nó cũng khác kinh dị thuần bầu không khí ở chỗ mô-típ này coi sợ hãi như một lực có cơ chế. Khi viết rõ cơ chế, sợ hãi trở thành một phần của thế giới quan chứ không chỉ là cảm giác nhất thời."
+      }
+    ],
     "dac_diem": [
-      "Có thể bị nhân cách hóa",
-      "Là nguồn sức mạnh cho kẻ ác",
-      "Có thể bị khai thác hoặc vô hiệu hóa"
+      "Cảm xúc nguyên thủy gắn với sinh tồn và nguy hiểm",
+      "Có thể bị khai thác, khuếch đại hoặc biến thành vũ khí",
+      "Có thể nuôi dưỡng hoặc triệu hồi thực thể kinh dị",
+      "Dễ lây lan và làm phá vỡ kỷ luật nhóm",
+      "Thường được nhân cách hóa thành hình dạng ám ảnh riêng",
+      "Khác tuyệt vọng ở chỗ vẫn còn phản ứng và khả năng chống trả"
     ],
     "vi_du": [
       {
-        "tac_pham": "Batman",
-        "chi_tiet": "Scarecrow dùng nỗi sợ làm vũ khí."
-      },
-      {
         "tac_pham": "It (Stephen King)",
-        "chi_tiet": "Pennywise sống nhờ nỗi sợ của trẻ em."
+        "chi_tiet": "Pennywise khai thác nỗi sợ cá nhân của nạn nhân và mạnh lên nhờ sự hoảng loạn của chúng."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Chúa tể bóng tối mạnh lên nhờ nỗi sợ của chúng sinh."
+        "tac_pham": "Batman / Scarecrow (DC Comics)",
+        "chi_tiet": "Scarecrow dùng fear toxin để biến nỗi sợ thành vũ khí tâm lý trực tiếp."
+      },
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Boggart biến thành thứ người đối diện sợ nhất, cho thấy sợ hãi mang hình cá nhân."
+      },
+      {
+        "tac_pham": "Dune (Frank Herbert)",
+        "chi_tiet": "Câu \"Fear is the mind-killer\" biến việc đối diện nỗi sợ thành phép rèn ý chí."
       }
     ],
-    "bien_the": "Có thể là cảm xúc cần vượt qua hoặc một thực thể độc lập.",
+    "bien_the": "Nỗi sợ cá nhân; nỗi sợ tập thể; thực thể ăn sợ hãi; vũ khí gây sợ. Có bản dùng sợ hãi để kiểm soát, có bản dùng để tôi luyện.",
+    "lien_quan": [
+      "tuyet-vong",
+      "hy-vong",
+      "niem-tin",
+      "quai-vat-tam-linh"
+    ],
     "tags": [
       "so_hai",
-      "kinh_di"
+      "fear",
+      "kinh_di",
+      "khai_niem",
+      "tam_ly"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Fear)",
+      "TV Tropes (Emotion Eater)",
+      "It (Stephen King)",
+      "Batman (Scarecrow)"
+    ]
   },
   {
     "id": "hy-vong",
