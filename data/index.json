@@ -379,10 +379,12 @@
     "ma_ho_so": "№24TL24",
     "tags": [
       "ren",
-      "che_tac"
+      "than_linh",
+      "che_tac",
+      "nghe_thuat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "chua-lanh",
@@ -393,10 +395,12 @@
     "ma_ho_so": "№25TL25",
     "tags": [
       "chua_lanh",
-      "y_hoc"
+      "than_linh",
+      "y_hoc",
+      "phan_boi"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "dinh-menh-than",
@@ -407,10 +411,12 @@
     "ma_ho_so": "№26TL26",
     "tags": [
       "dinh_menh",
+      "than_linh",
+      "so_menh",
       "tien_tri"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "hon-mang-than",
@@ -421,10 +427,12 @@
     "ma_ho_so": "№27TL27",
     "tags": [
       "hon_mang",
-      "chaos"
+      "than_linh",
+      "chaos",
+      "bien_doi"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "trat-tu-than",
@@ -435,10 +443,12 @@
     "ma_ho_so": "№28TL28",
     "tags": [
       "trat_tu",
-      "cong_ly"
+      "than_linh",
+      "cong_ly",
+      "quy_luat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "rong",

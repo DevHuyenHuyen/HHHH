@@ -1886,7 +1886,7 @@
     "ten_khac": [
       "Forge God",
       "Hephaestus",
-      "Wayland"
+      "Wayland the Smith"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 24,
@@ -1895,37 +1895,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh bảo trợ nghề rèn, chế tác vũ khí, công nghệ và thần khí. Không bao gồm mọi thợ rèn phàm; cần địa vị thần thánh hoặc vai trò sáng tạo mang tính thần thoại.",
     "mo_ta": "Bảo trợ nghề rèn, chế tác vũ khí và công nghệ. Thường là thợ thủ công của các thần.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Rèn là thần của đôi tay biết làm ra thứ chưa từng có. Khác với thần chiến tranh dùng vũ khí, thần rèn tạo ra vũ khí ấy. Họ gắn với lò lửa, búa, cái đe và sự kiên nhẫn — những giá trị rất cụ thể của kỹ nghệ. Trong hư cấu, thần rèn thường đứng sau những bảo vật làm thay đổi cốt truyện.\n\nMô-típ này ca ngợi sáng tạo có kỷ luật. Một thanh kiếm không tự thành; nó cần lửa, than, thời gian và người chịu đứng trước lò. Vì vậy thần rèn thường được viết như nghệ nhân hơn là chúa tể, có khi khiếm khuyết về thân thể nhưng vượt trội về tay nghề."
+      },
+      {
+        "tieu_de": "Sáng tạo & thần khí",
+        "noi_dung": "Thần Rèn chế tạo vũ khí cho thần linh và anh hùng: tia sét, búa thần, kiếm chân lý, khiên không thể phá. Những tạo vật này mang một phần ý chí của người rèn, nên thường có tính cách riêng hoặc lời nguyền kèm theo. Vật phẩm thần thoại hiếm khi trung tính.\n\nNgười phàm có thể được ban kỹ năng rèn hoặc lò thần. Truyện thường dùng lò rèn như nơi thử nhân vật: ai chịu lặp lại một động tác ngàn lần, người đó mới xứng được thần công nhận. Sáng tạo ở đây không chỉ là trí thông minh mà là sự bền bỉ."
+      },
+      {
+        "tieu_de": "Hình ảnh thợ rèn bị ruồng bỏ",
+        "noi_dung": "Không phải thần rèn nào cũng được yêu mến. Hephaestus bị vợ và các thần khác chế nhạo vì dị tật và dáng vẻ thô; Wayland trong truyền thống Germanic mang nét báo thù và oán hận. Hình ảnh thợ bị gạt ra ngoài hội trường thần linh nhưng tay vẫn làm ra thứ mọi người cần cho thấy một nghịch lý: sáng tạo thường đến từ kẻ ở rìa.\n\nMặt tối của mô-típ là mối quan hệ giữa kỹ năng và sự công nhận. Thần rèn có thể tạo vũ khí cho kẻ tàn ác vì được thuê, hoặc giấu một tạo vật nguy hiểm vì không ai đủ trách nhiệm cầm nó."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Rèn đại diện cho khả năng con người biến nguyên liệu thô thành công cụ, và cho cái giá lẫn vinh quang của kỹ nghệ. Mô-típ này làm fantasy có chiều sâu vật chất: thế giới không chỉ có phép màu, mà có xưởng, có bàn tay, có mồ hôi.\n\nRanh giới cần rõ: thần rèn hẹp hơn thần lửa. Thần lửa cai quản nguyên tố lửa nói chung, còn thần rèn cai quản hoạt động chế tác. Một vị thần có thể kiêm cả hai, nhưng nếu trọng tâm là lò rèn, công cụ và nghề thủ công thì thuộc mô-típ thần rèn."
+      }
+    ],
     "dac_diem": [
-      "Chế tạo vũ khí và thần khí",
-      "Bảo trợ thợ thủ công",
-      "Sáng tạo và kiên nhẫn"
+      "Bảo trợ nghề rèn, chế tác vũ khí và thần khí",
+      "Gắn với lửa, cái đe, búa và sự kiên nhẫn",
+      "Tạo ra vật phẩm mang một phần ý chí người rèn",
+      "Thường là nghệ nhân bị nhìn xuống nhưng không thể thay thế",
+      "Có thể chế tạo cả bảo vật lẫn vũ khí nguy hiểm",
+      "Khác thần lửa ở trọng tâm chế tác thay vì nguyên tố"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Hephaestus rèn vũ khí cho các thần."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Hephaestus là thần rèn, chế tạo vũ khí và bảo vật cho các vị thần Olympus."
       },
       {
-        "tac_pham": "Germanic",
-        "chi_tiet": "Wayland là thợ rèn huyền thoại."
+        "tac_pham": "Truyền thống Germanic",
+        "chi_tiet": "Wayland the Smith là thợ rèn huyền thoại, gắn với kỹ năng phi thường và câu chuyện báo thù."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thần rèn tạo ra vũ khí cho anh hùng."
+        "tac_pham": "Norse mythology",
+        "chi_tiet": "Mjölnir của Thor và nhiều bảo vật khác được tạo ra bởi thợ rèn thần thánh hoặc người dwarf."
+      },
+      {
+        "tac_pham": "Nhiều fantasy/RPG",
+        "chi_tiet": "Thần rèn ban nghệ thuật forge cho nhân vật, cho phép nâng cấp vũ khí hoặc tạo thần khí."
       }
     ],
-    "bien_the": "Có thể là nghệ nhân hiền lành hoặc kẻ bị ruồng bỏ đầy oán hận.",
+    "bien_the": "Thần rèn hiền lành bị ruồng bỏ; thợ rèn thần báo thù; thần rèn bảo trợ ngh nghiệp; thần rèn tạo vũ khí cho thần. Có bản nghệ nhân, có bản bị oán hận.",
+    "lien_quan": [
+      "lua",
+      "chien-tranh",
+      "sang-tao",
+      "tri-tue"
+    ],
     "tags": [
       "ren",
-      "che_tac"
+      "than_linh",
+      "che_tac",
+      "nghe_thuat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Hephaestus)",
+      "TV Tropes (Divine Smith)",
+      "Wayland the Smith",
+      "Dwarven smithing in fantasy"
+    ]
   },
   {
     "id": "chua-lanh",
@@ -1933,7 +1967,8 @@
     "ten_khac": [
       "Healing God",
       "Asclepius",
-      "Eir"
+      "Eir",
+      "Thần Y"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 25,
@@ -1942,37 +1977,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh bảo trợ y học, chữa bệnh, thanh tẩy và đôi khi hồi sinh. Không bao gồm mọi nhân vật có phép hồi máu; cần vai trò thần thánh hoặc biểu tượng chữa lành trong thế giới quan.",
     "mo_ta": "Bảo trợ y học, chữa bệnh và sự sống, thường gắn với nước, thảo dược và nghi lễ thanh tẩy.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Chữa Lành hiện thân cho khát vọng đẩy cái chết lùi lại thêm một nhịp thở. Họ gắn với nước trong, thảo dược, bàn tay đặt lên vết thương và lời thì thầm làm dịu cơn đau. Trong fantasy, chữa lành không chỉ là hồi phục thể xác; nó còn là thanh tẩy nguyền rủa, gỡ nghiệp, hoặc kéo ai đó về khỏi bờ vực tuyệt vọng.\n\nMô-típ này ấm nhưng cũng chứa căng thẳng lớn. Nếu thần có thể chữa, tại sao vẫn còn đau? Nếu có thể hồi sinh, tại sao cái chết vẫn là giới hạn? Những câu hỏi ấy biến thần chữa lành thành vị thần của lòng trắc ẩn lẫn giới hạn đạo đức."
+      },
+      {
+        "tieu_de": "Quyền năng & biểu tượng",
+        "noi_dung": "Thần chữa lành ban phước hồi phục, xóa bệnh, thanh tẩy tà khí và bảo vệ trẻ sơ sinh hoặc người yếu. Biểu tượng thường là chén thuốc, gậy có rắn quấn, vòng tay, suối nước thánh hoặc tia sáng dịu. Trong nhiều hệ thống, phép chữa lành của tín đồ là một dạng phước lành thay vì kiến thức y khoa.\n\nSự chữa lành thường có điều kiện: phải tin, phải giữ lời thề, phải dùng đúng cách. Có thế giới còn đòi cái giá tương đương — lấy một phần sống để cứu một phần khác. Điều này tránh cho phép hồi phục trở thành nút bẻ mọi xung đột."
+      },
+      {
+        "tieu_de": "Giới hạn của sự sống",
+        "noi_dung": "Nhiều truyện khắc tên thần chữa lành với lời nguyền không chữa được: vết thương do lời nguyền thần khác gây ra, tổn hại của thời gian, hoặc cái chết đã vượt quá ngưỡng. Thần có thể cứu người nhưng không đảo ngược luật vũ trụ. Giới hạn này làm thần đáng tin hơn.\n\nMặt tối của mô-típ là hồi sinh trái luật. Khi thần đưa ai đó sống lại quá lâu hoặc sai cách, sự sống đó có thể là xác sống, linh hồn bị gọi nhầm, hoặc món nợ phải trả bằng mạng khác. Chữa lành vì thế luôn đặt câu hỏi: cứu bằng giá nào?"
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Chữa Lành đại diện cho lòng tốt cụ thể nhất: giảm đau cho người đang đau. Trong thế giới đầy chiến tranh và quái vật, một phép chữa đơn giản có khi đáng quý hơn sức mạnh hủy diệt. Mô-típ này nhắc rằng bảo vệ sự sống cũng là anh hùng.\n\nRanh giới cần rõ: thần chữa lành khác thần ánh sáng ở phạm vi. Ánh sáng có thể chữa nhưng bao trừm chân lý và thanh tẩy nói chung; thần chữa lành tập trung vào y học, vết thương, bệnh và hồi phục."
+      }
+    ],
     "dac_diem": [
-      "Chữa bệnh và hồi sinh",
-      "Thanh tẩy",
-      "Bảo vệ sự sống"
+      "Bảo trợ y học, chữa bệnh, thanh tẩy và hồi phục",
+      "Gắn với nước thánh, thảo dược, gậy/rắn hoặc tia sáng dịu",
+      "Cứu người nhưng thường bị giới hạn bởi luật sống-chết",
+      "Có thể gỡ nguyền, chữa tổn thương tinh thần hoặc hồi sinh",
+      "Đôi này đòi cái giá tương đương khi chữa quá ngưỡng",
+      "Khác thần ánh sáng ở trọng tâm y học và vết thương"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Asclepius là thần y và chữa bệnh."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Asclepius là thần y, gắn với chữa bệnh; con gái ông là Hygieia đại diện cho sức khỏe."
       },
       {
-        "tac_pham": "Bắc Âu",
-        "chi_tiet": "Eir là nữ thần chữa lành."
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Eir là nữ thần chữa lành, gắn với thuốc và sự phục hồi."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Các vị thần y học ban phép chữa lành và thanh tẩy cho tăng lữ/chiến binh thánh."
       },
       {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thần y ban phép hồi phục cho tín đồ."
+        "chi_tiet": "Giáo phái chữa lành có thể hồi phục tín đồ nhưng từ chối hồi sinh trái luật tự nhiên."
       }
     ],
-    "bien_the": "Có thể chữa lành hoặc hồi sinh, đôi khi vi phạm quy luật sống chết.",
+    "bien_the": "Thần y nhân từ; thần chữa lành hồi sinh; thần suối nước thánh; thần chữa lành bị giới hạn bởi định mệnh. Có bản cứu người, có bản đòi giá đắt.",
+    "lien_quan": [
+      "anh-sang",
+      "cai-chet",
+      "me-thien-nhien",
+      "su-that"
+    ],
     "tags": [
       "chua_lanh",
-      "y_hoc"
+      "than_linh",
+      "y_hoc",
+      "phan_boi"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Asclepius)",
+      "TV Tropes (Healing Hand)",
+      "Eir (Norse mythology)",
+      "Fantasy healing magic"
+    ]
   },
   {
     "id": "dinh-menh-than",
@@ -1991,44 +2060,79 @@
       "than_thoai",
       "huyen_huyen"
     ],
+    "pham_vi": "Thần linh nhân cách hóa quyền năng định đoạt số phận: se sợi, ghi chép, quay bánh xe hoặc phân phát vận may. Khác khái niệm định mệnh ở chỗ có vị thần/tính cách cụ thể đứng sau cơ chế đó.",
     "mo_ta": "Nhân cách hóa quyền năng định đoạt số phận, thường là các nữ thần se sợi hoặc kẻ ghi chép số mệnh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Định Mệnh là người cầm sợi chỉ, ngòi bút hoặc bánh xe quyết định đời người. Họ không chỉ báo trước tương lai như tiên tri; họ trực tiếp giữ quyền định đoạt. Vì vậy khi một nhân vật nghe đến tên các nữ thần se sợi, điều đáng sợ không phải là lời tiên tri, mà là nhận ra cuộc đời mình đang nằm trong tay ai đó.\n\nMô-típ này đưa khái niệm trừu tượng thành hình ảnh cụ thể và dễ nhớ: ba người phụ nữ bên khung cửi, một cuộn giấy dài, một bánh xe quay. Những hình ảnh ấy làm định mệnh vừa thân thuộc vừa lạnh lùng. Ai cũng biết ai cũng sẽ già đi, nhưng không ai muốn có người khác cầm kim chỉ."
+      },
+      {
+        "tieu_de": "Cơ chế & biểu tượng",
+        "noi_dung": "Cơ chế phổ biến là se sợi: một người kéo sợi sự sống, một người đo độ dài, một người cắt đứt. Trong truyền thống Bắc Âu, các Norns khắc rune lên vòng đời. Ở dạng khác, Fortuna quay bánh xe vận may, khiến ai đó lên cao rồi rơi xuống. Mỗi biểu tượng nói về một kiểu định mệnh: tuyến tính, ghi chép, hoặc ngẫu nhiên ngoặt.\n\nThần định mệnh thường không can thiệp từng hành động nhỏ. Họ giữ đường tổng thể. Chính vì thế nhân vật có thể cảm thấy mình tự do trong từng bước chân nhưng vẫn bị kéo về đích đã định. Sự chồng lấp giữa lựa chọn cá nhân và sợi chỉ vô hình là nguồn kịch tính."
+      },
+      {
+        "tieu_de": "Thách thức số phận",
+        "noi_dung": "Nhiều truyện để nhân vật nổi loạn chống thần định mệnh. Họ cắt sợi, sửa chữ khắc, đỡ lấy bánh xe, hoặc thuyết phục nữ thần đổi ý. Câu hỏi đặt ra là: định mệnh có phải luật không thể đổi, hay chỉ là một bản thảo có thể viết lại?\n\nNếu định mệnh thay đổi dễ dàng, căng thẳng sẽ giảm. Vì vậy truyện hay thường đặt cái giá rất cao cho việc bẻ cong số phận. Có bản thân định mệnh cũng phải tuân quy tắc lớn hơn, không được tùy tiện — ngay cả thần cũng bị luật trói."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Định Mệnh đại diện cho cảm giác cuộc sống có phần không do mình quyết. Họ giúp truyện nói về công lý, bất công và sự chấp nhận. Có người thấy an tâm khi biết số phận có người giữ; có người thấy căm phẫn khi biết mình chỉ là sợi chỉ.\n\nRanh giới cần rõ: khái niệm định mệnh là quy luật/số phận nói chung, còn thần định mệnh là nhân cách hóa có tính cách và cơ chế riêng. Một hệ thống số mệnh vô chủ không tự tạo ra vị thần này."
+      }
+    ],
     "dac_diem": [
-      "Định đoạt số phận",
-      "Tiên tri",
-      "Không thể bị thay đổi dễ dàng"
+      "Nhân cách hóa số phận bằng se sợi, ghi chép hoặc bánh xe",
+      "Khác tiên tri ở chỗ định đoạt chứ không chỉ báo trước",
+      "Thường là nữ thần/tập thể thần linh giữ quyền tối cao",
+      "Có thể công bằng, mù quáng hoặc tàn nhẫn tùy cách kể",
+      "Đặt nền cho xung đột chống định mệnh",
+      "Cái giá khi thay đổi số phận thường rất cao"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Ba nữ thần Moirai se sợi số mệnh."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Moirai gồm Clotho, Lachesis và Atropos se sợi, đo và cắt đứt số mệnh con người."
       },
       {
-        "tac_pham": "Bắc Âu",
-        "chi_tiet": "Các Norns ghi chép và định đoạt số phận."
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Norns ngồi dưới cây Yggdrasil và khắc định mệnh của các vị thần lẫn con người."
       },
       {
-        "tac_pham": "La Mã",
-        "chi_tiet": "Fortuna là nữ thần vận may và số phận."
+        "tac_pham": "Thần thoại La Mã",
+        "chi_tiet": "Fortuna quay bánh xe vận may, nhắc rằng thịnh suy có thể đảo ngược."
+      },
+      {
+        "tac_pham": "Dune (Frank Herbert)",
+        "chi_tiet": "Khả năng thấy tương lai và áp lực định mệnh cho thấy sợi số phận có thể trở thành cái bẫy quyền lực."
       }
     ],
-    "bien_the": "Có thể là thế lực mù quáng hoặc những người thư ký công bằng của vũ trụ.",
+    "bien_the": "Ba nữ thần se sợi; người ghi chép số mệnh; nữ thần bánh xe may rủi; thần định mệnh bị luật ràng buộc. Có bản công bằng, có bản tùy hứng.",
+    "lien_quan": [
+      "dinh-menh",
+      "tien-tri",
+      "tu-do-y-chi",
+      "thoi-gian"
+    ],
     "tags": [
       "dinh_menh",
+      "than_linh",
+      "so_menh",
       "tien_tri"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Moirai)",
+      "TV Tropes (Fate and Prophecy Tropes)",
+      "Norns",
+      "Fortuna"
+    ]
   },
   {
     "id": "hon-mang-than",
     "ten": "Thần Hỗn Mang",
     "ten_khac": [
       "Chaos God",
-      "Tiamat"
+      "Tiamat (diện hỗn mang)",
+      "Thần Hỗn Độn"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 27,
@@ -2038,37 +2142,71 @@
       "than_thoai",
       "kinh_di"
     ],
+    "pham_vi": "Thần linh hoặc thực thể thần thánh hiện thân của hỗn loạn nguyên thủy/lực phá quy luật. Khác khái niệm hỗn mang ở chỗ có ý chí/tính cách thần thoại và thường đối đầu trực tiếp với trật tự.",
     "mo_ta": "Hiện thân của hỗn loạn nguyên thủy, chống lại trật tự và quy luật. Thường là kẻ thù cuối cùng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Hỗn Mang là ý chí đứng sau những thứ không chịu đứng yên. Họ không chỉ là cơn bão hay trận động đất; họ là nguồn gốc khiến quy luật rạn, hình dạng đổi, và ranh giới đạo đức lẫn vật lý bị bẻ. Nếu trật tự muốn dán nhãn mọi thứ, hỗn mang muốn bóc nhãn ra.\n\nMô-típ này hay bị hiểu nhầm là thuần ác. Nhưng hỗn mang có thể là chất liệu nguyên thủy của sáng tạo: không có nó thì không có thay đổi. Điều đáng sợ là hỗn mang không quan tâm điều gì sống sót sau thay đổi đó."
+      },
+      {
+        "tieu_de": "Hình thái & sức mạnh",
+        "noi_dung": "Thần hỗn mang thường xuất hiện dưới dạng quái vật biến đổi liên tục, đám mây xoáy, thực thể nhiều đầu hoặcthành phần không ổn định. Sức mạnh của họ là làm lệch quy tắc: phép thuật bị nhiễu, lời thề mất hiệu lực, cơ thể đột biến, không gian tự gấp lại. Trong chiến đấu, kẻ địch không chỉ mạnh hơn mà còn không tuân luật.\n\nWarhammer là ví dụ điển hình: các Chaos God không chỉ muốn thắng trận mà muốn thế giới trở nên giống họ hơn. Sự tha hóa lan từ cá nhân sang cả vùng đất, khiến hỗn mang trở thành mối đe dọa hiện diện ngay trong xã hội."
+      },
+      {
+        "tieu_de": "Đối đầu trật tự",
+        "noi_dung": "Thần Hỗn Mang và Thần Trật Tự tạo thành cặp đối trọng kinh điển. Một bên muốn phá khuôn, một bên muốn giữ khuôn. Truyện hay không chọn bên nào thắng tuyệt đối: trật tự quá cứng thành áp bức, hỗn mang quá tự do thành hủy diệt.\n\nVì vậy thần hỗn mang thường có tín đồ riêng — những người bị tổ chức bóp nghẹt, kẻ mong đổi đời, hoặc nghệ sĩ chối bỏ quy ước. Họ gọi sự phá luật là giải phóng. Câu chuyện hay ở chỗ để cả hai bên có lý."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Hỗn Mang đại diện cho nỗi sợ mất cấu trúc và cũng cho năng lượng của đổi mới. Họ nhắc rằng thế giới cần một mức độ bất định để sống, nhưng quá liều sẽ sụp. Mô-típ này vì thế thích hợp để đặt câu hỏi chính trị lẫn triết học: cần giữ luật đến đâu, và ai được phá luật?\n\nRanh giới cần rõ: khái niệm hỗn mang là nguyên lý hoặc trạng thái; thần hỗn mang là hiện thân có ý chí. Một vùng đất rối ren chưa đủ gọi là thần. Cần có nhân cách, tín ngưỡng hoặc vai trò thần thoại rõ ràng."
+      }
+    ],
     "dac_diem": [
-      "Phá vỡ quy luật",
-      "Biến đổi không ngừng",
-      "Đối lập trật tự"
+      "Hiện thân có ý chí của hỗn loạn/biến đổi nguyên thủy",
+      "Phá quy luật, làm méo phép thuật, không gian và đạo đức",
+      "Thường đối đầu trực tiếp với thần trật tự",
+      "Có thể vừa sáng tạo vừa hủy diệt",
+      "Có tín đồ/giáo phái riêng xem phá luật là giải phóng",
+      "Khác khái niệm hỗn mang ở tính thần linh và ý chí"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Chaos là trạng thái nguyên thủy trước vũ trụ."
+        "tac_pham": "Warhammer / Warhammer 40,000",
+        "chi_tiet": "Chaos Gods đe dọa thực tại bằng biến dị và tha hóa, đối trọng trực tiếp với trật tự."
       },
       {
-        "tac_pham": "Lưỡng Hà",
-        "chi_tiet": "Tiamat là rồng hỗn mang nguyên thủy."
+        "tac_pham": "Thần thoại Lưỡng Hà",
+        "chi_tiet": "Tiamat là rồng hỗn mang nguyên thủy bị thần trật tự đánh bại trong myth sáng thế."
       },
       {
-        "tac_pham": "Warhammer",
-        "chi_tiet": "Các Chaos Gods đe dọa hủy diệt thực tại."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Chaos là trạng thái khởi nguyên trước các trật tự của vũ trụ."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Các realm của Chaos được định nghĩa ngược với Law, tạo trục giá trị và phe phái rõ ràng."
       }
     ],
-    "bien_the": "Có thể là thế lực thuần phá hủy hoặc nguồn gốc của mọi sáng tạo.",
+    "bien_the": "Hỗn mang nguyên thủy; thần hỗn mang hủy diệt; thần hỗn mang giải phóng; thực thể đa đầu biến hình. Có bản vô tâm, có bản thù địch chủ động.",
+    "lien_quan": [
+      "hon-mang",
+      "trat-tu-than",
+      "ta-than",
+      "can-bang"
+    ],
     "tags": [
       "hon_mang",
-      "chaos"
+      "than_linh",
+      "chaos",
+      "bien_doi"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Chaos mythology)",
+      "TV Tropes (Chaos Gods)",
+      "Warhammer Chaos Gods",
+      "Tiamat"
+    ]
   },
   {
     "id": "trat-tu-than",
@@ -2076,7 +2214,8 @@
     "ten_khac": [
       "Order God",
       "Ma'at",
-      "Themis"
+      "Themis",
+      "Thần Kỷ Cương"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 28,
@@ -2085,37 +2224,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh nhân cách hóa quy luật, công lý và kỷ cương vũ trụ. Khác khái niệm trật tự ở chỗ có ý chí/tính cách thần linh và thường đứng trong quan hệ đối đầu với hỗn mang.",
     "mo_ta": "Hiện thân của quy luật, công lý và trật tự vũ trụ, đối trọng của hỗn mang nhưng đôi khi cực đoan.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Trật Tự là người giữ cho vũ trụ không rơi vào hỗn loạn. Họ đại diện cho luật được tôn trọng, lời thề được giữ, sự thật được đo bằng cùng một thước. Khi thần xuất hiện, thế giới có lại hình dạng có thể dự đoán — nhưng cũng có thể bị ép vào một khuôn không ai dám lệch.\n\nMô-típ này thường được viết như đối trọng cần thiết của hỗn mang. Tuy nhiên, trật tự thần thánh không tự động công bằng. Một hệ luật có thể bảo vệ người yếu hoặc biến thành công cụ của kẻ nắm quyền. Chính sự lưỡng tính này tạo chiều sâu."
+      },
+      {
+        "tieu_de": "Công lý & quy luật",
+        "noi_dung": "Thần trật tự thường cầm cân, thanh kiếm, bảng luật hoặc lông vũ dùng để đo lường. Ma'at cân nhắc trái tim con người, Themis giữ công lý của hội đồng thần. Trong fantasy, họ là vị thần được hiệp sĩ, thẩm phán và tăng lữ gọi tên trước khi ra phán quyết.\n\nSức mạnh của thần không chỉ là trừng phạt kẻ phá luật. Nó là duy trì kết cấu: giữ lời thề có nghĩa, giữ tên thật không bị đổi, giữ ranh giới giữa sống và chết. Khi các ranh giới này yếu, thế giới rơi vào dạng khác của hỗn mang."
+      },
+      {
+        "tieu_de": "Cái giá của kỷ cương",
+        "noi_dung": "Mặt tối của thần trật tự là chủ nghĩa cứng nhắc. Nếu mọi sai lệch đều bị trừng phạt, không có chỗ cho lòng thương, ngoại lệ hay đổi mới. Nhiều truyện cho thấy trật tự cực đoan biến thành độc tài tinh vi: mọi thứ đúng quy trình nhưng vô nhân.\n\nNgược lại, nếu trật tự quá yếu, kẻ mạnh tự dựng luật và người yếu chịu thiệt. Vì vậy câu chuyện thường tìm điểm giữa. Nhân vật trung tâm có thể là người giữ luật nhưng phải phá một điều khoản nhỏ để cứu một mạng người — và phải trả giá cho hành động đó."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Trật Tự đại diện cho niềm tin rằng thế giới có thể hiểu được và nên có giới hạn. Họ là nền của công lý, nhưng cũng là lời cảnh báo về giáo điều. Một thần trật tự đáng tin không phải thần không bao giờ sai, mà là thần chấp nhận luật phải được sửa khi nó làm tổn thương người vô tội.\n\nRanh giới cần rõ: khái niệm trật tự là nguyên lý; thần trật tự là hiện thân có ý chí. Một xã hội kỷ luật chưa đủ là thần. Cần có thần thoại/tín ngưỡng và vai trò cai quản quy luật ở quy mô lớn."
+      }
+    ],
     "dac_diem": [
-      "Áp đặt quy luật",
-      "Công lý nghiêm khắc",
-      "Đối lập hỗn mang"
+      "Nhân cách hóa quy luật, công lý và kỷ cương vũ trụ",
+      "Giữ lời thề, ranh giới và khả năng dự đoán của thế giới",
+      "Đối trọng trực tiếp với hỗn mang",
+      "Có thể bảo vệ công bằng hoặc ép vào khuôn cứng nhắc",
+      "Biểu tượng: cân, thanh kiếm, bảng luật, lông vũ",
+      "Khác khái niệm trật tự ở tính thần linh và ý chí"
     ],
     "vi_du": [
       {
-        "tac_pham": "Ai Cập",
-        "chi_tiet": "Ma'at là nữ thần trật tự và công lý."
+        "tac_pham": "Thần thoại Ai Cập",
+        "chi_tiet": "Ma'at là nữ thần trật tự, sự thật và công bằng, giữ vũ trụ không rơi vào hỗn loạn."
       },
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Themis là nữ thần công lý và luật lệ."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Themis đại diện cho luật thần thánh và công lý tập thể."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thần trật tự chống lại bóng tối và hỗn loạn."
+        "tac_pham": "Warhammer 40,000",
+        "chi_tiet": "Imperium dùng trật tự cứng nhắc làm lý do kiểm soát, cho thấy mặt tàn bạo của kỷ cương cực đoan."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Trục Law/Chaos định hình thần, phe phái và hành vi, với thần trật tự ở một cực."
       }
     ],
-    "bien_the": "Có thể là đấng bảo vệ công bằng hoặc kẻ độc tài áp đặt trật tự tuyệt đối.",
+    "bien_the": "Thần công lý nhân từ; thần luật lệ nghiêm khắc; thần trật tự độc tài; thần giữ cân bằng ranh giới. Có bản bảo vệ, có bản áp đặt.",
+    "lien_quan": [
+      "trat-tu",
+      "hon-mang-than",
+      "can-bang",
+      "thien-dao"
+    ],
     "tags": [
       "trat_tu",
-      "cong_ly"
+      "than_linh",
+      "cong_ly",
+      "quy_luat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Ma'at)",
+      "TV Tropes (Law Versus Chaos)",
+      "Themis",
+      "D&D cosmology"
+    ]
   },
   {
     "id": "rong",
