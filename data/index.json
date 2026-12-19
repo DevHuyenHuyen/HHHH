@@ -105,10 +105,12 @@
     "ma_ho_so": "№7TL7",
     "tags": [
       "mat_troi",
-      "anh_sang"
+      "than_linh",
+      "anh_sang",
+      "su_song"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "mat-trang",
@@ -119,11 +121,12 @@
     "ma_ho_so": "№8TL8",
     "tags": [
       "mat_trang",
+      "than_linh",
       "dem",
       "ma_thuat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "me-thien-nhien",
@@ -133,12 +136,13 @@
     "so_trong_nhom": 9,
     "ma_ho_so": "№9TL9",
     "tags": [
+      "me_thien_nhien",
+      "than_linh",
       "thien_nhien",
-      "dat",
       "sinh_soi"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "mua-mang",
@@ -149,10 +153,12 @@
     "ma_ho_so": "№10TL10",
     "tags": [
       "mua_mang",
-      "sinh_san"
+      "than_linh",
+      "sinh_san",
+      "nong_nghiep"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "bong-toi",
@@ -163,10 +169,12 @@
     "ma_ho_so": "№11TL11",
     "tags": [
       "bong_toi",
-      "dem"
+      "than_linh",
+      "dem",
+      "bi_mat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "anh-sang",

@@ -508,37 +508,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh nhân cách hóa mặt trời, ánh sáng ban ngày và sự sống gắn với mặt trời. Không bao gồm mọi thực thể ánh sáng; trọng tâm là mặt trời như thần tính/vị thần được thờ phụng.",
     "mo_ta": "Nhân cách hóa mặt trời, ánh sáng và sự sống. Thường là vị thần tối cao hoặc tổ tiên của hoàng gia.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Mặt Trời là hiện thân của nguồn sáng nuôi sống thế giới. Mặt trời đánh dấu ngày đêm, mùa màng, lịch pháp và nhịp sống của con người; vì vậy thần mặt trời thường được đặt ở vị trí cao trong thần hệ, đôi khi là vua các thần hoặc tổ tiên của vương quyền. Khi thần xuất hiện, bóng tối lùi lại và trật tự ngày được khẳng định.\n\nMô-típ này vừa ấm vừa đáng sợ. Mặt trời cho sự sống, nhưng cũng có thể thiêu đốt. Một vị thần mặt trời nhân từ sẽ ban ánh sáng, chữa lành và mùa màng; một vị thần mặt trời khắc nghiệt sẽ là lửa trừng phạt không thể nhìn thẳng."
+      },
+      {
+        "tieu_de": "Vai trò & biểu tượng",
+        "noi_dung": "Thần Mặt Trời thường gắn với vương quyền, lời thề, chân lý và sự nhìn thấy. Ánh sáng làm lộ sự thật, nên thần mặt trời dễ mang vai trò quan sát, phán xét và bảo hộ trật tự. Ở nhiều nơi, hoàng gia tự nhận dòng dõi từ thần mặt trời để hợp pháp hóa quyền cai trị.\n\nBiểu tượng quen thuộc là đĩa mặt trời, vương miện tia sáng, cỗ xe kéo mặt trời, cung tên ánh sáng hoặc mắt thần. Chu kỳ mọc-lặn cũng tạo chất thơ: thần đi qua bầu trời ban ngày, rồi băng qua thế giới ngầm ban đêm, mang ý niệm hồi sinh mỗi bình minh."
+      },
+      {
+        "tieu_de": "Sức mạnh & giới hạn",
+        "noi_dung": "Sức mạnh của thần mặt trời gồm ban ánh sáng, xua tà, chữa bệnh, làm nảy mầm sự sống và thiêu hủy kẻ ô uế. Trong chiến đấu, ánh sáng mặt trời thường là khắc tinh của undead, bóng tối và lời nguyền. Trong đời sống, thần ban mùa vụ, ấm áp và nhịp thời gian.\n\nGiới hạn của mô-típ thường nằm ở chu kỳ. Mặt trời không thể ở mãi đỉnh trời: nó phải lặn, yếu đi trong bão, bị che bởi nguyệt thực. Các giới hạn này tạo kịch tính và mở đường cho thần mặt trăng, bóng tối hoặc thế lực đêm. Một thần chỉ toàn sáng sẽ bớt thú vị; chu kỳ sáng-tối mới làm thế giới sống."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Mặt Trời đại diện cho sự sống, sự rõ ràng và niềm hy vọng quay lại sau đêm. Bình minh trong truyện thường không chỉ là hiện tượng; nó là lời hứa rằng bóng tối không thắng mãi. Vì vậy thần mặt trời hay xuất hiện ở những câu chuyện về tái sinh, vương quyền và cứu rỗi.\n\nRanh giới cần rõ: thần mặt trời là nhân cách hóa mặt trời, khác với thần ánh sáng nói chung hay thần lửa. Có thể chồng lấn (ánh sáng, lửa, chân lý), nhưng trọng tâm phải là mặt trời và chu kỳ ngày."
+      }
+    ],
     "dac_diem": [
-      "Ban ánh sáng và sự sống",
-      "Trị bệnh, xua tà",
-      "Biểu tượng vương quyền"
+      "Nhân cách hóa mặt trời và chu kỳ bình minh-hoàng hôn",
+      "Gắn với sự sống, chữa lành, vương quyền và chân lý",
+      "Sức mạnh ánh sáng khắc bóng tối/undead trong nhiều tác phẩm",
+      "Có thể nhân từ hoặc thiêu đốt khắc nghiệt",
+      "Biểu tượng: đĩa mặt trời, tia sáng, cỗ xe mặt trời",
+      "Khác thần ánh sáng/lửa nói chung ở trọng tâm mặt trời"
     ],
     "vi_du": [
       {
-        "tac_pham": "Ai Cập",
-        "chi_tiet": "Ra là thần mặt trời tối cao."
+        "tac_pham": "Thần thoại Ai Cập",
+        "chi_tiet": "Ra đi qua bầu trời ban ngày và thế giới ngầm ban đêm, thể hiện chu kỳ mặt trời và tái sinh."
       },
       {
-        "tac_pham": "Nhật Bản",
-        "chi_tiet": "Amaterasu là nữ thần mặt trời và tổ tiên hoàng gia."
+        "tac_pham": "Thần thoại Nhật Bản",
+        "chi_tiet": "Amaterasu là nữ thần mặt trời, tổ tiên thần thoại của hoàng gia Nhật Bản."
       },
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Apollo gắn với mặt trời, ánh sáng và chữa lành."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Apollo gắn với ánh sáng, chữa lành và chân lý, mang nhiều thuộc tính của thần mặt trời."
+      },
+      {
+        "tac_pham": "Dark Souls",
+        "chi_tiet": "Hình tượng mặt trời/ánh sáng (Solaire, Gwyn) cho thấy mặt trời như biểu tượng hy vọng và cả gánh nặng quyền lực."
       }
     ],
-    "bien_the": "Từ đấng sáng tạo nhân từ đến mặt trời thiêu đốt tàn nhẫn.",
+    "bien_the": "Thần mặt trời nhân từ; thần mặt trời phán xét; mặt trời là vua thần; mặt trời là vòng tái sinh. Có bản gắn chữa lành, có bản gắn lửa hủy diệt.",
+    "lien_quan": [
+      "anh-sang",
+      "sang-tao",
+      "mat-trang",
+      "mua-mang"
+    ],
     "tags": [
       "mat_troi",
-      "anh_sang"
+      "than_linh",
+      "anh_sang",
+      "su_song"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Solar deity)",
+      "TV Tropes (The Power of the Sun)",
+      "Ra",
+      "Amaterasu"
+    ]
   },
   {
     "id": "mat-trang",
@@ -557,38 +591,71 @@
       "than_thoai",
       "kinh_di"
     ],
+    "pham_vi": "Thần linh nhân cách hóa mặt trăng, đêm trăng và chu kỳ trăng. Gắn với giấc mơ, thủy triều, biến đổi hoặc điên loạn; không bao gồm mọi thần đêm không gắn trực tiếp với mặt trăng.",
     "mo_ta": "Cai quản mặt trăng, đêm, sự điên loạn và chu kỳ. Thường gắn với nữ tính, giấc mơ hoặc ma thuật.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Mặt Trăng cai quản thứ ánh sáng không chói lòa như mặt trời mà dịu, lạnh và hay thay đổi. Mặt trăng tròn rồi khuyết, hiện rồi mất, vì vậy thần mặt trăng thường gắn với chu kỳ, bí mật, giấc mơ và những biến đổi không ồn ào. Nếu mặt trời là sự rõ ràng, mặt trăng là vùng nửa sáng nửa tối.\n\nMô-típ này rất linh hoạt: có thể đẹp, thanh khiết và bảo hộ, nhưng cũng có thể rùng rợn, gắn với mê sảng, thủy triều máu hoặc những sinh vật biến hình dưới trăng. Chính tính thay hình của mặt trăng làm thần này khó nắm bắt."
+      },
+      {
+        "tieu_de": "Chu kỳ & quyền năng",
+        "noi_dung": "Quyền năng của thần mặt trăng thường gắn với chu kỳ: thủy triều, kinh nguyệt, mùa săn, nghi lễ đêm, và sự biến đổi của cơ thể hoặc tâm trí. Trăng tròn là đỉnh của sức mạnh, trăng non là lúc ẩn mình. Nhiều câu chuyện dùng pha trăng như đồng hồ siêu nhiên cho lời nguyền và nghi lễ.\n\nThần mặt trăng cũng có thể bảo trợ người đi đêm, thợ săn, pháp sư, hoặc những kẻ sống ngoài rìa ánh sáng ban ngày. Trong thế giới fantasy, ma thuật mặt trăng thường mềm hơn lửa mặt trời nhưng khó lường hơn, gắn với ảo ảnh, giấc mơ và trực giác."
+      },
+      {
+        "tieu_de": "Mặt dịu và mặt điên loạn",
+        "noi_dung": "Mặt trăng có truyền thống gắn với vẻ đẹp yên tĩnh, nhưng cũng với điên loạn (lunacy). Dưới trăng, người ta nhìn thấy khác đi, bóng dài ra, và ranh giới thật-giả mỏng hơn. Vì thế thần mặt trăng có thể là người soi đường cho kẻ lạc, nhưng cũng là kẻ kéo màn sương lên mắt người nhìn.\n\nLiên hệ với người sói, thủy triều và giấc mơ khiến mô-típ này rất hợp với kinh dị. Khi trăng tròn, điều bị kìm nén có thể trồi lên. Thần mặt trăng vì vậy không chỉ cai quản đêm, mà cai quản cả những thứ chỉ dám xuất hiện khi đêm tới."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Mặt Trăng đại diện cho thay đổi, nhịp lặp và phần bí ẩn của thế giới. Thần nhắc rằng không phải thứ gì cũng phải rõ ràng như ban ngày; có những hiểu biết chỉ đến trong bóng mờ. Đây cũng là mô-típ đẹp để nói về thân phận biến đổi và cảm xúc khó gọi tên.\n\nRanh giới cần rõ: thần mặt trăng không đồng nhất với thần bóng tối hay thần đêm nói chung. Trọng tâm là mặt trăng, pha trăng và ảnh hưởng của trăng. Có thể giao với giấc mơ hay kinh dị, nhưng mặt trăng phải là biểu tượng trung tâm."
+      }
+    ],
     "dac_diem": [
-      "Điều khiển mặt trăng và thủy triều",
-      "Gắn với giấc mơ, điên loạn",
-      "Bảo trợ ma thuật và người sói"
+      "Nhân cách hóa mặt trăng và các pha trăng",
+      "Gắn với chu kỳ, thủy triều, giấc mơ và biến đổi",
+      "Có thể dịu bảo hộ hoặc gợi điên loạn/kinh dị",
+      "Sức mạnh thường mạnh nhất theo pha trăng",
+      "Liên hệ tự nhiên với đêm, ma thuật và sinh vật biến hình",
+      "Khác thần đêm/bóng tối ở trọng tâm mặt trăng"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Artemis gắn với mặt trăng và săn bắn."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Artemis/Selene gắn với mặt trăng, săn bắn và đêm, biểu tượng cho ánh sáng lạnh của bầu trời đêm."
       },
       {
-        "tac_pham": "Nhật Bản",
-        "chi_tiet": "Tsukuyomi là thần mặt trăng."
+        "tac_pham": "Thần thoại Nhật Bản",
+        "chi_tiet": "Tsukuyomi là thần mặt trăng, đại diện cho nhịp đêm đối lập với mặt trời."
       },
       {
         "tac_pham": "Warcraft",
-        "chi_tiet": "Elune là nữ thần mặt trăng của người elf đêm."
+        "chi_tiet": "Elune là nữ thần mặt trăng của night elf, gắn với ma thuật, giấc mơ và bảo hộ."
+      },
+      {
+        "tac_pham": "Marvel",
+        "chi_tiet": "Khonshu liên kết mặt trăng với báo thù, điên loạn và bản sắc phân mảnh của Moon Knight."
       }
     ],
-    "bien_the": "Có thể là biểu tượng thanh khiết hoặc nguồn gốc của điên loạn.",
+    "bien_the": "Nữ thần trăng thanh khiết; thần trăng săn bắn; thần trăng của điên loạn; thần trăng gắn chu kỳ biến hình. Có bản dịu, có bản kinh dị.",
+    "lien_quan": [
+      "mat-troi",
+      "bong-toi",
+      "giac-mo",
+      "nguoi-soi"
+    ],
     "tags": [
       "mat_trang",
+      "than_linh",
       "dem",
       "ma_thuat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Lunar deity)",
+      "TV Tropes (God of the Moon)",
+      "Artemis/Selene",
+      "Khonshu"
+    ]
   },
   {
     "id": "me-thien-nhien",
@@ -596,7 +663,8 @@
     "ten_khac": [
       "Nature Goddess",
       "Gaia",
-      "Pachamama"
+      "Pachamama",
+      "Mẹ Đất"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 9,
@@ -605,38 +673,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh nhân cách hóa thiên nhiên, đất đai, sự sinh sôi và hệ sống. Có thể nhân từ nuôi dưỡng hoặc trừng phạt kẻ phá hoại; không giới hạn ở một loài cây/thú cụ thể.",
     "mo_ta": "Nhân cách hóa đất đai, rừng núi và sự sinh sôi. Vừa là nguồn sống vừa là thế lực bảo vệ tự nhiên trước con người.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Mẹ Thiên Nhiên là hình ảnh thần thánh của đất, rừng, nước, mùa màng và mọi sự sống đan vào nhau. Khác với các thần cai trị một hiện tượng hẹp, Mẹ Thiên Nhiên thường mang cảm giác bao trùm: nơi nào có sự sống đâm chồi, nơi đó có dấu của bà. Bà có thể dịu như đất mẹ, cũng có thể lạnh lùng như hạn hán và bão rừng.\n\nMô-típ này đặt con người vào đúng vị trí nhỏ của mình. Con người có thể khai thác thiên nhiên, nhưng không đứng trên thiên nhiên. Khi quên điều đó, Mẹ Thiên Nhiên trong truyện thường trở thành lực phản công."
+      },
+      {
+        "tieu_de": "Nuôi dưỡng & sinh sôi",
+        "noi_dung": "Mặt nuôi dưỡng thể hiện qua mùa màng, thú con, mạch nước, cây đơm trái. Các cộng đồng nông nghiệp và săn hái thường cầu xin thần cho đất mềm, mưa vừa, thú về. Vì thế Mẹ Thiên Nhiên gắn với nghi lễ gieo trồng, sinh nở, chữa lành và vòng tuần hoàn sống-chết-sống lại.\n\nSự sinh sôi ở đây không chỉ đáng yêu. Thiên nhiên sinh ra quá nhiều, quá nhanh, và không ưu tiên con người. Rừng có thể nuôi một ngôi làng, cũng có thể nuốt nó. Chính sự dồi dào vô tư đó làm mô-típ vừa thiêng vừa đáng sợ."
+      },
+      {
+        "tieu_de": "Cơn giận của tự nhiên",
+        "noi_dung": "Khi rừng bị đốt, đất bị đầu độc, thú bị tàn sát, Mẹ Thiên Nhiên có thể hiện ra như thế lực trừng phạt. Hình phạt có thể là hạn hán, cây trói người, thú nổi loạn, hoặc dịch bệnh từ rừng sâu. Những hình phạt này không giống pháp luật con người; chúng giống phản ứng của một cơ thể đang tự vệ.\n\nTuy vậy, truyện hay hiếm khi biến bà thành phản diện đơn giản. Mâu thuẫn thường nằm giữa sinh tồn của con người và giới hạn của tự nhiên. Mẹ Thiên Nhiên đặt câu hỏi: nếu muốn sống, con người có chịu sống vừa đủ không?"
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Mẹ Thiên Nhiên đại diện cho sự sống, tính liên kết và hậu quả của việc phá cân bằng sinh thái. Mô-típ này đặc biệt mạnh trong các câu chuyện về khai phá, chiến tranh công nghiệp, hoặc ma thuật làm cạn kiệt đất.\n\nRanh giới cần rõ: Mẹ Thiên Nhiên là thần linh/nhân cách hóa toàn thể thiên nhiên, không phải một tinh linh cây đơn lẻ hay thần mùa vụ hẹp. Bà có thể bao gồm mùa màng, rừng, đất, nhưng ở quy mô lớn hơn."
+      }
+    ],
     "dac_diem": [
-      "Điều khiển đất đá và thực vật",
-      "Ban mùa màng",
-      "Trừng phạt kẻ phá hoại tự nhiên"
+      "Nhân cách hóa đất đai, rừng núi và mạng lưới sống",
+      "Vừa nuôi dưỡng vừa trừng phạt khi bị xâm hại",
+      "Gắn với sinh sôi, mùa vụ, chữa lành và tuần hoàn",
+      "Có thể đứng về tự nhiên hơn là về con người",
+      "Biểu tượng: đất mẹ, cây lớn, thú rừng, hạt giống",
+      "Khác tinh linh/thần địa phương ở quy mô bao trùm"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Gaia là mẹ của các thần và Titan."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Gaia là Đất Mẹ, nguồn sinh của nhiều thế hệ thần và sinh vật nguyên thủy."
       },
       {
-        "tac_pham": "Andes",
-        "chi_tiet": "Pachamama là Mẹ Đất được tôn thờ."
+        "tac_pham": "Truyền thống Andes",
+        "chi_tiet": "Pachamama là Mẹ Đất, được tôn kính trong nghi lễ mùa màng và sự sống."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thần rừng bảo vệ thiên nhiên khỏi văn minh."
+        "tac_pham": "Princess Mononoke (Hayao Miyazaki)",
+        "chi_tiet": "Các thần rừng và tinh linh thiên nhiên phản ứng dữ dội trước sự tàn phá của con người."
+      },
+      {
+        "tac_pham": "Moana (Disney)",
+        "chi_tiet": "Te Fiti là hiện thân của sự sống xanh tươi bị biến dạng khi mất trái tim, gợi rõ mô-típ mẹ thiên nhiên."
       }
     ],
-    "bien_the": "Từ mẹ hiền nuôi dưỡng đến thế lực giận dữ chống loài người.",
+    "bien_the": "Đất mẹ nhân từ; thiên nhiên báo thù; nữ thần rừng; thực thể sinh thái trung lập. Có bản gắn nông nghiệp, có bản gắn hoang dã nguyên thủy.",
+    "lien_quan": [
+      "mua-mang",
+      "cai-chet",
+      "can-bang",
+      "sang-tao"
+    ],
     "tags": [
+      "me_thien_nhien",
+      "than_linh",
       "thien_nhien",
-      "dat",
       "sinh_soi"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Earth goddess)",
+      "TV Tropes (Mother Nature)",
+      "Gaia",
+      "Pachamama"
+    ]
   },
   {
     "id": "mua-mang",
@@ -654,37 +755,71 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thần linh bảo trợ mùa màng, nông nghiệp, sự phì nhiêu và sinh sản. Thường gắn với chu kỳ gieo trồng-thu hoạch-chết-tái sinh; không bao gồm mọi thần thiên nhiên ở quy mô rộng hơn nếu không tập trung vào mùa màng/sinh nở.",
     "mo_ta": "Bảo trợ nông nghiệp, sinh sản và thịnh vượng, gắn với chu kỳ chết và tái sinh của mùa.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Mùa Màng là vị thần gần với cái ăn, cái sống và sự tiếp nối của cộng đồng. Khi vụ mùa tốt, dân đói no, trẻ sinh ra, đàn vật lớn lên; khi thần quay lưng, đất khô cằn và đói kém tới ngay. Vì thế thần mùa màng thường được thờ rất thực tế: không quá cao siêu, nhưng chạm trực tiếp vào sống còn.\n\nMô-típ này gắn với nhịp lặp của năm. Hạt giống chôn xuống đất giống như cái chết, mầm mọc lên giống như hồi sinh. Từ hình ảnh đó, thần mùa màng thường mang cả hai mặt: sinh nở và mất mát."
+      },
+      {
+        "tieu_de": "Ban phước & nghi lễ",
+        "noi_dung": "Thần mùa màng ban mưa thuận gió hòa, đất màu mỡ, đàn gia súc sinh sôi, và sự thịnh vượng. Con người đáp lại bằng lễ hội gieo trồng, gặt hái, dâng hoa quả, bánh ngũ cốc hoặc hiến tế theo truyền thống. Các nghi lễ này không chỉ xin phước mà còn nhắc cộng đồng về lịch thời vụ và sự phụ thuộc vào đất.\n\nTrong fantasy, phước của thần mùa màng có thể cụ thể hơn: làm cây lớn nhanh, chữa đất chết, hoặc khiến một vùng hoang nở hoa. Nhưng phước ấy thường có điều kiện: phải chăm đất, giữ lời thề, không tham lam lấy quá phần thiên nhiên chịu được."
+      },
+      {
+        "tieu_de": "Cái chết theo mùa & cơn giận",
+        "noi_dung": "Nhiều thần mùa màng có câu chuyện chết-đi-về. Khi thần xuống cõi tối hoặc rời xa, mùa đông/khô hạn tới; khi thần trở lại, mùa xuân nảy nở. Mô-típ này giải thích vì sao mất mát là một phần của chu kỳ sống. Không có vụ gặt, không có hạt giống cho vụ sau.\n\nKhi bị xúc phạm, thần mùa màng có thể khiến đất bạc màu, thai không nảy, dịch bệnh trên vật nuôi. Cơn giận của họ đáng sợ vì không cần kiếm chém: chỉ cần giữ sự sống lại, xã hội sẽ tự sụp. Đây là kiểu quyền lực im lặng nhưng tuyệt đối."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Mùa Màng đại diện cho sự sống dựa trên đất và lao động. Họ nhắc rằng thịnh vượng không rơi từ trời một cách ngẫu nhiên; nó đến từ quan hệ giữa con người, mùa vụ và tự nhiên. Mô-típ này cũng làm đẹp câu chuyện về cộng đồng, vì mùa màng là việc chung.\n\nRanh giới cần rõ: thần mùa màng hẹp hơn Mẹ Thiên Nhiên. Mẹ Thiên Nhiên bao trùm hệ sống; thần mùa màng tập trung vào phì nhiêu, nông nghiệp, sinh sản và chu kỳ mùa vụ. Hai mô-típ có thể giao nhau nhưng không phải lúc nào cũng đồng nhất."
+      }
+    ],
     "dac_diem": [
-      "Ban mùa màng và phì nhiêu",
-      "Gắn với nghi lễ hiến tế",
-      "Chu kỳ chết và hồi sinh"
+      "Bảo trợ mùa màng, nông nghiệp, sinh sản và thịnh vượng",
+      "Gắn với chu kỳ gieo trồng, gặt hái, chết và hồi sinh",
+      "Được thờ qua lễ vụ mùa và hiến tế/dâng lễ",
+      "Cơn giận gây mất mùa, đói kém, đất cằn",
+      "Quyền lực gắn trực tiếp với sống còn của cộng đồng",
+      "Hẹp hơn Mẹ Thiên Nhiên ở trọng tâm phì nhiêu/mùa vụ"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Demeter gắn với mùa màng và Persephone."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Demeter cai quản mùa màng; nỗi đau mất Persephone giải thích chu kỳ mùa đông và mùa xuân."
       },
       {
-        "tac_pham": "Bắc Âu",
-        "chi_tiet": "Freyr bảo trợ mùa màng và hòa bình."
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Freyr gắn với phì nhiêu, mùa màng và hòa bình, được cầu xin cho vụ mùa tốt."
       },
       {
-        "tac_pham": "Ai Cập",
-        "chi_tiet": "Osiris gắn với sự sống lại của thực vật."
+        "tac_pham": "Thần thoại Ai Cập",
+        "chi_tiet": "Osiris gắn với sự sống lại của thực vật và chu kỳ chết-hồi sinh của đất đai."
+      },
+      {
+        "tac_pham": "Nhiều RPG/fantasy",
+        "chi_tiet": "Giáo phái mùa màng cầu thần để cứu vụ mùa, đổi lại là lễ hiến tế hoặc bảo vệ vùng đất thiêng."
       }
     ],
-    "bien_the": "Có thể là thần sung túc hoặc thế lực đòi máu để mùa màng sinh sôi.",
+    "bien_the": "Thần ngũ cốc; thần sinh sản; thần chết-hồi sinh theo mùa; thần phì nhiêu đòi hiến tế. Có bản hiền hòa, có bản tàn nhẫn theo quy luật tự nhiên.",
+    "lien_quan": [
+      "me-thien-nhien",
+      "sang-tao",
+      "cai-chet",
+      "lua"
+    ],
     "tags": [
       "mua_mang",
-      "sinh_san"
+      "than_linh",
+      "sinh_san",
+      "nong_nghiep"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (List of fertility deities)",
+      "TV Tropes (Fertility God)",
+      "Demeter",
+      "Osiris"
+    ]
   },
   {
     "id": "bong-toi",
@@ -693,7 +828,7 @@
       "Darkness God",
       "Nyx",
       "Erebus",
-      "Hela"
+      "Nótt"
     ],
     "loai": "than_linh",
     "so_toan_cuc": 11,
@@ -703,37 +838,71 @@
       "than_thoai",
       "kinh_di"
     ],
+    "pham_vi": "Thần linh nhân cách hóa bóng tối/đêm tối như lực nguyên thủy hoặc lĩnh vực cai quản. Không đồng nhất với mọi phản diện hắc ám; có thể trung lập, bí ẩn hoặc đáng sợ tùy truyền thống.",
     "mo_ta": "Cai quản đêm tối, bí mật, sợ hãi và cái chết. Thường bị xem là tà ác hoặc bị hiểu lầm.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần Bóng Tối là hiện thân của phần thế giới không được chiếu sáng. Bóng tối che giấu, làm dịu, làm sợ, và nuốt ranh giới của vật thể. Vì con người sợ điều mình không thấy, thần bóng tối thường bị gán là tà ác; nhưng trong nhiều thần thoại, bóng tối chỉ là một mặt tự nhiên của vũ trụ, cổ xưa không kém ánh sáng.\n\nMô-típ này hấp dẫn vì nó không nói một giọng. Bóng tối có thể là nơi nghỉ ngơi, bí mật được giữ, hoặc sự tử tế của che chở. Nó cũng có thể là nơi quái vật sinh ra. Thần Bóng Tối vì vậy luôn đứng giữa bảo hộ và đe dọa."
+      },
+      {
+        "tieu_de": "Quyền năng & biểu hiện",
+        "noi_dung": "Thần Bóng Tối có thể làm đêm dài ra, dập ánh sáng, che giấu dấu vết, tạo bóng sống, hoặc mở lối trong không gian tối. Quyền năng của họ thường không ồn ào như sét lửa; nó âm thầm, lan ra, và khiến kẻ khác mất phương hướng. Trong chiến đấu, bóng tối là lợi thế của phục kích, ám sát và ảo ảnh.\n\nBiểu hiện hình ảnh có thể là áo choàng đen, bầu trời không sao, đôi mắt phát sáng trong tối, hoặc một khoảng không hút ánh sáng. Thần có thể đi cùng đêm, giấc ngủ, giấc mơ và cái chết — những lãnh địa nơi ý thức con người yếu đi."
+      },
+      {
+        "tieu_de": "Sợ hãi, bí mật & công bằng",
+        "noi_dung": "Bóng tối giữ bí mật. Nó che người trốn chạy, che tình nhân, che kẻ âm mưu, che cả nạn nhân. Vì vậy thần bóng tối thường được cả người tốt lẫn kẻ xấu cầu khẩn. Mô-típ này tạo ra những tín đồ thú vị: điệp viên, pháp sư bóng tối, người giữ mộ, hoặc những cộng đồng bị xã hội ban ngày ruồng bỏ.\n\nKhi được viết có chiều sâu, thần bóng tối không thưởng cho cái ác mà thưởng cho sự im lặng, trung thành với đêm, hoặc khả năng đối mặt nỗi sợ. Họ có thể ghét sự phô trương của ánh sáng giả tạo. Điều này làm thần bóng tối trở thành phản đề của thần mặt trời mà không bị giản lược thành phản diện."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thần Bóng Tối đại diện cho điều chưa biết, phần ẩn của tâm trí và sự thật rằng không phải mọi thứ đều nên bị phơi bày cùng lúc. Bóng tối đáng sợ, nhưng cũng cần thiết. Không có đêm, không có nghỉ ngơi; không có bí mật, không có riêng tư.\n\nRanh giới cần rõ: thần bóng tối là nhân cách hóa/lĩnh vực bóng tối, khác với thần chết hay thần ác quỷ nói chung. Có thể giao với cái chết, sợ hãi hay ác thần, nhưng trọng tâm phải là bóng tối/đêm tối như lực của thế giới."
+      }
+    ],
     "dac_diem": [
-      "Điều khiển bóng tối",
-      "Ẩn giấu và ám sát",
-      "Gắn với sợ hãi, bí mật"
+      "Nhân cách hóa bóng tối/đêm tối như lực nguyên thủy",
+      "Gắn với bí mật, che giấu, sợ hãi và nghỉ ngơi",
+      "Quyền năng âm thầm: dập sáng, tạo bóng, ẩn thân, mê loạn",
+      "Có thể bị hiểu lầm là tà ác nhưng không nhất thiết",
+      "Thường đối lập hoặc bổ sung cho thần mặt trời/ánh sáng",
+      "Khác thần chết/quỷ dữ ở trọng tâm là bóng tối"
     ],
     "vi_du": [
       {
-        "tac_pham": "Hy Lạp",
-        "chi_tiet": "Nyx và Erebus là hiện thân của đêm và bóng tối."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Nyx là nữ thần đêm nguyên thủy, cổ xưa và quyền lực đến mức ngay Zeus cũng phải nể."
       },
       {
-        "tac_pham": "Bắc Âu",
-        "chi_tiet": "Hela cai quản âm phủ và cái chết."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Erebus nhân cách hóa bóng tối nguyên thủy, gắn với khoảng tối giữa đất và âm phủ."
+      },
+      {
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Nótt là hiện thân của đêm, cưỡi ngựa qua bầu trời mang màn tối đến thế giới."
       },
       {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thần bóng tối là nguồn gốc tà thuật."
+        "chi_tiet": "Thần bóng tối bảo trợ sát thủ, tu sĩ đêm hoặc ma thuật hắc ám, nhưng đôi khi cũng là người giữ cân bằng."
       }
     ],
-    "bien_the": "Từ thế lực thuần ác đến vị thần công bằng của cái chết.",
+    "bien_the": "Thần bóng tối nguyên thủy; thần đêm bảo hộ; thần bóng tối tà ác; thần của bí mật và bóng che. Có bản trung lập cổ xưa, có bản hắc ám thù địch.",
+    "lien_quan": [
+      "mat-trang",
+      "anh-sang",
+      "cai-chet",
+      "so-hai"
+    ],
     "tags": [
       "bong_toi",
-      "dem"
+      "than_linh",
+      "dem",
+      "bi_mat"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (List of night deities)",
+      "TV Tropes (God of Darkness)",
+      "Nyx",
+      "Erebus"
+    ]
   },
   {
     "id": "anh-sang",
